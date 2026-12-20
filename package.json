@@ -1,0 +1,22 @@
+{
+  "name": "nohardfeelings",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0",
+    "qrcode-generator": "^1.4.4"
+  },
+  "devDependencies": {
+    "aedes": "^0.51.3",
+    "jsdom": "^25.0.1",
+    "vite": "^6.0.0",
+    "ws": "^8.18.0"
+  }
+}

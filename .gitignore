@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+.tmp/
+scratch/
+*.local
+*.log
+.env*
+.DS_Store
+.idea/
+.vscode/
+*.swp
