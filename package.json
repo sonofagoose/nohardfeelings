@@ -10,6 +10,9 @@
     "test": "node --test"
   },
   "dependencies": {
+    "@fontsource/atkinson-hyperlegible-mono": "^5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
+    "@fontsource/bagel-fat-one": "^5.3.1",
     "mqtt": "^5.10.0",
     "qrcode-generator": "^1.4.4"
   },

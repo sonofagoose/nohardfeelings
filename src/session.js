@@ -66,10 +66,11 @@ export class Host {
   }
 
   get view() {
+    if (!this.state) return null; // still loading
     return { ...publicView(this.state, this.now()), hostId: this.me.id, hostPub: this.me.pub, acks: this.acks };
   }
   priv(pid) {
-    return privateView(this.state, pid);
+    return this.state ? privateView(this.state, pid) : EMPTY_PRIV;
   }
   hostAgo() {
     return 0;
@@ -85,7 +86,7 @@ export class Host {
   }
 
   canUndo() {
-    return this.hist.length > 0;
+    return !!this.state && this.hist.length > 0;
   }
   undo() {
     if (!this.hist.length) return;
@@ -119,6 +120,23 @@ export class Host {
     try {
       this.store.del(`nhf.host.${this.code}`);
     } catch {}
+  }
+
+  // Deal again with the same people: a fresh game under the same party code.
+  rematch() {
+    const old = this.state;
+    const s = newGame(this.code, Math.max(this.now(), old.born + 1));
+    s.opts = old.opts;
+    s.players = old.players
+      .filter((p) => !p.gone)
+      .map((p, i) => ({ id: p.id, n: i + 1, name: p.name, alive: true, gone: false, favor: null, ddSpent: false, gave: false, local: p.local, pub: p.pub }));
+    s.seq = old.seq + 1;
+    this.hist = [];
+    this.state = s;
+    this.sentPriv = {};
+    this.#save();
+    this.#broadcast(true);
+    this.onChange();
   }
 
   #commit(state) {
