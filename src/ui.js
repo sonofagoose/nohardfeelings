@@ -209,8 +209,8 @@ function runnerBox(c, inner, note = "") {
   if (!c.canRun || !inner) return "";
   const v = c.v;
   const runner = who(v, v.runner);
-  const self = c.seats.includes(v.runner);
-  const label = self ? `${v.mc ? "You're the MC" : "You're the acting MC this round"}` : `${esc(runner?.name ?? "The MC")} ${v.mc ? "is the MC" : "is the acting MC"}. You can run it from the host's phone.`;
+  const self = c.actor === v.runner;
+  const label = self ? `${v.mc ? "You're the MC." : "You're the acting MC this round."}` : `${esc(runner?.name ?? "The MC")} ${v.mc ? "is the MC" : "is the acting MC this round"}. This phone can run it for them.`;
   return `<div class="runner"><p class="rlabel">${label} ${note}</p><div class="row wrap">${inner}</div></div>`;
 }
 
@@ -231,7 +231,7 @@ function stage(c) {
         const picks = ui.picks.filter((id) => v.pickable.includes(id));
         const over = now >= v.clock.endsAt;
         out = `<h2 class="big">Pick three for the Knife</h2>
-          <p class="sub">${c.seats.includes(v.runner) ? "Your call." : `${esc(runner.name)}'s call. Tap them in as they name them.`} ${v.lastKnife ? `Not ${nm(v, v.lastKnife)}, who held it last round.` : "You can't pick yourself."}</p>
+          <p class="sub">${c.actor === v.runner ? "Your call." : `${esc(runner.name)}'s call${v.mc ? "" : ", as acting MC this round"}. Tap them in as they're named.`} ${v.lastKnife ? `Not ${nm(v, v.lastKnife)}, who held it last round.` : c.actor === v.runner ? "You can't pick yourself." : `Not ${esc(runner.name)}.`}</p>
           ${clockEl(v.clock.endsAt, "small")}
           <div class="slabs two">${v.pickable.map((id) => `<button class="slab ${picks.includes(id) ? "sel" : ""}" data-a="pickToggle" data-id="${id}">${seatLine(v, who(v, id))}</button>`).join("")}</div>
           ${crash}
@@ -571,7 +571,7 @@ function lobby(c) {
   const host = c.role === "host";
   const meIn = !!who(v, c.me.id);
   const roster = v.players.length
-    ? `<ol class="guests">${v.players.map((p) => `<li>${seatLine(v, p)}<span class="hint">${p.id === c.me.id ? "you" : p.local ? "on the host's phone" : ""}</span>${host && p.id !== c.me.id ? btn("kick", "Remove", { cls: "tiny", data: { id: p.id } }) : ""}</li>`).join("")}</ol>`
+    ? `<ol class="guests">${v.players.map((p) => `<li>${seatLine(v, p)}<span class="hint">${p.id === c.me.id ? "you" : p.local ? (host ? "on this phone" : "on the host's phone") : ""}</span>${host && p.id !== c.me.id ? btn("kick", "Remove", { cls: "tiny", data: { id: p.id } }) : ""}</li>`).join("")}</ol>`
     : `<p class="sub">Nobody yet.</p>`;
   if (!host) {
     return `<h2 class="big">${meIn ? `You're in, ${nm(v, c.me.id)}` : "Get on the list"}</h2>

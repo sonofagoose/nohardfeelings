@@ -11,6 +11,55 @@ import { CODE_WORDS, FAVORS } from "./names.js";
 
 const EVENT_TOASTS = new Set(["favor", "hard", "tie", "leave"]);
 
+// A small DOM patcher: make `parent` look like `html`, reusing the elements
+// that are already there.
+function morph(parent, html) {
+  const tpl = parent.ownerDocument.createElement("template");
+  tpl.innerHTML = html;
+  syncKids(parent, tpl.content);
+}
+const keyOf = (el) => (el.nodeType === 1 ? `${el.nodeName}|${el.getAttribute("data-a") || ""}|${el.getAttribute("data-id") || ""}|${el.id || ""}|${el.getAttribute("data-form") || ""}` : `#${el.nodeType}`);
+function syncKids(oldP, newP) {
+  let o = oldP.firstChild;
+  let n = newP.firstChild;
+  while (n) {
+    const nNext = n.nextSibling;
+    if (!o) oldP.appendChild(n);
+    else if (keyOf(o) === keyOf(n)) {
+      patch(o, n);
+      o = o.nextSibling;
+    } else {
+      const oNext = o.nextSibling;
+      oldP.replaceChild(n, o);
+      o = oNext;
+    }
+    n = nNext;
+  }
+  while (o) {
+    const next = o.nextSibling;
+    oldP.removeChild(o);
+    o = next;
+  }
+}
+function patch(o, n) {
+  if (o.nodeType !== 1) {
+    if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue;
+    return;
+  }
+  const clock = o.hasAttribute("data-clock");
+  for (const { name, value } of [...n.attributes]) {
+    if (clock && name === "class") continue; // the ticking clock owns its own look
+    if (name === "open" || (name === "value" && o.nodeName === "INPUT")) continue;
+    if (o.getAttribute(name) !== value) o.setAttribute(name, value);
+  }
+  for (const { name } of [...o.attributes]) {
+    if (name === "open" || (clock && name === "class")) continue;
+    if (!n.hasAttribute(name)) o.removeAttribute(name);
+  }
+  if (clock || o.nodeName === "INPUT") return;
+  syncKids(o, n);
+}
+
 export async function boot(env) {
   const root = env.root;
   const win = env.window || globalThis;
@@ -109,29 +158,11 @@ export async function boot(env) {
       if (env.onError) env.onError(e);
     }
     if (html !== app.lastHtml) {
-      const active = doc.activeElement;
-      const keep = active && active.id && root.contains(active) ? { id: active.id, s: active.selectionStart, e: active.selectionEnd } : null;
-      const vals = {};
-      root.querySelectorAll("input[id]").forEach((i) => (vals[i.id] = i.value));
-      const sbody = root.querySelector(".sbody");
-      const sbodyTop = sbody ? sbody.scrollTop : 0;
-      root.innerHTML = html;
+      // Change only what changed. Buttons that stay on screen stay the same
+      // elements, so a tap in progress is never lost when someone else's vote
+      // lands, and what is typed in a box stays typed.
+      morph(root, html);
       app.lastHtml = html;
-      for (const [id, val] of Object.entries(vals)) {
-        const el = doc.getElementById(id);
-        if (el && val) el.value = val;
-      }
-      if (keep) {
-        const el = doc.getElementById(keep.id);
-        if (el) {
-          el.focus();
-          try {
-            el.setSelectionRange(keep.s, keep.e);
-          } catch {}
-        }
-      }
-      const sb = root.querySelector(".sbody");
-      if (sb && sbodyTop) sb.scrollTop = sbodyTop;
       const fresh = root.querySelector(".vline.fresh");
       if (fresh && fresh.scrollIntoView) fresh.scrollIntoView({ block: "nearest" });
       const themeEl = root.querySelector("[data-theme]");
@@ -488,9 +519,9 @@ export async function boot(env) {
     addLocal(data, form) {
       const name = String(data.name || "").trim();
       if (!name) return;
-      move({ t: "addPlayer", id: "L" + randomId(8), name, local: true }, "host");
       const input = form.querySelector("input");
       if (input) input.value = "";
+      move({ t: "addPlayer", id: "L" + randomId(8), name, local: true }, "host");
     },
     code(data) {
       const code = String(data.code || "")
