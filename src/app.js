@@ -13,25 +13,58 @@ const EVENT_TOASTS = new Set(["favor", "hard", "tie", "leave"]);
 
 // A small DOM patcher: make `parent` look like `html`, reusing the elements
 // that are already there.
-function morph(parent, html) {
+export function morph(parent, html) {
   const tpl = parent.ownerDocument.createElement("template");
   tpl.innerHTML = html;
   syncKids(parent, tpl.content);
 }
-const keyOf = (el) => (el.nodeType === 1 ? `${el.nodeName}|${el.getAttribute("data-a") || ""}|${el.getAttribute("data-id") || ""}|${el.id || ""}|${el.getAttribute("data-form") || ""}` : `#${el.nodeType}`);
+// Two nodes are "the same thing" when they have the same tag and the same
+// identity: what a tap on them does (data-a and friends), their id or name,
+// and whether they are a clock. Colour and state are not identity.
+function keyOf(el) {
+  if (el.nodeType !== 1) return `#${el.nodeType}`;
+  const bits = [];
+  for (const { name, value } of el.attributes) {
+    if (name === "data-clock") bits.push("clock");
+    else if (name === "data-theme") continue;
+    else if (name.startsWith("data-") || name === "name" || name === "id") bits.push(`${name}=${value}`);
+  }
+  return `${el.nodeName}|${bits.sort().join("|")}`;
+}
+// Only things with an identity of their own are worth looking for further
+// along; a bare paragraph is matched in place or not at all.
+const strong = (el) => el.nodeType === 1 && (el.hasAttribute("data-a") || el.hasAttribute("data-form") || el.hasAttribute("data-clock") || el.hasAttribute("data-hold") || !!el.id);
+function comesLater(n, key) {
+  for (; n; n = n.nextSibling) if (keyOf(n) === key) return true;
+  return false;
+}
 function syncKids(oldP, newP) {
   let o = oldP.firstChild;
   let n = newP.firstChild;
   while (n) {
     const nNext = n.nextSibling;
-    if (!o) oldP.appendChild(n);
-    else if (keyOf(o) === keyOf(n)) {
+    const k = keyOf(n);
+    if (o && keyOf(o) === k) {
       patch(o, n);
       o = o.nextSibling;
+    } else if (!o) {
+      oldP.appendChild(n);
     } else {
-      const oNext = o.nextSibling;
-      oldP.replaceChild(n, o);
-      o = oNext;
+      // Is the wanted node already here, a little further along? Then move it
+      // up, so a button keeps being the same button when one appears or goes
+      // away beside it.
+      let m = null;
+      if (strong(n)) for (m = o.nextSibling; m && keyOf(m) !== k; m = m.nextSibling);
+      if (m) {
+        oldP.insertBefore(m, o);
+        patch(m, n);
+      } else if (strong(o) && comesLater(nNext, keyOf(o))) {
+        oldP.insertBefore(n, o);
+      } else {
+        const oNext = o.nextSibling;
+        oldP.replaceChild(n, o);
+        o = oNext;
+      }
     }
     n = nNext;
   }
@@ -46,18 +79,29 @@ function patch(o, n) {
     if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue;
     return;
   }
-  const clock = o.hasAttribute("data-clock");
+  const input = o.nodeName === "INPUT";
   for (const { name, value } of [...n.attributes]) {
-    if (clock && name === "class") continue; // the ticking clock owns its own look
-    if (name === "open" || (name === "value" && o.nodeName === "INPUT")) continue;
+    if (name === "open" || (name === "value" && input)) continue;
     if (o.getAttribute(name) !== value) o.setAttribute(name, value);
   }
   for (const { name } of [...o.attributes]) {
-    if (name === "open" || (clock && name === "class")) continue;
+    if (name === "open") continue;
     if (!n.hasAttribute(name)) o.removeAttribute(name);
   }
-  if (clock || o.nodeName === "INPUT") return;
+  // A clock's digits are painted by the ticker, and a box keeps what was typed.
+  if (o.hasAttribute("data-clock") || input) return;
   syncKids(o, n);
+}
+// For the tests: what the page holds, with the parts the page owns left out.
+export function pageShape(node) {
+  const c = node.cloneNode(true);
+  c.querySelectorAll("[data-clock]").forEach((el) => {
+    el.textContent = "";
+    el.setAttribute("class", el.getAttribute("class").replace(/\b(hot|over)\b/g, "").replace(/\s+/g, " ").trim());
+  });
+  c.querySelectorAll("[open]").forEach((el) => el.removeAttribute("open"));
+  c.querySelectorAll("input").forEach((el) => el.removeAttribute("value"));
+  return c.innerHTML;
 }
 
 export async function boot(env) {
@@ -163,6 +207,12 @@ export async function boot(env) {
       // lands, and what is typed in a box stays typed.
       morph(root, html);
       app.lastHtml = html;
+      if (env.checkPage) {
+        // Tests only: the patched page must be exactly the page as written.
+        const want = doc.createElement("div");
+        want.innerHTML = html;
+        if (pageShape(root) !== pageShape(want) && env.onError) env.onError(new Error("The patched page is not the page as written."));
+      }
       const fresh = root.querySelector(".vline.fresh");
       if (fresh && fresh.scrollIntoView) fresh.scrollIntoView({ block: "nearest" });
       const themeEl = root.querySelector("[data-theme]");

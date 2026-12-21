@@ -5,7 +5,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { JSDOM } from "jsdom";
-import { boot } from "../src/app.js";
+import { boot, morph, pageShape } from "../src/app.js";
 import { MemoryHub } from "../src/net.js";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -34,6 +34,7 @@ function phone(hub, clock, hash = "") {
     qr: () => "<svg></svg>",
     build: "test",
     now: () => clock.t,
+    checkPage: true,
     onError: (e) => errors.push(e),
   });
   const $ = (sel) => root.querySelector(sel);
@@ -69,6 +70,45 @@ function step(p) {
   if ((el = on('[data-a="again"]')[0])) return tap(el), "again";
   return null;
 }
+
+test("the page is patched in place: right every time, and a button stays the same button", () => {
+  const doc = new JSDOM("<!doctype html><div id=a></div>").window.document;
+  const root = doc.getElementById("a");
+  const show = (html) => {
+    morph(root, html);
+    const want = doc.createElement("div");
+    want.innerHTML = html;
+    assert.equal(pageShape(root), pageShape(want));
+  };
+  // A clock and a box of buttons are both plain <div>s; one must never be taken for the other.
+  show(`<h2>Sam is dead</h2><p class="kill">x</p><h3>Any beef?</h3><div class="clock small" data-clock="5">0:10</div><p>Broken: Jess</p>
+    <div class="runner"><p>MC</p><div class="row"><button data-a="next">Do the Flip</button></div></div>`);
+  show(`<h2>The Receipts come out</h2><p>Every vote</p>
+    <div class="paper tape"><p>the receipts are coming out</p></div>
+    <div class="runner"><p>MC</p><div class="row"><button data-a="flipAll">Rest</button><button data-a="flipNext">Read the next vote</button></div></div>`);
+  assert.ok(root.querySelector('[data-a="flipNext"]'), "the MC's buttons are on the page");
+  assert.equal(root.querySelector("[data-clock]"), null, "and the old clock is gone");
+  // A button that appears beside another doesn't replace it, and neither does one that leaves.
+  show(`<div class="row"><button data-a="drop" disabled>Drop it in</button></div>`);
+  const drop = root.querySelector('[data-a="drop"]');
+  show(`<div class="row"><button data-a="ballotClear">Start over</button><button data-a="drop">Drop it in</button></div>`);
+  assert.equal(root.querySelector('[data-a="drop"]'), drop);
+  assert.equal(drop.disabled, false);
+  show(`<div class="row"><button data-a="drop" disabled>Drop it in</button></div>`);
+  assert.equal(root.querySelector('[data-a="drop"]'), drop);
+  // Names leave a list from the middle; the ones that stay are the same elements.
+  show(`<div><button data-a="seatVote" data-id="a">A</button><button data-a="seatVote" data-id="b">B</button><button data-a="seatVote" data-id="c">C</button></div><p>0 of 3</p><div class="clock" data-clock="9">0:09</div>`);
+  const c = root.querySelector('[data-id="c"]');
+  root.querySelector("[data-clock]").textContent = "0:07";
+  show(`<div><button data-a="seatVote" data-id="a">A</button><button data-a="seatVote" data-id="c">C</button></div><p>1 of 3</p><div class="clock" data-clock="9">0:00</div>`);
+  assert.equal(root.querySelector('[data-id="c"]'), c);
+  assert.equal(root.querySelector("[data-clock]").textContent, "0:07", "a running clock keeps its digits");
+  // What is typed in a box stays typed.
+  show(`<form data-form="join"><input name="name" value=""><button>Join</button></form>`);
+  root.querySelector("input").value = "Mo";
+  show(`<p>Someone joined</p><form data-form="join"><input name="name" value=""><button>Join</button></form>`);
+  assert.equal(root.querySelector("input").value, "Mo");
+});
 
 test("one phone, passed around: a whole game by taps", async () => {
   const hub = new MemoryHub();

@@ -262,6 +262,7 @@ function stage(c) {
         out = `<h2 class="big">They're voting</h2><p class="sub">Up for the Knife: ${list(v, v.cands)}. It'll be on the Receipts in a minute.</p>`;
       }
       const inN = v.voters.filter((id) => v.voted.includes(id)).length;
+      if (!v.flipped && step === "vote" && v.pickable.length && v.pickable.length <= 3) out += `<p class="fine">Only ${list(v, v.pickable)} could be picked, so nobody had to pick.</p>`;
       out += `<p class="count">${inN} of ${v.voters.length} in</p>${step === "late" ? tally(v) : ""}${clockEl(v.clock.endsAt, "small")}`;
       out += runnerBox(c, btn("closeVote", step === "late" ? "Close the late vote" : "Close the vote", { cls: "quiet" }), "Anyone who hasn't voted goes down as blank.");
       return out;
@@ -308,7 +309,10 @@ function stage(c) {
       } else {
         out = `<h2 class="big">Time. ${esc(k.name)} cuts</h2><p class="sub">${late ? "The Knife is stalling. The MC names the cut, and it still counts as the Knife's." : "Ten seconds to name someone."}</p>`;
       }
-      if (late || c.role === "host") {
+      // The MC's way to name the cut: always there once the Knife stalls, and
+      // on the host's phone for a Knife on another phone who said it out loud.
+      // Never beside the Knife's own buttons.
+      if (!mine && (late || (c.role === "host" && !c.seats.includes(v.knife)))) {
         out += runnerBox(
           c,
           v.cuttable.map((id) => btn("cutFor", `Cut ${nm(v, id)}`, { cls: "quiet", data: { id } })).join("") + btn("cutLots", "Draw lots", { cls: "quiet" }),
@@ -324,11 +328,12 @@ function stage(c) {
       const iAmCut = lc && lc.target === actor;
       const inN = v.players.filter((p) => p.alive).length;
       const nextLabel = inN <= 2 ? "Start Last Call" : !v.flipped && v.dead.length >= v.flipAt ? "Do the Flip" : "Next round";
+      const how = !lc ? "" : lc.how === "lots" ? "Drawn by lot. " : lc.how === "stall" ? "Named by the MC for a stalling Knife. " : "";
       const head = !lc
         ? `<h2 class="big">Any beef?</h2>`
         : iAmCut
           ? `<h2 class="huge">You're dead</h2><p class="kill">${GAME.killLine}</p><p class="sub">Welcome to the Afterparty. ${v.flipped ? "You vote now." : "You can read the Receipts now. Say anything about them, true or not. Never show your screen."}${lc.firstDead ? " You're the MC: you run the rounds from here." : ""}</p>`
-          : `<h2 class="huge">${esc(t.name)} is dead</h2><p class="kill">${GAME.killLine}</p><p class="sub">${lc.how === "lots" ? "Drawn by lot. " : lc.how === "stall" ? "Named by the MC for a stalling Knife. " : ""}${lc.firstDead ? `${esc(t.name)} is the MC now and runs the rounds.` : ""}</p>`;
+          : `<h2 class="huge">${esc(t.name)} is dead</h2><p class="kill">${GAME.killLine}</p>${how || lc.firstDead ? `<p class="sub">${how}${lc.firstDead ? `${esc(t.name)} is the MC now and runs the rounds.` : ""}</p>` : ""}`;
       const hard = v.hard.length ? `<p class="sub">Broken Pinkies so far: ${list(v, v.hard)}.</p>` : "";
       return `${head}<h3 class="mid">Any beef?</h3><p class="sub">A broken promise? Say it now. The Afterparty rules by thumbs.</p>${clockEl(v.clock.endsAt, "small")}${hard}
         ${runnerBox(c, btn("sheet", "Mark a broken Pinky", { cls: "quiet", data: { s: "hard" } }) + btn("next", nextLabel, { cls: "go" }))}`;
