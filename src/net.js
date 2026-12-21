@@ -72,7 +72,16 @@ export async function unseal(key, { i, d }) {
   return JSON.parse(td.decode(pt));
 }
 
-export const PUBLIC_RELAYS = ["wss://broker.emqx.io:8084/mqtt", "wss://broker.hivemq.com:8884/mqtt", "wss://test.mosquitto.org:8081/mqtt"];
+// Free public MQTT relays. The first two answer on the ordinary https port, so
+// they get through networks that block everything else; the rest are spares.
+// `npm run relays` checks each one for real.
+export const PUBLIC_RELAYS = [
+  "wss://mqtt.eclipseprojects.io/mqtt",
+  "wss://public:public@public.cloud.shiftr.io",
+  "wss://broker.emqx.io:8084/mqtt",
+  "wss://broker.hivemq.com:8884/mqtt",
+  "wss://test.mosquitto.org:8081/mqtt",
+];
 
 // One logical pub/sub line over several MQTT relays.
 export class MqttRelay {
@@ -101,7 +110,7 @@ export class MqttRelay {
       } catch {
         continue;
       }
-      c.nhfUrl = url;
+      c.nhfUrl = url.replace(/\/\/[^@/]*@/, "//"); // never show a login in the status list
       c.on("connect", () => {
         for (const t of this.topics) c.subscribe(t, { qos: 1 });
         this.#status();

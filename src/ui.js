@@ -85,7 +85,7 @@ function header(c) {
   const step = stepNow(v, now);
   const at = { pick: 0, vote: 1, late: 1, tie: 1, suckup: 2, smoke: 2, cut: 3, beef: 4 }[step];
   let right = "";
-  if (v.phase === "lastcall" || v.phase === "done") right = "";
+  if (v.phase === "lastcall" || v.phase === "done" || v.phase === "lobby") right = "";
   else if (v.flipped) right = "The Afterparty votes now";
   else if (v.phase === "flip") right = "";
   else {
