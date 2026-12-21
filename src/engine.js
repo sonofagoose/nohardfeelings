@@ -22,7 +22,7 @@ export function newGame(code, now = Date.now()) {
     seq: 0,
     phase: "lobby",
     round: 0,
-    opts: { courtCap: 0 },
+    opts: { courtCap: 0, qClock: 0 },
     players: [],
     dead: [],
     mc: null,
@@ -41,6 +41,7 @@ export function newGame(code, now = Date.now()) {
     tie: null,
     prot: [],
     smoke: [],
+    gifts: [],
     peeks: {},
     clock: null,
     cutAt: null,
@@ -125,6 +126,7 @@ function startRound(s, now) {
   for (const p of s.players) p.gave = false;
   s.prot = [];
   s.smoke = [];
+  s.gifts = [];
   s.peeks = {};
   s.knife = null;
   s.shield = null;
@@ -337,6 +339,7 @@ export function apply(prev, a, ctx = {}) {
       case "opt": {
         if (s.phase !== "lobby" || !isHost) return "Not now.";
         if ([0, 150, 180].includes(a.courtCap)) s.opts.courtCap = a.courtCap;
+        if ([0, 240, 300].includes(a.qClock)) s.opts.qClock = a.qClock;
         return;
       }
       case "rebind": {
@@ -358,6 +361,7 @@ export function apply(prev, a, ctx = {}) {
         if (s.tie) s.tie.ids = s.tie.ids.map(swap);
         s.peeks = swapKeys(s.peeks);
         s.again = swapKeys(s.again);
+        s.gifts = s.gifts.map((g) => ({ ...g, from: swap(g.from), to: swap(g.to) }));
         if (s.lastCut) {
           s.lastCut.target = swap(s.lastCut.target);
           s.lastCut.knife = swap(s.lastCut.knife);
@@ -469,24 +473,64 @@ export function apply(prev, a, ctx = {}) {
         const t = P(s, a.to);
         if (!t || t.id === by) return "You can't do yourself a favor.";
         const rule = FAVORS[f].to;
-        if (rule === "in" && !t.alive) return "That one only works on someone still in.";
         if (rule === "notknife" && t.id === s.knife) return "Not the Knife.";
-        if (f === "plus") s.pend.plus[t.id] = (s.pend.plus[t.id] || 0) + 1;
-        else if (f === "late") s.pend.late.push(t.id);
-        else if (f === "crash") s.pend.crash.push(t.id);
-        else if (f === "dd") {
-          s.prot.push(t.id);
-          p.ddSpent = true;
-        } else if (f === "smoke") {
-          s.smoke.push(t.id);
-          s.cutAt += CLOCK.smoke * S;
-        } else if (f === "shot") {
-          const k = s.peeks[t.id] || { left: 0, rounds: [] };
-          k.left++;
-          s.peeks[t.id] = k;
+        // A Favor its receiver can't use is lost, and still counts as given.
+        const wasted = rule === "in" && !t.alive;
+        if (!wasted) {
+          if (f === "plus") s.pend.plus[t.id] = (s.pend.plus[t.id] || 0) + 1;
+          else if (f === "late") s.pend.late.push(t.id);
+          else if (f === "crash") s.pend.crash.push(t.id);
+          else if (f === "dd") s.prot.push(t.id);
+          else if (f === "smoke") {
+            s.smoke.push(t.id);
+            s.cutAt += CLOCK.smoke * S;
+          } else if (f === "shot") {
+            const k = s.peeks[t.id] || { left: 0, rounds: [] };
+            k.left++;
+            s.peeks[t.id] = k;
+          }
         }
+        if (f === "dd") p.ddSpent = true;
         p.gave = true;
-        ev(s, now, "favor", `${p.name} gave ${t.name} the ${FAVORS[f].name}.`);
+        s.gifts.push({ from: p.id, to: t.id, f, wasted, refused: false });
+        ev(s, now, "favor", `${p.name} gave ${t.name} the ${FAVORS[f].name}.` + (wasted ? " It's wasted on the dead." : ""));
+        return;
+      }
+      case "refuse": {
+        // The receiver may say no (or whoever runs the round takes it back):
+        // a refused Favor has not been given.
+        if (s.phase !== "suckup") return "Not now.";
+        const g = s.gifts[a.i];
+        if (!g || g.refused) return "Nothing to refuse.";
+        if (by !== g.to && !isRunner) return "Only the one who got it can refuse it.";
+        if (!g.wasted) {
+          if (g.f === "plus") {
+            if (!s.pend.plus[g.to]) return "Too late.";
+            if (--s.pend.plus[g.to] === 0) delete s.pend.plus[g.to];
+          } else if (g.f === "late" || g.f === "crash") {
+            const list = s.pend[g.f];
+            const at = list.lastIndexOf(g.to);
+            if (at < 0) return "Too late.";
+            list.splice(at, 1);
+          } else if (g.f === "dd") {
+            const at = s.prot.lastIndexOf(g.to);
+            if (at >= 0) s.prot.splice(at, 1);
+          } else if (g.f === "smoke") {
+            if (now >= s.clock.endsAt) return "Too late.";
+            const at = s.smoke.lastIndexOf(g.to);
+            if (at >= 0) s.smoke.splice(at, 1);
+            s.cutAt -= CLOCK.smoke * S;
+          } else if (g.f === "shot") {
+            const k = s.peeks[g.to];
+            if (!k || k.left < 1) return "Too late: it was already used.";
+            k.left--;
+          }
+        }
+        g.refused = true;
+        const giver = P(s, g.from);
+        giver.gave = false;
+        if (g.f === "dd") giver.ddSpent = false;
+        ev(s, now, "favor", `${nm(s, g.to)} turned down the ${FAVORS[g.f].name}. ${giver.name} still has it.`);
         return;
       }
       case "peek": {
@@ -594,14 +638,16 @@ export function apply(prev, a, ctx = {}) {
           } else {
             lc.step = "questions";
             lc.i = 0;
-            s.clock = clock(now, CLOCK.answer, "answer");
+            // Either one question each with 30 seconds an answer, or (a host
+            // setting) every question on one clock.
+            s.clock = s.opts.qClock ? clock(now, s.opts.qClock, "questions") : clock(now, CLOCK.answer, "answer");
             if (!js.length) {
               lc.step = "vote";
               s.clock = null;
             }
           }
         } else if (lc.step === "questions") {
-          lc.i++;
+          lc.i = s.opts.qClock ? js.length : lc.i + 1;
           s.clock = clock(now, CLOCK.answer, "answer");
           if (lc.i >= js.length) {
             lc.step = "vote";
@@ -704,6 +750,7 @@ export function publicView(s, now = Date.now()) {
     tie: s.tie,
     prot: s.prot,
     smoke: s.smoke,
+    gifts: s.gifts,
     peekers: Object.fromEntries(Object.entries(s.peeks).map(([k, v]) => [k, v.left])),
     pend: s.pend,
     clock: s.clock,

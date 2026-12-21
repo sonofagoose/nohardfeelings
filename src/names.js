@@ -4,8 +4,10 @@
 
 export const GAME = {
   title: "No Hard Feelings",
-  tagline: "Kill your friends in a way they'll forgive.",
+  tagline: "The party game where the people you cut pick the winner.",
   killLine: "No hard feelings.",
+  law: "You can't do yourself any favors.",
+  rules: "1.1", // the rulebook version these names and numbers were taken from
 };
 
 // The five steps of a round, in order.
@@ -17,25 +19,26 @@ export const STEPS = [
   { id: "beef", name: "Beef" },
 ];
 
-// The seven Favors. `to` says who can take it: "any", "in" (still in the game)
-// or "notknife".
+// The seven Favors, with the one-line text from the rulebook's one-page summary.
+// `to` says who it is any use to: "any", "in" (wasted on the dead) or
+// "notknife" (can't go to the Knife).
 export const FAVORS = {
   plus: {
     name: "Plus-One",
     icon: "➕",
-    line: "An extra vote in the next vote.",
+    line: "An extra vote, next Vote.",
     to: "any",
   },
   late: {
     name: "Fashionably Late",
     icon: "🕶️",
-    line: "Votes last in the next vote, after the count.",
+    line: "Vote last, next Vote, after the count.",
     to: "any",
   },
   crash: {
     name: "Party Crasher",
     icon: "🚪",
-    line: "Is up for the Knife in the next vote, wanted or not.",
+    line: "Up for the Knife as an extra name, next Vote.",
     to: "in",
   },
   dd: {
@@ -47,19 +50,19 @@ export const FAVORS = {
   fingers: {
     name: "Crossed Fingers",
     icon: "🤞",
-    line: "Gets their Pinky back, promise cancelled.",
+    line: "Take back your Pinky, if no Beef has broken it.",
     to: "any",
   },
   smoke: {
     name: "Smoke Break",
     icon: "🚬",
-    line: "20 seconds alone with the Knife before the cut.",
+    line: "20 seconds alone with the Knife after the clock.",
     to: "notknife",
   },
   shot: {
     name: "Screenshot",
     icon: "📸",
-    line: "A look at one round of the Receipts. Before the Flip only.",
+    line: "Read one round of the Receipts. Before the Flip only.",
     to: "in",
   },
 };

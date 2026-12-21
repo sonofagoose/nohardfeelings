@@ -130,6 +130,12 @@ test("the rulebook's example game", () => {
   mustFail(s, { t: "give", by: Eli, to: Ana }, { now: t }); // the dead give nothing
   s = must(s, { t: "give", by: Ben, to: Cy }, { now: t });
   mustFail(s, { t: "give", by: Ben, to: Ana }, { now: t }); // once a round
+  // Cy turns it down: Ben has it back, and gives it again.
+  mustFail(s, { t: "refuse", by: Ana, i: 0 }, { now: t });
+  s = must(s, { t: "refuse", by: Cy, i: 0 }, { now: t });
+  assert.equal(P(s, Ben).ddSpent, false);
+  assert.deepEqual(s.prot, []);
+  s = must(s, { t: "give", by: Ben, to: Cy }, { now: t });
   assert.deepEqual(cuttable(s).sort(), [Ana, Ben].sort());
   t = s.cutAt;
   mustFail(s, { t: "cut", by: Dee, target: Cy }, { now: t });
@@ -344,6 +350,19 @@ test("Smoke Break pushes the cut back 20 seconds; a stalling Knife hands the cut
   s = must(s, { t: "cut", by: runner, target: cuttable(s).find((x) => x !== runner) ?? cuttable(s)[0] }, { now: s.cutAt + 10_000 });
   assert.equal(s.lastCut.how, "stall");
   assert.equal(s.lastKnife, k, "it still counts as the Knife's own cut");
+});
+
+test("a Favor the receiver can't use is lost and still counts as given", () => {
+  let s = setFavors(must(lobby(6), { t: "start", by: "host" }, { now: 0, rand: rng(41) }), ["crash", "dd", "shot"]);
+  s = playOut(s, rng(42), { stopWhen: (x) => x.phase === "suckup" && x.round === 2, give: false });
+  const t = s.clock.endsAt - 1000;
+  const dead = s.dead[0];
+  for (const p of inPlayers(s)) s = must(s, { t: "give", by: p.id, to: dead }, { now: t });
+  assert.ok(s.gifts.every((g) => g.wasted));
+  assert.deepEqual(s.pend.crash, []);
+  assert.deepEqual(s.prot, []);
+  assert.deepEqual(s.peeks, {});
+  assert.ok(inPlayers(s).every((p) => p.gave));
 });
 
 test("Screenshot: one round, private, before the Flip only", () => {
