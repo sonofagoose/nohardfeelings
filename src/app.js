@@ -17,22 +17,25 @@ export async function boot(env) {
   const doc = root.ownerDocument;
   const loc = win.location;
   const ls = env.storage || win.localStorage;
+  // Everything this phone keeps is under "nhf."; a rehearsal tab (?p=2) keeps
+  // its own copy so one browser can pretend to be several phones.
+  const key = (k) => (env.ns ? k.replace(/^nhf\./, `nhf.${env.ns}.`) : k);
   const store = {
     get: (k) => {
       try {
-        return ls.getItem(k);
+        return ls.getItem(key(k));
       } catch {
         return null;
       }
     },
     set: (k, v) => {
       try {
-        ls.setItem(k, v);
+        ls.setItem(key(k), v);
       } catch {}
     },
     del: (k) => {
       try {
-        ls.removeItem(k);
+        ls.removeItem(key(k));
       } catch {}
     },
   };

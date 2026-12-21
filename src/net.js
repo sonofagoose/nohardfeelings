@@ -72,11 +72,11 @@ export async function unseal(key, { i, d }) {
   return JSON.parse(td.decode(pt));
 }
 
-// Free public MQTT relays. The first two answer on the ordinary https port, so
-// they get through networks that block everything else; the rest are spares.
-// `npm run relays` checks each one for real.
+// Free public MQTT relays. The first answers on the ordinary https port, so it
+// gets through networks that block everything else; the rest are spares.
+// `npm run relays` checks each one for real. (mqtt.eclipseprojects.io was tried
+// and dropped: it did not answer.)
 export const PUBLIC_RELAYS = [
-  "wss://mqtt.eclipseprojects.io/mqtt",
   "wss://public:public@public.cloud.shiftr.io",
   "wss://broker.emqx.io:8084/mqtt",
   "wss://broker.hivemq.com:8884/mqtt",
