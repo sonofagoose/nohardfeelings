@@ -1,17 +1,13 @@
 // A picture of every screen, without playing a whole game to get to it.
 //   node tests/look.mjs folder [part of a name, or several with | between them]
-import { createRequire } from 'node:module'
-import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs'
+import { mkdirSync, mkdtempSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { createServer } from 'node:http'
-import { readFile } from 'node:fs/promises'
-import { build } from 'vite'
 import * as G from '../game/rules.js'
 import * as W from '../game/words.js'
 import { SEC, MIN, HOUR } from '../game/clock.js'
 import { table, maybe, dice, pick } from './table.js'
-const { chromium } = createRequire(import.meta.url)('playwright')
+import { onePhone } from './page.mjs'
 
 const NAMES = ['Ren', 'Tasha', 'Theo', 'Wes', 'Priya', 'Kelsey', 'Dom', 'Odell', 'Gloria', 'Hollis', 'Mina', 'Bea', 'Ray', 'Simone', 'Greg', 'Imani', 'Fern', 'Sam', 'Lorna', 'Christopher J']
 // Play at random until something's true, then stop the clock.
@@ -111,15 +107,7 @@ const scenes = {
 
 const folder = process.argv[2] || mkdtempSync(join(tmpdir(), 'nhf-look-')), only = process.argv[3], [w, h] = (process.env.SIZE || '390x844').split('x').map(Number)
 mkdirSync(folder, { recursive: true })
-const out = mkdtempSync(join(tmpdir(), 'nhf-lookb-'))
-writeFileSync(join(out, 'index.html'), '')
-await build({ configFile: false, logLevel: 'error', root: process.cwd(), base: './', esbuild: { jsx: 'automatic', jsxImportSource: 'preact' }, build: { outDir: out, emptyOutDir: true, assetsInlineLimit: 0, rollupOptions: { input: 'tests/look.jsx', output: { entryFileNames: 'look.js', assetFileNames: '[name][extname]' } } } })
-const types = { js: 'text/javascript', css: 'text/css', html: 'text/html', woff2: 'font/woff2', woff: 'font/woff' }
-const srv = createServer(async (q, s) => { const f = q.url === '/' ? null : q.url.slice(1).split('?')[0]; if (!f) { s.setHeader('content-type', 'text/html'); return s.end('<!doctype html><meta name=viewport content="width=device-width,initial-scale=1"><meta name=theme-color><link rel=stylesheet href=look.css><div id=app></div><script type=module src=look.js></script>') } try { s.setHeader('content-type', types[f.split('.').pop()] || 'text/plain'); s.end(await readFile(join(out, f))) } catch { s.statusCode = 404; s.end() } }).listen(0, '127.0.0.1')
-await new Promise((f) => srv.once('listening', f))
-const browser = await chromium.launch(), page = await (await browser.newContext({ viewport: { width: w, height: h }, hasTouch: true, isMobile: true })).newPage(), bad = []
-page.on('pageerror', (e) => bad.push(e.message)); page.on('console', (m) => m.type() === 'error' && !/404/.test(m.text()) && bad.push(m.text()))
-await page.goto(`http://127.0.0.1:${srv.address().port}/`); await page.waitForFunction(() => window.show)
+const { page, bad, close } = await onePhone(w, h)
 let i = 0; const report = []
 for (const [title, make] of Object.entries(scenes)) {
   i++; if (only && !new RegExp(only).test(title)) continue
@@ -135,4 +123,4 @@ for (const [title, make] of Object.entries(scenes)) {
   const size = await page.evaluate(() => { const d = document.scrollingElement, foot = document.querySelector('.foot')?.getBoundingClientRect(); const small = [...document.querySelectorAll('#app *')].filter((e) => e.childNodes.length && [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 15 && !e.closest('.magnet')).map((e) => e.textContent.slice(0, 20)); return { tall: d.scrollHeight - innerHeight, wide: d.scrollWidth - innerWidth, small: [...new Set(small)].slice(0, 3), foot: foot ? Math.round(foot.height) : 0 } })
   report.push(`${String(i).padStart(2, '0')} ${title}${size.tall > 0 ? `  (scrolls ${size.tall})` : ''}${size.wide > 0 ? `  TOO WIDE by ${size.wide}` : ''}${size.small.length ? '  small text: ' + size.small.join(' / ') : ''}${bad.length > before ? '  ERROR ' + bad.slice(before).join(' | ').slice(0, 200) : ''}`)
 }
-console.log(report.join('\n')); console.log(bad.length ? bad.length + ' errors' : 'no errors'); await browser.close(); srv.close()
+console.log(report.join('\n')); console.log(bad.length ? bad.length + ' errors' : 'no errors'); await close()
