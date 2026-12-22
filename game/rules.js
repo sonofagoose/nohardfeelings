@@ -126,7 +126,7 @@ function start(room, ctx) {
   soonAt(room, ctx)
   // In one place, one person reads the rules out loud and everybody else looks up. Only if somebody there hasn't heard them.
   const here = near(room)
-  if (room.days || room.duel || room.brisk || here.length < 2 || here.every((s) => s.heard)) return begin(room, ctx)
+  if (room.days || room.duel || here.length < 2 || here.every((s) => s.heard)) return begin(room, ctx)
   room.stage = 'read'; room.passed = []; room.reader = null; room.due = ctx.now + 2 * MIN; room.opens = null; room.warn = null
   nextReader(room, ctx)
 }

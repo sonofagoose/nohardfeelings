@@ -123,7 +123,7 @@ function Pretend({ home, start }) {
 function Practice({ name, n, days, home }) {
   const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me)
   useEffect(() => { window.nhf = conn; return () => conn.close() }, [conn])
-  return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Look at</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'your phone' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
+  return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Whose phone?</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'Yours' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }
 
 try { if (SERVER) navigator.serviceWorker?.register('/sw.js').catch(() => {}) } catch {}

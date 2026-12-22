@@ -17,7 +17,7 @@ export const owes = (v) => { const r = v?.round, me = v?.you.id; return !!r && (
 export function Play({ conn, onLeave, site, friend }) {
   const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null)
   const who = useRef(conn.who?.() || '').current, [seen, setSeen] = useState(() => seenIn(conn, who))
-  const heard = useRef(null), bell = useRef(0), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
+  const heard = useRef(null), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
   sheetRef.current = sheet
   useEffect(() => conn.sub(setSt), [conn])
   const v = st?.view, mail = st?.mail || [], taps = useTaps(conn, !!v && (v.days || v.pace === 'slow' || v.you.far) && !['lobby', 'over'].includes(v.stage))
@@ -34,8 +34,7 @@ export function Play({ conn, onLeave, site, friend }) {
     const m = mail.filter((x) => x.i > h.i && x.from !== v.you.id).pop(); if (!m) return
     const at = m.to === 'dead' ? 'dead' : m.to === 'all' ? 'all' : m.from
     if (sheetRef.current?.k === 'talk' && sheetRef.current.to === at) return
-    setToast({ ...m, at }); if (m.to === v.you.id) buzz(40)
-    clearTimeout(bell.current); bell.current = setTimeout(() => setToast(null), 6500)
+    setToast({ ...m, at })
   }, [mail, v?.game])
 
   // Phone in your pocket for a minute or more? Then it knows where you stopped looking.
@@ -56,8 +55,10 @@ export function Play({ conn, onLeave, site, friend }) {
 
   useWake(v && v.pace !== 'days' && !['lobby', 'over'].includes(v?.stage))
   const mine = v?.you.id, r = v?.round, holder = r?.knife === mine && v?.stage === 'knife', risky = v?.stage === 'knife' && v.risk?.includes(mine)
-  // while he's counting, nothing else on this phone gets to give it away: not the clock, not the list of people, not the buzz
+  // while he's counting, nothing else on this phone gets to give it away: not the clock, not the list of people, not the buzz, not a message
   const hush = v && !['lobby', 'read', 'rest'].includes(v.stage) ? playing(v, seen) : null
+  useEffect(() => { if (hush) setToast(null) }, [!!hush])
+  useEffect(() => { if (!toast || hush) return; if (toast.to === mine) buzz(40); const t = setTimeout(() => setToast(null), 6500); return () => clearTimeout(t) }, [toast, !!hush])
   useEffect(() => { if (hush) return; if (holder) buzz([60, 40, 160]); else if (risky) buzz([30, 30, 30, 30, 200]) }, [holder, risky, !hush])
   // Time's nearly up and it's waiting on you: your phone knocks, and everybody finds out whose it is.
   const late = v && !v.hold && !['days', 'slow'].includes(v.pace) && v.stage !== 'after' && owes(v) ? v.due : null
@@ -84,12 +85,12 @@ export function Play({ conn, onLeave, site, friend }) {
   const last = mail[mail.length - 1]?.i ?? -1, readTo = seen.mail?.game === v.game ? seen.mail.i : 0, unread = mail.filter((m) => m.from !== mine && m.i >= readTo).length
   const allRead = () => setSeen((s) => { const n = { ...s, mail: { game: v.game, i: last + 1 }, eyes: eyes.current }; keepSeen(conn, who, n); return n })
   // Who you could say it to. Nearly always that's everybody. Over days you're all wherever you are, and on any night one of you might be at work.
-  const inRoom = (id) => !conn.pretend && v.pace !== 'days' && !!person[id] && !person[id].far
+  const inRoom = (id) => v.pace !== 'days' && !!person[id] && !person[id].far
   const near = inRoom(mine) && v.people.some((p) => p.id !== mine && !p.left && inRoom(p.id)), by = (id) => near && inRoom(id)
   const spread = near && v.pace === 'slow' // more than twelve still in, so they're all over the house
-  // A sound comes out of the phone it's about. If that phone isn't in the room, one that is makes it instead.
+  // A sound comes out of the phone it's about. If that phone isn't in the room, one that is makes it instead. Practice only has the one.
   const here = v.people.filter((p) => p.here && !p.left && inRoom(p.id)), speaker = (here.find((p) => p.host) || here[0])?.id
-  const rings = (...ids) => !near || ids.includes(mine) || (speaker === mine && !ids.some((x) => here.some((p) => p.id === x)))
+  const rings = (...ids) => conn.pretend || !near || ids.includes(mine) || (speaker === mine && !ids.some((x) => here.some((p) => p.id === x)))
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
   const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
@@ -109,7 +110,7 @@ export function Play({ conn, onLeave, site, friend }) {
       {gap !== null && !slow && v.stage !== 'over' && <button type="button" class="strip" onClick={() => { open({ k: 'gone', from: gap }); setGap(null) }}>{W.slow.strip} <u>{W.slow.missed}</u></button>}
       <Asks {...g} />
       <Screen {...g} slow={slow} />
-      {toast && <button type="button" class="toast" role="status" onClick={() => { setToast(null); allRead(); open({ k: 'talk', to: toast.at }) }}><Magnet m={person[toast.from]?.magnet} /><span><b>{name(toast.from)}{toast.at === 'dead' ? ' to the dead' : ''}: </b>{toast.k === 'got' && <b>“I got you.” </b>}{toast.text}</span></button>}
+      {toast && !hush && <button type="button" class="toast" role="status" onClick={() => { setToast(null); allRead(); open({ k: 'talk', to: toast.at }) }}><Magnet m={person[toast.from]?.magnet} /><span><b>{name(toast.from)}{toast.at === 'dead' ? ' to the dead' : ''}: </b>{toast.k === 'got' && <b>“I got you.” </b>}{toast.text}</span></button>}
       {oops && <p class="oops" role="alert">{oops}</p>}
       {v.hold && <div class="shade hold"><div class="sheet"><Raccoon mood="boss" /><h2>{v.hold.by ? W.hold.on(N(v.hold.by, true)) : W.hold.nobody}</h2><Btn k="ink wide" onClick={() => act({ t: 'unhold' })}>{W.hold.go}</Btn></div></div>}
       {sheet && <Sheets {...g} sheet={sheet} close={() => open(null)} onLeave={onLeave} />}

@@ -165,7 +165,9 @@ They came from thinking about it. If real people trip over one of them, it shoul
 - **The kitchen.** There’s a raccoon, so there’s a trash can. There’s a trash can, so it’s a kitchen, and it’s late. You’re at the table when you’re safe, you’re inside the trash when you’re dead, and everybody’s got their own magnet for the fridge.
 - **It only asks if you’re all in one place when there’s nine or more of you.** Eight people are in a kitchen. Twenty could be anywhere.
 - **The dead can’t pick the same person twice running.** They’d do it, too.
-- **Practice with pretend people.** So you can see what it is before you’ve talked anybody into it.
+- **While the raccoon’s counting, your phone won’t say anything else.** I caught it saying “Lorna’s got 1:58” at the top while he was still counting, so everybody knew who had the Knife before he did. Now the top goes blank, and buzzes and messages wait until he’s done.
+- **The Knife stays where you can see it.** When people begged by message, their messages pushed it off the bottom of the phone.
+- **Practice with pretend people.** So you can see what it is before you’ve talked anybody into it. They’re in the room with you, so you read them the rules out loud, and everything you’d say to somebody’s face, you say to theirs.
 - **It says “the raccoon,” every time.** Your phone used to buzz at work and say “He counts at noon.” Who does?
 - **One tip a round,** for the three rounds after the first one. Never two.
 - **Strangers.** The old codes were short enough to guess. There’s about seven thousand of these, so forty wrong guesses gets you told to wait ten minutes, and once a game’s going somebody inside has to let you in.

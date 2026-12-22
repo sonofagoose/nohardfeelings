@@ -24,12 +24,12 @@ export function Dying(g) {
 const Picks = ({ v, act, name, me }) => { const n = {}; for (const x of Object.values(v.picks || {})) n[x] = (n[x] || 0) + 1; return <section class="pickup"><h2>{W.dead.pick}</h2><p>{W.dead.pickSmall}</p><div class="picks">{v.canPick.map((id) => <Btn k={v.mine.pick === id ? 'go' : ''} aria-pressed={v.mine.pick === id} onClick={() => act({ t: 'pick', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></section> }
 
 export function After(g) {
-  const { v, act, name, N, me, open, near, by, spread, rings, offset, seen, mark, k } = g
+  const { v, act, name, N, me, open, near, by, spread, rings, offset, seen, mark, k, conn } = g
   const r = v.round, w = r.words, dead = !v.you.alive, mine = r.cut === me, room = near && !spread, there = (id) => room && by(id)
   // in one room they read it out themselves, so for a moment every other phone just points at them
   const hush = useLeft(w?.fact && there(r.cut) && !mine ? w.at + 3500 : null, offset) > 0, told = !!w?.fact && !hush, spot = w?.about || r.cut, guilt = told && w.who === w.by && !!w.about, about = told && w.about === me, bad = told && !guilt && w.broke.length > 0
   useEffect(() => { if (told && (spread || rings(spot))) { play(bad || guilt ? 'womp' : 'ding'); if (about) buzz([80, 50, 80]) } }, [told])
-  useEffect(() => { if (!w && !room && !mine) play('chop') }, [])
+  useEffect(() => { if (!w && !mine && (!room || conn.pretend)) play('chop') }, [])
   if (mine && w?.fact && room && !seen[k('said')]) return <Spot k="trash" top={<Big>{W.dead.loud}</Big>} foot={<Btn k="go wide" onClick={() => mark(k('said'))}>{W.dead.said}</Btn>}><Loud title={W.after.words(name(me))} lines={[W.fact(w, (id, cap) => (id === me ? (cap ? 'I' : 'me') : name(id)))]} /></Spot>
 
   const quick = v.pace === 'fast' || v.pace === 'finale', company = v.people.filter((p) => !p.alive && p.id !== me && !p.left), others = company.map((p) => p.name), beside = company.filter((p) => by(p.id)).map((p) => p.name), promise = kept(g), say = there(r.cut) && !w && r.how === 'knife' && r.by === me

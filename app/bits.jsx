@@ -82,16 +82,16 @@ export function reads(v, busy = []) {
 }
 
 // Something to say. If they're in the room your phone hands it to you and you say it to their face.
-// If they aren't, or you aren't, one tap sends it.
+// If they aren't, or you aren't, one tap sends it. Pretend people are in the room too, and a tap is how they hear you.
 export function Say({ g, kind, to, names, k = 'note', onSend }) {
-  const { v, act, open, near, by, spread, me, name } = g, [again, more] = useState(0), [sent, setSent] = useState(false), dead = to === 'dead', all = to === 'all'
+  const { v, act, open, near, by, spread, me, name, conn } = g, [again, more] = useState(0), [sent, setSent] = useState(false), dead = to === 'dead', all = to === 'all'
   const face = all ? near : dead ? v.people.some((p) => !p.alive && p.id !== me && by(p.id)) : by(to), away = all && near ? v.people.filter((p) => p.far && !p.left).map((p) => p.name) : []
   const line = W.lineFor(kind, { seed: v.code + v.game + kind, n: v.round?.n || 0, i: v.people.findIndex((p) => p.id === me), of: v.people.length, again }, names)
   const head = !face ? null : dead ? (spread ? W.say.findDead : W.say.dead) : all ? W.say.all : spread ? W.say.find(name(to)) : W.say.face(name(to))
   const send = async () => { const x = await (onSend ? onSend(line, 1) : act({ t: 'note', to, text: line, made: 1, k })); if (!x?.no) setSent(true) }
   return <figure class="line">{head && <figcaption>{head}</figcaption>}<blockquote key={line}>{line}</blockquote>
     <div class="lineacts">
-      {(!face || away.length > 0) && <Btn k="ink small" disabled={sent} onClick={send}>{sent ? W.say.sent : away.length ? W.say.too(away) : all ? W.say.sendAll : dead ? W.say.sendDead : W.say.send(name(to))}</Btn>}
+      {(!face || away.length > 0 || conn.pretend) && <Btn k="ink small" disabled={sent} onClick={send}>{face && conn.pretend ? (sent ? W.say.said : W.say.it) : sent ? W.say.sent : away.length ? W.say.too(away) : all ? W.say.sendAll : dead ? W.say.sendDead : W.say.send(name(to))}</Btn>}
       <Btn k="small" onClick={() => { more(again + 1); setSent(false) }}>{W.say.other}</Btn>
       {face && !all && <button type="button" class="more" onClick={() => open({ k: 'talk', to })}>{dead ? W.say.textDead : W.say.text(name(to))}</button>}
     </div></figure>

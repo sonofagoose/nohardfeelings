@@ -54,14 +54,14 @@ export const reading = [
   'Now everybody say it: “No hard feelings.”',
 ]
 export const read = {
-  big: 'Read this out loud.', done: 'Done. Pull three names', pass: 'Somebody else read it', fresh: (n) => `Read this to ${list(n)}.`,
+  big: 'Read this out loud.', done: 'Done. Pull three names', pass: 'Somebody else read it', pretend: 'They’re pretend, so you can whisper.', fresh: (n) => `Read this to ${list(n)}.`,
   look: (n) => `Look at ${n}.`, small: (n) => `Phone down. ${n}’s going to read you something short.`, here: 'Can’t hear? Read it here.', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
   alone: { big: 'Here’s how this works.', ok: 'Okay' }, same: (n) => `${n}’s reading this out loud to everybody else. This is yours.`,
 }
 // In one room your phone hands you something and you say it. Anywhere else, it sends it.
 export const say = {
   face: (n) => `Say it to ${n}’s face:`, find: (n) => `Go find ${n} and say it:`, dead: 'Say it to the dead:', findDead: 'Go find the dead and say it:', all: 'Say it to everybody:', other: 'Another one', text: (n) => `Text ${n} instead`, textDead: 'Text the dead instead',
-  send: (n) => `Send it to ${n}`, sendDead: 'Send it to the dead', sendAll: 'Send it to everybody', too: (n) => `Text ${list(n)} too`, sent: 'Sent.', loud: 'Read this out loud:',
+  send: (n) => `Send it to ${n}`, sendDead: 'Send it to the dead', sendAll: 'Send it to everybody', too: (n) => `Text ${list(n)} too`, sent: 'Sent.', it: 'Say it', said: 'You said it.', loud: 'Read this out loud:',
 }
 // Something happens for the first time, and the newest dead person tells everybody what it means.
 export const aloud = {
