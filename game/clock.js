@@ -1,0 +1,75 @@
+// How long everything takes. More people always means more time.
+
+export const SEC = 1000
+export const MIN = 60 * SEC
+export const HOUR = 60 * MIN
+export const DAY = 24 * HOUR
+
+// In one place, up to twelve still in: the longest anybody can stall, in minutes.
+// The count happens as soon as everybody's saved somebody, so it's usually quicker.
+const FAST = { 2: 4, 3: 2, 4: 2.5, 5: 3, 6: 3.5, 7: 4, 8: 5, 9: 6, 10: 7, 11: 8, 12: 10 }
+
+// In one place, thirteen or more still in: the game runs behind the rest of the day,
+// and the count is at a set time on the clock.
+const SLOW = { 13: 20, 14: 25, 15: 35, 16: 45, 17: 60, 18: 75, 19: 90, 20: 105 }
+
+// Every stage of a round, in milliseconds. pace is 'fast', 'finale' or 'slow'.
+export function spans(pace, living) {
+  if (pace === 'slow') {
+    const s = SLOW[Math.min(20, Math.max(13, living))] * MIN
+    return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
+  }
+  const k = pace === 'finale' ? 1.5 : 1 // typing is slower than talking
+  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 25 * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
+}
+
+// ---------- days ----------
+// One round a day. Names at 8 PM, the count at noon, the Knife by 6, the raccoon by 7:30.
+
+const zones = new Map()
+export function goodZone(tz) {
+  try { new Intl.DateTimeFormat('en-US', { timeZone: String(tz) }); return String(tz) } catch { return 'UTC' }
+}
+export function clockIn(tz, ms) {
+  if (!zones.has(tz)) zones.set(tz, new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }))
+  const o = {}
+  for (const p of zones.get(tz).formatToParts(ms)) o[p.type] = Number(p.value)
+  return { y: o.year, m: o.month, d: o.day, h: o.hour, min: o.minute }
+}
+// The moment it's that time on that day there.
+export function momentIn(tz, y, m, d, h, min = 0) {
+  const want = Date.UTC(y, m - 1, d, h, min)
+  let t = want
+  for (let i = 0; i < 2; i++) { const p = clockIn(tz, t); t += want - Date.UTC(p.y, p.m - 1, p.d, p.h, p.min) }
+  return t
+}
+export function nextAt(tz, after, h, min = 0) {
+  const p = clockIn(tz, after)
+  for (let i = 0; i < 4; i++) { const t = momentIn(tz, p.y, p.m, p.d + i, h, min); if (t > after) return t }
+}
+export const daysOn = (tz, ms, n) => { const p = clockIn(tz, ms); return momentIn(tz, p.y, p.m, p.d + n, p.h, p.min) }
+
+// Today's times, once three names are out.
+export function dayTimes(tz, now, first, finale) {
+  let count = nextAt(tz, now + (first ? 13 : 6) * HOUR, 12)
+  let names = nextAt(tz, count, 20)
+  if (finale && names > finale - 6 * HOUR) names = finale
+  if (count > names - 3 * HOUR) count = Math.max(now + (names - now) / 2, names - 3 * HOUR)
+  const w = names - count
+  return { count, floor: count + w * 0.25, knife: count + w * 0.75, raccoon: count + w * 0.9375, names }
+}
+
+// How many daily rounds until eight are left: one for each person over eight, and one more
+// from fourteen people up, because that's when somebody comes back from the dead on the way.
+export const LIVE = 8
+export const dailyRounds = (n) => Math.max(0, n - LIVE) + (n >= 14 ? 1 : 0)
+export function suggestFinale(tz, now, n) {
+  const first = dayTimes(tz, now, true, null).names
+  return daysOn(tz, first, Math.max(0, dailyRounds(n) - 1))
+}
+
+// What to tell people before they start. Minutes in one place, counted from the times above.
+export function aboutHowLong(n) {
+  const known = { 2: 5, 3: 10, 4: 15, 5: 20, 6: 30, 7: 40, 8: 50, 9: 60, 10: 75, 11: 90, 12: 105, 13: 135, 14: 165, 15: 210, 16: 270, 17: 345, 18: 435, 19: 555, 20: 690 }
+  return known[Math.min(20, Math.max(2, n))]
+}

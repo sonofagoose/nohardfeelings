@@ -1,0 +1,68 @@
+// A table of pretend phones for the tests: random hands that only look at their own screen.
+import assert from 'node:assert/strict'
+import * as G from '../game/rules.js'
+import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, HOUR, MIN, DAY, SEC } from '../game/clock.js'
+
+export const dice = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
+export const T0 = Date.UTC(2027, 0, 5, 2, 0) // Monday January 4, 8 PM in Chicago
+
+export function table(n, { seed = 1, apart = false, start = T0, brisk = false } = {}) {
+  const ctx = { now: start, rnd: dice(seed), online: null }
+  const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.brisk = brisk
+  const ids = Array.from({ length: n }, (_, i) => G.arrive(room, { name: 'P' + (i + 1), tz: 'America/Chicago' }, ctx).seat)
+  const act = (id, a) => G.act(room, id, a, ctx)
+  if (apart) act(ids[0], { t: 'where', apart: true })
+  return { room, ctx, ids, act, go: () => act(ids[0], { t: 'go' }), later: (ms) => { ctx.now += ms; G.tick(room, ctx) }, due: () => { ctx.now = Math.max(ctx.now, G.nextAlarm(room) ?? ctx.now); G.tick(room, ctx) } }
+}
+export const pick = (rnd, a) => a[Math.floor(rnd() * a.length)]
+
+// One random thing each person might do, looking only at their own phone.
+export function maybe(v, rnd) {
+  const r = v.round, me = v.you.id
+  if (v.stage === 'save') {
+    const three = r.up.filter((x) => x !== me)
+    if (rnd() < 0.4) return { t: 'got', to: pick(rnd, three), text: 'Like a cold.' }
+    if (!v.mine.save || rnd() < 0.1) return { t: 'save', who: pick(rnd, three) }
+  }
+  if (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap && v.now >= v.opens) return { t: 'tap', v: pick(rnd, ['grab', 'leave']) }
+  if (v.stage === 'knife' && r.knife === me) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.risk) }
+  if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return { t: 'order', who: pick(rnd, v.risk) }
+  if (v.stage === 'after' && v.trueThings) return { t: 'words', fact: v.trueThings.length ? pick(rnd, v.trueThings).id : 'none' }
+  if (v.stage === 'after' && v.canPick && !v.mine.pick) return { t: 'pick', who: pick(rnd, v.canPick) }
+  if (v.stage === 'after' && v.duel && !v.ready.includes(me)) return { t: 'next' }
+  if (rnd() < 0.1 && v.people.length > 1) return { t: 'note', to: pick(rnd, v.people.filter((p) => p.id !== me)).id, text: 'secret ' + me }
+}
+
+const SECRET = ['saves', 'told_by', 'orders', 'picks', 'truth', 'liars', 'trueThings', 'canPick']
+export function checkSecrets(t, everDead) {
+  for (const id of t.ids) {
+    const v = G.view(t.room, id, t.ctx), s = JSON.stringify(v)
+    if (v.stage === 'over' || v.stage === 'lobby') continue
+    if (!everDead.has(id)) for (const k of SECRET) assert.ok(!s.includes(`"${k}"`), `${id} is alive and was sent ${k}`)
+    const r = v.round
+    if (r.tie && !r.tie.how) assert.equal(r.tie.taps, null, 'nobody sees a tap before both have')
+    if (v.stage === 'save') { assert.equal(r.tally, null); if (v.truth) assert.ok(v.truth.every((x) => x.n < r.n), 'the dead see saves only after the count') }
+    for (const m of G.mailFor(t.room, id)) assert.ok(m.from === id || m.to === id || m.to === 'all' || (m.to === 'dead' && !v.you.alive), 'somebody else\'s note')
+  }
+}
+
+export function playOut(n, opt) {
+  const t = table(n, opt), rnd = dice((opt?.seed || 1) * 7919 + n), start = t.ctx.now, everDead = new Set()
+  t.go()
+  let steps = 0
+  while (t.room.stage !== 'over') {
+    assert.ok(++steps < 20000, `${n} people never finished`)
+    if (opt?.keen) for (const p of t.room.seats) p.missed = 0 // nobody wanders off
+    G.dead(t.room).forEach((x) => everDead.add(x))
+    const r = G.now3(t.room)
+    if (['cut', 'back'].includes(r.kind)) { assert.equal(r.up.length, 3); assert.equal(new Set(r.up).size, 3) }
+    if (steps % 11 === 0) checkSecrets(t, everDead)
+    const id = pick(rnd, t.ids.filter((x) => rnd() > (opt?.lazy || 0) || x === t.ids[0])), a = maybe(G.view(t.room, id, t.ctx), rnd)
+    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again'].includes(e.message), e.message) } }
+    if (rnd() < 0.5) t.later(rnd() * (t.room.days && G.paceOf(t.room, t.ctx.now) === 'days' ? 40 * MIN : 3 * SEC))
+    if (rnd() < 0.02) t.due()
+  }
+  G.dead(t.room).forEach((x) => everDead.add(x))
+  return { ...t, took: t.ctx.now - start, steps }
+}
+

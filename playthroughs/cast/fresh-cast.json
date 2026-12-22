@@ -1,0 +1,1542 @@
+{
+ "about": "Twenty-eight new people, none of them in the first cast, brought in to see whether the game holds up with people it wasn't changed for. A lake cabin, a card table at a retirement home, the night shift at a bakery, three kids from one school bus, and friends five hours ahead. All invented.",
+ "windows": [
+  "early 6-9 AM",
+  "morning 9-noon",
+  "lunch noon-2",
+  "afternoon 2-5",
+  "evening 5-9",
+  "night 9-midnight",
+  "late midnight-6"
+ ],
+ "people": [
+  {
+   "id": "marcus",
+   "name": "Marcus",
+   "full": "Marcus Bell",
+   "age": 38,
+   "pron": "he",
+   "line": "The organizer. There is a schedule on the fridge.",
+   "life": "Vice principal at a middle school. Rents the same lake cabin every year and invites too many people. Married to Nell. Izzy's dad. Red-green color-blind and tired of explaining it.",
+   "voice": [
+    "alright team, listen up",
+    "we're four minutes behind and that's fine",
+    "is that red or brown. don't laugh.",
+    "phones up, thank you"
+   ],
+   "wants": "For everybody to be at the same table at the same time.",
+   "lying": "Explains the schedule.",
+   "caught": "Laughs and rubs the top of his head.",
+   "leftout": "Starts washing up loudly.",
+   "winning": "Shakes everybody's hand.",
+   "attention": "Good, until somebody asks him where something is.",
+   "reads": 0.8,
+   "ears": 0.6,
+   "days": "School from 7 to 5, phone in his jacket. Looks at it at lunch and all evening.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.1,
+     0.5,
+     0.2,
+     0.7,
+     0.6,
+     0.02
+    ],
+    "weekend": [
+     0.4,
+     0.5,
+     0.5,
+     0.4,
+     0.7,
+     0.6,
+     0.05
+    ]
+   },
+   "phone": "iPhone. Red and green both look like mud to him.",
+   "ties": {
+    "nell": "your wife. she can tell when you're bluffing and lets you finish",
+    "izzy": "your daughter. twelve and in charge",
+    "jun": "your college roommate. he ruins games by winning them",
+    "dash": "your wife's little brother. count the spoons",
+    "grady": "your oldest friend. he's been quiet lately",
+    "colette": "Grady's wife. something's off with them this month",
+    "bernie": "runs the front office at your school. you're a little afraid of her",
+    "ezra": "does your taxes. the most honest man you know",
+    "winnie": "your cousin. never free before eleven at night",
+    "anil": "your neighbor, Pip's dad"
+   }
+  },
+  {
+   "id": "nell",
+   "name": "Nell",
+   "full": "Nell Bell",
+   "age": 36,
+   "pron": "she",
+   "line": "A public defender on her weekend off.",
+   "life": "Reads people for a living and has promised not to do it to friends. Izzy's mom. Does it anyway.",
+   "voice": [
+    "is that what happened, or is that what you'd like to have happened",
+    "mm-hm.",
+    "I'm not cross-examining you. where were you.",
+    "no further questions, babe"
+   ],
+   "wants": "To not be the grown-up for one night.",
+   "lying": "Answers a slightly different question.",
+   "caught": "Raises one eyebrow. Concedes the point.",
+   "leftout": "Goes and sits on the porch.",
+   "winning": "Acts like it was obvious.",
+   "attention": "Sharp. She watches hands.",
+   "reads": 0.9,
+   "ears": 0.95,
+   "days": "Court in the mornings, phone off. Jail visits after lunch. Answers from the car, parked.",
+   "look": {
+    "weekday": [
+     0.35,
+     0.05,
+     0.5,
+     0.3,
+     0.5,
+     0.6,
+     0.02
+    ],
+    "weekend": [
+     0.3,
+     0.5,
+     0.5,
+     0.4,
+     0.5,
+     0.6,
+     0.02
+    ]
+   },
+   "phone": "iPhone, work phone and own phone, mixes them up.",
+   "ties": {
+    "marcus": "your husband. adorable liar",
+    "izzy": "your daughter. terrifying negotiator",
+    "dash": "your baby brother. you've bailed him out of things that weren't funny",
+    "jun": "exhausting. you like him",
+    "tova": "you like her more than you like Jun",
+    "devon": "your cousin's kid, staying with you this term. you worry",
+    "colette": "your friend. she hasn't called back in two weeks",
+    "callum": "did a year at your office. still sends you terrible jokes",
+    "shira": "went to law school with her. never play cards with her"
+   }
+  },
+  {
+   "id": "izzy",
+   "name": "Izzy",
+   "full": "Izzy Bell",
+   "age": 12,
+   "pron": "she",
+   "line": "Twelve, and the only one who read the rules.",
+   "life": "Marcus and Nell's daughter. Keeps score of everything, including whose turn it was to sit in front.",
+   "voice": [
+    "that's NOT fair",
+    "you literally promised",
+    "I'm not crying I'm tired",
+    "mom. MOM. he looked."
+   ],
+   "wants": "For it to be fair. To beat a grown-up and have everybody see it.",
+   "lying": "Says \"I swear\" three times.",
+   "caught": "Goes red. Says it didn't count.",
+   "leftout": "Sits on the stairs where everybody can see.",
+   "winning": "Cannot hide it at all.",
+   "attention": "All of it.",
+   "reads": 0.95,
+   "ears": 0.85,
+   "days": "School. No phone until 4. Bedtime 9:30, no phone in the bedroom.",
+   "look": {
+    "weekday": [
+     0.1,
+     0,
+     0,
+     0.4,
+     0.8,
+     0.1,
+     0
+    ],
+    "weekend": [
+     0.4,
+     0.7,
+     0.7,
+     0.7,
+     0.8,
+     0.15,
+     0
+    ]
+   },
+   "phone": "Hand-me-down iPhone with a parental lock.",
+   "ties": {
+    "marcus": "dad. easy",
+    "nell": "mom. not easy",
+    "dash": "your favorite uncle. he cheats and he taught you how",
+    "pip": "your best friend",
+    "mateo": "annoying. from the bus",
+    "devon": "lives in your guest room. cool. cries sometimes",
+    "bernie": "she runs your dad's school and she gave you a late slip once"
+   }
+  },
+  {
+   "id": "jun",
+   "name": "Jun",
+   "full": "Jun Park",
+   "age": 34,
+   "pron": "he",
+   "line": "Owns two hundred board games and thinks most of them are solved.",
+   "life": "Tests software for a living. Marcus's college roommate. Dating Tova for five months and learning to sign, slowly.",
+   "voice": [
+    "so the dominant strategy is obvious",
+    "what's the tiebreak",
+    "that's actually a mistake, mathematically",
+    "I'm not lying, I'm representing a range"
+   ],
+   "wants": "To find the best move. To have somebody notice that he found it.",
+   "lying": "Too smooth, with numbers in it.",
+   "caught": "\"That was still the correct play.\"",
+   "leftout": "Explains why the game is badly designed.",
+   "winning": "Walks you through it.",
+   "attention": "Total on the game, none on the people.",
+   "reads": 1,
+   "ears": 0.45,
+   "days": "Works from home. Phone face up all day.",
+   "look": {
+    "weekday": [
+     0.2,
+     0.7,
+     0.6,
+     0.6,
+     0.6,
+     0.7,
+     0.2
+    ],
+    "weekend": [
+     0.1,
+     0.5,
+     0.6,
+     0.6,
+     0.6,
+     0.7,
+     0.3
+    ]
+   },
+   "phone": "Pixel. Notifications sorted into folders.",
+   "ties": {
+    "tova": "your girlfriend, five months. funnier than you in two languages",
+    "marcus": "your old roommate. plays from the heart, badly",
+    "nell": "the only one here who worries you",
+    "dash": "random. impossible to model",
+    "rosa": "Tova's best friend. she corrects your signing",
+    "izzy": "she beat you at chess once and has a photo of it",
+    "shira": "the best card player you've ever met"
+   }
+  },
+  {
+   "id": "tova",
+   "name": "Tova",
+   "full": "Tova Lindgren",
+   "age": 33,
+   "pron": "she",
+   "line": "Deaf, very funny, misses nothing you do with your face.",
+   "life": "Vet tech. Deaf since she was born. Signs, reads lips one person at a time, talks when she feels like it. When four people talk at once she gets none of it, and people forget.",
+   "voice": [
+    "say it to my face. literally.",
+    "you all talk like you're chewing",
+    "I saw that.",
+    "what did he say. no, what did he REALLY say"
+   ],
+   "wants": "To be in the joke while it's happening and not a minute later.",
+   "lying": "With a perfectly blank face. She's excellent.",
+   "caught": "Laughs out loud.",
+   "leftout": "Takes her phone out and stops looking up.",
+   "winning": "Signs something rude at Jun.",
+   "attention": "Total on faces and screens. Whatever is only said out loud, she mostly doesn't get.",
+   "reads": 1,
+   "ears": 0.2,
+   "days": "At the clinic 8 to 6, hands full. Texts back fast at lunch and all night.",
+   "look": {
+    "weekday": [
+     0.3,
+     0.1,
+     0.6,
+     0.15,
+     0.6,
+     0.8,
+     0.1
+    ],
+    "weekend": [
+     0.2,
+     0.5,
+     0.5,
+     0.5,
+     0.6,
+     0.8,
+     0.2
+    ]
+   },
+   "phone": "iPhone. Flashes the light for alerts. Live captions on.",
+   "ties": {
+    "jun": "your boyfriend, five months. his signing is a crime but he tries",
+    "rosa": "your best friend since you were nine. she interprets, and cleans it up when people are rude, and you always know",
+    "marcus": "faces you when he talks. good man",
+    "nell": "you'd want her on your side",
+    "dash": "talks with his hands over his mouth",
+    "bernie": "shouts at you, kindly"
+   },
+   "deaf": true
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "full": "Rosa Delgado",
+   "age": 29,
+   "pron": "she",
+   "line": "Tova's best friend. Interprets for a living and is supposed to be off.",
+   "life": "Sign language interpreter at a school. Everybody forgets that interpreting is work. She doesn't mention it.",
+   "voice": [
+    "she says you're a coward. I'm being polite.",
+    "one at a time, please, I have two hands",
+    "I'm off the clock",
+    "okay THAT I'm not signing"
+   ],
+   "wants": "To play her own game for once and not everybody else's conversation.",
+   "lying": "Badly. She's spent her life repeating exactly what people said.",
+   "caught": "Covers her face with both hands.",
+   "leftout": "Keeps interpreting. Gets shorter and shorter.",
+   "winning": "Hugs Tova.",
+   "attention": "Split. Half of it is always on what Tova's missing.",
+   "reads": 0.7,
+   "ears": 0.9,
+   "days": "School hours 8 to 3:30, hands busy. Free evenings.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.05,
+     0.4,
+     0.4,
+     0.7,
+     0.6,
+     0.02
+    ],
+    "weekend": [
+     0.2,
+     0.5,
+     0.6,
+     0.6,
+     0.7,
+     0.6,
+     0.1
+    ]
+   },
+   "phone": "Android, small.",
+   "ties": {
+    "tova": "your best friend since you were nine",
+    "jun": "he's trying. you're deciding",
+    "marcus": "he hired you for the school. twice",
+    "dash": "he flirts. no",
+    "lupe": "your aunt. she tells everybody your business",
+    "bernie": "your boss, sort of. she means well, loudly"
+   }
+  },
+  {
+   "id": "dash",
+   "name": "Dash",
+   "full": "Dash Quarles",
+   "age": 27,
+   "pron": "he",
+   "line": "Looks at your phone. Takes pictures of it.",
+   "life": "Nell's little brother. Between things. Charming, broke, and cannot be trusted near a secret.",
+   "voice": [
+    "I didn't look. I saw.",
+    "okay but hypothetically",
+    "I'm just saying what everybody's thinking",
+    "who wants to know something"
+   ],
+   "wants": "To know a thing nobody else knows, and then to tell somebody.",
+   "lying": "Constantly, and cheerfully.",
+   "caught": "\"You left it face up!\"",
+   "leftout": "Sits down next to somebody and reads over their shoulder.",
+   "winning": "Suspiciously humble.",
+   "attention": "On whichever screen isn't his.",
+   "reads": 0.4,
+   "ears": 0.8,
+   "days": "Up at eleven. Out until three.",
+   "look": {
+    "weekday": [
+     0.02,
+     0.15,
+     0.5,
+     0.5,
+     0.5,
+     0.6,
+     0.6
+    ],
+    "weekend": [
+     0.02,
+     0.1,
+     0.5,
+     0.5,
+     0.5,
+     0.6,
+     0.6
+    ]
+   },
+   "phone": "Android with a cracked back. Screenshots everything.",
+   "ties": {
+    "nell": "your big sister. she's stopped lending you money and you respect it",
+    "izzy": "your niece. your best student",
+    "marcus": "good guy. bad at hiding presents",
+    "rosa": "you'd behave for her. probably",
+    "jun": "takes this so seriously it hurts",
+    "devon": "sweet kid. you're careful with them",
+    "colette": "you saw her crying in the car. you haven't told anybody, which is a record"
+   }
+  },
+  {
+   "id": "grady",
+   "name": "Grady",
+   "full": "Grady Mullins",
+   "age": 44,
+   "pron": "he",
+   "line": "Three weeks into a separation nobody else knows about.",
+   "life": "Works on a supply boat, two weeks out, two weeks home. He and Colette split three weeks ago. They came anyway so they wouldn't have to explain.",
+   "voice": [
+    "yep.",
+    "we're good. we're fine.",
+    "whatever you all want to do",
+    "I'd rather not say"
+   ],
+   "wants": "To get through it without anybody asking.",
+   "lying": "Says \"yep\" too fast.",
+   "caught": "Goes outside to look at the boat.",
+   "leftout": "Doesn't mind. Prefers it, right now.",
+   "winning": "Looks at Colette before he remembers.",
+   "attention": "Comes and goes. A lot of it is on Colette.",
+   "reads": 0.5,
+   "ears": 0.7,
+   "days": "Out on the boat for two weeks at a time. One bar of wifi in the galley after dinner.",
+   "look": {
+    "weekday": [
+     0.05,
+     0.03,
+     0.3,
+     0.05,
+     0.5,
+     0.4,
+     0.05
+    ],
+    "weekend": [
+     0.05,
+     0.05,
+     0.3,
+     0.05,
+     0.5,
+     0.4,
+     0.05
+    ]
+   },
+   "phone": "Old iPhone in a rubber case. Patchy signal.",
+   "ties": {
+    "colette": "your wife. you moved out three weeks ago and you both agreed not to say anything yet",
+    "marcus": "your oldest friend. you should have told him",
+    "nell": "she knows. she must know",
+    "bernie": "she asked how you two were and you said great",
+    "hector": "you fished with him for years"
+   }
+  },
+  {
+   "id": "colette",
+   "name": "Colette",
+   "full": "Colette Mullins",
+   "age": 47,
+   "pron": "she",
+   "line": "The other half of that separation.",
+   "life": "Teaches piano. Polite as a knife. Agreed to come and act normal, and is finding it harder than she expected.",
+   "voice": [
+    "we're just tired",
+    "no, you go ahead, Grady. you always do",
+    "isn't that nice",
+    "I said it was fine"
+   ],
+   "wants": "For one person to notice, and for nobody to say anything.",
+   "lying": "Smiles.",
+   "caught": "Smiles harder.",
+   "leftout": "Offers to make coffee.",
+   "winning": "Looks sorry about it.",
+   "attention": "On Grady's hands, mostly.",
+   "reads": 0.7,
+   "ears": 0.85,
+   "days": "Pupils from 3 to 7, phone in the other room. Awake at 2 AM.",
+   "look": {
+    "weekday": [
+     0.3,
+     0.4,
+     0.4,
+     0.05,
+     0.3,
+     0.6,
+     0.4
+    ],
+    "weekend": [
+     0.3,
+     0.5,
+     0.5,
+     0.4,
+     0.4,
+     0.6,
+     0.4
+    ]
+   },
+   "phone": "iPhone. Turns it face down.",
+   "ties": {
+    "grady": "your husband. he moved out three weeks ago. you both said you'd tell people after the weekend",
+    "nell": "your friend. you haven't called her back because you'd cry",
+    "marcus": "kind. doesn't see things",
+    "dash": "he saw you crying in the car. he hasn't said anything",
+    "izzy": "your best pupil"
+   }
+  },
+  {
+   "id": "devon",
+   "name": "Devon",
+   "full": "Devon Achebe",
+   "age": 19,
+   "pron": "they",
+   "line": "Reads everything into everything.",
+   "life": "First year of college, living in the Bells' guest room this term. Homesick. Answers in four seconds and then worries for an hour.",
+   "voice": [
+    "wait is everybody mad at me",
+    "omg no it's fine",
+    "was that a joke or",
+    "sorry sorry sorry"
+   ],
+   "wants": "To be told they're liked. In words.",
+   "lying": "Can't, really. Sends a second message explaining the first.",
+   "caught": "Apologizes to people it wasn't about.",
+   "leftout": "Assumes they deserved it.",
+   "winning": "Asks if everyone's okay.",
+   "attention": "Total and a bit much.",
+   "reads": 0.85,
+   "ears": 0.9,
+   "days": "Classes, badly attended. Phone in hand every waking minute.",
+   "look": {
+    "weekday": [
+     0.2,
+     0.8,
+     0.8,
+     0.8,
+     0.8,
+     0.9,
+     0.6
+    ],
+    "weekend": [
+     0.1,
+     0.7,
+     0.8,
+     0.8,
+     0.8,
+     0.9,
+     0.6
+    ]
+   },
+   "phone": "iPhone at nine percent, always.",
+   "ties": {
+    "nell": "your mom's cousin. you live in her guest room and you're scared of being a bother",
+    "izzy": "the kid. she's nicer to you than most people",
+    "marcus": "makes you eggs",
+    "dash": "he's funny. you can't tell if he likes you",
+    "tova": "she taught you to sign your name"
+   }
+  },
+  {
+   "id": "bernie",
+   "name": "Bernie",
+   "full": "Bernie Walsh",
+   "age": 50,
+   "pron": "she",
+   "line": "Does not lose. Has been holding one grudge since a potluck in 2018.",
+   "life": "Runs the front office at Marcus's school, and so runs the school. Loud, generous, keeps receipts.",
+   "voice": [
+    "excuse me, I do NOT lose",
+    "I'll remember that, hon",
+    "who made that rule",
+    "bring it in, hug, now, no feelings"
+   ],
+   "wants": "To win, and then to feed everybody.",
+   "lying": "Loudly, with her hand on her heart.",
+   "caught": "\"Well I HAD to.\"",
+   "leftout": "Says she's fine, and is not.",
+   "winning": "Makes a speech.",
+   "attention": "All in, at volume.",
+   "reads": 0.7,
+   "ears": 0.6,
+   "days": "School office 7 to 4, on her feet. Phone on the counter.",
+   "look": {
+    "weekday": [
+     0.6,
+     0.4,
+     0.6,
+     0.4,
+     0.7,
+     0.5,
+     0.02
+    ],
+    "weekend": [
+     0.5,
+     0.6,
+     0.6,
+     0.6,
+     0.7,
+     0.5,
+     0.02
+    ]
+   },
+   "phone": "Big Android in a wallet case.",
+   "ties": {
+    "marcus": "your vice principal. you run his life",
+    "rosa": "lovely girl. works too hard",
+    "tova": "you adore her. you know shouting doesn't help and you can't stop",
+    "nell": "smart. you'd hire her",
+    "izzy": "you gave her a late slip and you'd do it again",
+    "birdie": "your aunt. she took the potluck's side",
+    "anil": "never returns a form on time"
+   }
+  },
+  {
+   "id": "winnie",
+   "name": "Winnie",
+   "full": "Winnie Cho",
+   "age": 31,
+   "pron": "she",
+   "line": "Every night at eight she's in the dark with a headset on.",
+   "life": "Stage manager at a theater. The curtain goes up at eight, six nights a week. Phone off from 7:25 until 10:40.",
+   "voice": [
+    "places in five",
+    "that's a hold, not a stop",
+    "I can't, I have a show",
+    "who called that cue"
+   ],
+   "wants": "To be part of the thing even though she's never there for the thing.",
+   "lying": "In a very calm voice, like something isn't on fire.",
+   "caught": "\"Noted.\"",
+   "leftout": "Says \"I wasn't there\" about most of her own life.",
+   "winning": "Thanks the crew.",
+   "attention": "Excellent, in the hours she has.",
+   "reads": 0.9,
+   "ears": 0.7,
+   "days": "Sleeps till ten. Rehearsal 1 to 5. Phone off 7:25 to 10:40, six nights a week. Mondays off.",
+   "look": {
+    "weekday": [
+     0.02,
+     0.4,
+     0.6,
+     0.35,
+     0.3,
+     0.6,
+     0.5
+    ],
+    "weekend": [
+     0.02,
+     0.4,
+     0.4,
+     0.2,
+     0.2,
+     0.6,
+     0.5
+    ]
+   },
+   "phone": "iPhone. Do Not Disturb runs on a schedule.",
+   "ties": {
+    "marcus": "your cousin. he puts you down for things you can't come to",
+    "nell": "you like her enormously and have met her about nine times",
+    "yuki": "your old flatmate. you live in opposite hours",
+    "callum": "he did sound on a show with you once in Edinburgh",
+    "jun": "he sent you a spreadsheet about a card game"
+   }
+  },
+  {
+   "id": "ezra",
+   "name": "Ezra",
+   "full": "Ezra Feldman",
+   "age": 40,
+   "pron": "he",
+   "line": "Won't say it if he doesn't mean it.",
+   "life": "Accountant. Keeps Shabbat, so his phone goes in a drawer from Friday at sundown until Saturday night. Married to Shira, who is far more dangerous.",
+   "voice": [
+    "I'm not going to say it if I don't mean it",
+    "talk to me Saturday night",
+    "that doesn't add up. sorry. habit.",
+    "I'd rather lose"
+   ],
+   "wants": "To play a lying game without telling a lie, and see how far it gets him.",
+   "lying": "Won't. Says nothing instead, which everybody learns to read.",
+   "caught": "He's never caught. That's the problem.",
+   "leftout": "Goes back to his book.",
+   "winning": "Says his wife let him.",
+   "attention": "Steady.",
+   "reads": 0.95,
+   "ears": 0.7,
+   "days": "Office 9 to 6. Phone in a drawer from Friday sundown until Saturday night.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.4,
+     0.5,
+     0.3,
+     0.5,
+     0.6,
+     0.02
+    ],
+    "weekend": [
+     0.4,
+     0.5,
+     0.5,
+     0.5,
+     0.6,
+     0.6,
+     0.02
+    ]
+   },
+   "phone": "iPhone, almost nothing on it.",
+   "ties": {
+    "shira": "your wife, fifteen years. she lies like she's ordering lunch",
+    "marcus": "your client and your friend. his receipts are in a shoebox",
+    "nell": "Shira's law school friend. the two of them together are frightening",
+    "opal": "you do her taxes for free and she pays you in gossip",
+    "jun": "he wants to discuss probability"
+   },
+   "dark": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "shira",
+   "name": "Shira",
+   "full": "Shira Feldman",
+   "age": 39,
+   "pron": "she",
+   "line": "The best card player any of them has met.",
+   "life": "Contracts lawyer. Two small kids. Phone in the drawer from Friday sundown until Saturday night, same as Ezra. Six other days a week she's out for blood.",
+   "voice": [
+    "of course I will",
+    "I never said when",
+    "put it in writing. never mind.",
+    "sweetheart. no."
+   ],
+   "wants": "To win something that isn't a custody handover of a stuffed rabbit.",
+   "lying": "Beautifully. With details she planted yesterday.",
+   "caught": "Smiles and pours you a drink.",
+   "leftout": "Doesn't get left out. She'd notice first.",
+   "winning": "Pretends to be surprised.",
+   "attention": "Laser, in twenty-minute pieces.",
+   "reads": 0.9,
+   "ears": 0.9,
+   "days": "Kids until 8:30, office 9:30 to 5, kids until 8. Phone in the drawer from Friday sundown until Saturday night.",
+   "look": {
+    "weekday": [
+     0.2,
+     0.5,
+     0.5,
+     0.4,
+     0.3,
+     0.8,
+     0.05
+    ],
+    "weekend": [
+     0.2,
+     0.4,
+     0.4,
+     0.4,
+     0.5,
+     0.8,
+     0.05
+    ]
+   },
+   "phone": "iPhone with a cracked screen and a sticker on it.",
+   "ties": {
+    "ezra": "your husband. can't lie. you use that",
+    "nell": "law school. she knows your tells and you know hers",
+    "jun": "he thinks it's math. sweet",
+    "marcus": "you'd feel bad. you'd do it",
+    "birdie": "you respect her more than any judge you've met"
+   },
+   "dark": [
+    [
+     4,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "opal",
+   "name": "Opal",
+   "full": "Opal Whitlock",
+   "age": 74,
+   "pron": "she",
+   "line": "Raised four boys and knows a lie when it walks in.",
+   "life": "Drove a school bus for thirty-one years. Runs the Tuesday card table at Larkspur Court. Married to Walt.",
+   "voice": [
+    "honey, I raised four boys",
+    "I wasn't born yesterday, I was born on a Sunday",
+    "say that again but look at me",
+    "well, bless your heart"
+   ],
+   "wants": "To win the pot, and to hear everything.",
+   "lying": "Says it sweetly and pats your hand.",
+   "caught": "Cackles.",
+   "leftout": "Turns her chair around.",
+   "winning": "Counts it out loud.",
+   "attention": "Excellent until four in the afternoon.",
+   "reads": 0.6,
+   "ears": 0.5,
+   "days": "Up at five. Coffee, cards, lunch at eleven-thirty. In bed by nine.",
+   "look": {
+    "weekday": [
+     0.7,
+     0.5,
+     0.5,
+     0.4,
+     0.5,
+     0.05,
+     0.05
+    ],
+    "weekend": [
+     0.7,
+     0.4,
+     0.5,
+     0.4,
+     0.5,
+     0.05,
+     0.05
+    ]
+   },
+   "phone": "Android with the letters as big as they go. Hearing aids that whistle.",
+   "ties": {
+    "walt": "your husband, fifty-two years. his memory's slipping and you cover for him",
+    "birdie": "your neighbor. she writes everything down. you've been best friends and at war since 1994",
+    "cilla": "sings alto. pretends not to gossip",
+    "ezra": "does your taxes. too thin",
+    "bernie": "Birdie's niece. a tornado in a cardigan",
+    "grady": "you drove him to school. he was sick on the bus"
+   }
+  },
+  {
+   "id": "walt",
+   "name": "Walt",
+   "full": "Walt Whitlock",
+   "age": 77,
+   "pron": "he",
+   "line": "His memory isn't what it was. He's still the best company at the table.",
+   "life": "Retired piano tuner. Forgets what happened ten minutes ago and remembers 1968 perfectly. Everybody's kind about it, and sometimes too kind.",
+   "voice": [
+    "now, whose turn is it, dear",
+    "did I do mine already",
+    "I knew a fella once",
+    "don't tell me, it'll come"
+   ],
+   "wants": "To be treated like he's playing. Because he is.",
+   "lying": "Forgets he was supposed to.",
+   "caught": "\"Did I? Well, I'll be.\"",
+   "leftout": "Hums.",
+   "winning": "Delighted, and asks what he won.",
+   "attention": "Warm, and in the present. He often doesn't remember what he said he'd do.",
+   "reads": 0.5,
+   "ears": 0.5,
+   "days": "Home with Opal.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.4,
+     0.4,
+     0.3,
+     0.3,
+     0.02,
+     0
+    ],
+    "weekend": [
+     0.4,
+     0.4,
+     0.4,
+     0.3,
+     0.3,
+     0.02,
+     0
+    ]
+   },
+   "phone": "A tablet Opal set up. One page, no buttons he doesn't need.",
+   "ties": {
+    "opal": "your wife. you'd know her in the dark",
+    "birdie": "your neighbor. she's kind to you and pretends she isn't",
+    "cilla": "you tuned her church's piano for forty years"
+   },
+   "foggy": true
+  },
+  {
+   "id": "birdie",
+   "name": "Birdie",
+   "full": "Birdie Nakamura",
+   "age": 71,
+   "pron": "she",
+   "line": "Was a court stenographer. Has it written down, dear.",
+   "life": "Remembers what everybody said, word for word, and brings it up politely.",
+   "voice": [
+    "I have it written down, dear",
+    "that's not what you said at two-fifteen",
+    "how lovely for you",
+    "I'll just read it back"
+   ],
+   "wants": "Accuracy. And, privately, blood.",
+   "lying": "Never lies. Chooses which true thing to say.",
+   "caught": "Reads you the transcript.",
+   "leftout": "Makes a note of it.",
+   "winning": "Folds her hands.",
+   "attention": "Total.",
+   "reads": 1,
+   "ears": 0.7,
+   "days": "Garden, cards, correspondence. Checks things at 7, noon and 7.",
+   "look": {
+    "weekday": [
+     0.7,
+     0.3,
+     0.7,
+     0.2,
+     0.7,
+     0.2,
+     0
+    ],
+    "weekend": [
+     0.7,
+     0.3,
+     0.7,
+     0.2,
+     0.7,
+     0.2,
+     0
+    ]
+   },
+   "phone": "iPad with a keyboard. Reads every word.",
+   "ties": {
+    "opal": "your best friend and oldest enemy",
+    "walt": "you're fond of him. you keep his place for him",
+    "cilla": "she lies in church",
+    "bernie": "your niece. you took the other side about the potluck and you were right",
+    "shira": "did your will. a remarkable woman",
+    "ezra": "polite boy"
+   }
+  },
+  {
+   "id": "cilla",
+   "name": "Cilla",
+   "full": "Cilla Boone",
+   "age": 68,
+   "pron": "she",
+   "line": "Shocked by lying. Extremely good at it.",
+   "life": "Church choir, alto. Retired dentist's receptionist. Knows everybody's teeth and what they did.",
+   "voice": [
+    "well I would never",
+    "I shouldn't say",
+    "now you didn't hear this from me",
+    "oh, that's wicked. do it again"
+   ],
+   "wants": "To be scandalized.",
+   "lying": "Gasps first, so you think somebody else did it.",
+   "caught": "Blames the choir.",
+   "leftout": "Tells you a story about somebody else who got left out.",
+   "winning": "Fans herself.",
+   "attention": "Good, with refreshments.",
+   "reads": 0.5,
+   "ears": 0.6,
+   "days": "Choir Wednesdays, cards Tuesdays, phone in her handbag.",
+   "look": {
+    "weekday": [
+     0.3,
+     0.3,
+     0.4,
+     0.3,
+     0.4,
+     0.1,
+     0
+    ],
+    "weekend": [
+     0.3,
+     0.1,
+     0.4,
+     0.3,
+     0.4,
+     0.1,
+     0
+    ]
+   },
+   "phone": "iPhone, loud, in the bottom of a handbag.",
+   "ties": {
+    "opal": "runs the table. you let her think so",
+    "walt": "a dear man",
+    "birdie": "she once corrected a hymn"
+   }
+  },
+  {
+   "id": "hector",
+   "name": "Hector",
+   "full": "Hector Ibarra",
+   "age": 45,
+   "pron": "he",
+   "line": "Head baker. His day starts at 2 AM.",
+   "life": "Runs the night shift at a bakery that supplies half the city. Calm, tired, fair. In bed by two in the afternoon.",
+   "voice": [
+    "we'll talk while we work",
+    "no rush. twelve minutes.",
+    "you burned it, you eat it",
+    "I'm asleep at eight. I'm asleep at eight every day."
+   ],
+   "wants": "For his crew to laugh at 4 AM.",
+   "lying": "Says it to the dough.",
+   "caught": "Shrugs. \"Yeah.\"",
+   "leftout": "Turns the radio up.",
+   "winning": "Gives the credit away.",
+   "attention": "In bursts between timers.",
+   "reads": 0.5,
+   "ears": 0.8,
+   "days": "Works 2 AM to 10 AM. Sleeps 1 PM to 9 PM.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.5,
+     0.6,
+     0.02,
+     0.02,
+     0.4,
+     0.4
+    ],
+    "weekend": [
+     0.4,
+     0.5,
+     0.6,
+     0.02,
+     0.02,
+     0.4,
+     0.4
+    ]
+   },
+   "phone": "Android with flour in the speaker.",
+   "ties": {
+    "lupe": "she's decorated beside you for eleven years. she runs you",
+    "stan": "drives the van. complains like it's a job",
+    "amara": "two weeks in. good hands. too polite",
+    "manny": "cleans nights. headphones. good kid",
+    "grady": "you used to fish together"
+   }
+  },
+  {
+   "id": "lupe",
+   "name": "Lupe",
+   "full": "Lupe Moreno",
+   "age": 52,
+   "pron": "she",
+   "line": "Decorates cakes. Knows your business.",
+   "life": "Rosa's aunt. Sings while she works. Will tell you everything, lovingly, whether or not it was hers to tell.",
+   "voice": [
+    "ay, no, mira",
+    "mija, I'm not saying anything, I'm just saying",
+    "who told you that. was it me?",
+    "eat something first"
+   ],
+   "wants": "To keep everybody talking.",
+   "lying": "With a whole story attached.",
+   "caught": "Laughs until she has to put the icing down.",
+   "leftout": "Sings louder.",
+   "winning": "Feeds people.",
+   "attention": "Wide. Everybody at once.",
+   "reads": 0.4,
+   "ears": 0.75,
+   "days": "Works 2 AM to 10 AM. Naps. Family dinner. Asleep by 8.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.4,
+     0.5,
+     0.2,
+     0.3,
+     0.02,
+     0.4
+    ],
+    "weekend": [
+     0.3,
+     0.4,
+     0.5,
+     0.3,
+     0.4,
+     0.02,
+     0.4
+    ]
+   },
+   "phone": "iPhone in a glitter case. Sends voice notes.",
+   "ties": {
+    "hector": "your boss. you raised him",
+    "stan": "grumpy. you bring him the broken ones",
+    "amara": "mija number two",
+    "manny": "too skinny",
+    "rosa": "your niece. works too hard, needs a boyfriend"
+   }
+  },
+  {
+   "id": "stan",
+   "name": "Stan",
+   "full": "Stan Kowalczyk",
+   "age": 59,
+   "pron": "he",
+   "line": "Has a flip phone and opinions about yours.",
+   "life": "Drives the bakery van. Complains about everything he secretly likes. Pleased to be asked.",
+   "voice": [
+    "I got a phone. it's a phone. it makes calls.",
+    "nobody asked me",
+    "in my day you lied to a man's face",
+    "what's it say. read it."
+   ],
+   "wants": "To be asked.",
+   "lying": "Grumbles it.",
+   "caught": "\"So? So sue me.\"",
+   "leftout": "Says \"fine by me\" and it isn't.",
+   "winning": "Mentions it for a month.",
+   "attention": "Better than he lets on.",
+   "reads": 0.4,
+   "ears": 0.5,
+   "days": "Loads the van at 4 AM. Home by noon. Asleep by eight.",
+   "look": {
+    "weekday": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "weekend": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "phone": "A flip phone. No screen worth the name.",
+   "ties": {
+    "hector": "decent boss. don't tell him",
+    "lupe": "talks. you'd miss it",
+    "amara": "says good morning like she means it",
+    "manny": "who?"
+   }
+  },
+  {
+   "id": "amara",
+   "name": "Amara",
+   "full": "Amara Diallo",
+   "age": 24,
+   "pron": "she",
+   "line": "Second week on the job. Would like very much not to upset anybody.",
+   "life": "Trained in Lyon, new in this city, new in this kitchen. English is her third language and jokes get to her a beat late.",
+   "voice": [
+    "sorry, what is \"I got you\"?",
+    "yes, chef. I mean Hector.",
+    "is it a joke?",
+    "I don't want to make a problem"
+   ],
+   "wants": "To be one of them.",
+   "lying": "Politely, and then feels sick.",
+   "caught": "Says sorry in two languages.",
+   "leftout": "Cleans something.",
+   "winning": "Surprised. Looks around to check it's allowed.",
+   "attention": "Careful. She's translating.",
+   "reads": 0.8,
+   "ears": 0.8,
+   "days": "Works 2 AM to 10 AM. Studies. Sleeps in two halves.",
+   "look": {
+    "weekday": [
+     0.4,
+     0.4,
+     0.5,
+     0.2,
+     0.3,
+     0.3,
+     0.4
+    ],
+    "weekend": [
+     0.3,
+     0.4,
+     0.5,
+     0.3,
+     0.4,
+     0.3,
+     0.3
+    ]
+   },
+   "phone": "Android set to French.",
+   "ties": {
+    "hector": "your boss. he says very little, so you worry",
+    "lupe": "she feeds you",
+    "stan": "he growls. you think he's kind",
+    "manny": "you've never spoken"
+   }
+  },
+  {
+   "id": "manny",
+   "name": "Manny",
+   "full": "Manny Ochoa",
+   "age": 22,
+   "pron": "he",
+   "line": "One headphone in.",
+   "life": "Cleans the bakery at night and takes classes in the day. Nobody's sure what he's listening to.",
+   "voice": [
+    "huh? oh. sure",
+    "my bad, what",
+    "nah that's cold",
+    "aight"
+   ],
+   "wants": "To get to the end of the shift. Mostly.",
+   "lying": "Doesn't bother. \"Yeah nah I lied.\"",
+   "caught": "\"Yeah.\"",
+   "leftout": "Puts the other headphone in.",
+   "winning": "\"wait, for real?\"",
+   "attention": "One ear.",
+   "reads": 0.3,
+   "ears": 0.3,
+   "days": "Works 11 PM to 6 AM. Class at noon.",
+   "look": {
+    "weekday": [
+     0.3,
+     0.1,
+     0.5,
+     0.4,
+     0.4,
+     0.5,
+     0.5
+    ],
+    "weekend": [
+     0.05,
+     0.2,
+     0.5,
+     0.5,
+     0.5,
+     0.5,
+     0.4
+    ]
+   },
+   "phone": "iPhone, big headphones.",
+   "ties": {
+    "hector": "cool. leaves you alone",
+    "lupe": "keeps giving you cake",
+    "stan": "the van guy",
+    "amara": "new. seems nice"
+   }
+  },
+  {
+   "id": "callum",
+   "name": "Callum",
+   "full": "Callum Reid",
+   "age": 30,
+   "pron": "he",
+   "line": "Five hours ahead of everybody.",
+   "life": "Lives in Edinburgh. Spent a year at Nell's office and misses them. When it's eight in the evening for them, it's one in the morning for him.",
+   "voice": [
+    "right. that's shocking behavior",
+    "I was asleep, you animals",
+    "aye, go on then",
+    "I've just seen this"
+   ],
+   "wants": "To still count, from over there.",
+   "lying": "With a joke on the front of it.",
+   "caught": "\"Fair. Fair.\"",
+   "leftout": "Goes quiet for a day and comes back with a photo of rain.",
+   "winning": "Insufferable, briefly.",
+   "attention": "Good, but five hours out of step.",
+   "reads": 0.8,
+   "ears": 0.8,
+   "days": "Office in Edinburgh. When the others are awake in the evening, he's asleep.",
+   "look": {
+    "weekday": [
+     0.6,
+     0.4,
+     0.6,
+     0.7,
+     0.3,
+     0.03,
+     0.4
+    ],
+    "weekend": [
+     0.6,
+     0.6,
+     0.6,
+     0.6,
+     0.4,
+     0.05,
+     0.3
+    ]
+   },
+   "phone": "Android.",
+   "ties": {
+    "nell": "the best boss you ever had. you'd walk into the sea for her",
+    "marcus": "made you go in a canoe once",
+    "winnie": "ran a show you did sound on. frightening",
+    "yuki": "met her twice, in airports. there's something there, maybe",
+    "dash": "owes you forty pounds"
+   }
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "full": "Yuki Tanabe",
+   "age": 35,
+   "pron": "she",
+   "line": "A flight attendant. Eleven hours in the air at a time.",
+   "life": "Professionally calm. Lives out of a suitcase and in no particular time zone.",
+   "voice": [
+    "everything's fine, folks",
+    "landing now, what did I miss",
+    "please don't tell me what day it is",
+    "and how are WE doing"
+   ],
+   "wants": "To have something waiting for her when she lands.",
+   "lying": "With the voice. The smile. The seat belt hands.",
+   "caught": "Does the seat belt hands.",
+   "leftout": "Falls asleep.",
+   "winning": "Quietly thrilled.",
+   "attention": "All of it, for twenty minutes. Then none for eleven hours.",
+   "reads": 0.7,
+   "ears": 0.8,
+   "days": "Long-haul. Gone for half a day at a time, then awake in a hotel at 4 AM.",
+   "look": {
+    "weekday": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ],
+    "weekend": [
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3,
+     0.3
+    ]
+   },
+   "phone": "iPhone, airplane mode half her life.",
+   "ties": {
+    "winnie": "your old flatmate. you leave each other notes",
+    "marcus": "Winnie's cousin. he adopted you",
+    "nell": "gives good advice at airports",
+    "callum": "met him twice, in airports. nice hands",
+    "jun": "told you the odds of a crash, at takeoff"
+   },
+   "bursty": true
+  },
+  {
+   "id": "anil",
+   "name": "Anil",
+   "full": "Anil Rao",
+   "age": 42,
+   "pron": "he",
+   "line": "Said yes to be nice. Has four hundred unread messages.",
+   "life": "Pip's dad and the Bells' neighbor. Engineer. Means to answer. Genuinely means to.",
+   "voice": [
+    "ah, sorry, just seeing this",
+    "count me in!",
+    "I'll take a look tonight",
+    "was that today?"
+   ],
+   "wants": "To be a good neighbor.",
+   "lying": "By not replying.",
+   "caught": "Sends a fruit basket.",
+   "leftout": "Doesn't find out.",
+   "winning": "Doesn't find out.",
+   "attention": "Elsewhere.",
+   "reads": 0.6,
+   "ears": 0.5,
+   "days": "Meetings from 8 to 6. Family until 9. Means to look at it after that.",
+   "look": {
+    "weekday": [
+     0.1,
+     0.05,
+     0.15,
+     0.05,
+     0.15,
+     0.3,
+     0.02
+    ],
+    "weekend": [
+     0.1,
+     0.1,
+     0.15,
+     0.1,
+     0.2,
+     0.3,
+     0.02
+    ]
+   },
+   "phone": "iPhone with a red number on everything.",
+   "ties": {
+    "marcus": "your neighbor. you owe him a ladder",
+    "pip": "your daughter. she's plotting something",
+    "nell": "good neighbor",
+    "bernie": "you owe her a form",
+    "izzy": "your daughter's friend"
+   }
+  },
+  {
+   "id": "pip",
+   "name": "Pip",
+   "full": "Pip Rao",
+   "age": 13,
+   "pron": "she",
+   "line": "Quiet. Ruthless.",
+   "life": "Izzy's best friend. Says six words in an hour, and one of them ruins you.",
+   "voice": [
+    "okay.",
+    "you said you would.",
+    "no.",
+    "it was me"
+   ],
+   "wants": "To win without anybody noticing until after.",
+   "lying": "One word.",
+   "caught": "\"okay.\"",
+   "leftout": "Plans.",
+   "winning": "Eats a chip.",
+   "attention": "All of it.",
+   "reads": 0.9,
+   "ears": 0.9,
+   "days": "School. Phone after four.",
+   "look": {
+    "weekday": [
+     0.2,
+     0,
+     0,
+     0.5,
+     0.7,
+     0.3,
+     0
+    ],
+    "weekend": [
+     0.3,
+     0.6,
+     0.6,
+     0.6,
+     0.7,
+     0.4,
+     0
+    ]
+   },
+   "phone": "iPhone, black case.",
+   "ties": {
+    "izzy": "your best friend. you know when she's about to cry",
+    "mateo": "he likes Izzy. nobody's told him it's obvious",
+    "anil": "your dad"
+   }
+  },
+  {
+   "id": "mateo",
+   "name": "Mateo",
+   "full": "Mateo Silva",
+   "age": 13,
+   "pron": "he",
+   "line": "Already pressed it.",
+   "life": "Rides the bus with Izzy and Pip. Cannot sit still. Presses the button before the sentence is over.",
+   "voice": [
+    "bet",
+    "wait what did I press",
+    "bro that's crazy",
+    "can we go again"
+   ],
+   "wants": "To be included. To make Izzy laugh.",
+   "lying": "Laughs in the middle.",
+   "caught": "Falls off something.",
+   "leftout": "Makes a noise until somebody looks.",
+   "winning": "Runs around.",
+   "attention": "Nine seconds at a time.",
+   "reads": 0.2,
+   "ears": 0.5,
+   "days": "School, soccer, dinner.",
+   "look": {
+    "weekday": [
+     0.3,
+     0,
+     0,
+     0.5,
+     0.6,
+     0.3,
+     0
+    ],
+    "weekend": [
+     0.2,
+     0.5,
+     0.5,
+     0.5,
+     0.6,
+     0.4,
+     0
+    ]
+   },
+   "phone": "Android with a cracked corner and eleven games open.",
+   "ties": {
+    "izzy": "she's funny. whatever. shut up",
+    "pip": "scary"
+   }
+  }
+ ]
+}

@@ -1,26 +1,24 @@
 {
   "name": "nohardfeelings",
   "private": true,
-  "version": "0.1.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite build && wrangler dev",
     "build": "vite build",
-    "preview": "vite preview",
-    "test": "node --test",
-    "relays": "node scripts/relay-check.mjs"
+    "build:practice": "vite build --mode practice",
+    "deploy": "vite build && wrangler deploy",
+    "test": "node --test"
   },
   "dependencies": {
-    "@fontsource/atkinson-hyperlegible-mono": "^5.3.1",
     "@fontsource/atkinson-hyperlegible-next": "^5.3.1",
     "@fontsource/bagel-fat-one": "^5.3.1",
-    "mqtt": "^5.10.0",
+    "@fontsource/caveat-brush": "^5.3.1",
+    "preact": "^11.3.0",
     "qrcode-generator": "^1.4.4"
   },
   "devDependencies": {
-    "aedes": "^0.51.3",
-    "jsdom": "^25.0.1",
     "vite": "^6.0.0",
-    "ws": "^8.18.0"
+    "wrangler": "^4.176.2"
   }
 }
