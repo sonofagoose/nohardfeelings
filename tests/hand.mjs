@@ -28,6 +28,7 @@ function next() {
   S.now = momentIn(TZ, y, m, dd, h, mi); S.dice = game.seed; S.room = G.create({ code: 'SOUPTAXI', now: S.now, tz: TZ })
   for (const n of game.people) G.arrive(S.room, { name: n, tz: TZ }, ctx())
   const host = game.people[0]; if (game.apart) act(host, { t: 'where', apart: true })
+  if (game.finale) { const [e, f] = game.finale.split('T'), [y, m, dd] = e.split('-').map(Number); act(host, { t: 'finale', at: momentIn(TZ, y, m, dd, Number(f.split(':')[0])) }) }
   act(host, { t: 'go' }); say(`${at()}  ${host} starts it. ${S.room.seats.length} people.`)
   if (S.room.stage === 'read') { later(50 * SEC); act(nm(S.room.reader), { t: 'read' }); say(`${at()}  ${host} has read it out loud.`) }
   next()
@@ -41,7 +42,7 @@ for (const p of game.rounds) {
     const x = r(), up = x.up, ends = (p.talk || 75) * SEC; later(3 * SEC)
     for (const [n, l] of Object.entries(p.got || {})) for (const to of l) { later(500); act(n, { t: 'got', to: ID(to), text: '', made: 1 }) }
     for (const [n, d] of Object.entries(p.deal || {})) for (const [to, cut] of Object.entries(d)) { later(500); act(n, { t: 'deal', to: ID(to), cut: cut ? ID(cut) : null, text: cut ? W.deal.cut(cut) : W.deal.spare }) }
-    if (!S.room.days) later(ends)
+    if (!x.times) later(ends)
     for (const s of S.room.seats) { if (!awake(s.name) || s.left) continue; const n = s.name, want = first(p.save?.[n] ?? game.like?.[n] ?? [], up.filter((y) => y !== s.id)) || nm(up.filter((y) => y !== s.id)[Math.floor(rnd() * up.filter((y) => y !== s.id).length)]); act(n, { t: 'save', who: ID(want) }) }
     const say1 = Object.entries(x.told).filter(([, l]) => l.length).map(([a, l]) => `${nm(a)} to ${names(l)}`).join('; '), say2 = Object.entries(x.deals).map(([a, d]) => `${nm(a)}: ${Object.entries(d).map(([to, c]) => `to ${nm(to)}, "${c === 'spare' ? "won't cut you" : 'cut ' + nm(c)}"`).join(', ')}`).join('; ')
     if (say1) say(`   “I got you”: ${say1}`); if (say2) say(`   deals: ${say2}`)
@@ -59,7 +60,7 @@ for (const p of game.rounds) {
   }
   if (S.room.stage === 'knife') {
     const x = r(), h = nm(x.knife), plan = p.knife?.[h], ok = G.options(S.room); say(`${at()}  ${h} has the Knife over ${ok.length > 3 ? 'everybody' : names(ok)}`)
-    if (awake(h) || plan) { S.now = Math.max(S.now, S.room.opens || 0) + (p.holdTalk || 12) * SEC; if (plan === 'hand') { act(h, { t: 'hand' }); say(`${at()}  ${h} gives it to the raccoon`) } else act(h, { t: 'cut', who: ID(first(plan || [], ok) || nm(ok[Math.floor(rnd() * ok.length)])) }) } else { due(); say(`${at()}  ${h} never used it`) }
+    if (awake(h) || plan) { S.now = Math.max(S.now, S.room.opens || 0) + (p.holdTalk || 12) * SEC; if (plan === 'hand') { act(h, { t: 'hand' }); say(`${at()}  ${h} gives it to the raccoon`) } else act(h, { t: 'cut', who: ID(first(plan || [], ok) || nm(ok[Math.floor(rnd() * ok.length)])) }) } else { while (S.room.stage === 'knife') due(); say(`${at()}  ${h} never used it`) }
   }
   if (S.room.stage === 'raccoon') {
     const ok = G.options(S.room); say(`${at()}  the raccoon asks the dead: ${names(ok)}`); later(12 * SEC)

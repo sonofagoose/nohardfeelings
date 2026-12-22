@@ -89,12 +89,15 @@ export function paceOf(room, now) {
 }
 function until(room, ctx, stage) {
   const p = paceOf(room, ctx.now), r = cur(room)
-  if (p === 'days' && r.times) return Math.max(ctx.now + 20 * MIN, r.times[stage] ?? 0)
+  if (p === 'days' && r.times) return Math.max(ctx.now + 20 * MIN, r.times[stage === 'knife' && r.tie ? 'late' : stage] ?? 0)
   const s = spans(p, living(room).length)
   let t = ctx.now + s[stage]
   if (p === 'slow' && stage === 'save') t = Math.ceil(t / (5 * MIN)) * 5 * MIN
   return t
 }
+// Over days, whoever's holding everybody up hears about it an hour before it's too late.
+const nudge = (room, ctx) => { room.warn = cur(room).times && room.due - HOUR > ctx.now ? room.due - HOUR : null }
+export const holdingUp = (room) => { const r = cur(room), l = room.seats.filter((s) => !s.left).map((s) => s.id); return l.filter((id) => (room.stage === 'save' ? !r.saves[id] : room.stage === 'floor' ? r.tie.who.includes(id) && !r.tie.taps[id] : room.stage === 'knife' && r.knife === id)) }
 const soon = (room, t) => { if (room.due && t < room.due) room.due = t }
 const quick = (room, ctx) => ['fast', 'finale'].includes(paceOf(room, ctx.now))
 
@@ -102,6 +105,7 @@ function die(room, id, how, ctx) {
   const s = seatOf(room, id)
   s.alive = false; s.died = { n: room.rounds.length, at: ctx.now, ...how }; s.knows = 'all'
   room.trash = room.trash.filter((x) => x !== id)
+  const p = cur(room)?.picks || {}; for (const k in p) if (p[k] === id) delete p[k] // no use picking them now
 }
 
 function start(room, ctx) {
@@ -174,7 +178,10 @@ function begin(room, ctx) {
   const r = { n: room.rounds.length + 1, kind: { duel: 'duel', last: 'last', back: 'back' }[next] || 'cut', at: ctx.now, up: [], pick: null, saves: {}, told: {}, deals: {}, tally: null, tie: null, knife: null, handed: null, unused: null, orders: {}, cut: null, by: null, how: null, words: null, picks: {}, times: null, lost }
   if (next === 'duel' || next === 'last') r.up = on
   else if (next === 'back') {
-    r.up = draw(room.seats.filter((s) => !s.alive && !gone(s)).map((s) => s.id), 3, ctx)
+    r.picks = { ...prev.picks } // if the dead had already picked a name, it keeps for the round after
+    // Whoever hasn't had a go in it yet comes first, same as the other trash.
+    const been = new Set(room.rounds.filter((x) => x.kind === 'back').flatMap((x) => x.up)), here = room.seats.filter((s) => !s.alive && !gone(s)).map((s) => s.id)
+    r.up = draw(here.filter((x) => !been.has(x)), 3, ctx); if (r.up.length < 3) r.up.push(...draw(here.filter((x) => been.has(x)), 3 - r.up.length, ctx))
     if (room.back || room.trash.length >= 3) room.gaps = Math.max(0, room.gaps - 1)
     if (room.trash.length < 3) room.back ||= { n: r.n, who: null }
   }
@@ -223,7 +230,7 @@ function count(room, ctx) {
   r.lead = lead; r.counted = ctx.now; room.warn = null
   if (r.kind === 'back') {
     const id = one(lead, ctx), s = seatOf(room, id)
-    s.alive = true; s.back = r.n; s.knows = r.n - 1; s.missed = 0; if (room.back && room.back.n === r.n) room.back.who = id
+    s.alive = true; s.back = r.n; s.knows = r.n - 1; s.missed = 0; delete r.picks[id]; if (room.back && room.back.n === r.n) room.back.who = id
     feed(room, ctx, 'back', { who: id, lead })
     tell(room, 'back', room.seats.filter((x) => !x.left).map((x) => x.id), { who: id })
     return toKnife(room, id, ctx)
@@ -238,7 +245,7 @@ function toFloor(room, who, ctx) {
   r.tie = { who, third: !end && who.length === 2 ? r.up.find((x) => !who.includes(x)) : null, taps: {}, how: null }
   room.stage = 'floor'
   room.opens = ctx.now + (r.kind === 'last' ? s.lastLock : s.lock) + (r.counted === ctx.now ? SHOW : 0)
-  room.due = r.times ? r.times.floor : ctx.now + (r.kind === 'last' ? s.last : s.floor)
+  room.due = r.times ? Math.max(ctx.now + 20 * MIN, r.times.floor) : ctx.now + (r.kind === 'last' ? s.last : s.floor); nudge(room, ctx)
   if (!end) { feed(room, ctx, 'tie', { who }); tell(room, 'tie', r.up, { who }) } else if (r.kind === 'last') tell(room, 'last', room.seats.filter((x) => !x.left).map((x) => x.id), { who })
   for (const id of who) if (seatOf(room, id).left) r.tie.taps[id] = 'leave'
 }
@@ -276,7 +283,7 @@ export function options(room) {
 
 function toKnife(room, id, ctx) {
   const r = cur(room)
-  r.knife = id; room.stage = 'knife'; room.due = until(room, ctx, 'knife')
+  r.knife = id; room.stage = 'knife'; room.due = until(room, ctx, 'knife'); nudge(room, ctx)
   // whoever might get cut gets to beg first
   room.opens = r.times ? null : ctx.now + SHOW + spans(paceOf(room, ctx.now), living(room).length).beg
   feed(room, ctx, 'knife', { who: id })
@@ -287,7 +294,7 @@ function toKnife(room, id, ctx) {
 
 function toRaccoon(room, ctx) {
   const r = cur(room), who = dead(room)
-  r.knife = 'raccoon'; room.opens = null
+  r.knife = 'raccoon'; room.opens = null; room.warn = null
   if (!who.length) { r.chance = true; return cut(room, one(options(room), ctx), { how: 'raccoon' }, ctx) }
   room.stage = 'raccoon'; room.due = until(room, ctx, 'raccoon')
   tell(room, 'raccoon', who, { risk: options(room) })
@@ -302,10 +309,9 @@ function cut(room, id, how, ctx) {
   const r = cur(room)
   r.cut = id; r.how = how.how; r.by = how.by || null; r.cutAt = ctx.now
   die(room, id, how, ctx)
-  if (r.kind === 'back' && room.trash.length < 3) room.trash = living(room)
   feed(room, ctx, 'cut', { who: id, how: how.how, by: how.by || null, handed: r.handed, unused: r.unused, chance: !!r.chance })
   tell(room, 'cut', room.seats.filter((s) => !s.left).map((s) => s.id), { who: id, by: how.by || null, how: how.how })
-  room.stage = 'after'; room.opens = null
+  room.stage = 'after'; room.opens = null; room.warn = null
   room.due = r.times ? Math.max(ctx.now + 20 * MIN, r.times.names) : until(room, ctx, 'after')
   if (seatOf(room, id).left) { r.words = { none: true, at: ctx.now }; wrapUp(room, ctx) }
 }
@@ -337,7 +343,7 @@ export function tick(room, ctx) {
     if (room.soon?.length && ctx.now >= room.soon[0]) { room.soon.shift(); if (paceOf(room, ctx.now) === 'days') tell(room, 'soon', room.seats.filter((s) => !s.left).map((s) => s.id), {}) }
     if (room.warn && ctx.now >= room.warn) {
       const r = cur(room); room.warn = null
-      tell(room, 'hurry', room.seats.filter((s) => !s.left && !r.saves[s.id]).map((s) => s.id), { up: r.up })
+      tell(room, 'hurry', holdingUp(room), { up: r.up, at: room.stage })
     }
     if (!room.due || ctx.now < room.due) return
     // playing live, and every page is closed: wait for somebody to come back
@@ -373,9 +379,10 @@ export function facts(room, id) {
 const shownAlready = (room) => new Set(room.rounds.map((r) => r.words && r.words.fact).filter(Boolean))
 
 // Best ones first: people who lied to you, then anybody else who lied, then who you never thanked.
+// Fresh lies beat old ones, and a lie by somebody who's still alive beats a lie by somebody who isn't.
 export function lastWordsList(room, id) {
   const used = shownAlready(room), n = cur(room).n
-  const score = (f) => (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 120 : 0) + (f.n === n ? 60 : 0) + f.n
+  const score = (f) => (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 120 : 0) + (f.n === n ? 60 : 0) - 40 * (n - f.n) + (seatOf(room, f.who).alive ? 250 : 0)
   return facts(room, id).filter((f) => !used.has(f.id)).sort((a, b) => score(b) - score(a))
 }
 

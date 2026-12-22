@@ -88,7 +88,7 @@ test('somebody comes back from the dead once, has the Knife, and can cut anybody
     seen++; const r = G.now3(t.room), who = r.knife, v = G.view(t.room, who, t.ctx)
     assert.ok(v.you.alive && v.you.back === r.n); assert.equal(v.risk.length, G.living(t.room).length - 1)
     assert.ok(v.truth && v.truth.every((x) => x.n < r.n), 'they still know what they saw, and nothing newer')
-    t.later(SHOW + 10 * SEC); t.act(who, { t: 'cut', who: v.risk[0] }); assert.equal(t.room.trash.length, G.living(t.room).length)
+    const left = t.room.trash.filter((x) => x !== v.risk[0]); t.later(SHOW + 10 * SEC); t.act(who, { t: 'cut', who: v.risk[0] }); assert.deepEqual(t.room.trash, left, 'whoever hasn\'t been up yet is still next')
   }
   assert.ok(seen >= 8)
 })
@@ -140,7 +140,7 @@ test('nonsense from a phone is refused and changes nothing', () => {
 })
 test('the clock knows about time zones and the night the clocks change', () => {
   const tz = 'America/Chicago', t = momentIn(tz, 2027, 3, 13, 20); assert.equal(clockIn(tz, t).h, 20); assert.equal(clockIn(tz, nextAt(tz, t, 20)).h, 20); assert.equal(nextAt(tz, t, 20) - t, 23 * HOUR)
-  const d = dayTimes(tz, momentIn(tz, 2027, 1, 5, 20), false, null); assert.deepEqual([d.count, d.floor, d.knife, d.raccoon, d.names].map((x) => { const c = clockIn(tz, x); return c.h + c.min / 60 }), [12, 14, 18, 19.5, 20])
+  const d = dayTimes(tz, momentIn(tz, 2027, 1, 5, 20), false, null); assert.deepEqual([d.count, d.floor, d.knife, d.late, d.raccoon, d.names].map((x) => { const c = clockIn(tz, x); return c.h + c.min / 60 }), [12, 17, 18, 18.5, 19.5, 20])
   assert.equal(clockIn(tz, suggestFinale(tz, T0, 20)).h, 20)
 })
 
@@ -190,8 +190,8 @@ test('the rulebook says what the phones say', () => {
   const words = { 'half an hour': 30, 'an hour': 60, 'an hour and three quarters': 105, 'under three hours': 165, 'four and a half hours': 270, 'a whole day': 690 }
   for (const [, n, t] of book.matchAll(/^\| (\d+) \| (.+?) \|$/gm)) assert.equal(words[t] ?? Number(t.split(' ')[0]), aboutHowLong(Number(n)), `${n} people: ${t}`)
   const d = dayTimes('America/Chicago', T0, false, null), at = (t) => clockTime(t, 'America/Chicago')
-  assert.deepEqual([d.names, d.count, d.floor, d.knife, d.raccoon].map(at), ['8 PM', 'noon', '2 PM', '6 PM', '7:30 PM'].map((x) => x.replace(' ', '\u00a0')))
-  assert.match(book, /three names at 8 at night, the count at noon, the floor by 2, the Knife by 6, the raccoon by 7:30/)
+  assert.deepEqual([d.names, d.count, d.floor, d.knife, d.raccoon].map(at), ['8 PM', 'noon', '5 PM', '6 PM', '7:30 PM'].map((x) => x.replace(' ', '\u00a0')))
+  assert.match(book, /three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 \(6:30 if it was on the floor\), the raccoon by 7:30/); assert.equal(at(d.late), '6:30\u00a0PM')
   assert.equal(spans('fast', 7).beg, 10 * SEC); assert.match(book, /ten seconds to beg/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
   assert.equal(G.TO, 3); assert.match(book, /First to three/); assert.equal(G.MOST, 20); assert.match(book, /2 to 20 people/)
   assert.ok(!/\bvot(e|ing)\b/i.test(book), 'you save somebody, you never vote')
@@ -201,8 +201,8 @@ test('nobody comes out of the trash twice before everybody has come out once', (
   for (const n of [5, 7, 9, 12, 20]) for (let seed = 1; seed < 12; seed++) {
     const t = table(n, { seed }), seen = {}; t.go()
     for (let i = 0; i < 400 && t.room.stage !== 'over'; i++) {
-      const r = G.now3(t.room); if (r.kind !== 'cut') break
-      if (t.room.stage === 'save' && !seen[r.n]) { seen[r.n] = r.up; const on = G.living(t.room), k = (x) => Object.values(seen).filter((u) => u.includes(x)).length, c = on.map(k); assert.ok(Math.max(...c) - Math.min(...c) <= 1, `${n} people, round ${r.n}: ${c}`) }
+      const r = G.now3(t.room)
+      if (r.kind === 'cut' && t.room.stage === 'save' && !seen[r.n] && G.living(t.room).length > 3) { seen[r.n] = r.up; const on = G.living(t.room).filter((x) => !G.seatOf(t.room, x).back), k = (x) => Object.values(seen).filter((u) => u.includes(x)).length, c = on.map(k); assert.ok(Math.max(...c) - Math.min(...c) <= 1, `${n} people, round ${r.n}: ${c}`) }
       t.later(Math.max(1000, G.nextAlarm(t.room) - t.ctx.now))
     }
     assert.ok(Object.keys(seen).length >= 2)
@@ -224,4 +224,21 @@ test('nobody waits for the dead', () => {
   assert.ok(!G.view(t.room, t.ids[0], t.ctx).waiting.includes(d))
   for (const id of G.living(t.room)) t.act(id, { t: 'save', who: r.up.find((x) => x !== id) })
   assert.ok(t.room.due - t.ctx.now <= 45 * SEC); assert.equal(r.saves[d], undefined); assert.deepEqual(G.view(t.room, d, t.ctx).waiting, [])
+})
+
+test('wander off over the days and the wrong trash comes round again, with whoever has not been in it first, and what the dead picked keeps', () => {
+  const t = table(14); t.act(t.ids[0], { t: 'where', apart: true }); t.act(t.ids[0], { t: 'finale', at: t.ctx.now + 12 * 24 * HOUR }); t.go()
+  const been = []; let kept = 0, lazy = null
+  for (let i = 0; i < 400 && t.room.stage !== 'over' && t.room.stage !== 'rest'; i++) {
+    const r = G.now3(t.room), rounds = t.room.rounds.length
+    if (rounds === 8) lazy ||= G.living(t.room).find((id) => !r.up.includes(id)) // somebody stops answering in the middle of the first week
+    if (t.room.stage === 'save') for (const id of t.ids) if (id !== lazy && !r.saves[id]) t.act(id, { t: 'save', who: r.up.find((x) => x !== id) })
+    if (t.room.stage === 'after' && !r.words) t.act(r.cut, { t: 'words', fact: 'none' })
+    if (t.room.stage === 'after' && G.picking(t.room)) for (const id of G.dead(t.room)) t.act(id, { t: 'pick', who: G.canPick(t.room)[0] })
+    const want = t.room.stage === 'after' ? { ...r.picks } : null
+    t.later(Math.max(1000, G.nextAlarm(t.room) - t.ctx.now))
+    const x = G.now3(t.room); if (t.room.rounds.length === rounds) continue
+    if (x.kind === 'back') { const late = x.up.filter((id) => been.includes(id)), rest = t.room.seats.filter((s) => !s.alive && s.missed < 2 && !been.includes(s.id) && !x.up.includes(s.id)); assert.ok(!late.length || !rest.length, 'nobody goes twice while somebody dead has not been'); been.push(...x.up); if (want && Object.keys(want).length) { kept++; for (const [k, w] of Object.entries(want)) assert.equal(x.picks[k], G.seatOf(t.room, w).alive ? w : undefined) } }
+  }
+  assert.ok(been.length >= 3); assert.ok(kept >= 1)
 })

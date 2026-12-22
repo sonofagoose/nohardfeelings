@@ -17,7 +17,7 @@ export function tapFor(room, id, e, now) {
   const say = {
     names: () => (e.tonight ? W.push.tonight(r.up.includes(id)) : W.push.names(r.up.includes(id), others(r.up), when)),
     wrong: () => W.push.wrong(r.up.includes(id), others(r.up)),
-    hurry: () => W.push.hurry(when),
+    hurry: () => (e.at === 'floor' ? W.push.hurryFloor(others(r.tie.who), when) : e.at === 'knife' ? W.push.hurryKnife(options(room).map(name), when) : W.push.hurry(when)),
     tie: () => (r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when) : W.push.third(r.tie.who.map(name))),
     last: () => W.push.last(r.tie.who.map(name), r.tie.who.includes(id) && others(r.tie.who)[0]),
     back: () => W.push.back(name(e.who), e.who === id),

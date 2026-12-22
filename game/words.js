@@ -222,6 +222,8 @@ export const push = {
   tonight: (up) => ['It’s the last night.', up ? 'It’s starting, and you’re up.' : 'It’s starting. Where are you?'],
   wrong: (up, others) => (up ? ['You might be coming back.', 'Get saved.'] : ['The raccoon got the wrong trash.', `${list(others, 'or')} might come back. Save one.`]),
   hurry: (when) => ['You haven’t saved anybody.', `He counts ${when ? at(when) : 'any second'}.`],
+  hurryFloor: (o, when) => ['The Knife’s still on the floor.', `You and ${list(o)} have till ${when}. If you don’t tap anything, you left it.`],
+  hurryKnife: (o, when) => ['You’ve still got the Knife.', `Cut ${o.length > 3 ? 'anybody' : list(o, 'or')} by ${when}, or the raccoon does it.`],
   tie: (o, when) => ['The Knife’s on the floor.', `You and ${list(o)} tied. Grab it or leave it${when ? ` by ${when}` : ''}.`], third: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, you’re cut.`],
   knife: (o, when) => ['You’ve got the Knife.', `Cut ${o.length > 3 ? 'anybody' : list(o, 'or')}${when ? ` by ${when}` : ''}.`],
   risk: (h, o) => [`${h}’s got the Knife.`, o.length === 1 ? `It’s you or ${o[0]}. Beg.` : 'It could be you. Beg.'],

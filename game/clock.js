@@ -52,14 +52,15 @@ export function nextAt(tz, after, h, min = 0) {
 }
 export const daysOn = (tz, ms, n) => { const p = clockIn(tz, ms); return momentIn(tz, p.y, p.m, p.d + n, p.h, p.min) }
 
-// Today's times, once three names are out.
+// Today's times, once three names are out. The count's at lunch, because that's when people look at their phones.
+// The floor waits till 5, because half of everybody is at work, asleep after a night shift, or driving a truck.
 export function dayTimes(tz, now, first, finale) {
   let count = nextAt(tz, now + (first ? 13 : 6) * HOUR, 12)
   let names = nextAt(tz, count, 20)
   if (finale && names > finale - 6 * HOUR) names = finale
   if (count > names - 3 * HOUR) count = Math.max(now + (names - now) / 2, names - 3 * HOUR)
   const w = names - count
-  return { count, floor: count + w * 0.25, knife: count + w * 0.75, raccoon: count + w * 0.9375, names }
+  return { count, floor: count + w * 0.625, knife: count + w * 0.75, late: count + w * 0.8125, raccoon: count + w * 0.9375, names }
 }
 
 // How many daily rounds until eight are left: one for each person over eight, and one more

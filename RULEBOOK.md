@@ -125,9 +125,9 @@ More people, more time. In one place, or all on one call:
 
 **Thirteen or more in one place?** It runs behind the rest of your day until twelve are left. The count’s at a time on the clock, so everybody can wander off and scheme. Whoever might get cut gets two minutes to beg, because they’ve got to find you first.
 
-**Not in one place?** Eight or fewer play the same way, with a bit longer to type. Nine or more play one round a day: three names at 8 at night, the count at noon, the floor by 2, the Knife by 6, the raccoon by 7:30. When about eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
+**Not in one place?** Eight or fewer play the same way, with a bit longer to type. Nine or more play one round a day: three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 (6:30 if it was on the floor), the raccoon by 7:30. When about eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
 
-If a lot of people wander off over the days, the wrong trash comes round again, once for each of them, so there’s still somebody left for the last night.
+If a lot of people wander off over the days, the wrong trash comes round again, once for each of them, so there’s still somebody left for the last night. Whoever hasn’t been in it yet gets pulled first.
 
 ## With pen and paper
 
