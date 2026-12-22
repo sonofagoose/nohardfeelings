@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<!-- RAW MATERIAL. Nothing here is decided. A sketch of an unapproved phones-only design, made December 21, 2026.
+     Ruled out since: the Sleepover words, passing one phone around, the secret knock. The two added rules it shows
+     (claiming who you voted for, and secretly riding with a winner) were never approved. See HANDOFF.md. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No Hard Feelings phone screens</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bagel+Fat+One&display=swap">
+<style>
+:root{color-scheme:dark;--fat:"Bagel Fat One","Arial Rounded MT Bold","Arial Black",system-ui,sans-serif;--txt:"Atkinson Hyperlegible Next",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0}
+body{background:#000;color:#fff;font:17px/1.35 var(--txt);overflow:hidden}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:inherit;touch-action:manipulation}
+button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+
+/* the page around the phone */
+#page{height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto}
+#side{display:none}
+#strip{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:stretch;background:#000;border-top:2px solid #333;padding-bottom:env(safe-area-inset-bottom)}
+#strip>button{min-height:58px}
+#strip .ar{font:26px/1 var(--fat);text-align:center}
+#here{padding:7px 4px;text-align:center;line-height:1.2}
+#here b{display:block;font:400 17px/1.15 var(--fat)}
+#here span{font-size:13px;color:#bbb;text-decoration:underline;text-underline-offset:3px}
+
+/* the list of situations */
+#menu{position:fixed;inset:0;z-index:9;background:#000;overflow:auto;padding:max(18px,env(safe-area-inset-top)) 18px 32px;display:none}
+#menu.on{display:block}
+.head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.head h1{font:400 34px/1 var(--fat)}
+.head button{font-weight:700;text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0 4px}
+#now{background:#222;border-radius:18px;padding:14px 16px;margin:14px 0 18px}#now b{display:block;font:400 21px/1.1 var(--fat);margin-bottom:5px}#now p+p{margin-top:8px;color:#ffe500}
+.intro{color:#ccc;margin:10px 0 18px;max-width:46ch}
+.sw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;border:2px solid #fff;border-radius:14px;overflow:hidden;margin-bottom:10px}
+.sw button{min-height:46px;text-align:center;font-weight:700}
+.sw [aria-pressed=true]{background:#fff;color:#000}
+.grp{font:400 20px/1.1 var(--fat);margin:20px 0 6px}
+.list button{display:flex;gap:12px;align-items:center;width:100%;min-height:48px;padding:5px 0;border-bottom:1px solid #333}
+.list i{flex:none;width:22px;height:34px;border-radius:6px;border:2px solid #fff}
+.list [aria-current=true]{font-weight:700}
+.list [aria-current=true] i{box-shadow:0 0 0 3px #000,0 0 0 6px #fff}
+
+/* the phone screen: colour is your situation */
+#scr{--bg:#ff4d97;--air:#ffc4da;--ink:#000;--eye:#fff;--pop:#fff;--on:#ff4d97;position:relative;overflow:hidden;background:var(--bg);color:var(--ink);isolation:isolate;height:100%;container-type:size}
+#scr.yellow{--bg:#ffe500;--air:#fff8bd;--on:#ffe500}
+#scr.blue{--bg:#4fc8ff;--air:#cdf0ff;--on:#4fc8ff}
+#scr.black{--bg:#000;--air:#000;--ink:#fff;--eye:#000;--pop:#ff4d97;--on:#000}
+/* the van at night: the same colours, as ink on black */
+.van #scr{--air:#000;--ink:var(--glow);--eye:#000;--on:#000;--pop:#000;background:#000;--glow:#ff7db3}
+.van #scr.yellow{--glow:#ffe94d;--bg:#4d4500}.van #scr.blue{--glow:#7fd6ff;--bg:#0b3c52}.van #scr.pink{--bg:#5c1235}.van #scr.black{--glow:#d8d8d8;--bg:#000}
+#in{position:absolute;inset:0;display:flex;flex-direction:column;gap:min(12px,1.9cqh);padding:max(14px,env(safe-area-inset-top)) 20px 16px;overflow:auto;overscroll-behavior:contain;scrollbar-width:none}
+#in::-webkit-scrollbar{display:none}
+.bar{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:700}
+.bar span:last-child{text-align:right}
+h2{font:400 clamp(32px,min(11.4cqw,7.6cqh),50px)/.94 var(--fat);letter-spacing:-.01em;text-wrap:balance}
+h2.xl{font-size:clamp(46px,min(17.5cqw,11cqh),78px);line-height:.88}
+.p{font-size:18px;line-height:1.32;max-width:32ch}
+.s{font-size:15px;line-height:1.35;max-width:40ch}
+.sp{flex:1}
+.go{background:var(--ink);color:var(--on);font:400 23px/1.05 var(--fat);border-radius:22px;min-height:62px;padding:12px 18px;text-align:center;width:100%;flex:none}
+.go[disabled]{opacity:.32}
+.van .go{color:#000}
+.go:last-child{position:sticky;bottom:8px;z-index:2}
+#scr.edge::after{content:"";position:absolute;inset:0;border:9px solid #ffe500;pointer-events:none;animation:edge 1.1s ease-in-out infinite alternate}
+@keyframes edge{from{border-width:5px}to{border-width:13px}}
+.ghost{border:3px solid var(--ink);border-radius:20px;min-height:54px;padding:9px 14px;font-weight:700;width:100%;display:flex;gap:12px;align-items:center;flex:none;line-height:1.2}
+.ghost small{display:block;font-size:14px;font-weight:400}
+.ghost svg{flex:none}
+.row{display:flex;gap:10px}.row>*{flex:1}
+
+/* faces you tap */
+.fs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fs.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.f{border-radius:24px;padding:8px 4px 9px;text-align:center;font:400 19px/1 var(--fat);display:block;width:100%;border:4px solid transparent}
+.f svg{display:block;width:min(100%,104px,15cqh);height:auto;margin:0 auto 4px}.fs.two .f svg{width:min(100%,120px,19cqh)}
+.f[aria-pressed=true]{border-color:var(--ink);background:var(--pop)}
+body:not(.van) .black .f[aria-pressed=true]{color:#000;--ink:#000;--eye:#fff}
+.van .f[aria-pressed=true]{background:none}
+.f small{display:block;font:400 13px/1.2 var(--txt);margin-top:3px}
+.f[disabled]{opacity:.36;cursor:default}
+.hero{display:block;margin:0 auto;width:min(68cqw,30cqh,270px);height:auto;flex:none}
+.lies{display:flex;gap:8px;flex-wrap:wrap}
+.lies button{border:3px solid var(--ink);border-radius:99px;min-height:46px;padding:4px 16px;font-weight:700;font-size:18px}
+.lies [aria-pressed=true]{background:var(--ink);color:var(--on)}
+.van .lies [aria-pressed=true]{color:#000}
+
+/* the drink that is the clock */
+#cup{position:absolute;inset:0;z-index:-1;background:var(--air);overflow:hidden}
+#liq{position:absolute;left:0;right:0;top:0;height:112%;color:var(--bg);transform:translateY(calc((1 - var(--lvl,.7))*100%));transition:transform 1s linear}
+#liq .wave{position:absolute;left:0;top:-22px;width:200%;height:24px;animation:wave 4.5s linear infinite;fill:var(--bg)}
+#liq .body{position:absolute;inset:0;background:var(--bg)}
+#straw{position:absolute;right:9%;top:-6%;height:112%;width:34px;transform:rotate(11deg);transform-origin:50% 0;border-radius:10px;background:repeating-linear-gradient(150deg,var(--bg) 0 14px,#fff 14px 34px)}
+.van #straw{background:repeating-linear-gradient(150deg,var(--bg) 0 14px,#000 14px 34px);opacity:.8}
+.bub{position:absolute;bottom:-20px;border:3px solid var(--ink);border-radius:50%;opacity:.28;animation:bub 5s linear infinite}
+@keyframes wave{to{transform:translateX(-50%)}}
+@keyframes bub{to{transform:translateY(-78cqh)}}
+.time{font:400 clamp(60px,min(24cqw,15cqh),108px)/.8 var(--fat);font-variant-numeric:tabular-nums}
+
+/* paper */
+.paper{background:#fff;color:#000;padding:16px 14px 20px;font-size:16px;line-height:1.3;clip-path:polygon(0 0,100% 0,100% calc(100% - 8px),95% 100%,90% calc(100% - 8px),85% 100%,80% calc(100% - 8px),75% 100%,70% calc(100% - 8px),65% 100%,60% calc(100% - 8px),55% 100%,50% calc(100% - 8px),45% 100%,40% calc(100% - 8px),35% 100%,30% calc(100% - 8px),25% 100%,20% calc(100% - 8px),15% 100%,10% calc(100% - 8px),5% 100%,0 calc(100% - 8px));flex:none}
+.van .paper{background:#cfcabd}
+.paper b.t{display:block;font:400 21px/1 var(--fat);text-align:center;padding-bottom:9px;border-bottom:3px dashed #000;margin-bottom:6px}
+.paper li{display:grid;grid-template-columns:62px minmax(0,1fr) minmax(0,1fr);gap:8px;padding:7px 0;border-bottom:1px solid #bbb;align-items:center}
+.paper li b{font:400 18px/1 var(--fat)}
+.paper .lie{background:#ff4d97;margin-inline:-6px;padding-inline:6px}
+.paper li.h{font-size:13px;padding:2px 0}
+.tally{display:grid;gap:10px}
+.tally div{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;align-items:center}
+.tally svg{width:58px}
+.tally b{font:400 25px/1 var(--fat);display:block}
+.stamp{font:400 54px/.9 var(--fat);border:7px solid currentColor;border-radius:16px;padding:8px 16px 10px;display:inline-block;transform:rotate(-7deg);align-self:center}
+.hold{position:relative;overflow:hidden}
+.hold i{position:absolute;inset:0;background:var(--pop);transform:scaleX(0);transform-origin:0 0;mix-blend-mode:difference;pointer-events:none}
+.hold.on i{transform:scaleX(1);transition:transform 1.1s linear}
+.over #in{transform:rotate(180deg)}
+#in.turn{transition:transform .7s cubic-bezier(.6,-.2,.3,1.3)}
+.zap{animation:zap .5s steps(2,jump-none) 2}
+@keyframes zap{50%{filter:invert(1)}}
+.pop{animation:pop .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{transform:scale(.7)}}
+.note{background:#fff;color:#000;border-radius:4px 18px 4px 18px;padding:14px;font-size:18px;transform:rotate(-1.5deg);flex:none}
+.van .note{background:#cfcabd}
+.dots{display:flex;gap:14px;justify-content:center}
+.dots button{width:64px;height:64px;border-radius:50%;border:4px solid var(--ink)}
+.dots button:active{background:var(--ink)}
+
+/* wide screens: the phone in the middle, the list beside it */
+@media(min-width:760px){
+ body{overflow:auto}
+ #page{height:auto;min-height:100%;grid-template:auto/minmax(270px,340px) auto minmax(0,300px);gap:clamp(20px,4vw,64px);justify-content:center;align-items:start;padding:32px 24px}
+ #now{display:none}
+ #menu{position:static;display:block;padding:0;grid-column:1;grid-row:1;overflow:visible}#menu .x{display:none}
+ #scr{grid-column:2;grid-row:1;width:372px;height:min(790px,calc(100vh - 64px));border-radius:44px;box-shadow:0 0 0 10px #222,0 0 0 13px #555;position:sticky;top:32px}
+ #strip{display:none}
+ #side{display:block;grid-column:3;grid-row:1;position:sticky;top:32px}
+ #side h1{font:400 28px/1 var(--fat);margin-bottom:10px}#side p{color:#ddd;margin-bottom:16px}
+ #side b{display:block;margin-bottom:2px;color:#fff}
+ #side .nx{display:flex;gap:10px}#side .nx button{border:2px solid #fff;border-radius:14px;min-height:46px;padding:0 18px;font-weight:700}
+}
+@media(min-width:760px) and (max-width:1040px){#page{grid-template-columns:minmax(230px,300px) auto}#side{grid-column:1;grid-row:2;position:static}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="page">
+  <div id="menu" aria-label="Situations">
+    <div class="head"><h1>No Hard Feelings</h1><button class="x" id="close">Back to the phone</button></div><div id="now"></div>
+    <p class="intro">Tap through a round on the phone, or jump to any situation below. These are sketches of a design that was never approved, with made-up players. Some of it is ruled out now. HANDOFF.md says what counts.</p>
+    <div class="sw" id="room"><button data-room="house">In a house</button><button data-room="van">In a van at night</button></div>
+    <div class="sw" id="wordsw"><button data-w="party">Party words</button><button data-w="sleep">Sleepover words</button></div>
+    <div class="sw" id="snd"><button data-s="off">Sound off</button><button data-s="on">Sound on</button></div>
+    <div id="list"></div>
+  </div>
+  <main id="scr"><div id="cup" hidden></div><div id="in"></div></main>
+  <aside id="side"></aside>
+  <nav id="strip"><button class="ar" id="prev" aria-label="Previous situation">&lt;</button><button id="here"></button><button class="ar" id="next" aria-label="Next situation">&gt;</button></nav>
+</div>
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const S={room:"house",words:"party",sound:false,id:"join",vote:null,story:null,picks:[],ride:null,target:null,swear:null,fl:0,knock:[],shown:false,win:null};
+try{Object.assign(S,JSON.parse(localStorage.getItem("nhf-mock")||"{}"))}catch{}
+S.sound=false;
+
+// ---- words: the same game in two skins
+const WORDS={
+ party:{knife:"Knife",cut:"cut",cutN:"Cut",youcut:"You're cut",dead:"the dead",deadadj:"dead",after:"the Afterparty",rec:"the Receipts",Rec:"Receipts",mc:"MC",time:"Time. Who goes?",dd:"Designated Driver",ddl:"They can't be cut this round.",last:"Last Call",goes:"cuts somebody",smoke:"Smoke Break",hold:"Hold to cut"},
+ sleep:{knife:"Flashlight",cut:"put to sleep",cutN:"Lights out",youcut:"Lights out",dead:"the sleepers",deadadj:"asleep",after:"Dreamland",rec:"the Diary",Rec:"Diary",mc:"Captain",time:"Time. Who's off to bed?",dd:"Night Light",ddl:"They can't be put to sleep this round.",last:"Midnight",goes:"puts somebody to sleep",smoke:"Snack Run",hold:"Hold to tuck in"}};
+const w=k=>WORDS[S.words][k];
+
+// ---- faces: ink blobs, one shape each, the mood says what is happening to them
+const g=(t,c,s)=>Math.exp(-(((t-c+540)%360-180)**2)/(2*s*s));
+const SHAPE={
+ Jo:t=>33+15*g(t,62,9)+15*g(t,118,9),
+ Dee:t=>32+10*Math.abs(Math.cos(t*Math.PI/180*4.5))**2.2,
+ Cy:t=>1/Math.sqrt((Math.cos(t*Math.PI/180)/27)**2+(Math.sin(t*Math.PI/180)/43)**2),
+ Ben:t=>36/((Math.abs(Math.cos(t*Math.PI/180))**5+Math.abs(Math.sin(t*Math.PI/180))**5)**.2)+7*g(t,48,6)+7*g(t,132,6),
+ Fay:t=>32+9*Math.abs(Math.cos(t*Math.PI/180*3)),
+ Gus:t=>31+4*Math.sin(-t*Math.PI/180)+11*g(t,238,8)+7*g(t,270,7)+13*g(t,302,8),
+ Ana:t=>31+10*Math.cos((t-90)*Math.PI/180*3)};
+function blob(n){let d="";for(let t=0;t<360;t+=4){const r=SHAPE[n](t),a=t*Math.PI/180;d+=(t?"L":"M")+(50+r*Math.cos(a)).toFixed(1)+" "+(52-r*Math.sin(a)).toFixed(1)}return d+"Z"}
+const BL={};for(const n in SHAPE)BL[n]=blob(n);
+function face(n,m="ok",cls=""){
+ const I="var(--ink)",E="var(--eye)";let e="",x="";
+ const eye=(r,px,py,pr)=>[39,61].map(cx=>`<circle cx="${cx}" cy="46" r="${r}" fill="${E}"/><circle cx="${cx+px}" cy="${46+py}" r="${pr}" fill="${I}"/>`).join("");
+ const mouth=d=>`<path d="${d}" fill="none" stroke="${E}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>`;
+ if(S.words==="sleep"&&m==="dead")m="zzz";
+ if(m==="ok")e=eye(8.5,1.5,1,4)+mouth("M42 63Q50 69 59 62");
+ if(m==="sly")e=eye(8.5,4,1,4)+mouth("M43 65Q53 67 60 60");
+ if(m==="up")e=eye(8.5,0,-4.4,4)+mouth("M46 65H54");
+ if(m==="sweat")e=eye(10,0,0,3)+mouth("M40 66l5-4 5 4 5-4 5 4")+`<path d="M78 20q8 11 0 15q-8-4 0-15" fill="${E}" stroke="${I}" stroke-width="2.5"/>`;
+ if(m==="knife")e=eye(8.5,0,1,4)+`<path d="M28 33l19 7M72 33l-19 7" stroke="${I}" stroke-width="8"/><path d="M29 36l18 7M71 36l-18 7" stroke="${E}" stroke-width="3.4" stroke-linecap="round"/><path d="M34 60H66Q62 76 50 76T34 60Z" fill="${E}"/><path d="M42 60v14M50 60v16M58 60v14" stroke="${I}" stroke-width="2.4"/>`;
+ if(m==="safe")e=`<path d="M25 40H75L72 51Q70 56 63 56T54 49L50 45L46 49Q44 56 37 56T28 51Z" fill="${E}"/><path d="M33 45l6 0M57 45l6 0" stroke="${I}" stroke-width="3" stroke-linecap="round"/>`+mouth("M42 66Q52 72 60 64");
+ if(m==="dead")e=`<path d="M33 40l11 11M44 40l-11 11M56 40l11 11M67 40l-11 11" stroke="${E}" stroke-width="4.4" stroke-linecap="round"/>`+mouth("M40 65H60")+`<path d="M52 65v7q3.500 5 7 0v-7" fill="${E}"/>`;
+ if(m==="zzz")e=mouth("M33 47q6 5 12 0M55 47q6 5 12 0")+`<circle cx="50" cy="64" r="3.600" fill="${E}"/><path d="M80 15H93L80 28H93M91 1H100L91 10H100" fill="none" stroke="${I}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
+ if(m==="win")e=mouth("M32 48q7-9 14 0M54 48q7-9 14 0")+`<path d="M36 59H64Q62 75 50 75T36 59Z" fill="${E}"/>`;
+ if(m==="win")x=`<path d="M30 20l-3-19 12 9L50-3l11 13 12-9-3 19Z" fill="${I}" stroke="var(--bg)" stroke-width="3"/>`;
+ if(m==="mc")e=eye(8.5,1.5,1,4)+`<ellipse cx="48" cy="66" rx="7" ry="6" fill="${E}"/>`,x=`<g transform="rotate(28 78 74)"><rect x="73" y="70" width="10" height="26" rx="3" fill="${I}" stroke="${E}" stroke-width="2.500"/><circle cx="78" cy="64" r="10" fill="${E}" stroke="${I}" stroke-width="3"/></g>`;
+ return `<svg class="${cls}" viewBox="0 -6 100 106" aria-hidden="true"><path d="${BL[n]}" fill="${I}"/>${e}${x}</svg>`;
+}
+const blade=()=>S.words==="party"
+ ?`<svg viewBox="0 0 320 96" aria-hidden="true" style="width:112%;margin:-2px -6% 0;flex:none"><path d="M4 52Q60 12 206 14V66H40Q14 66 4 52Z" fill="var(--ink)"/><path d="M26 50Q80 26 196 26" stroke="var(--eye)" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="204" y="8" width="13" height="64" rx="4" fill="var(--ink)"/><rect x="215" y="18" width="101" height="42" rx="17" fill="var(--ink)"/><g fill="var(--bg)"><circle cx="240" cy="39" r="5.500"/><circle cx="266" cy="39" r="5.500"/><circle cx="292" cy="39" r="5.500"/></g></svg>`
+ :`<svg viewBox="0 0 320 96" aria-hidden="true" style="width:112%;margin:-2px -6% 0;flex:none"><path d="M0 0L170 26V62L0 96Z" fill="var(--eye)"/><path d="M168 16L212 26V64L168 74Z" fill="var(--ink)"/><rect x="208" y="26" width="108" height="38" rx="9" fill="var(--ink)"/><rect x="236" y="34" width="24" height="10" rx="5" fill="var(--bg)"/></svg>`;
+const pinky=`<svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40V22q0-13 11-13t11 11v5" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M40 8v18q0 13-11 13T18 28v-5" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" opacity=".55"/></svg>`;
+const car=`<svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><path d="M5 34V24l6-3 5-9h17l6 9 5 3v10Z" fill="currentColor"/><circle cx="15" cy="35" r="5.500" fill="currentColor" stroke="var(--air)" stroke-width="3"/><circle cx="35" cy="35" r="5.500" fill="currentColor" stroke="var(--air)" stroke-width="3"/></svg>`;
+
+const moon=`<svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6A19 19 0 1 0 42 32A16 16 0 0 1 30 6Z" fill="currentColor"/></svg>`;
+
+// ---- the made-up round: six still in, Ana already out and running it
+const UP=["Dee","Cy","Ben"];
+const V={Jo:["Cy","Dee"],Dee:["Ben","Not saying"],Cy:["Dee","Dee"],Ben:["Dee","Dee"],Fay:["Cy","Dee"],Gus:["Dee","Dee"]};
+const btn=(go,t,x="")=>`<button class="go" data-go="${go}" ${x}>${t}</button>`;
+const bar=(a,b)=>`<div class="bar"><span>${a}</span><span>${b}</span></div>`;
+const F=(n,m,k,x="",sub="")=>`<button class="f" ${k?`data-${k}="${n}"`:""} ${x}>${face(n,m)}${n}${sub?`<small>${sub}</small>`:""}</button>`;
+const press=c=>`aria-pressed="${!!c}"`;
+const R="Round 2",FL="2 cuts to the Flip";
+
+const SC={
+join:{g:"Getting in",t:"Everybody's phone joins",c:"pink",hear:"Welcome in. That's seven of you.",why:"No accounts, no rules to read. Pick a name, get a face. One question sets up everything else: are you in a house or in a van?",h:()=>`
+ ${bar("Party TACO 37","7 phones in")}<h2>Where's the party?</h2>
+ <div class="row"><button class="ghost" data-room="house" ${press(S.room==="house")} style="${S.room==="house"?"background:var(--ink);color:var(--on)":""}">In a house</button><button class="ghost" data-room="van" style="${S.room==="van"?"background:var(--ink);color:#000":""}">In a van</button></div>
+ <div class="fs" style="margin-top:6px">${["Jo","Dee","Cy","Ben","Fay","Gus"].map(n=>F(n,"ok","","tabindex=-1",n==="Jo"?"you":"")).join("")}</div>
+ <div class="sp"></div><p class="s">${S.room==="van"?"Who's driving? They play out loud and never touch a phone.":"The first round explains itself as you go."}</p>${btn("pick","Start the party")}`},
+
+pick:{g:"The round",t:"You run the round",c:"black",hear:"Ana, three names. Not Gus, who had it last time.",why:"Ana was the first one out, so she's the MC. Black means you don't vote. You still have a job.",h:()=>`
+ ${bar(R,"You're out, and you're the "+w("mc"))}<h2>Put three up for the ${w("knife")}</h2>
+ <div class="fs">${["Jo","Dee","Cy","Ben","Fay"].map(n=>F(n,S.picks.includes(n)?"sweat":"ok","pick",press(S.picks.includes(n)))).join("")}${F("Gus","ok","","disabled","had it last")}</div>
+ <div class="sp"></div>${btn("up",S.picks.length===3?"Those three":`Pick ${3-S.picks.length} more`,S.picks.length===3?"":"disabled")}`},
+
+up:{g:"The round",t:"You're up for the Knife",c:"pink",edge:1,hear:"Up for the Knife: Dee, Cy and Ben.",why:"Seen from Dee's phone. Yellow means the Knife, so it creeps in round the edges when you might get it.",h:()=>`
+ ${bar(R,FL)}<h2 class="xl">You're up</h2>${face("Dee","sweat","hero")}
+ <p class="p">You, Cy or Ben. Whoever gets the most votes holds the ${w("knife")} and ${w("goes")}. Second place is safe.</p>
+ <div class="sp"></div>${btn("vote","Now vote. Not for you.")}`},
+
+vote:{g:"The round",t:"You vote, and pick your story",c:"pink",hear:"Vote. Then decide what you'll tell people.",why:"The question says who should HOLD it, because people used to voting someone out will get it backwards. Your story is locked in before anyone knows who won.",h:()=>`
+ ${bar(R,FL)}<h2>Who should hold the ${w("knife")}?</h2>
+ <p class="s">They ${w("goes").replace("cuts","cut").replace("puts","put")}. Pick who you trust, not who you want gone.</p>
+ <div class="fs">${UP.map(n=>F(n,"sweat","vote",press(S.vote===n))).join("")}</div>
+ <p class="p" style="margin-top:4px"><b>And who will you say you voted for?</b></p>
+ <div class="lies">${[...UP,"Not saying"].map(n=>`<button data-story="${n}" ${press(S.story===n)}>${n}</button>`).join("")}</div>
+ <p class="s">${!S.vote||!S.story?"&nbsp;":S.story==="Not saying"?"Suspicious, but fair.":S.story===S.vote?"The truth. Bold.":`A lie. Only ${w("dead")} will know.`}</p>
+ <div class="sp"></div>${btn("look","Drop it in",S.vote&&S.story?"":"disabled")}`},
+
+look:{g:"The round",t:"Everybody looks up",c:"black",hear:"Look up. Cy. Dee. Dee. Ben. Cy. And… Dee.",why:"Results never show as text first. Every phone says look up, one phone reads the votes, and the winner's phone lights up yellow. You find out by looking at each other.",h:()=>`
+ <div class="sp"></div>${face("Jo","up","hero")}<h2 class="xl" style="text-align:center">Look up</h2>
+ <p class="p" style="align-self:center;text-align:center">One phone is about to turn yellow.</p><div class="sp"></div>
+ <div class="row"><button class="ghost" data-go="stories" style="justify-content:center">It wasn't mine</button><button class="ghost" data-go="knife" style="justify-content:center">It was mine</button></div>`},
+
+stories:{g:"The round",t:"The stories don't add up",c:"pink",hear:"Three votes for Dee. Five of you say it was you.",why:"The phone sets the count beside what people claimed. It never says who lied. That's what the talking is for.",h:()=>`
+ ${bar(R,FL)}<h2>Somebody's lying</h2>
+ <div class="tally"><div>${face("Dee","knife")}<p><b>3 votes</b>Jo, Cy, Ben, Fay and Gus all say it was them.</p></div>
+ <div>${face("Cy","safe")}<p><b>2 votes</b>Nobody will own up to it.</p></div>
+ <div>${face("Ben","ok")}<p><b>1 vote</b>Nobody will own up to that either. Dee's not saying.</p></div></div>
+ <p class="p">Dee holds the ${w("knife")}. Cy came second, so Cy is safe.</p>
+ <div class="sp"></div>${btn("suck","Go talk")}`},
+
+suck:{g:"The round",t:"You could be next",c:"pink",cup:102,hear:"Go. The drink's your clock.",why:"The screen is a drink and the clock is sucking it up, so you can read the time from across the room. There's nearly nothing else to look at, on purpose.",h:()=>`
+ ${bar("Dee holds the "+w("knife"),"Cy is safe")}<h2 class="xl">Suck up to Dee</h2><div class="time" data-time>1:42</div>
+ <p class="p">You're not safe. Put this down and go talk.</p><div class="sp"></div>
+ ${S.room==="van"?`<button class="ghost" data-go="note"><svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10H42V32L32 42H6Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><path d="M14 20H34M14 29H26" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg><span>Pass a note<small>2 left. Everyone hears that one went.</small></span></button>`:""}
+ <button class="ghost" data-go="favor">${S.words==="sleep"?moon:car}<span>Give away your ${w("dd")}<small>${w("ddl")}</small></span></button>
+ <button class="ghost" data-go="pinky">${pinky}<span>Swear your Pinky<small>One promise, and the phone checks it.</small></span></button>`},
+
+favor:{g:"The round",t:"You give your Favor",c:"pink",hear:"Jo gave Fay the Designated Driver.",why:"The line is written about the person getting it, so nobody thinks it's their own power. The phone greys out anyone it would be wasted on.",h:()=>`
+ ${bar("Your Favor","Once a game")}<h2>${w("dd")}</h2><p class="p">${w("ddl")} You can't do yourself any favors. Who gets it?</p>
+ <div class="fs">${F("Dee","knife","","disabled","has the "+w("knife"))}${F("Cy","safe","","disabled","already safe")}${["Ben","Fay","Gus"].map(n=>F(n,"ok","fav",press(S.fav===n))).join("")}</div>
+ <p class="s">Say it out loud first. They're allowed to say no.</p><div class="sp"></div>${btn("suck",S.fav?`Give it to ${S.fav}`:"Pick someone",S.fav?"":"disabled")}`},
+
+pinky:{g:"The round",t:"You swear a Pinky",c:"pink",hear:"Jo swore to Dee. Everybody saw that.",why:"Three promises the phone can check by itself, so there's no arguing and no trial. Both people hold their screen at once to seal it.",h:()=>{const P=["I won't "+(S.words==="party"?"cut you":"put you to sleep"),"I'll vote for you next time you're up","You get my Favor next round"];return`
+ ${bar("Your one Pinky","To Dee")}<h2>Swear it</h2>
+ ${P.map((p,i)=>`<button class="ghost" data-swear="${i}" ${press(S.swear===i)} style="${S.swear===i?"background:var(--ink);color:"+(S.room==="van"?"#000":"var(--on)"):""}">${p}</button>`).join("")}
+ <p class="p">Keep it and your Pinky comes home. Break it and that's a hard feeling: one vote against you at the very end, and you never swear again.</p>
+ <div class="sp"></div><button class="go hold" data-hold="suck" ${S.swear==null?"disabled":""}><i></i>Both hold to seal it</button>`}},
+
+knife:{g:"The round",t:"You hold the Knife",c:"yellow",cup:102,hear:"Dee has the Knife. Be nice to Dee.",why:"Seen from Dee's phone. The whole screen goes yellow so the room can see who has it. The one thing worth reading is who might be lying to you.",h:()=>`
+ ${blade()}<h2>You hold the ${w("knife")}</h2><div class="time" data-time>1:42</div>
+ <p class="p"><b>3 people voted for you. 5 say they did.</b><br>Jo, Cy, Ben, Fay, Gus. Make them prove it.</p><div class="sp"></div>
+ <button class="ghost" style="cursor:default">${pinky}<span>Fay swore to you<small>"I'll vote for you next time you're up."</small></span></button>
+ <p class="s">You can't ${w("cut")==="cut"?"cut anyone":"put anyone to sleep"} until the glass is empty.</p><button class="ghost" data-go="cut" style="justify-content:center">Skip to the end of the clock</button>`},
+
+safe:{g:"The round",t:"You're safe",c:"blue",cup:102,hear:"Cy came second. Cy is safe.",why:"Seen from Cy's phone. Blue means relax. It also reminds you that you have something people want.",h:()=>`
+ ${bar("Dee holds the "+w("knife"),FL)}<h2 class="xl">You're safe</h2>${face("Cy","safe","hero")}
+ <p class="p">Dee can't touch you this round. You've got a Favor, and four people who'd do anything for it.</p><div class="sp"></div>
+ <button class="ghost" style="cursor:default"><span>Your Favor: Plus-One<small>They get an extra vote next time.</small></span></button>`},
+
+cut:{g:"The round",t:"You have to pick someone",c:"yellow",hear:"Time. Everybody quiet. Dee, who goes?",why:"Every other phone goes still while Dee decides. You hold the button down, so it can't happen by accident and everyone gets a second to scream.",h:()=>`
+ ${bar("The glass is empty","10 seconds")}<h2>${w("time")}</h2>
+ <div class="fs two">${["Jo","Ben","Fay","Gus"].map(n=>F(n,S.target===n?"dead":"sweat","target",press(S.target===n))).join("")}</div>
+ <p class="s">Cy is safe. Say it to their face, then hold.</p><div class="sp"></div>
+ <button class="go hold" data-hold="out" ${S.target?"":"disabled"}><i></i>${S.target?`${w("hold")} ${S.target}`:"Pick someone"}</button>`},
+
+out:{g:"Going out",t:"You're cut",c:"black",hear:"No hard feelings. Jo has fifteen seconds.",why:"Your phone goes black and everyone else's says hush. You get the floor, so the last word is always a person talking.",h:()=>`
+ <div class="sp"></div>${face("Jo","dead","hero")}<h2 class="xl">${w("youcut")}</h2><p class="p"><b>"No hard feelings," says Dee.</b></p>
+ <div class="time" data-count="15">0:15</div><p class="p">Any beef? The floor's yours. Nobody's allowed to interrupt.</p><div class="sp"></div>${btn("ride","I've said my piece")}`},
+
+ride:{g:"Going out",t:"You choose your Ride",c:"black",hear:"Jo is choosing a Ride. You'll find out who at the end.",why:"New rule, for people who go out early. You now have a secret reason to lie to everyone, and a way to still win something.",h:()=>`
+ ${bar("Secret. Turn away from people.","")}<h2>Who are you riding with?</h2>
+ <p class="p">If they win the whole thing, you get a ride home. That's half a win. You can't change it later.</p>
+ <div class="fs">${["Dee","Cy","Ben","Fay","Gus"].map(n=>F(n,"ok","ride",press(S.ride===n))).join("")}</div><div class="sp"></div>${btn("receipts",S.ride?`Riding with ${S.ride}`:"Pick one",S.ride?"":"disabled")}`},
+
+receipts:{g:"Going out",t:"You see every real vote",c:"black",hear:"Jo knows how you all voted now.",why:"Being out makes you the best informed person in the room. Lies are marked so you spot them at a glance. It covers itself when you let go.",h:()=>`
+ ${bar("Welcome to "+w("after"),"You're "+w("deadadj"))}<h2>You know. They don't.</h2>
+ <div class="paper" data-paper><b class="t">Round 2</b>${S.shown?`<ul><li class="h"><span></span><span>Voted for</span><span>Said</span></li>${Object.entries(V).map(([n,[a,b]])=>`<li class="${b!==a&&b!=="Not saying"?"lie":""}"><b>${n}</b><span>${a}</span><span>${b}</span></li>`).join("")}</ul>`:`<p style="text-align:center;padding:74px 10px">Hold to read.<br>Make sure nobody's behind you.</p>`}</div>
+ <p class="p">Tell people anything you like about it, true or not. Never show them this.</p><div class="sp"></div>${btn("flip","Next: the Flip")}`},
+
+hush:{g:"Going out",t:"Somebody else is talking",c:"pink",hear:"Shh. Jo has fifteen seconds.",why:"What the rest of the room sees while Jo talks. Nothing to press, nothing to read.",h:()=>`
+ <div class="sp"></div><h2 class="xl">Shh</h2><p class="p">Jo has beef. Look at Jo.</p>${face("Jo","dead","hero")}<div class="sp"></div>`},
+
+flip:{g:"The Flip",t:"Turn your phone over",c:"black",over:1,hear:"Half of you are gone. Turn your phones over.",why:"Everyone really does turn their phone upside down. It gets every hand and every eye doing the same thing before the secrets come out.",h:()=>`
+ <div class="sp"></div><h2 class="xl">Flip it</h2><p class="p">Half the party is out. Turn your phone upside down and everything you've done comes out.</p>${face("Jo","up","hero")}<div class="sp"></div>${btn("lies","It's over")}`},
+
+lies:{g:"The Flip",t:"Every lie comes out",c:"pink",over:0,hear:["Fay said Dee. Fay voted Cy.","Jo said Dee. Jo voted Cy.","Gus said Dee. Gus voted Dee. Huh. Honest.","Dee wouldn't say. Dee voted Ben."],why:"One person at a time, on every phone at once: what they said, then what they did. This is the moment the first half of the game is built to pay off.",h:()=>{const n=["Fay","Jo","Gus","Dee"][S.fl%4],[a,b]=V[n],st=b==="Not saying"?"Hmm":a===b?"Honest":"Liar";return`
+ ${bar("Round 2",`${S.fl%4+1} of 4`)}<div class="pop">${face(n,st==="Liar"?"sweat":st==="Honest"?"win":"sly","hero")}</div>
+ <h2>${n} said ${b==="Not saying"?"nothing":b}</h2><h2>${n} voted ${a}</h2><div class="sp"></div><div class="stamp pop">${st}</div><div class="sp"></div>
+ ${S.fl%4<3?`<button class="go" data-fl="1">Who's next</button>`:btn("voteless","That's everybody")}`}},
+
+voteless:{g:"The Flip",t:"You can't vote any more",c:"black",cup:0,hear:"From now on, only the ones who are out get to vote.",why:"The colors swap when the game does. Pink always means you have a vote, so now the people who are still in go black.",h:()=>`
+ ${bar("Round 4","3 out, 4 still in")}<h2 class="xl">You lost your vote</h2>${face("Gus","sweat","hero")}
+ <p class="p">You're still in, but only the ones who are out can vote now. You'd better be friends with them.</p><p class="s">Their votes stay secret until the very end, so they can lie to you about it.</p><div class="sp"></div>${btn("power","See it from the other side")}`},
+
+power:{g:"The Flip",t:"You're out, and you decide",c:"pink",hear:"Jo, Ana and Fay. You've got the vote now.",why:"Out, but bright pink: you have the power now. Everyone who got you out has to come and talk to you.",h:()=>`
+ ${bar("Round 4","You're "+w("deadadj")+", and in charge")}<h2>Who should hold the ${w("knife")}?</h2><p class="p">You vote now. They don't. Nobody sees this until the game is over.</p>
+ <div class="fs">${["Cy","Ben","Gus"].map(n=>F(n,"sweat","vote",press(S.vote===n))).join("")}</div>
+ <p class="s">Dee had it last round, so not Dee.</p><div class="sp"></div>${btn("final","Drop it in",S.vote&&S.vote!=="Dee"?"":"disabled")}`},
+
+final:{g:"The end",t:"You're in the last two",c:"yellow",cup:45,hear:"Last Call. Gus, forty-five seconds. Why you?",why:"House lights up on you. No buttons at all: this is the part where you talk.",h:()=>`
+ ${bar(w("last"),"You and Cy")}<h2 class="xl">Why you?</h2>${face("Gus","sweat","hero")}<div class="time" data-time>0:45</div>
+ <p class="p">Look at them, not at this. Everyone you ${w("cut")} is about to vote.</p><div class="sp"></div>${btn("jury","Then they vote")}`},
+
+jury:{g:"The end",t:"You pick the winner",c:"pink",hear:"Five of you decide it.",why:"Two big faces and nothing else.",h:()=>`
+ ${bar(w("last"),"Your name goes on this one")}<h2>Who wins?</h2><div class="fs two">${["Gus","Cy"].map(n=>F(n,"sweat","win",press(S.win===n))).join("")}</div>
+ <p class="p">Gus broke a Pinky, so there's already one vote against Gus.</p><div class="sp"></div>${btn("crown","That's my vote",S.win?"":"disabled")}`},
+
+crown:{g:"The end",t:"Somebody wins",c:"pink",hear:"Cy wins, four to two. Jo and Ana, you've got a ride home.",why:"Votes turn over one at a time, then the secret Rides come out. More people get to cheer, and one more secret gets told.",h:()=>`
+ ${bar("3 votes to 2, plus Gus's broken Pinky","")}<h2 class="xl">Cy wins</h2>${face("Cy","win","hero")}
+ <p class="p"><b>Jo and Ana get a ride home.</b><br>They were with Cy the whole time.</p>
+ <div class="fs two" style="width:62%">${F("Jo","win","","tabindex=-1")}${F("Ana","win","","tabindex=-1")}</div><p class="s">No hard feelings.</p><div class="sp"></div>${btn("join","Go again")}`},
+
+note:{g:"On the road",t:"You pass a note",c:"pink",hear:"Fay passed Dee a note.",why:"Nobody can step outside in a van, so you get two short notes a round. Everyone hears that one was passed. At the Flip, one note from each person gets read out, picked at random.",h:()=>`
+ ${bar("A note from Fay","It's gone in 8 seconds")}<h2>Psst</h2><div class="note">i voted for you. gus DID NOT. swear on my skateboard</div>
+ <p class="p">Everyone heard that you got a note. They didn't hear what it says.</p><div class="sp"></div><p class="s">Careful what you write back. One of yours gets read out at the Flip.</p>${btn("suck","Got it")}`},
+
+driver:{g:"On the road",t:"You're driving",c:"black",hear:"Three names go up. Driver's choice, if the driver feels like it.",why:"The driver never needs to touch or look at a phone. They hear everything through the car, say names out loud if they want to, and somebody else taps them in. The game never waits for them.",h:()=>`
+ <div class="sp"></div>${face("Ana","mc","hero")}<h2 class="xl">Eyes on the road</h2>
+ <p class="p">This phone is asleep until you park. You're running the party with your voice.</p><p class="s">If you're busy driving, say nothing. The game moves on without you.</p><div class="sp"></div>`},
+
+nobars:{g:"On the road",t:"No signal: pass one phone",c:"pink",hear:"No bars. Pass this one around. Fay first.",why:"Works with zero signal. Each person sets a secret knock at the start, three taps on three spots, so nobody else can vote for you or read what they shouldn't.",h:()=>`
+ ${bar("No bars. No problem.","1 of 6 voted")}<h2>Pass this to Fay</h2>${face("Fay","ok","hero")}<p class="p"><b>Fay, do your secret knock.</b> Everyone else, look out the window.</p>
+ <div class="dots">${[0,1,2].map(i=>`<button data-knock="${i}" aria-label="Spot ${i+1}"></button>`).join("")}</div>
+ <p class="s" style="text-align:center;align-self:center">${S.knock.length?`${S.knock.length} of 3`:"Three taps on these, in an order only you know."}</p><div class="sp"></div>${btn("vote","Fay votes",S.knock.length===3?"":"disabled")}`}
+};
+const IDS=Object.keys(SC),HUE={pink:"#ff4d97",yellow:"#ffe500",blue:"#4fc8ff",black:"#000"};
+
+// ---- sound: made on the spot, only after a tap
+let ac;const beep=(f,d,type="square",v=.12,to)=>{if(!S.sound)return;try{ac??=new(window.AudioContext||webkitAudioContext)();ac.resume();const o=ac.createOscillator(),a=ac.createGain(),t=ac.currentTime;o.type=type;o.frequency.setValueAtTime(f,t);if(to)o.frequency.exponentialRampToValueAtTime(to,t+d);a.gain.setValueAtTime(v,t);a.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(a).connect(ac.destination);o.start();o.stop(t+d)}catch{}};
+const buzz=p=>{try{navigator.vibrate?.(p)}catch{}};
+const skin=t=>S.words==="party"?t:t.replace(/the Knife/g,"the Flashlight").replace(/Designated Driver/g,"Night Light").replace(/Last Call/g,"Midnight");
+const heard=()=>{const h=SC[S.id].hear;return skin(Array.isArray(h)?h[S.fl%4]:h)};
+const say=()=>{if(!S.sound)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(heard());u.rate=1.02;speechSynthesis.speak(u)}catch{}};
+const SFX={knife:()=>{beep(180,.5,"sawtooth",.16,900);buzz([60,40,160])},out:()=>{beep(300,.9,"sawtooth",.18,50);buzz(400)},flip:()=>{beep(120,.7,"triangle",.25,700);buzz([80,60,80])},crown:()=>{[523,659,784,1046].forEach((f,i)=>setTimeout(()=>beep(f,.3,"square",.1),i*120));buzz([60,60,60,60,200])},look:()=>beep(440,.35,"triangle",.2,880)};
+
+// ---- drawing
+let tick,left=0;
+function draw(){
+ const s=SC[S.id],scr=$("#scr"),inn=$("#in"),cup=$("#cup");
+ document.body.className=S.room==="van"?"van":"";
+ scr.className=s.c+(s.over?" over":"")+(s.edge?" edge":"");
+ inn.innerHTML=s.h();
+ cup.hidden=!s.cup;
+ if(s.cup&&!cup.firstChild)cup.innerHTML=`<div id="straw"></div><div id="liq"><svg class="wave" viewBox="0 0 800 24" preserveAspectRatio="none"><path d="M0 24V12Q50-4 100 12T200 12T300 12T400 12T500 12T600 12T700 12T800 12V24Z"/></svg><div class="body"></div>${[[12,9,0],[30,16,1.6],[56,8,3.1],[78,13,2.3],[44,7,4.2]].map(([x,z,d])=>`<i class="bub" style="left:${x}%;width:${z}px;height:${z}px;animation-delay:-${d}s"></i>`).join("")}</div>`;
+ $("#here").innerHTML=`<b>${esc(title())}</b><span>What's this, and all screens</span>`;
+ $("#now").innerHTML=`<b>${esc(title())}</b><p>${esc(skin(s.why))}</p><p>The room hears: "${esc(heard())}"</p>`;
+ const i=IDS.indexOf(S.id);
+ $("#side").innerHTML=`<h1>${esc(title())}</h1><p>${esc(skin(s.why))}</p><p><b>The room hears</b>"${esc(heard())}"</p><div class="nx"><button data-step="-1">Back</button><button data-step="1">Next</button></div>`;
+ $("#list").innerHTML=[...new Set(IDS.map(k=>SC[k].g))].map(gr=>`<div class="grp">${gr}</div><div class="list">${IDS.filter(k=>SC[k].g===gr).map(k=>`<button data-go="${k}" aria-current="${k===S.id}"><i style="background:${HUE[SC[k].c]}"></i>${esc(skin(SC[k].t))}</button>`).join("")}</div>`).join("");
+ document.querySelectorAll("#menu [data-room]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.room===S.room));
+ document.querySelectorAll("#menu [data-w]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.w===S.words));
+ document.querySelectorAll("#menu [data-s]").forEach(b=>b.setAttribute("aria-pressed",(b.dataset.s==="on")===S.sound));
+ try{localStorage.setItem("nhf-mock",JSON.stringify({room:S.room,words:S.words}))}catch{}
+ clock(false);
+}
+const title=()=>skin(SC[S.id].t);
+function clock(reset=true){
+ const s=SC[S.id];if(reset){left=s.cup||($("[data-count]")?15:0)}
+ const show=()=>{const m=`${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;document.querySelectorAll("[data-time],[data-count]").forEach(e=>e.textContent=m);if(s.cup)$("#cup").style.setProperty("--lvl",Math.max(.03,left/(s.cup>60?180:50)))};
+ show();if(reset){clearInterval(tick);if(left)tick=setInterval(()=>{if(left<=0)return clearInterval(tick);left--;show();if(left<=5)beep(880,.07,"square",.07)},1000)}
+}
+function go(id){if(!SC[id])id="join";const same=id===S.id;S.id=id;S.shown=false;if(id==="nobars")S.knock=[];if(id==="lies"&&!same)S.fl=0;if(id==="pick")S.picks=[];if(["vote","power"].includes(id)){S.vote=null;S.story=null}
+ $("#menu").classList.remove("on");draw();clock();$("#in").scrollTop=0;
+ if(location.hash!=="#"+id)try{history.replaceState(null,"","#"+id)}catch{}
+ const scr=$("#scr");scr.classList.remove("zap");if(id==="out"){void scr.offsetWidth;scr.classList.add("zap")}
+ SFX[id]?.();setTimeout(say,id==="look"?250:500)}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled||b.dataset.hold)return;const d=b.dataset;
+ if(b.id==="here"){$("#menu").classList.add("on");return}if(b.id==="close"){$("#menu").classList.remove("on");return}
+ if(b.id==="prev"||b.id==="next"||d.step){const i=IDS.indexOf(S.id)+(b.id==="prev"||d.step==="-1"?-1:1);return go(IDS[(i+IDS.length)%IDS.length])}
+ if(d.go)return go(d.go);
+ if(d.room){S.room=d.room}else if(d.w){S.words=d.w}else if(d.s){S.sound=d.s==="on";if(S.sound){beep(660,.12);say()}}
+ else if(d.pick){S.picks=S.picks.includes(d.pick)?S.picks.filter(x=>x!==d.pick):S.picks.length<3?[...S.picks,d.pick]:S.picks}
+ else if(d.vote)S.vote=d.vote;else if(d.story)S.story=d.story;else if(d.ride)S.ride=d.ride;else if(d.target)S.target=d.target;else if(d.win)S.win=d.win;else if(d.fav)S.fav=d.fav;else if(d.swear)S.swear=+d.swear;
+ else if(d.fl){S.fl++;beep(300,.2,"square",.12,120);buzz(60);setTimeout(say,300)}
+ else if(d.knock){if(S.knock.length<3)S.knock=[...S.knock,+d.knock];beep(150,.08,"sine",.3);buzz(25)}
+ else return;
+ beep(520,.05,"square",.05);buzz(12);const y=$("#in").scrollTop;draw();$("#in").scrollTop=y});
+// press and hold: sealing, cutting, reading
+let ht;const stop=()=>{clearTimeout(ht);document.querySelectorAll(".hold.on").forEach(x=>x.classList.remove("on"));if(S.shown){S.shown=false;draw()}};
+const start=t=>{const b=t.closest?.("[data-hold]");if(b&&!b.disabled){b.classList.add("on");beep(120,1.1,"sawtooth",.06,480);buzz([30,60,30,60,30,60,30]);ht=setTimeout(()=>go(b.dataset.hold),1100);return true}if(t.closest?.("[data-paper]")){S.shown=true;draw();return true}};
+document.addEventListener("pointerdown",e=>start(e.target));
+for(const x of ["pointerup","pointercancel","blur"])addEventListener(x,stop);
+document.addEventListener("keydown",e=>{if(e.repeat)return;if((e.key===" "||e.key==="Enter")&&e.target.dataset?.hold){e.preventDefault();start(e.target)}if(e.key==="ArrowRight")$("#next").click();if(e.key==="ArrowLeft")$("#prev").click()});
+document.addEventListener("keyup",stop);
+document.addEventListener("contextmenu",e=>{if(e.target.closest("[data-hold],[data-paper]"))e.preventDefault()});
+addEventListener("hashchange",()=>{const h=location.hash.slice(1);if(SC[h]&&h!==S.id)go(h)});
+go(SC[location.hash.slice(1)]?location.hash.slice(1):"join");
+}
+</script>
+</body>
+</html>

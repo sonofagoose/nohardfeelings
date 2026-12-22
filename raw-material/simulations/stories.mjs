@@ -1,0 +1,4 @@
+import {rng} from './sim.mjs';
+// how often do Stories and the count disagree, and how many suspects does that leave? 3 names up, V voters
+const r=rng(2);for(const V of [5,7,10])for(const lie of [.2,.4]){let mism=0,sus=0,lies=0,k=20000,m2=0;for(let i=0;i<k;i++){const w=[r()+.3,r(),r()];const pick=()=>{let x=r()*(w[0]+w[1]+w[2]);return x<w[0]?0:x<w[0]+w[1]?1:2};const v=[],s=[];for(let j=0;j<V;j++){v.push(pick());s.push(r()<lie?pick():v[j])}const cv=[0,1,2].map(c=>v.filter(x=>x===c).length),cs=[0,1,2].map(c=>s.filter(x=>x===c).length);const L=v.filter((x,j)=>x!==s[j]).length;lies+=L;const over=[0,1,2].filter(c=>cs[c]>cv[c]);if(over.length){mism++;sus+=Math.min(...over.map(c=>cs[c]))}}
+console.log(V+' voters, lie rate',lie,'| lies a round',(lies/k).toFixed(1),'| the numbers give a lie away in',(100*mism/k).toFixed(0)+'% of rounds','| smallest suspect group',(sus/mism).toFixed(1))}
