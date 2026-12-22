@@ -1,6 +1,8 @@
 // Every word in the game. One set, in one place: the screens, the notifications and the rulebook all say it this way.
 
 export const list = (a, and = 'and') => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ` ${and} ` + a[a.length - 1])
+// The same, but whoever's phone it is comes first: "You and Ray", "you, Kelsey and Wes". N turns somebody into a name, or into "you".
+export const row = (ids, N, cap) => { const me = (x) => N(x) === 'you'; return list([...ids.filter(me), ...ids.filter((x) => !me(x))].map((x, i) => N(x, cap && !i))) }
 export const times = (n) => (n === 1 ? 'once' : n === 2 ? 'twice' : `${n} times`)
 const s = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`
 // "at noon", but "tomorrow at noon"
@@ -180,38 +182,38 @@ export const hold = { on: (n) => `${n} said hold on.`, nobody: 'Everybody left, 
 export const cutLine = (r, me, name, N) => (r.how === 'floor' ? after.cut.floor(name(r.cut), r.tie.who.includes(me), r.cut === me) : r.how === 'raccoon' ? after.cut.raccoon(N(r.cut), r.chance) : after.cut.knife(N(r.by, true), N(r.cut)))
 export function winLine(res, duel, N, me) {
   const first = res.who[0], n = first && N(first, true), one = (l) => (n === 'You' ? l.replace('You wins', 'You win') : l)
-  if (res.how === 'both') return end.both(res.who.map((x, i) => N(x, !i)))
+  if (res.how === 'both') return end.both(row(res.who, N, true))
   if (res.how === 'dead') return duel ? end.raccoon : me ? (res.who.includes(me) ? end.dead : end.notdead) : 'The dead win.'
   return res.how === 'nobody' ? end.nobody : one(res.how === 'alone' ? end.alone(n) : end.one(n))
 }
 export const end = {
-  one: (n) => `${n} wins.`, nhf: 'No hard feelings.', everybody: 'Everybody say it: “No hard feelings.”', dead: 'The dead win. That’s you.', notdead: 'The dead win. That’s not you.', losers: (n) => `${list(n)} are the only two people who lost.`, both: (n) => `${list(n)} both win.`, bothSmall: 'They both left it. Who does that?', bothYou: 'You both left it. Nobody’s going to believe this.', alone: (n) => `${n} wins, because everybody else left.`, nobody: 'Everybody wandered off. The dead win.', raccoon: 'The raccoon wins.', oneSmall: (g, l) => `${g} grabbed it. ${l} left it.`, bothGrab: 'They both grabbed it.',
+  one: (n) => `${n} wins.`, nhf: 'No hard feelings.', everybody: 'Everybody say it: “No hard feelings.”', dead: 'The dead win. That’s you.', notdead: 'The dead win. That’s not you.', losers: (n) => `${list(n)} are the only two people who lost.`, both: (l) => `${l} both win.`, bothSmall: 'They both left it. Who does that?', bothYou: 'You both left it. Nobody’s going to believe this.', alone: (n) => `${n} wins, because everybody else left.`, nobody: 'Everybody wandered off. The dead win.', raccoon: 'The raccoon wins.', oneSmall: (g, l) => `${g} grabbed it. ${l} left it.`, bothGrab: 'They both grabbed it.',
   stakeOne: (l, t) => `${l} has to ${t}.`, stakeBoth: (t) => `Nobody has to ${t}. It just sits there.`, stakeRaccoon: (t) => `You both have to ${t}.`,
   liedTo: 'Told you “I got you” and didn’t:', neverLied: 'Everybody who told you “I got you” meant it. That’s suspicious.', all: 'What everybody really did', again: 'Again', againMine: 'Waiting for the others', send: 'Send this to the group chat', sent: 'Copied. Paste it somewhere it’ll cause problems.', sweep: 'Games get swept up a week after they end. Nobody keeps anything.', againWait: (n) => `${s(n, 'person', 'people')} want another one.`,
-  liar: (n, said, meant) => `Biggest liar: ${n}. Said “I got you” ${times(said)}. Meant it ${meant ? times(meant) : 'never'}.`, honest: (n) => `Never lied once: ${list(n)}. Suspicious.`, quiet: (n) => `Never said “I got you” to anybody: ${list(n)}. Rude.`, knife: (n, k) => `${n} cut ${s(k, 'person', 'people')}.`, nice: (n, k) => `${n} said ${s(k, 'nice thing')}. All of them to somebody holding a Knife.`, raccoonCut: (k) => `The raccoon cut ${s(k, 'person', 'people')}. He’d like a raise.`, boring: 'Hardly anybody lied. What are you, nice?', loyal: (who, b, cut) => `${list(who)} saved ${b} every single time. ${cut ? `${b} cut ${who[0]}.` : who.length > 1 ? 'Must be nice.' : 'Nobody noticed.'}`, lied: (n, k) => `Lied to the most: ${n}. Heard “I got you” ${times(k)} from people who didn’t.`,
+  liar: (n, said, meant) => `Biggest liar: ${n}. Said “I got you” ${times(said)}. Meant it ${meant ? times(meant) : 'never'}.`, honest: (n) => `Never lied once: ${list(n)}. Suspicious.`, quiet: (n) => `Never said “I got you” to anybody: ${list(n)}. Rude.`, knife: (n, k) => `${list(n)} cut ${s(k, 'person', 'people')}${n.length > 1 ? ' each' : ''}.`, nice: (n, k) => `${n} said ${s(k, 'nice thing')}. All of them to somebody holding a Knife.`, raccoonCut: (k) => `The raccoon cut ${s(k, 'person', 'people')}. He’d like a raise.`, boring: 'Hardly anybody lied. What are you, nice?', loyal: (who, b, cut) => `${list(who)} saved ${b} every single time. ${cut ? `${b} cut ${who[0]}.` : who.length > 1 ? 'Must be nice.' : 'Nobody noticed.'}`, lied: (n, k) => `Lied to the most: ${n}. Heard “I got you” ${times(k)} from people who didn’t.`,
 }
 
 // One true thing, in words. N turns somebody into a name, or into "you" on their own phone.
 export function fact(f, N) {
   const who = N(f.who, true)
-  return (f.saved ? `${who} tried to save ${N(f.saved)}` : `${who} didn’t save anybody`) + (f.broke.length ? `, after telling ${list(f.broke.map((x) => N(x)))} “I got you.”` : '.')
+  return (f.saved ? `${who} tried to save ${N(f.saved)}` : `${who} didn’t save anybody`) + (f.broke.length ? `, after telling ${row(f.broke, N)} “I got you.”` : '.')
 }
 
 // What happened, a line at a time, for somebody who wasn't looking.
 export function story(e, N, when) {
   const n = (x) => N(x), c = (x) => N(x, true)
   switch (e.k) {
-    case 'names': return e.pick ? `The dead picked ${n(e.pick)}. The raccoon pulled ${list(e.up.filter((x) => x !== e.pick).map(n))}.` : `The raccoon pulled ${list(e.up.map(n))}.`
-    case 'wrong': return `The raccoon got the wrong trash. ${list(e.up.map((x, i) => N(x, !i)))} were in it.`
+    case 'names': return e.pick ? `The dead picked ${n(e.pick)}. The raccoon pulled ${row(e.up.filter((x) => x !== e.pick), N)}.` : `The raccoon pulled ${row(e.up, N)}.`
+    case 'wrong': return `The raccoon got the wrong trash. ${row(e.up, N, true)} were in it.`
     case 'back': return `${c(e.who)} came back from the dead.`
-    case 'tie': return `${list(e.who.map((x, i) => N(x, !i)))} tied, and the Knife went on the floor.`
+    case 'tie': return `${row(e.who, N, true)} tied, and the Knife went on the floor.`
     case 'floor': return e.how === 'one' ? `${c(e.grab[0])} grabbed it.` : e.how === 'both' ? 'They both left it.' : e.grab.length > 1 ? 'More than one of them grabbed it.' : 'Nobody grabbed it.'
     case 'knife': return `${c(e.who)} got the Knife.`
     case 'handed': return `${c(e.who)} couldn’t do it, and gave the Knife to the raccoon.`
     case 'unused': return `${c(e.who)} never used the Knife, so the raccoon did.`
     case 'cut': return e.how === 'knife' ? `${c(e.by)} cut ${n(e.who)}.` : e.how === 'floor' ? `So ${n(e.who)} got cut.` : e.chance ? `The raccoon cut ${n(e.who)}.` : `The dead told the raccoon to cut ${n(e.who)}.`
     case 'words': return e.words.fact ? `Last words: ${fact(e.words, N)}` : 'No last words.'
-    case 'last': return `${list(e.up.map((x, i) => N(x, !i)))} were the last two.`
+    case 'last': return `${row(e.up, N, true)} were the last two.`
     case 'wander': return `${c(e.who)} wandered off, and died.`
     case 'bye': return `${c(e.who)} had to go, and died.`
     case 'late': return `${c(e.who)} came late, and dead.`

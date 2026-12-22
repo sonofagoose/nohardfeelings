@@ -67,7 +67,7 @@ export function End(g) {
   if (a.lied) aw.push(W.end.lied(name(a.lied[0]), a.lied[1]))
   if (a.honest?.length) aw.push(W.end.honest(a.honest.map(name)))
   if (a.nice) aw.push(W.end.nice(name(a.nice[0]), a.nice[1]))
-  if (a.knife && a.knife[1] > 1) aw.push(W.end.knife(name(a.knife[0]), a.knife[1]))
+  if (a.knife) aw.push(W.end.knife(a.knife.who.map(name), a.knife.n))
   if (a.raccoon > 1) aw.push(W.end.raccoonCut(a.raccoon)); else if (a.quiet?.length) aw.push(W.end.quiet(a.quiet.map(name)))
   useEffect(() => { if (rings(...res.who)) play(bin ? 'chitter' : 'win'); if (won) buzz([60, 60, 60, 60, 300]) }, [])
   const again = v.people.filter((p) => p.again).length

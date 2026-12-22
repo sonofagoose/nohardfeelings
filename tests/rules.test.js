@@ -172,6 +172,21 @@ test('proving you saved somebody who had nothing to do with it puts nobody on th
   for (const x of t.ids) assert.throws(() => t.act(x, { t: 'explain', text: 'hm' }), /late/)
 })
 
+test('whoever’s phone it is comes first when it lists people', () => {
+  const N = (x, cap) => (x === 'me' ? (cap ? 'You' : 'you') : x)
+  assert.equal(W.winLine({ how: 'both', who: ['Ray', 'me'] }, false, N, 'me'), 'You and Ray both win.')
+  assert.equal(W.fact({ who: 'Theo', saved: 'Ray', broke: ['Kelsey', 'me'] }, N), 'Theo tried to save Ray, after telling you and Kelsey “I got you.”')
+  assert.equal(W.story({ k: 'wrong', up: ['Theo', 'me', 'Ren'] }, N), 'The raccoon got the wrong trash. You, Theo and Ren were in it.')
+})
+
+test('whoever cut the most people is only named when it isn’t half the room', () => {
+  const room = { seats: ['a', 'b', 'c', 'd'].map((id) => ({ id })), mail: [], rounds: ['a', 'b', 'a', 'b'].map((by) => ({ by, kind: 'cut', up: [], saves: {}, told: {}, deals: {} })) }
+  assert.deepEqual(G.awards(room).knife, { who: ['a', 'b'], n: 2 })
+  assert.equal(W.end.knife(['Theo', 'Ren'], 2), 'Theo and Ren cut 2 people each.')
+  room.rounds.push(...['c', 'c', 'd', 'd'].map((by) => ({ ...room.rounds[0], by })))
+  assert.equal(G.awards(room).knife, null)
+})
+
 test('a line that only works with two names isn’t handed out when the Knife’s over everybody', () => {
   const back = W.linesFor('ghost', { h: 'Fern' }), two = W.linesFor('ghost', { h: 'Fern', a: 'Wes', b: 'Bea' })
   assert.ok(back.length >= 5); assert.ok(!back.some((l) => /those two|One of them|\{/.test(l))); assert.ok(two.some((l) => /those two/.test(l)))

@@ -1,7 +1,7 @@
 // The round: save one, the count, the Knife, the floor, and the raccoon.
 import { useState, useEffect, useRef, useMemo } from 'preact/hooks'
 import * as W from '../game/words.js'
-import { list, GOT } from '../game/words.js'
+import { GOT } from '../game/words.js'
 import { Raccoon, Knife, Can, Magnet } from './art.jsx'
 import { Big, Btn, Loud, Say, Slip, Spot, buzz, dayTime, mixed, reads, tilts, useLeft } from './bits.jsx'
 import { play } from './sound.js'
@@ -15,7 +15,7 @@ const when = ({ v, offset }) => (['days', 'slow'].includes(v.pace) && v.due ? da
 export function Wrong(g) {
   const { v, N, name, me, near, spread, done } = g, up = v.round.up.includes(me), read = near && !spread && reads(v, []) === me
   useEffect(() => { play('shake'); if (read) return; const t = setTimeout(done, 5200); return () => clearTimeout(t) }, [])
-  return <Spot k="back" top={<><Big>{read ? W.read.big : W.save.back.raccoon}</Big>{!read && <p class="lead">{up ? W.save.back.up : `${list(v.round.up.map((x) => N(x)))} are in there.`}</p>}</>} foot={<Btn k="go wide" onClick={done}>{read ? W.dead.said : 'Okay'}</Btn>}>{read ? <Loud title="" lines={W.aloud.back(v.round.up.map(name))} /> : <div class="mid"><Can eyes class="shake" /></div>}</Spot>
+  return <Spot k="back" top={<><Big>{read ? W.read.big : W.save.back.raccoon}</Big>{!read && <p class="lead">{up ? W.save.back.up : `${W.row(v.round.up, N)} are in there.`}</p>}</>} foot={<Btn k="go wide" onClick={done}>{read ? W.dead.said : 'Okay'}</Btn>}>{read ? <Loud title="" lines={W.aloud.back(v.round.up.map(name))} /> : <div class="mid"><Can eyes class="shake" /></div>}</Spot>
 }
 
 // ---------- save one ----------

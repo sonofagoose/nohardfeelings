@@ -684,15 +684,15 @@ export function view(room, id, ctx) {
 
 export function awards(room) {
   const t = room.seats.map((s) => ({ id: s.id, ...total(room, s.id) })).map((x) => ({ ...x, broke: x.said - x.meant }))
-  const count = (f) => Object.entries(room.rounds.reduce((o, r) => { const k = f(r); if (k) o[k] = (o[k] || 0) + 1; return o }, {})).sort((a, b) => b[1] - a[1])[0] || null
+  const cuts = {}; for (const r of room.rounds) if (r.by) cuts[r.by] = (cuts[r.by] || 0) + 1
+  const most = Math.max(0, ...Object.values(cuts)), knife = Object.keys(cuts).filter((x) => cuts[x] === most)
   const nice = Object.entries(room.mail.reduce((o, m) => { if (m.k === 'nice') o[m.from] = (o[m.from] || 0) + 1; return o }, {})).sort((a, b) => b[1] - a[1])[0] || null
   const liar = t.slice().sort((a, b) => b.broke - a.broke)[0]
   return {
     liar: liar && liar.broke >= 3 ? liar : null,
     honest: t.filter((x) => x.said >= 2 && !x.broke).map((x) => x.id).slice(0, 3),
     quiet: room.rounds.length > 1 && !room.duel ? t.filter((x) => !x.said && !seatOf(room, x.id).late && !seatOf(room, x.id).left).map((x) => x.id).slice(0, 3) : [],
-    knife: count((r) => r.by), raccoon: room.rounds.filter((r) => r.how === 'raccoon').length, nice: nice && nice[1] >= 2 ? nice : null,
-    handed: count((r) => r.handed),
+    knife: most > 1 && knife.length <= 3 ? { who: knife, n: most } : null, raccoon: room.rounds.filter((r) => r.how === 'raccoon').length, nice: nice && nice[1] >= 2 ? nice : null,
     ...crushes(room),
   }
 }
