@@ -10,7 +10,7 @@ Under each one is what’s in the game because of it.
 
 **A game that doesn’t tell you what’s going on loses you.** Some students played Avalon on a website with no instructions. “It made the experience confusing and everyone lost interest.” And “it took several rounds for everyone to understand when they were evil.” ([one of them](https://mechanicsofmagic.com/?p=15177))
 
-> One person reads seven lines out loud and you’re playing. Every other rule shows up on the screen when it’s happening to you, and the big ones get read out loud by whoever’s just died.
+> Somebody tells everybody seven lines and you’re playing. Every other rule shows up on the screen when it’s happening to you, in the big words.
 
 **One person who’d sooner be somewhere else can stop a small game.** About Coup: “A rogue, unwilling participant in Coup is like filling a petrol car with diesel – it’ll bring everything to a juddering stop.” ([a reviewer](https://www.meeplelikeus.co.uk/coup-2012/))
 
@@ -18,7 +18,7 @@ Under each one is what’s in the game because of it.
 
 **Some people hate lying, and being accused is worse.** “…having the group turn against me and all my friends and randos interrogating and accusing me… it’s like a special hell-dream come to life.” ([a comment](https://news.ycombinator.com/item?id=47693112)) And somebody who’s played Secret Hitler: “I voted no. Katrina immediately said, ‘Why are you voting no? That makes no sense,’ and I froze a bit trying to justify it.” ([a student](https://mechanicsofmagic.com/2026/04/07/jolie-critical-play-bluffing-secret-hitler/))
 
-> You don’t have to say one word to play this. You tap a name, and that’s your turn. Who you saved is a secret, so nobody alive can make you explain it. And if somebody dead tells on you, your phone hands you something to say, so you’re not standing there with your mouth open.
+> You don’t have to say one word to play this. You tap a name, and that’s your turn. Who you saved is a secret, so nobody alive can make you explain it. And if somebody dead tells on you and you’re standing there with your mouth open, there’s a button that says “Got nothing?” and it’s got a line you can borrow. It only turns up then, and nobody’s making you press it.
 
 **People hold a vote against you. They don’t hold a lie against you nearly as much.** This is the best thing I found. There was a TV show called Golden Balls where you could vote somebody off, and it ended with two people each secretly picking “split” or “steal.” Three economists went through all of it. “Contestants are less likely to cooperate if their opponent has tried to vote them off the show at an earlier stage of the game.” But they “do not appear to reciprocate against opponents who have lied earlier in the game.” ([the paper](https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf))
 
@@ -40,7 +40,7 @@ Under each one is what’s in the game because of it.
 
 **People quit when they can’t win any more.** On when players vanish from games of Diplomacy: “The most likely time is when a player has decided that they cannot win.” ([a player](https://diplom.org/Zine/S2013R/Hartl/nmrcd.htm))
 
-> These three are why the dead do so much. They know everything. They still save people, they pick who’s up, the raccoon works for them, and right up to the last tap they could win. The first one dead gets told to pick the good spot.
+> These three are why the dead do so much. They know everything. They still save people, they pick who’s up, the raccoon works for them, and right up to the last tap they could win.
 
 **Coming back from the dead is a mixed bag.** Survivor tried it. The ones who’d sat around waiting for their chance “said it was absolutely miserable.” Another one said that if they’d just been voted off, “I would kill for this twist to be an option.” ([both](https://insidesurvivor.com/what-do-former-players-think-about-the-edge-of-extinction-42378))
 

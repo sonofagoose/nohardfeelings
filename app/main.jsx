@@ -121,9 +121,15 @@ function Pretend({ home, start }) {
   return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(20, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
 }
 function Practice({ name, n, days, home }) {
-  const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me)
+  const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me), [st, setSt] = useState(null), a = st?.aloud, pace = st?.view.pace
   useEffect(() => { window.nhf = conn; return () => conn.close() }, [conn])
-  return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Whose phone?</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'Yours' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
+  useEffect(() => conn.sub(setSt), [conn])
+  const seats = conn.seats(), call = (id, cap) => (id === who ? (cap ? 'You' : 'you') : id === 'dead' ? 'the dead' : seats.find((s) => s.id === id)?.name)
+  // The room's on top and the phone's underneath, because that's where people look when they talk to each other.
+  return <><div class="around">
+    <nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Whose phone?</span>{seats.map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'Yours' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav>
+    <p class="heard" key={a?.at || 0} aria-live="polite">{a ? <span class={a.text.length > 74 ? 'long' : ''}><b>{W.pretend.says(call(a.by, true), a.to && call(a.to), a.dead)}</b> “{a.text}”</span> : <span class="who">{W.pretend[pace === 'days' ? 'apart' : pace === 'slow' ? 'house' : 'room']}</span>}</p>
+  </div><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }
 
 try { if (SERVER) navigator.serviceWorker?.register('/sw.js').catch(() => {}) } catch {}

@@ -6,7 +6,9 @@ A game for 2 to 20 people who think they know each other.
 
 **With pen and paper:** same game, same rules. You need paper, pens, a cup, an envelope and a spoon. The cup is the trash. The spoon is the Knife. How to do the secret parts is at the end.
 
-## Read this out loud
+## The short version
+
+Somebody tells everybody this, in these words or their own:
 
 > Everybody’s name is in the trash. A raccoon pulls out three.
 >
@@ -20,7 +22,7 @@ A game for 2 to 20 people who think they know each other.
 >
 > Get to the last two and you could win. That part gets weird.
 >
-> Now everybody say it: “No hard feelings.”
+> And when you cut somebody, it’s polite to say “No hard feelings.”
 
 That’s enough to play. The rest can wait until it happens to you.
 
@@ -32,11 +34,11 @@ That’s enough to play. The rest can wait until it happens to you.
 
 Meanwhile, talk. “I got you” means “I’m saving you.” Tell one of them, or tell all three. If you’re up, tell people who you’d cut. None of it has to be true.
 
-Once everybody’s saved somebody, it’s the last chance to beg: ten more seconds, out loud.
+Once everybody’s saved somebody, you’ve got ten more seconds, and then it’s too late to beg.
 
 **3. Count the saves.** Whoever got the most is safe, and gets the Knife.
 
-**4. Whoever has the Knife cuts one of the other two.** Those two get ten seconds to beg first. Then look at the one you’re cutting and say it: “No hard feelings.” They’re dead.
+**4. Whoever has the Knife cuts one of the other two.** They get ten seconds first, to talk their way out of it. The phone with the Knife ticks, so nobody has to watch a clock. Then one of them’s dead. It’s polite to say “No hard feelings.”
 
 If you can’t do it, give the Knife to the raccoon. Then it’s not up to you any more, and it could be you.
 
@@ -58,8 +60,8 @@ If you don’t choose, you left it.
 
 When you’re cut, you know everything. You see who everybody really saved, this round and every round before it. And you’ve got things to do:
 
-- **Last words.** Read one true thing out loud: who one person really saved, and who they’d told “I got you.” It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it.
-- **Sit together.** The first one dead picks the spot. You all know the same things now, so talk.
+- **Last words.** You show everybody one true thing: who one person really saved, and who they’d told “I got you.” It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it. A phone only knows what got sent on it, so if somebody lied to your face, show who they really saved. You know the rest.
+- **You’ve got company.** Everybody dead knows the same things you do, and you can talk about it all you like.
 - **You still save somebody every round.** Your save counts the same as anybody’s.
 - **You pick who’s up.** Every round, the dead choose one of the three. Whoever the most of you pick is up, and a split is luck. Not the same person twice in a row. The raccoon pulls the other two out of the trash.
 - **The raccoon works for you.** When he has the Knife, the dead tell him who to cut. Most of you decides it, and a split is luck.
@@ -85,7 +87,7 @@ Two left. The Knife’s on the floor between them. Everybody can say whatever th
 - **One of them grabs it?** That one wins.
 - **They both grab it?** The dead win. All of them.
 
-Then everybody says it: “No hard feelings.”
+No hard feelings.
 
 ## Just two of you
 
@@ -125,7 +127,7 @@ More people, more time. In one place, or all on one call:
 
 **Thirteen or more in one place?** It runs behind the rest of your day until twelve are left. The count’s at a time on the clock, so everybody can wander off and scheme. Whoever might get cut gets two minutes to beg, because they’ve got to find you first.
 
-**Somebody’s not in the room?** They say so on their phone, and then their phone sends things instead of them saying it. Everybody gets a bit longer, because typing’s slower than talking. All on one call counts as being in the room.
+**Somebody’s not in the room?** They say so on their phone, and then it’s got buttons for sending what everybody else just says. Everybody gets a bit longer, because typing’s slower than talking. All on one call counts as being in the room.
 
 **Nine or more of you, and you’re not in one place?** You play one round a day: three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 (6:30 if it was on the floor), the raccoon by 7:30. When about eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
 
@@ -138,7 +140,7 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **Counting:** count the slips first, because somebody always forgets. Then somebody counts the dots out loud, and doesn’t open a thing.
 - **The envelope:** after every count, wrap the slips in a piece of paper with the three names on it, in order, and put it in the envelope. Only the dead open it. That’s how they know.
 - **Last words:** take one slip out of the envelope, yours counts, read out both sides, and say who they’d told “I got you.”
-- **The Knife:** a spoon. Hold it when you say it.
+- **The Knife:** a spoon. Whoever’s got it is going to point it at people.
 - **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.
 - **Luck:** put the names in the cup and pull one.

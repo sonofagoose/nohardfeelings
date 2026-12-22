@@ -96,7 +96,7 @@ button { touch-action: manipulation; }
 .line blockquote { font: 400 1.7rem/2rem var(--hand); margin: 0 -1rem .6rem; padding: .3rem 1rem 0; background: repeating-linear-gradient(transparent 0 1.93rem, #a9d3ee 1.93rem 2rem) 0 .3rem; animation: deal .28s cubic-bezier(.2, 1.3, .5, 1); }
 .lineacts { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem 1rem; } .lineacts .more { min-height: 2.75rem; padding: 0; }
 .ten { display: inline-block; min-width: 1.5em; padding: .06em .22em .02em; margin-right: .5rem; border-radius: .7rem; background: var(--ink); color: #fff; font: 400 2rem/1.1 var(--letters); text-align: center; vertical-align: -.15em; animation: ten .3s cubic-bezier(.3, 1.8, .6, 1); }
-.sayit { font: 400 2.4rem/1.1 var(--hand); }
+.nothing { display: grid; gap: .3rem; justify-items: center; } .nothing .line { justify-self: stretch; } .nothing .line blockquote { margin-bottom: 0; } .nothing .more { font-size: 1.12rem; }
 
 /* magnets and the count */
 .magnet { width: 2.3rem; height: 2.3rem; flex: none; filter: drop-shadow(0 2px 0 rgb(0 0 0 / .28)); }
@@ -181,7 +181,7 @@ button { touch-action: manipulation; }
 .reply { margin-top: .6rem; padding-top: .6rem; border-top: 2px dashed #1b142655; font-weight: 700; }
 .pop { animation: rise .5s cubic-bezier(.2, 1.4, .5, 1); } .shake { animation: shake .5s infinite; } .party .raccoon { animation: party .6s ease-in-out infinite alternate; }
 @keyframes pulse { 50% { transform: scale(1.08); } }
-@keyframes ten { from { transform: scale(1.5); } }
+@keyframes ten { from { transform: scale(1.12); } }
 @keyframes deal { from { transform: translateY(.8rem) rotate(2deg); opacity: 0; } }
 @keyframes fly { from { transform: translateY(60vh) rotate(40deg) scale(.5); opacity: 0; } }
 @keyframes land { from { transform: scale(1.9) rotate(14deg); opacity: 0; } }
@@ -234,6 +234,13 @@ button { touch-action: manipulation; }
 .peekbar .dot { background: #ff2440; color: #fff; margin-left: .45rem }
 .peekbar ~ .spot, .peekbar ~ .app { min-height: calc(100 * var(--vh) - 3.3rem) }
 .peekbar ~ .app .toast { top: 3.45rem }
+/* practice: the room's the dark part on top, with whoever's talking in it, and the phone starts where the corners do */
+.around { --room: 6.35rem; position: sticky; top: 0; z-index: 20; height: var(--room); background: var(--ink); color: #fff } .around .peekbar { position: static }
+.around::after { content: ''; position: absolute; inset: 100% 0 auto; height: 1.2rem; pointer-events: none; background: radial-gradient(circle at 100% 100%, transparent 1.17rem, var(--ink) 1.2rem) 0 0 / 1.2rem 1.2rem no-repeat, radial-gradient(circle at 0 100%, transparent 1.17rem, var(--ink) 1.2rem) 100% 0 / 1.2rem 1.2rem no-repeat }
+.heard { height: 3rem; padding: 0 .9rem .25rem; display: grid; align-items: center; font-size: 1.06rem; line-height: 1.22; animation: heard .3s ease-out } .heard span { animation: spoken 1.5s 9s forwards } .heard .who { animation: none } .heard b { color: var(--yellow) } .heard .long { font-size: .95rem } .heard .who { color: #fff; opacity: .85; justify-self: center }
+.around ~ .app { min-height: calc(100 * var(--vh) - 6.35rem) } .around ~ .app .bar { padding-top: .75rem } .around ~ .app .toast { top: 6.6rem }
+@keyframes heard { from { transform: translateY(-.5rem); opacity: 0 } }
+@keyframes spoken { to { opacity: .45 } }
 .rulespage .note { box-shadow: none; border: 3px solid #1b1426; transform: none }
 
 /* Phones that stopped updating around 2020 don't put gaps between things, so this does. */

@@ -228,14 +228,14 @@ test('not done yelling: a minute more, once each', () => {
 test('the rulebook says what the phones say', () => {
   const book = readFileSync(new URL('../RULEBOOK.md', import.meta.url), 'utf8')
   const box = book.split('\n').filter((l) => l.startsWith('> ')).map((l) => l.slice(2)).filter(Boolean)
-  assert.deepEqual(box, W.reading, 'the words somebody reads out loud are the same in both')
+  assert.deepEqual(box, W.reading, 'whoever explains it has the same words in both')
   // the table of how long it takes, against the game's own numbers
   const words = { 'half an hour': 30, 'an hour': 60, 'an hour and three quarters': 105, 'under three hours': 165, 'four and a half hours': 270, 'a whole day': 690 }
   for (const [, n, t] of book.matchAll(/^\| (\d+) \| (.+?) \|$/gm)) assert.equal(words[t] ?? Number(t.split(' ')[0]), aboutHowLong(Number(n)), `${n} people: ${t}`)
   const d = dayTimes('America/Chicago', T0, false, null), at = (t) => clockTime(t, 'America/Chicago')
   assert.deepEqual([d.names, d.count, d.floor, d.knife, d.raccoon].map(at), ['8 PM', 'noon', '5 PM', '6 PM', '7:30 PM'].map((x) => x.replace(' ', '\u00a0')))
   assert.match(book, /three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 \(6:30 if it was on the floor\), the raccoon by 7:30/); assert.equal(at(d.late), '6:30\u00a0PM')
-  assert.equal(spans('fast', 7).beg, 10 * SEC); assert.match(book, /ten seconds to beg/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
+  assert.equal(spans('fast', 7).beg, 10 * SEC); assert.match(book, /ten seconds first, to talk their way out of it/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
   assert.equal(G.TO, 3); assert.match(book, /First to three/); assert.equal(G.MOST, 20); assert.match(book, /2 to 20 people/)
   assert.ok(!/\bvot(e|ing)\b/i.test(book), 'you save somebody, you never vote')
 })

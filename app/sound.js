@@ -36,6 +36,9 @@ export const SOUNDS = {
   tick(c, o, t, n = 0) { hiss(c, o, t, { f: 2600, q: 2, peak: 0.9, long: 0.04 }); tone(c, o, t, { f: 523 * 2 ** ([0, 2, 4, 7, 9][n % 5] / 12 + Math.floor(n / 5)), type: 'triangle', peak: 0.75, long: 0.2 }) },
   // the Knife, out of the block
   shing(c, o, t) { hiss(c, o, t, { f: 1800, to: 7600, q: 3, peak: 0.55, long: 0.3 }); metal(c, o, t + 0.16, [2093, 3322, 4699, 6272], 0.26, 1.2) },
+  // an egg timer on whoever's got the Knife, so people can look at each other and still know how long they've got
+  tock(c, o, t, n = 0) { hiss(c, o, t, { f: n % 2 ? 2100 : 2900, q: 2, peak: 1.4, long: 0.035 }); tone(c, o, t, { f: n % 2 ? 1180 : 1560, type: 'triangle', peak: 0.9, long: 0.06 }) },
+  egg(c, o, t) { for (let i = 0; i < 10; i++) metal(c, o, t + i * 0.052, [2349, 3729, 5587], 0.36, i === 9 ? 0.9 : 0.1) },
   // the Knife, on the floor
   drop(c, o, t) { [0, 0.17, 0.29, 0.37, 0.42, 0.45].forEach((d, i) => { metal(c, o, t + d, [1510, 2390, 3870, 5230], 0.34 * 0.72 ** i, 0.2 * 0.85 ** i); hiss(c, o, t + d, { f: 3400, q: 1.5, peak: 0.3 * 0.7 ** i, long: 0.03 }) }) },
   // the Knife, through a name

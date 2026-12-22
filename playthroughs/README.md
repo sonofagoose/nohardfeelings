@@ -43,12 +43,14 @@ That’s weaker, and here’s how. One mind knows everybody’s secrets, so nobo
 
 The rules changed in the middle of it once. Priya couldn’t prove she’d saved the person who cut her, so now you can. After that I went back to everybody who’d been cut in the three big games and asked what they’d show now, and three of them changed their minds.
 
+Then the phones changed. They’d been telling everybody who to look at and what to say, and when I read the stories back, the best things in them were people ignoring that. So [the phones don’t do it any more](what-changed-and-why.md#everybody-in-one-room), and I played them again that way: the three where everybody’s in one room, and the last night of the two weeks. The plans are the same, except that seven times somebody says “I got you” out loud who used to send it.
+
 ## What none of this can tell you
 
 - **How long it takes.** The time you see before you press Start is my guess.
 - **Whether it’s funny.** I think so. I also wrote both sides.
 - **Whether twenty real people keep it up for two weeks.** Going by [real ones](what-real-people-do.md), five or six of them won’t.
-- **Whether somebody new gets it.** This is the one I’d watch. On the way out of sixteen of those games I asked everybody what the Knife does and how you get it. That’s 112 people. Eleven of them knew it had something to do with being saved, and one of them had all of it. The rule had been on their phones the whole time, in the small words. Now somebody reads it out loud before you start, and every count ends with it in the big ones. I haven’t tried that on separate minds, so I don’t know that it worked.
+- **Whether somebody new gets it.** This is the one I’d watch. On the way out of sixteen of those games I asked everybody what the Knife does and how you get it. That’s 112 people. Eleven of them knew it had something to do with being saved, and one of them had all of it. The rule had been on their phones the whole time, in the small words. Now somebody tells everybody before you start, and every count ends with it in the big ones. I haven’t tried that on separate minds, so I don’t know that it worked.
 - **What it’s like with the sound on, in a room.** Nobody’s ever heard it.
 
 ## The forty-one

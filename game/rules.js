@@ -124,7 +124,7 @@ function start(room, ctx) {
   if (room.days && (!room.finale || room.finale < ctx.now + 12 * HOUR)) room.finale = suggestFinale(room.tz, ctx.now, ids.length)
   if (!room.days) room.finale = null
   soonAt(room, ctx)
-  // In one place, one person reads the rules out loud and everybody else looks up. Only if somebody there hasn't heard them.
+  // In one place, one person tells everybody the rules. Only if somebody there hasn't heard them.
   const here = near(room)
   if (room.days || room.duel || here.length < 2 || here.every((s) => s.heard)) return begin(room, ctx)
   room.stage = 'read'; room.passed = []; room.reader = null; room.due = ctx.now + 2 * MIN; room.opens = null; room.warn = null
@@ -387,12 +387,13 @@ export function facts(room, id) {
 }
 const shownAlready = (room) => new Set(room.rounds.map((r) => r.words && r.words.fact).filter(Boolean))
 
-// Best ones first: people who lied to you, then anybody else who lied, then who you never thanked.
+// Best ones first: people who lied to you in writing, then anybody else who did, then whoever tried to save you, then whoever let you get cut.
+// Most lies in a room get told out loud, and no phone hears those. So if you were up and somebody saved somebody else, it's near the top too.
 // Fresh lies beat old ones, and a lie by somebody who's still alive beats a lie by somebody who isn't.
 // What you did yourself goes last, unless you saved the very person who cut you. That's always second.
 export function lastWordsList(room, id) {
-  const used = shownAlready(room), { n, by } = cur(room)
-  const score = (f) => (f.who === id ? f.n - 1e5 : (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 120 : 0) + (f.n === n ? 60 : 0) - 40 * (n - f.n) + (seatOf(room, f.who).alive ? 250 : 0))
+  const used = shownAlready(room), { n, by } = cur(room), wasUp = new Set(room.rounds.filter((r) => r.up.includes(id)).map((r) => r.n))
+  const score = (f) => (f.who === id ? f.n - 1e5 : (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 260 : wasUp.has(f.n) ? 200 : 0) + (f.n === n ? 60 : 0) - 40 * (n - f.n) + (seatOf(room, f.who).alive ? 250 : 0))
   const list = facts(room, id).filter((f) => !used.has(f.id)).sort((a, b) => score(b) - score(a))
   const i = by ? list.findIndex((f) => f.who === id && f.saved === by) : -1
   if (i > 1) list.splice(1, 0, ...list.splice(i, 1))

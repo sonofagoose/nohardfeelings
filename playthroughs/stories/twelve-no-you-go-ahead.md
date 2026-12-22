@@ -20,9 +20,9 @@ Only one person in the room knows anything. Dash saw Colette crying in her car t
 
 ## The rules, 8:10 PM
 
-> **Marcus’s phone:** Read this out loud.
+> **Marcus’s phone:** Tell everybody how this works.
 
-> **Everybody else’s phone:** Look at Marcus. Phone down. Marcus’s going to read you something short. Can’t hear? Read it here.
+> **Everybody else’s phone:** Marcus’s got the rules. It’s seven lines. You’ll live. Can’t hear? Read it here.
 
 Marcus stands up. He’s a vice principal. He’s got a voice for this. Before he starts he turns so he’s facing Tova.
 
@@ -38,23 +38,23 @@ It’s normally the other way around.
 
 “The Knife goes on the floor,” says Izzy. She read the whole thing in the car.
 
-“Get to the last two and you could win,” reads Marcus. “That part gets weird.” And there it is, and everybody else laughs, and Tova gets to sit there having already done it. “Now everybody say it.”
+“Get to the last two and you could win,” reads Marcus. “That part gets weird.” And there it is, and everybody else laughs, and Tova gets to sit there having already done it. “And when you cut somebody, it’s polite to say ‘No hard feelings.’”
 
-“No hard feelings,” says everybody. Bernie says it like she’s signing for a package.
+“I’ll be the judge of that,” says Bernie.
 
 ## Leftovers
 
 *Pop. Pop. Pop.* Bernie, Colette and Rosa.
 
-> **Bernie’s phone:** You’re up. Get saved or get cut. Say it to everybody: Save me. I can’t die. I have leftovers.
+> **Bernie’s phone:** You’re up. Get saved or get cut. It’s you, Colette or Rosa. Whoever gets the most saves gets the Knife, and cuts one of the other two.
 
-Bernie runs the front office at Marcus’s school, and so she runs the school. She stands up to say it. It’s true, too. There’s four boxes of them in the fridge.
+Bernie runs the front office at Marcus’s school, and so she runs the school. She stands up. “I can’t die,” she tells everybody. “I have leftovers.” It’s true, too. There’s four boxes of them in the fridge.
 
 Then she goes to work. She tells Marcus she’d cut Colette. She tells Jun she’d cut Rosa. She tells Dash she’d cut Rosa, with one hand on her heart, at a volume where Rosa can hear it.
 
-Marcus tells Bernie he got her, because he’s got to see her on Monday. Then he tells Colette he got her, and then Rosa, because it seems rude to stop.
+Marcus sends Bernie an “I got you,” because he’s got to see her on Monday. Then he sends Colette one, and then Rosa, because it seems rude to stop.
 
-Izzy tells Bernie she got her. Bernie gave Izzy a late slip in October.
+Izzy sends Bernie one, and then she comes round the table to say it as well. Bernie gave Izzy a late slip in October.
 
 “I got you,” says Izzy. “I swear. I swear. I swear.”
 
@@ -64,9 +64,7 @@ None of them says a word. Izzy goes and saves Colette.
 
 The raccoon counts. Bernie’s phone clicks, and Colette’s, and Rosa’s, and Bernie’s again. Then it’s only the other two, back and forth, higher and higher, and it stops. Something goes *clunk*.
 
-> **Everybody’s phone:** Colette and Rosa tied. The Knife’s on the floor.
-
-Marcus has to read this part out loud as well. “In a minute they each tap one, in secret,” he reads. “Grab it, or leave it. If they both leave it, they’re both safe, and Bernie’s cut.”
+> **Everybody’s phone:** Colette and Rosa tied. The Knife’s on the floor. They both leave it? They’re both safe, and Bernie’s cut.
 
 “Excuse me?” says Bernie.
 
@@ -94,17 +92,19 @@ You’ve seen two people hold a door for each other. This is that, and Bernie’
 
 > **Bernie’s phone:** They both left it. You’re cut. You’re dead. Now you know everything. Pick one true thing. It goes on everybody’s phone. Those are your last words.
 
-She reads it with her lips moving. Jun lied to her. Dash lied to her. Marcus really did save her, so he gets to have a nice week. And then she says “OH,” and she stands up again.
+She reads it with her lips moving. Jun lied to her. Dash lied to her. Marcus really did save her, so he gets to have a nice week. And then she says “OH,” and she stands up again. She doesn’t say anything else. She looks at a twelve-year-old, and she presses it.
 
-> **Bernie’s phone:** Read it out loud. Bernie’s last words: Izzy tried to save Colette, after telling me “I got you.”
+> **Everybody’s phone:** Bernie’s last words: Izzy tried to save Colette, after telling Bernie “I got you.” That’s real.
 
-She gives it everything she’s got. Izzy goes red all the way up.
+*Womp, womp, wommmp,* goes Izzy’s phone, in case anybody was looking somewhere else. Izzy goes red all the way up.
 
-“That didn’t even COUNT,” says Izzy. Then she looks down.
+“That didn’t even COUNT,” says Izzy. And then she hasn’t got anything else. There are eleven grown-ups looking at her.
 
-> **Izzy’s phone:** That’s you. Everybody can see it. Say it to everybody: I was testing you. You did great.
+> **Izzy’s phone:** That’s you. Everybody can see it. Got nothing?
 
-She sits up straight. She looks right at a fifty-year-old woman. “I was testing you,” she says. “You did great.”
+She presses it. She reads it. Then she sits up straight, and looks right at a fifty-year-old woman.
+
+“I was testing you,” she says. “You did great.”
 
 They have to stop until Marcus can breathe.
 
@@ -112,9 +112,9 @@ They have to stop until Marcus can breathe.
 
 “I was FOUR MINUTES late! Dad’s four minutes late to EVERYTHING!”
 
-> **Bernie’s phone:** Welcome to the trash. You’re the first one dead, so you pick the spot. That’s where the dead sit now.
+> **Bernie’s phone:** Welcome to the trash. You’re the first one here. It gets busier.
 
-Bernie picks the kitchen. That’s where the leftovers are.
+Bernie goes and sits in the kitchen. That’s where the leftovers are.
 
 She’s all alone in there, so there’s nobody to argue with about who’s up next. She does it with a fork in her other hand.
 
@@ -128,17 +128,17 @@ She’s all alone in there, so there’s nobody to argue with about who’s up n
 
 The other two are Grady and Tova. Tova doesn’t hear hers pop. She sees ten people turn around and look at her, and it’s about as fast.
 
-> **Tova’s phone:** Wave, so they know who you are.
-
 Tova waves. Grady lifts one finger off the table.
 
-> **Izzy’s phone:** Say it to everybody: Save me. You’d miss my parking.
+“You can’t cut me,” Izzy tells everybody. “I’m a CHILD.”
 
-“I can’t DRIVE,” says Izzy.
+“She’ll be tried as an adult,” says Nell.
 
-> **Tova’s phone:** Say it to everybody: Save me and I’ll stop humming.
+“Say it to my face,” says Tova, to anybody who’s thinking of lying to her. “Literally.”
 
-“Save me,” reads Tova, “and I’ll stop humming.” She looks around the table. “Do I hum?”
+“I’d save you,” says Jun, to her face, “if you’d stop humming.”
+
+She looks around the table. “Do I *hum*?”
 
 Nobody wants to be the one.
 
@@ -150,9 +150,9 @@ Nobody wants to be the one.
 
 Tova thinks that’s the funniest thing anybody’s said all weekend. It takes her a while to stop. Then she starts humming, on purpose, at Jun.
 
-> **Grady’s phone:** Say it to everybody: Save me. I’ve never asked you for anything. Today.
+“What about you, big guy?” says Marcus. “Anything you’d like to say?”
 
-Grady reads his and puts the phone back down. “I’m good,” he says.
+“I’m good,” says Grady.
 
 > **Dash’s phone:** Somebody wants proof? Save them right in front of them. Then change it.
 
@@ -162,15 +162,15 @@ Izzy saw that. He knows she saw it. She’s his best student.
 
 She’s busy herself. She tells Tova she’d cut Grady. She tells Grady she’d cut Tova, and she swears, and swears, and swears. She tells Dash one and Ezra the other. By the time she sits down she’s promised four people two different things, and her phone comes up *shing*.
 
-> **Izzy’s phone:** Here’s the Knife. Cut Tova or Grady. 8 people told you “I got you.” 6 meant it. You told Tova and Dash you’d cut Grady. You told Grady and Ezra you’d cut Tova. Somebody’s about to be disappointed.
+> **Izzy’s phone:** Here’s the Knife. Cut Tova or Grady. 8 people sent you “I got you.” 6 meant it. You told Tova and Dash you’d cut Grady. You told Grady and Ezra you’d cut Tova. Somebody’s about to be disappointed.
 
-> **Grady’s phone:** Izzy has to cut you or Tova. Beg. Say it to Izzy’s face: I’m small. You’d barely notice I was still here.
+“I’m TICKING,” says Izzy. She’s thrilled.
 
-Grady works on a supply boat. He takes up most of that end of the table.
+> **Grady’s phone:** Izzy has to cut you or Tova. You’ve got ten seconds to talk your way out of it.
 
-“I’m small,” he says. “You’d barely notice I was still here.”
+“I’m no trouble,” says Grady. “You’d hardly know I was here.”
 
-It’s the most he’s said since Friday, and it gets a very big laugh.
+He works on a supply boat. He takes up most of that end of the table. It’s the most he’s said since Friday, and it gets a very big laugh.
 
 *Chop.*
 
@@ -184,7 +184,7 @@ It’s right there at the top.
 
 > **Grady’s phone:** Colette tried to save Izzy, after telling you “I got you.”
 
-She’d leaned over when everybody was talking, and smiled, and said it.
+It had come up on his phone when everybody was talking. He’d looked up, and she’d smiled at him down the whole length of the table.
 
 It’s a game. He’d saved Izzy himself. But there’s a button under it that says “Show everybody,” and everybody would go *ooooh*, and turn around, and look at Colette, and then she’d have to say something.
 
@@ -228,8 +228,6 @@ She gets the Knife. It’s not close.
 
 > **Nell’s phone:** Here’s the Knife. Cut Shira or Jun. You told Shira you’d cut Jun. You told Jun “I won’t cut you.” Somebody’s about to be disappointed.
 
-> **Dash’s phone:** Say it to Nell’s face: If Shira had that Knife, you’d already be dead.
-
 “If Shira had that Knife,” says Dash, “you’d already be dead.”
 
 “That’s true,” says Shira.
@@ -243,8 +241,6 @@ It is true, and everybody at the table knows what Nell ought to do. But the minu
 He gets over it as soon as he starts reading. “Oh, NICE,” he says. “She found the move! Shira found the move!” He’s not even mad. He wants everybody to see how good it was.
 
 > **Everybody’s phone:** Jun’s last words: Shira tried to save Jun, after telling Nell “I got you.” That’s real.
-
-> **Shira’s phone:** Say it to everybody: I’d like to speak to the raccoon.
 
 “You told me you got me,” says Nell. She’s got one eyebrow up. “Is that what happened, or is that what you’d like to have happened?”
 
@@ -260,7 +256,7 @@ Jun’s halfway to the kitchen, still reading, and he stops walking. “Wait,”
 
 The dead pick Nell again. They’re enjoying her. The other two are Dash and Ezra.
 
-Ezra reads what his phone’s given him to say, and he doesn’t say it. He won’t say a thing if he doesn’t mean it. He’s an accountant. He’s been playing for twenty minutes, and he’s said “I got you” three times, and he meant it three times.
+Everybody’s telling everybody they’ve got them. Ezra won’t say a thing if he doesn’t mean it. He’s an accountant. He’s been playing for twenty minutes, and he’s said “I got you” three times, and he meant it three times.
 
 “I’m saving Nell,” he tells the whole table. “And if there’s a tie, I’ll leave it.”
 
@@ -271,8 +267,6 @@ Ezra reads what his phone’s given him to say, and he doesn’t say it. He won�
 She doesn’t know why not. She’s read the entire thing and it isn’t in there.
 
 “Fifteen years,” says Shira, to everybody. “Fifteen years I’ve been married to this.”
-
-> **Dash’s phone:** Say it to everybody: Save me or explain it to my cat.
 
 Dash can’t see anybody’s magnets from where he is. He’s tried. So he’s moved next to Rosa, and he’s not looking at her phone. He’s looking at her thumb.
 
@@ -288,9 +282,7 @@ On Dash’s phone, Nell’s the bottom one. On Rosa’s phone the bottom one’s
 
 Nell looks at Ezra. He’s already told the whole table he’s leaving it. As far as she knows he’s never in his life said he’d do a thing and then not done it. That Knife’s free. She could just pick it up.
 
-> **Nell’s phone:** Say it to Ezra’s face: I’m leaving it. I’m literally sitting on my hands.
-
-She says it, and then she sits on her hands.
+“Well, I’m leaving it too,” says Nell, and she sits on her hands so that everybody can see.
 
 “Nellie,” says Dash. “Nellie. Grab it. He’s leaving it. He SAID.”
 
@@ -310,9 +302,11 @@ He goes back a round, and there’s his sister.
 
 “Ohhhh,” says Shira. “Oh, *Nell*.” She smiles. She gets up, and goes all the way around the table, and pours Nell a drink.
 
-> **Nell’s phone:** Say it to everybody: In my defense, I didn’t think you’d find out.
+“In my defense,” says Nell. She does this for a living. They all wait.
 
-“In my defense,” reads Nell, and then she starts laughing. “No, that is. That’s my defense.”
+> **Nell’s phone:** That’s you. Everybody can see it. Got nothing?
+
+“Nothing,” says Nell. “I’ve got nothing.”
 
 > **Marcus’s phone:** Shira and Nell aren’t done yelling.
 
@@ -326,25 +320,27 @@ All twelve phones rattle at once. The raccoon’s got the wrong trash. It’s go
 
 Marcus saves Grady. So does Nell, and so does Tova. So does Bernie, who’s had Dash talking in her kitchen for two minutes. So does Colette.
 
-> **Grady’s phone:** You’re alive again. Pick who takes your place. Get up. Those seats are for dead people.
+> **Grady’s phone:** You’re alive again. Pick who takes your place.
 
 He gets up and stands in the kitchen door with the Knife. The whole table can see it on their phones. When his thumb moves, it moves.
 
-> **Everybody’s phone:** Grady has the Knife, and can cut anybody. Beg.
+> **Everybody’s phone:** Grady has the Knife, and can cut anybody.
 
-> **Izzy’s phone:** Say it to Grady’s face: I’ve never looked worse and I’ve never loved you more.
+“I saved you!” yells Marcus.
 
-> **Rosa’s phone:** Say it to Grady’s face: I’d be a terrible ghost. I’d apologize.
+“I’m TWELVE!” yells Izzy.
 
-They’re all doing theirs at the same time. Tova isn’t getting a word of it, and for once it doesn’t matter, because she’s watching the Knife. It goes over Marcus. It goes over Shira and stops, and starts again. It goes over Colette.
+“I’d be a terrible ghost,” says Rosa. “I’d apologize.”
+
+They’re all doing it at the same time. Tova isn’t getting a word of it, and for once it doesn’t matter, because she’s watching the Knife. It goes over Marcus. It goes over Shira and stops, and starts again. It goes over Colette.
 
 It stays there.
 
 Everybody sees it stay there. “OOOOH,” goes the table.
 
-> **Colette’s phone:** Say it to Grady’s face: If you cut me I’ll know everything, and I’m so petty.
+> **Colette’s phone:** It’s over you.
 
-Colette reads that one to herself. She turns her phone face down.
+Colette looks at that. Then she turns her phone face down.
 
 “No, you go ahead, Grady,” she says. “You always do.”
 
@@ -358,9 +354,9 @@ Grady looks at the Knife for a while. It’s still on her.
 
 So now they’ve all got to go and beg the kitchen. It’s not a big kitchen. There’s nine people in the doorway, and three people with plates.
 
-> **Shira’s phone:** Say it to the dead: I know you know what I did. I’m asking you to be bigger than that.
+“I know you know what I did,” says Shira. “I’m asking you to be bigger than that.”
 
-> **Tova’s phone:** Say it to the dead: Whatever Marcus promised you, I’ll promise it louder.
+Marcus is offering Bernie his parking space.
 
 “Whatever Marcus promised you,” says Tova, “I’ll promise it LOUDER,” and she signs it with both arms and gets Jun in the ear.
 
@@ -380,8 +376,6 @@ She comes around the counter, and takes a plate, and reads for a minute, and fin
 
 > **Everybody’s phone:** Nell’s last words: Shira tried to save Ezra, after telling Nell “I got you.” That’s real.
 
-> **Shira’s phone:** Say it to everybody: I blinked. When I opened my eyes, there it was.
-
 “I blinked,” says Shira. “When I opened my eyes, there it was.”
 
 Ezra’s been looking at his phone. “You saved me?” he says. “You *said* you did.”
@@ -390,9 +384,9 @@ Ezra’s been looking at his phone. “You saved me?” he says. “You *said* y
 
 ## What the kitchen knows, 8:44 PM
 
-That does it for Shira, though. She’s been read out twice now. The dead put her up with Marcus and Rosa. She promises three people three things, and they’re lovely promises, with details, and nobody at the table believes any of them.
+That does it for Shira, though. She’s been on everybody’s phone twice now. The dead put her up with Marcus and Rosa. She promises three people three things, and they’re lovely promises, with details, and nobody at the table believes any of them.
 
-> **Shira’s phone:** 4 people told you “I got you.” 1 meant it.
+> **Shira’s phone:** 4 people sent you “I got you.” 1 meant it.
 
 She doesn’t have to ask which one. She looks across the table at her husband.
 
@@ -405,8 +399,6 @@ It’s Rosa who gets the Knife. Rosa cuts her and then puts both hands over her 
 > **Everybody’s phone:** Shira’s last words: Marcus tried to save Rosa, after telling Shira “I got you.” That’s real.
 
 Marcus laughs, and rubs the top of his head. He’s told people “I got you” fifteen times since they sat down, and he’s meant six of them, and this is the first anybody’s heard about it.
-
-> **Marcus’s phone:** Say it to everybody: I’d do it again, but slower.
 
 There’s five in the kitchen now, and they’ve got to say who’s next.
 
@@ -446,9 +438,9 @@ Marcus is delighted. He goes and gets the both of them, one under each arm.
 
 In the kitchen, Nell’s got her hand over her eyes.
 
-> **Grady’s phone:** Say it to everybody: Save me. If Colette gets that Knife, we’re all in the trash in five minutes.
+Grady looks at his phone. Next to her name there’s a button that says “I got you.” All he’d have to do is press it.
 
-He doesn’t say that one. He waits until there’s nobody by the piano, and he goes over there.
+He waits until there’s nobody by the piano, and he goes over there.
 
 “I got you,” he says.
 
@@ -458,27 +450,25 @@ Colette smiles at him. That’s what she does when she’s happy, and it’s wha
 
 She gets the Knife. They’ve all been waiting for it, and they’re terrible. Izzy’s standing on her chair. Bernie’s started a chant.
 
-> **Colette’s phone:** Here’s the Knife. Cut Grady or Marcus. 6 people told you “I got you.” 3 meant it.
+> **Colette’s phone:** Here’s the Knife. Cut Grady or Marcus. 5 people sent you “I got you.” 2 meant it.
 
-It doesn’t say which three.
+It doesn’t say which two. It doesn’t say anything about the one who walked over.
 
-> **Marcus’s phone:** Say it to Colette’s face: I can’t die. I have leftovers.
+“I can’t die,” says Marcus. “I have leftovers.”
 
 “Those are MINE,” says Bernie.
 
-> **Grady’s phone:** Colette has to cut you or Marcus. Beg. Say it to Colette’s face: I saved you. One of those magnets is mine. Don’t ask which.
+> **Grady’s phone:** Colette has to cut you or Marcus. You’ve got ten seconds to talk your way out of it.
 
 “I saved you,” says Grady.
 
-He stops there. He doesn’t do the rest of it.
+He stops there. He’s got about eight seconds left, and he doesn’t use them. It’s the only begging all night that hasn’t got a laugh. Bernie’s chant sort of runs out, and then all you can hear is Colette’s phone, ticking.
 
-It’s the only begging all night that hasn’t got a laugh. Bernie’s chant sort of runs out.
+“Grady microwaves fish at work,” says Ezra.
 
-> **Ezra’s phone:** Say it to Colette’s face: Grady microwaves fish at work.
+Everybody looks at him. He’s only trying to help. “He told me that himself,” says Ezra.
 
-“I can’t say this,” says Ezra. He’s frowning at it. “I don’t know that he does that.”
-
-“I do, though,” says Grady.
+“I do,” says Grady.
 
 And that gets everybody going again, thank God. The Knife’s going back and forth on all the phones. It’s on Grady. It’s on Marcus. It’s on Grady for a long time.
 
@@ -496,9 +486,7 @@ He does, now. It’s all on there. That Grady saved her, and that she’d saved 
 
 Tova laughs out loud. She always does when she’s caught.
 
-> **Tova’s phone:** Say it to everybody: Read it again, but in a fun voice.
-
-“Read it again,” says Tova, “but in a FUN voice.” And he does. He does the whole thing over as the raccoon.
+“Do it as the raccoon,” says Tova. So Marcus does his last words again as the raccoon, with the hands, and with his whole face, so that she gets all of it.
 
 ## I swear, 8:55 PM
 
@@ -520,7 +508,7 @@ Izzy goes and tells Ezra she’s cutting Tova.
 
 > **Izzy’s phone:** Here’s the Knife. Cut Tova or Ezra. You told Tova you’d cut Ezra. You told Ezra you’d cut Tova. Somebody’s about to be disappointed.
 
-> **Tova’s phone:** Say it to Izzy’s face: I’d do it for you. I’d hate it. I’d do it.
+Tova’s got ten seconds to talk her way out of it. She doesn’t say a word. She just looks at Izzy. It’s quite a look.
 
 *Chop.*
 
@@ -528,9 +516,7 @@ Tova had saved her, as it goes. She could put that on everybody’s phone, and I
 
 > **Everybody’s phone:** Tova’s last words: Izzy tried to save Ezra, after telling Tova “I got you.” That’s real.
 
-> **Izzy’s phone:** Say it to everybody: I meant it when I said it. That was a while ago.
-
-“That was a while ago,” says Izzy.
+“I meant it when I SAID it,” says Izzy. “That was a while ago.”
 
 “It was four minutes,” says Rosa.
 
@@ -558,9 +544,9 @@ And it’s Colette, by a mile.
 
 > **Colette’s phone:** Here’s the Knife. Cut Ezra or Rosa. You told Izzy you’d cut Rosa. You told Ezra “I won’t cut you.”
 
-> **Ezra’s phone:** Colette has to cut you or Rosa. Beg.
+> **Ezra’s phone:** Colette has to cut you or Rosa. You’ve got ten seconds to talk your way out of it. Colette told you “I won’t cut you.”
 
-Ezra doesn’t beg. He doesn’t think he has to. “You said you wouldn’t,” he says.
+Ezra doesn’t try to talk his way out of it. He doesn’t think he has to. “You said you wouldn’t,” he says.
 
 “I did say that,” says Colette. “You also said you’d rather lose.”
 
@@ -582,11 +568,11 @@ There’s only one thing on there that he did.
 
 It’s the first one all night without an “after telling” on the end. *Womp, womp, wommmp,* goes Colette’s phone.
 
-> **Rosa’s phone:** Look at Colette. Ezra was on Colette’s side.
+> **Rosa’s phone:** Ezra was on Colette’s side.
 
-> **Colette’s phone:** Ezra saved you. You cut Ezra. Say it to everybody: You did mention it. You’ve just got a lying face.
+> **Colette’s phone:** Ezra saved you. You cut Ezra. Got nothing?
 
-Colette reads it. For a second it looks like she isn’t going to be able to. Then she folds her hands, and she turns to the most honest man any of them has ever met.
+She’s got nothing. She did this to *Ezra*. She presses the button and reads what it says, and for a second it looks like she isn’t going to be able to. Then she folds her hands, and she turns to the most honest man any of them has ever met.
 
 “You did mention it,” she says. “You’ve just got a lying face.”
 
@@ -596,7 +582,7 @@ It’s a good long time before anybody can do anything. Shira’s on the kitchen
 
 This one’s quick. It’s Izzy, Grady and Rosa.
 
-> **Rosa’s phone:** Say it to everybody: Save me. Izzy has a plan. I’ve got a dream and a tummy ache.
+“Save me,” says Rosa. “Izzy’s got a plan. I’ve got a tummy ache.”
 
 Izzy does have a plan. She tells Rosa she’d cut Grady. She tells Colette she’d cut Grady. She tells Grady she’d cut Rosa. Rosa tells Izzy, “I got you,” and means it. The kitchen’s mostly full of people who want to see what Izzy does next, so they give her the Knife.
 
@@ -606,7 +592,7 @@ Izzy does have a plan. She tells Rosa she’d cut Grady. She tells Colette she�
 
 “IZZY,” says the entire kitchen. That’s three times now.
 
-> **Izzy’s phone:** Say it to everybody: Rosa, I can explain. Give me a minute. Give me a week.
+“I can explain,” says Izzy. “Give me a minute. Give me a WEEK.”
 
 Nell’s leaning in the doorway with a plate, watching her daughter explain. “I’m so proud,” she says to Shira. “I’m so worried.”
 
@@ -616,13 +602,15 @@ Nell’s leaning in the doorway with a plate, watching her daughter explain. “
 
 So that’s Izzy, Grady and Colette, at one end of a table with twelve chairs.
 
-Grady tells Colette, “I got you.” Colette tells Izzy. Izzy tells both of them, and tells each of them she’d cut the other one. That’s all there is to it. It takes two minutes. Nobody’s saved Grady at all.
+Grady tells Colette he’s got her. Colette tells Izzy. Izzy tells both of them, and tells each of them she’d cut the other one. That’s all there is to it. It takes two minutes. Nobody’s saved Grady at all.
 
-> **Grady’s phone:** Izzy has to cut you or Colette. Beg. 2 people told you “I got you.” None of them meant it. Say it to Izzy’s face: If you cut me, I find out who you saved. Think about that.
+> **Grady’s phone:** Izzy has to cut you or Colette. You’ve got ten seconds to talk your way out of it. 2 people sent you “I got you.” None of them meant it.
 
-“If you cut me,” says Grady, “I find out who you saved. Think about that.”
+Izzy’s ticking, and he’s just sitting there.
 
-Izzy thinks about that.
+“You’re supposed to BEG,” says Izzy.
+
+“I’m good,” says Grady.
 
 *Chop.*
 
@@ -632,21 +620,21 @@ Five people did that. He looks at who they were.
 
 Everybody’s waiting for him to do Izzy. Izzy’s waiting for him to do Izzy. She’s already red.
 
-> **Grady’s phone:** Read it out loud. Grady’s last words: Colette tried to save me.
+He presses it, and he puts his phone in his pocket.
 
-“Colette tried to save me,” says Grady.
+> **Everybody’s phone:** Grady’s last words: Colette tried to save Grady. That’s real.
 
 *Ding,* goes Colette’s phone.
 
-> **Izzy’s phone:** Look at Colette. Colette’s actually nice.
+> **Izzy’s phone:** Colette’s actually nice.
 
 “When?” says Izzy. “When did she do THAT?”
 
 “When I was dead,” says Grady.
 
-> **Colette’s phone:** That’s you. Everybody thinks you’re nice now. Say it to everybody: Ruin my whole image, why don’t you.
+> **Colette’s phone:** That’s you. Everybody thinks you’re nice now.
 
-“Ruin my whole image,” says Colette, “why don’t you.” She gets most of the way through it.
+“Don’t tell everybody,” says Colette. She gets most of the way through it.
 
 “AWWW,” says Bernie.
 
@@ -664,15 +652,11 @@ It’s a kid and her piano teacher. Everybody else is in the kitchen doorway wit
 
 You’ve never heard such advice. “Quick, before Izzy does,” Bernie tells Colette. “Izzy’s going to grab it,” says Grady. “I saw that hand twitch.” Jun says that Izzy told him, in confidence, that she’s grabbing it. Shira tells Colette that if she leaves it she’ll be telling this story for years, and not the good version.
 
-> **Ezra’s phone:** Say it to Izzy’s face: Colette promised you? Colette promised me too. Look where I am now.
-
-That one he can say. He checks it, and it’s all true.
+Ezra’s had a think, and there’s one thing he can say that’s true. “She promised me too,” he tells Izzy. “Look where I am.”
 
 Izzy doesn’t listen to any of them. She goes around the table and sits down next to Colette on the piano bench, the way they do every Thursday.
 
-> **Izzy’s phone:** Say it to Colette’s face: Look at my hands. These are leaving hands.
-
-She holds them out. “Look at my hands,” she says. “These are leaving hands.”
+She holds up both hands. “Look at these,” she says. “These are leaving hands.”
 
 Colette looks at them. She’s been looking at those hands for five years.
 
@@ -720,11 +704,11 @@ She hears it.
 
 Bernie reads the last screen out loud, like it’s the morning announcements.
 
-> **Everybody’s phone:** Biggest liar: Shira. Said “I got you” 25 times. Meant it 9 times.
+> **Everybody’s phone:** Biggest liar: Shira. Sent “I got you” 25 times. Meant it 9 times.
 
 “Nine?” says Ezra. “That’s high.”
 
-> **Everybody’s phone:** Never lied once: Ezra. Suspicious.
+> **Everybody’s phone:** Never lied in writing: Ezra. Suspicious.
 
 > **Everybody’s phone:** Marcus, Nell, Dash and Colette saved Izzy every single time. Must be nice.
 
@@ -734,7 +718,7 @@ Izzy looks at all four of them. She’s trying to be mad about losing and she ca
 
 “Every single TIME!” says Bernie. “AWWW! Look at the two of you!”
 
-So everybody does. Colette’s reading it again. She’s got her phone in both hands. He’d told her tonight, “I got you,” three different times, and she’d smiled at him.
+So everybody does. Colette’s reading it again. She’s got her phone in both hands. He’d told her tonight, “I got you,” three different times. He never sent it. He got up and came over. And she’d smiled at him.
 
 “I’m going to go look at the boat,” says Grady.
 
@@ -766,8 +750,11 @@ This time she means it.
 
 ## What it showed
 
+- **“I saved you,” says Grady, and he stops there.** The first time I played this, his phone gave him that line with a joke on the end of it, and he wouldn’t say the joke. It was the only time all night that nobody laughed, and it’s the best thing in the game. Everybody’s phone was handing them a script by then, and telling the rest of the room who to look at. So I took all of that out and played it again. Everybody saves and cuts who they did before, and nobody’s run out of things to say.
+- **He got up and came over.** Grady could’ve pressed a button. Most of what matters in a room gets said out loud and no phone hears it, so they don’t pretend to know. They say “sent you” and “in writing” now.
+- **“I was testing you. You did great.”** Izzy’s twelve and there were eleven grown-ups looking at her. That’s who “Got nothing?” is for. It’s one button, it only turns up when everybody’s looking at you, and Bernie’s never going to need it.
 - **Dash watched Rosa’s thumb.** Everybody’s in one room, so everybody can see where your thumb goes. The names used to be in the same order on every phone, and a thumb was as good as a confession. Now every phone has its own order. Dash got it wrong with complete confidence.
-- **Tova read the rules before Marcus had finished them.** One person reading out loud is right for eleven of those people. “Can’t hear? Read it here” is there for the twelfth, and it’s on everybody’s phone, so nobody has to ask for it.
+- **Tova read the rules before Marcus had finished them.** One person telling everybody is right for eleven of those people. “Can’t hear? Read it here” is there for the twelfth, and it’s on everybody’s phone, so nobody has to ask for it.
 - **Five people were too busy talking to save anybody.** The first time I played round nine the clock ran out on them and there was nothing to count. Now a phone that’s holding things up knocks out loud, and if it’s most of them the raccoon sighs and gives them one more minute.
 - **Grady had something and didn’t use it.** It would’ve been the biggest gasp of the night, and it wasn’t about the game. “Say nothing” is at the bottom of every list, however long the list is. Nobody gets told what you had.
 - **“The dead can say anything they like.”** Bernie yelled the truth across a room and Colette got out of it in one sentence. That’s why the dead never show anybody their phone, and why each of them only gets one thing that says “That’s real.”

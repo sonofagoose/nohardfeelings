@@ -16,7 +16,7 @@ So the cards stay in the box. Birdie’s got the pages lined up with the edge of
 
 Birdie reads the rest of it. Nobody interrupts, except Cilla, who puts a hand flat on her chest when it gets to the lying. “Well, I would never,” says Cilla.
 
-They all say “No hard feelings.” Walt says it to each of them, one at a time, like he’s shaking hands. He tuned pianos for forty years. He’s seventy-seven, he can’t always tell you what happened ten minutes ago, and he’s the best company at the table.
+The last line says that when you cut somebody, it’s polite to say “No hard feelings.” They all approve of that one. Walt tries it out on each of them, one at a time, like he’s shaking hands. He tuned pianos for forty years. He’s seventy-seven, he can’t always tell you what happened ten minutes ago, and he’s the best company at the table.
 
 They’ve got a mug for the trash, an envelope that a birthday card came in, and a soup spoon for the Knife.
 
@@ -198,6 +198,7 @@ At supper somebody stops by their table and asks Walt how his day was.
 
 ## What it showed
 
+- **Nobody handed them a line.** There’s no phone here coming up with things for anybody to say, or telling them who to look at, and they never stopped talking. When Birdie’s dead she moves her chair over by the window, and nobody told her to do that either. This is one of the games I went back to when I took all that off the phones.
 - **You can’t write a name down in front of people who know your handwriting.** Opal read Walt’s slip through the paper. On paper you save with dots now.
 - **“Did I do mine already?”** Somebody always forgets, and it isn’t always Walt. Count the slips before you count the dots.
 - **A fist that won’t close.** Hands don’t all work the same. If nobody can tell, it’s a fist.

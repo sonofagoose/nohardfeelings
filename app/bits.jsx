@@ -72,27 +72,25 @@ export function Lines({ kind, id, names, front = '', onSend, placeholder = 'Or t
   )
 }
 
-// Something for one person to read to everybody else.
-export const Loud = ({ title = W.say.loud, lines }) => <figure class="note loud"><figcaption>{title}</figcaption>{lines.map((l) => <p>{l}</p>)}</figure>
-// Who reads it when something happens for the first time: the newest dead person in the room, or whoever
-// started the game, or anybody who isn't in the middle of it. Every phone works out the same answer.
-export function reads(v, busy = []) {
-  const here = v.people.filter((p) => p.here && !p.left && !p.far && !busy.includes(p.id)), dead = here.filter((p) => !p.alive).sort((a, b) => (b.died?.at || 0) - (a.died?.at || 0))
-  return (dead[0] || here.find((p) => p.host) || here[0])?.id
-}
+// If they're right there, you look up and talk to them. Your phone's got nothing to do with it, so it keeps quiet.
+export const talking = ({ v, me, near, by, spread }, to) => !spread && (to === 'all' ? near : to === 'dead' ? v.people.some((p) => !p.alive && p.id !== me && by(p.id)) : by(to))
+// You're dead, somebody else is too, and they aren't close enough to lean over to.
+export const morgue = (g) => !talking(g, 'dead') && g.v.people.some((p) => !p.alive && !p.left && p.id !== g.me)
+const lineOf = ({ v, me }, kind, names, again) => W.lineFor(kind, { seed: v.code + v.game + kind, n: v.round?.n || 0, i: v.people.findIndex((p) => p.id === me), of: v.people.length, again }, names)
 
-// Something to say. If they're in the room your phone hands it to you and you say it to their face.
-// If they aren't, or you aren't, one tap sends it. Pretend people are in the room too, and a tap is how they hear you.
+// Something to send to somebody who isn't in the room with you.
 export function Say({ g, kind, to, names, k = 'note', onSend }) {
-  const { v, act, open, near, by, spread, me, name, conn } = g, [again, more] = useState(0), [sent, setSent] = useState(false), dead = to === 'dead', all = to === 'all'
-  const face = all ? near : dead ? v.people.some((p) => !p.alive && p.id !== me && by(p.id)) : by(to), away = all && near ? v.people.filter((p) => p.far && !p.left).map((p) => p.name) : []
-  const line = W.lineFor(kind, { seed: v.code + v.game + kind, n: v.round?.n || 0, i: v.people.findIndex((p) => p.id === me), of: v.people.length, again }, names)
-  const head = !face ? null : dead ? (spread ? W.say.findDead : W.say.dead) : all ? W.say.all : spread ? W.say.find(name(to)) : W.say.face(name(to))
-  const send = async () => { const x = await (onSend ? onSend(line, 1) : act({ t: 'note', to, text: line, made: 1, k })); if (!x?.no) setSent(true) }
-  return <figure class="line">{head && <figcaption>{head}</figcaption>}<blockquote key={line}>{line}</blockquote>
+  const [again, more] = useState(0), [sent, setSent] = useState(false); if (talking(g, to)) return null
+  const line = lineOf(g, kind, names, again), send = async () => { const x = await (onSend ? onSend(line, 1) : g.act({ t: 'note', to, text: line, made: 1, k })); if (!x?.no) setSent(true) }
+  return <figure class="line"><blockquote key={line}>{line}</blockquote>
     <div class="lineacts">
-      {(!face || away.length > 0 || conn.pretend) && <Btn k="ink small" disabled={sent} onClick={send}>{face && conn.pretend ? (sent ? W.say.said : W.say.it) : sent ? W.say.sent : away.length ? W.say.too(away) : all ? W.say.sendAll : dead ? W.say.sendDead : W.say.send(name(to))}</Btn>}
+      <Btn k="ink small" disabled={sent} onClick={send}>{sent ? W.say.sent : to === 'all' ? W.say.sendAll : to === 'dead' ? W.say.sendDead : W.say.send(g.name(to))}</Btn>
       <Btn k="small" onClick={() => { more(again + 1); setSent(false) }}>{W.say.other}</Btn>
-      {face && !all && <button type="button" class="more" onClick={() => open({ k: 'talk', to })}>{dead ? W.say.textDead : W.say.text(name(to))}</button>}
     </div></figure>
+}
+// Everybody's looking at you and nothing's coming out. It stays shut until you ask it. Pretend people hear whatever you got.
+export function Nothing({ g, kind, to, names }) {
+  const [n, set] = useState(0); if (!talking(g, to)) return null
+  return <div class="nothing">{n > 0 && <figure class="line"><blockquote key={n}>{lineOf(g, kind, names, n - 1)}</blockquote></figure>}
+    <button type="button" class="more" onClick={() => { g.conn.aloud?.(to, lineOf(g, kind, names, n)); set(n + 1) }}>{n ? W.say.other : W.say.nothing}</button></div>
 }

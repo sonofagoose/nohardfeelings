@@ -1,4 +1,4 @@
-// Before anybody's name comes out: the fridge, and somebody reading the rules out loud.
+// Before anybody's name comes out: the fridge, and somebody telling everybody the rules.
 import { useState, useEffect, useMemo } from 'preact/hooks'
 import qrcode from 'qrcode-generator'
 import * as W from '../game/words.js'
@@ -49,13 +49,13 @@ function Stake({ v, act }) {
     <form class="own" onSubmit={(e) => { e.preventDefault(); act({ t: 'stake', text: own }) }}><input value={own} maxLength={40} onInput={(e) => set(e.target.value)} placeholder="Or type it" aria-label="Loser has to" /><Btn type="submit" k="small" disabled={!own.trim()}>Set it</Btn></form></fieldset>
 }
 
-// In one place, one phone has something to read and every other phone says to look at them.
+// In one place, somebody tells everybody how it works, like at any other game night. Every other phone says who's got the rules.
 export function Read({ v, me, name, act, conn }) {
   const fresh = (v.fresh || []).filter((x) => x !== v.reader), [here, setHere] = useState(false)
   useEffect(() => { knowsRules(true) }, [])
   if (v.you.far) return <Spot k="table" top={<><Big>{W.read.alone.big}</Big><p class="lead">{W.read.same(name(v.reader))}</p></>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
   if (v.reader === me) return <Spot k="table" top={<><Big>{fresh.length ? W.read.fresh(fresh.map(name)) : W.read.big}</Big>{conn.pretend && <p class="lead">{W.read.pretend}</p>}</>} foot={<><Btn k="go wide" onClick={() => act({ t: 'read' })}>{W.read.done}</Btn>{!conn.pretend && <Btn k="wide quiet" onClick={() => act({ t: 'pass' })}>{W.read.pass}</Btn>}</>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
-  return <Spot k="table" top={<><Big>{W.read.look(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small(name(v.reader))}</p></>} foot={!here && <button type="button" class="more" onClick={() => setHere(true)}>{W.read.here}</button>}>{here ? <figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure> : <div class="mid pop"><Raccoon mood="grin" /></div>}</Spot>
+  return <Spot k="table" top={<><Big>{W.read.got(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small}</p></>} foot={!here && <button type="button" class="more" onClick={() => setHere(true)}>{W.read.here}</button>}>{here ? <figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure> : <div class="mid pop"><Raccoon mood="grin" /></div>}</Spot>
 }
 // Everybody somewhere else reads it to themselves.
-export const Intro = ({ done }) => <Spot k="table" top={<Big>{W.read.alone.big}</Big>} foot={<Btn k="go wide" onClick={done}>{W.read.alone.ok}</Btn>}><figure class="note loud">{W.reading.slice(0, -1).map((l) => <p>{l}</p>)}</figure></Spot>
+export const Intro = ({ done }) => <Spot k="table" top={<Big>{W.read.alone.big}</Big>} foot={<Btn k="go wide" onClick={done}>{W.read.alone.ok}</Btn>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>

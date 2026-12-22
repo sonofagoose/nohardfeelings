@@ -8,7 +8,7 @@ export const move = (page) => page.evaluate(() => {
   const things = all('.thing'); if (things.length) return say(things[0], 'last words')
   const sure = all('.sure .btn.red'); if (sure.length) return say(sure[0], 'cut')
   const chop = all('.cutme'); if (chop.length) return document.querySelector('.cutting') ? null : say(any(chop), 'the Knife')
-  const ok = all('.foot > .btn').find((b) => /^(Okay|Fine|Go again|I said it|Done\. Pull three names|Okay, I’m caught up)$/.test(b.textContent)); if (ok) return say(ok, 'okay')
+  const ok = all('.foot > .btn').find((b) => /^(Okay|Fine|Go again|Done\. Pull three names|Okay, I’m caught up)$/.test(b.textContent)); if (ok) return say(ok, 'okay')
   const saves = all('.row .btn.go'); if (saves.length) return Math.random() < 0.3 ? say(any(all('.gotbtn')), 'told') : say(any(saves), 'saved')
   const floor = all('.floor .pair:not(.small) .btn, .floorish .pair:not(.small) .btn').filter((b) => /^(Grab it|Leave it)$/.test(b.textContent)); if (floor.length) return say(any(floor), 'tapped')
   const pk = all('.scene .picks .btn'); if (pk.length && !pk.some((b) => b.getAttribute('aria-pressed') === 'true')) return say(any(pk), 'picked')

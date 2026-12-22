@@ -22,11 +22,13 @@ The first button under that says “do the dishes.” She looks at the sink, she
 
 > **Both phones:** The Knife’s on the floor between you. You both leave it? **A point each.** One of you grabs it? **That one gets a point.** You both grab it? **The raccoon gets a point.** First to three. Loser has to do the dishes. If the raccoon wins, you both do.
 
-There’s a line for each of them to say. Dom does his with a hand on his heart, like he’s being sworn in. “I promise. And I’m telling you that before you ask.”
+Dom puts a hand on his heart, like he’s being sworn in. “I’m leaving it,” he says. “And I’m telling you that before you even asked.”
 
 “Mm-hm.”
 
-Hers says she’d never grab it, she’s got a bad wrist and a good heart. She doesn’t read it to him. She turns the phone around and lets him have it.
+“What are *you* doing?”
+
+“I’m leaving it, Dominic,” says Imani, the way you’d tell a dog it’s not the vet.
 
 They look down, and they each tap one.
 
@@ -38,7 +40,11 @@ They look down, and they each tap one.
 
 ## The second go, 6:51 PM
 
-Dom’s phone gives him something better. “If I grab it, you can have my car. It’s a bad car. That’s how sure I am.”
+The hand goes back on the heart. “If I grab it, you can have my van.”
+
+“It’s not your van.”
+
+“That’s how sure I am.”
 
 He leaves it. He means it, too. He just got caught and he’s being good.
 
@@ -52,11 +58,11 @@ So that’s what he does. Good to know.
 
 ## The third go, 6:52 PM
 
-One each, all three of them. Imani reads hers out in her work voice, the one for people who’ve kept their receipts in a shoebox. “We leave it, we’re both fine. I did the math. It’s two.”
+One each, all three of them. Imani uses her work voice, the one for people who’ve kept their receipts in a shoebox. “We both leave it, that’s two each. We leave it again, that’s three each. We both win. I did the math.”
 
 He believes it, because it’s a number.
 
-“I’m leaving it. I told my thumb,” says Dom. “My thumb’s on board.”
+“I’m leaving it. I’ve told my thumb,” says Dom, with his hand on his heart. “My thumb’s on board.”
 
 It really is.
 
@@ -66,9 +72,9 @@ It really is.
 
 “I did.”
 
-“You said it was TWO.”
+“You said two EACH.”
 
-“It is two.” She holds up her phone. “I’ve got two.”
+She holds up her phone. “I’ve got mine.”
 
 “You said you were leaving it!”
 
@@ -92,11 +98,11 @@ It’s the longest anybody’s been quiet.
 
 Imani’s working it out. Dom’s on one. He *has* to grab it, there’s no version of this where he doesn’t. If she grabs it too, the raccoon’s got three and she’s drying.
 
-“You’re my favorite person here,” she reads, “and I looked around.”
+“Look at this face,” says Dom. The hand’s back on the heart. “Would this face pick a knife up off that floor? *Look* at that floor.”
 
-“Would this face grab a knife off a floor?” says Dom. “It’s a dirty floor.”
+It’s a dirty floor. That’s also his.
 
-It is a dirty floor. That’s also his.
+“No,” says Imani, kindly. “I don’t think it would.”
 
 > **Dom’s phone:** You grabbed it. Imani left it. One point.
 
@@ -116,13 +122,13 @@ He sits down. He came in here to rob somebody and she held the door.
 
 Two, two, and two.
 
-His phone’s got a line for him about leaving the oven on. He doesn’t read it. It’s the first time all night he hasn’t.
+He doesn’t put his hand on his heart. It’s the first time all night he hasn’t.
 
 “Okay,” he says. “Okay, okay. Listen. We both leave it.”
 
 “Mm-hm.”
 
-“No, *listen*. We both leave it, that’s three and three. We both win. Nobody does the dishes.”
+“No, *listen*. That’s three and three. We both win. It’s your math! Nobody does the dishes.”
 
 “They’d just sit there.”
 
@@ -162,6 +168,7 @@ Odell drives and thinks about it.
 
 ## What it showed
 
+- **Their phones used to feed them lines.** The first time I played this, they each had something to say on the screen, a new one every go, and they read them to each other. The last go only got good when Dom didn’t read his. So nobody gets one now. There’s the three things that can happen and the two buttons, and after that there’s nothing to look at but each other.
 - **You could see which way a thumb went.** When I first played this, “Grab it” was red and always on the left, and these two were sitting across a kitchen table from each other. Imani didn’t need it, she’s got his face. Anybody else would’ve cheated. Now the two buttons look the same, and every phone puts them in its own order, a new one every time.
 - **The dishes only came up at the end.** The whole last go is about the sink, and nothing on either phone said so until it was over. What the loser has to do sits under the score now, the whole game, along with what happens if the raccoon wins.
 - **Nobody asked what anything meant.** It’s the same three lines that end every bigger game, so this is also how somebody learns the ending in seven minutes.

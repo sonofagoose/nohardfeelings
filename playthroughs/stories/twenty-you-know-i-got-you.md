@@ -48,7 +48,7 @@ Kelsey teaches art to little kids. She looks at that in her kitchen for a while.
 
 The raccoon counts at noon.
 
-> **Ray’s phone:** Here’s the Knife. Cut Kelsey or Wes. 10 people told you “I got you.” 7 meant it. Do it by 6 PM, or the raccoon does.
+> **Ray’s phone:** Here’s the Knife. Cut Kelsey or Wes. 10 people sent you “I got you.” 7 meant it. Do it by 6 PM, or the raccoon does.
 
 “GLORIA,” says Ray, from the garage. He’s holding it as far away as his arm goes. “Just tell me what to push.”
 
@@ -114,7 +114,7 @@ He’s got to be at work at two. He walks around the apartment for an hour and a
 
 Tasha’s on the front desk at a dentist’s office. Her phone’s under the counter at 8 percent.
 
-> **Tasha’s phone:** Theo has to cut you or Gloria. Beg. 9 people told you “I got you.” 2 meant it.
+> **Tasha’s phone:** Theo has to cut you or Gloria. 9 people sent you “I got you.” 2 meant it.
 
 Two. Well, she knows who one of them is.
 
@@ -220,7 +220,7 @@ On Thursday night the raccoon gets the wrong trash, and it’s got dead people i
 
 People have feelings about Tasha. Greg’s sent another voice memo. Nobody’s got anything against Fern, who’s been here for a day.
 
-> **Everybody’s phone:** Fern has the Knife, and can cut anybody. Beg.
+> **Everybody’s phone:** Fern has the Knife, and can cut anybody.
 
 Fern does the flowers for weddings. It’s a Friday, so there’s a wedding, and she’s up a ladder wiring eucalyptus to an arch. The iPad’s in the van, under a box of ribbon.
 
@@ -460,7 +460,7 @@ He gets to work at four minutes to two, and stops by the walk-in, and cuts Wes. 
 
 Then on Thursday Theo’s up again, because that’s who the dead picked. It’s him, Dom and Nadia, and at noon it’s Nadia.
 
-> **Dom’s phone:** Nadia has to cut you or Theo. Beg. Nadia can do it any second now.
+> **Dom’s phone:** Nadia has to cut you or Theo. Nadia can do it any second now.
 
 She can’t, though. She did twelve hours in intensive care last night. She’s asleep, and her phone’s set not to wake her till three. Dom begs for about ten minutes and then somebody’s boiler goes. Theo goes to work. For three hours nothing happens at all. By one o’clock most of them have forgotten there’s a Knife.
 
@@ -510,7 +510,7 @@ Saturday it’s Ray who’s got the Knife, and it’s Jonah or Bea.
 
 It’s lunchtime, so they’re all there, the four of them, at the kitchen table. Ray’s got his phone out at the end of his arm.
 
-> **Ray’s phone:** Here’s the Knife. Cut Jonah or Bea. 9 people told you “I got you.” 7 meant it. You told Jonah and Bea “I won’t cut you.” Somebody’s about to be disappointed.
+> **Ray’s phone:** Here’s the Knife. Cut Jonah or Bea. 9 people sent you “I got you.” 7 meant it. You told Jonah and Bea “I won’t cut you.” Somebody’s about to be disappointed.
 
 “Well, that’s not very nice,” says Ray.
 
@@ -612,13 +612,11 @@ For two weeks this was a thing you did by yourself on your lunch. Now it’s lou
 
 It’s Dom, Bea and Hollis, and it’s Dom, with eleven. He isn’t cutting Hollis. Nobody in that room is cutting Hollis.
 
-> **Dom’s phone:** Look at Bea. Say it. “No hard feelings.”
+“No hard feelings,” says Dom. He takes his hat off to say it.
 
-“No hard feelings,” says Dom.
+“That’s crazy,” says Bea. But she takes a bow. She got that from him. Then she gets up on the arm of the couch with her phone, and makes all of them wait for it.
 
-“That’s crazy,” says Bea. But she takes a bow. She got that from him. Then she stands on the arm of the couch and reads out her last words, and they’re about Nadia, who’d told her “I got you” and saved Dom.
-
-> **Kelsey’s phone:** Nadia’s got some explaining to do.
+> **Everybody’s phone:** Nadia’s got some explaining to do. Bea’s last words: Nadia tried to save Dom, after telling Bea “I got you.” That’s real.
 
 “yep,” writes Nadia, from a supply closet.
 
@@ -658,7 +656,7 @@ Then it’s Kelsey with the Knife. It’s Ray, or it’s Dom, who’s already on
 
 Dom gets up off the rug so he can take a bow. His last words are that Theo saved him, after telling his own father “I got you.”
 
-> **Ray’s phone:** Look at Theo. Theo’s got some explaining to do.
+> **Ray’s phone:** Theo’s got some explaining to do.
 
 “He’s my best FRIEND, Dad,” says Theo.
 
@@ -690,7 +688,7 @@ It goes all the way down.
 
 > **Kelsey’s phone:** Round 1. Caleb tried to save you, after telling Wes and Ray “I got you.”
 
-Under that there’s everything the two of them have said to each other in here in two weeks. It’s seven lines. Six are his. Hers is the second one. It says “I got you,” and it’s the only one that’s a lie.
+Under that there’s everything the two of them have said to each other in here in two weeks. It’s four lines. Three are his. Hers is the second one. It says “I got you,” and it’s the only one that’s a lie.
 
 “Kels?” says Theo. “You’ve got like forty seconds.”
 
@@ -698,17 +696,21 @@ Under that there’s everything the two of them have said to each other in here 
 
 “It has to be a true one,” says Priya. “It doesn’t say anything about nice.”
 
-> **Kelsey’s phone:** Read it out loud. Kelsey’s last words: Caleb tried to save me.
+She presses it.
 
-She hates reading things out loud. She reads it out loud. Then she says the part that isn’t on there. “He did it every time.”
+> **Everybody’s phone:** Kelsey’s last words: Caleb tried to save Kelsey. That’s real.
 
-> **Tasha’s phone:** Look at Caleb. Caleb’s actually nice.
+> **Tasha’s phone:** Caleb’s actually nice.
 
-“I’m not doing that,” says Tasha. She does it, though. They all do.
+“No,” says Tasha, to her phone. But she looks up at him. They all do.
 
-> **Caleb’s phone:** That’s you. Everybody thinks you’re nice now. Say it to everybody: That’s going on my dating profile.
+Kelsey could leave it there. She hates talking in front of people. Then she says the part that isn’t on there.
 
-That’s a good line. He’d have gotten a laugh with it. He puts the phone face down on his knee. Caleb’s got something to say to anybody who ever opened a door, and he doesn’t have anything.
+“He did it every time,” says Kelsey.
+
+> **Caleb’s phone:** That’s you. Everybody thinks you’re nice now. Got nothing?
+
+Caleb’s got something to say to anybody who ever opened a door. He puts the phone face down on his knee, and he’s got nothing.
 
 “I told you I got you,” he says, in the end.
 
@@ -716,9 +718,11 @@ That’s a good line. He’d have gotten a laugh with it. He puts the phone face
 
 ---
 
-> **Kelsey’s phone:** Read this out loud: It’s down to Ray and Hollis. The Knife’s on the floor. If they both leave it, they both win. If one of them grabs it, that one wins. If they both grab it, the dead win. All of us.
+> **Ray’s phone:** It’s you and Hollis. The Knife’s on the floor. You both leave it? You both win. One of you grabs it? That one wins. You both grab it? The dead win. All of them.
 
-So it’s two brothers in their sixties, one on a couch and one on a folding chair, and there’s eighteen dead people who need them both to grab it.
+So it’s two brothers in their sixties, one on a couch and one on a folding chair.
+
+> **Kelsey’s phone:** Make them both grab it. If they do, you win. All 18 of you.
 
 “It’s free,” says Tasha. “It’s a free knife.”
 
@@ -746,11 +750,13 @@ Ray blinks when he lies. Everybody in his family knows that, and there’s four 
 
 > **Hollis’s phone:** You and Ray both win. You both left it. Nobody’s going to believe this.
 
-Everybody groans, and then everybody says it. “No hard feelings.”
+Everybody groans.
+
+“No hard feelings,” says Hollis, to the whole room. He looks worried that there might be some.
 
 There’s a list on the last screen, and they read it out.
 
-> **Everybody’s phone:** Biggest liar: Simone. Said “I got you” 33 times. Meant it 17 times.
+> **Everybody’s phone:** Biggest liar: Simone. Sent “I got you” 33 times. Meant it 17 times.
 
 “That’s my RESUME,” says Simone.
 
@@ -796,6 +802,7 @@ It’s Bea. They’ve just unlocked the pouches.
 
 ## What it showed
 
+- **“He did it every time.”** That isn’t on anybody’s phone. Kelsey just says it. The first time I played the last night, the phones were telling all sixteen of them who to look at and what to say, and the three best things that happened were Tasha telling hers no, Kelsey saying the part that wasn’t on there, and Caleb turning his over. So none of them do that now. When you’re in the room, your phone tells you what just happened and leaves the rest to you.
 - **At two o’clock on a Wednesday one person out of nineteen was looking.** That’s what a normal hour is like in a game that lasts for days, so nothing runs out in the middle of one. The names come at eight at night, the count’s at noon, and the Knife’s good until six. Ren’s phone was in a drawer and Lorna’s was in a cup holder, and all they missed was finding out second.
 - **Tasha’s phone said “2 meant it.”** It never says who. She spent an hour and a half at that desk sure that she knew, and that’s most of what happened to her in the game.
 - **Wes told the truth on the second night, and it took thirteen days to get to the person it was about.** The dead can say anything, so nothing they say is worth much. That’s why each of them gets one thing that comes with “That’s real,” and only one.
@@ -804,7 +811,7 @@ It’s Bea. They’ve just unlocked the pouches.
 - **Greg came out of the wrong trash twice in a row.** The first time I played this one, he did, while Theo, Priya and Wes had never been in it. Now whoever hasn’t been in it goes first.
 - **Dom went ten rounds without coming up once.** Somebody coming back from the dead used to put every name back in the trash with them. Now it only fills up again when it’s empty.
 - **The dead picked Simone, and then Fern wandered off, and the game forgot what they’d picked.** A pick sticks now.
-- **Ray cut Nadia because she wasn’t in the room.** On the last night the game asks each person whether they’re there. Sixteen of them had something to say out loud. Nadia’s phone had a button that sent it.
+- **Ray cut Nadia because she wasn’t in the room.** On the last night the game asks each person whether they’re there. The ones who are can open their mouths, so their phones stay out of it. Nadia’s in a supply closet across town, so hers still comes up with something and sends it for her.
 - **Hollis’s phone said “Ray and you both win.”** Now you always come first. The same screen had Ray down as the one who’d cut the most people, with two. Five of them had cut two.
 - **Three people picked Kelsey for their last words.** There’s no rule for that. She’s the one who can’t lie, so it was always the best thing on the list.
 - **Kelsey’s phone had it the whole time.** What somebody really did, one line a round, started out as a way to look up who’d lied to you.
