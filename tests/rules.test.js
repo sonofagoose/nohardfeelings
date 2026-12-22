@@ -177,6 +177,7 @@ test('whoever’s phone it is comes first when it lists people', () => {
   assert.equal(W.winLine({ how: 'both', who: ['Ray', 'me'] }, false, N, 'me'), 'You and Ray both win.')
   assert.equal(W.fact({ who: 'Theo', saved: 'Ray', broke: ['Kelsey', 'me'] }, N), 'Theo tried to save Ray, after telling you and Kelsey “I got you.”')
   assert.equal(W.story({ k: 'wrong', up: ['Theo', 'me', 'Ren'] }, N), 'The raccoon got the wrong trash. You, Theo and Ren were in it.')
+  assert.equal(W.story({ k: 'knife', who: 'Theo', most: 1 }, N), 'Theo got the most saves, so Theo got the Knife.'); assert.equal(W.story({ k: 'knife', who: 'me', most: 1 }, N), 'You got the most saves, so you got the Knife.')
 })
 
 test('whoever cut the most people is only named when it isn’t half the room', () => {
@@ -312,4 +313,11 @@ test('the last night asks everybody whether they turned up', () => {
 test('a friend\'s phone puts you wherever your friend is', () => {
   const t = table(5), [a, b, c, d] = t.ids; t.act(a, { t: 'far', v: true }); t.go(); const { claim } = G.claim(t.room, { name: 'P1', by: b }, t.ctx)
   t.act(c, { t: 'claim', id: claim, ok: true }); t.act(d, { t: 'claim', id: claim, ok: true }); assert.ok(!G.view(t.room, c, t.ctx).people.find((p) => p.id === a).far)
+})
+test('if you weren’t looking, you still get told how somebody got the Knife', () => {
+  const read = (t) => t.room.feed.map((e) => W.story(e, (x) => G.seatOf(t.room, x).name, null)).filter(Boolean), name = (t, x) => G.seatOf(t.room, x).name
+  const t = table(6); t.go(); const [a, b, c, ...rest] = t.ids; set3(t, [a, b, c]); saveAll(t, Object.fromEntries([[a, b], [b, a], [c, a], ...rest.map((x) => [x, a])]))
+  assert.ok(read(t).includes(`${name(t, a)} got the most saves, so ${name(t, a)} got the Knife.`))
+  const f = tieUp(), [x, y] = f.ids; f.later(SHOW + 16 * SEC); f.act(x, { t: 'tap', v: 'grab' }); f.act(y, { t: 'tap', v: 'leave' })
+  assert.ok(read(f).includes(`${name(f, x)} got the Knife.`)); assert.ok(!read(f).some((l) => l.includes('most saves')))
 })

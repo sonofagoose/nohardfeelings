@@ -208,7 +208,7 @@ export function story(e, N, when) {
     case 'back': return `${c(e.who)} came back from the dead.`
     case 'tie': return `${row(e.who, N, true)} tied, and the Knife went on the floor.`
     case 'floor': return e.how === 'one' ? `${c(e.grab[0])} grabbed it.` : e.how === 'both' ? 'They both left it.' : e.grab.length > 1 ? 'More than one of them grabbed it.' : 'Nobody grabbed it.'
-    case 'knife': return `${c(e.who)} got the Knife.`
+    case 'knife': return e.most ? `${c(e.who)} got the most saves, so ${n(e.who)} got the Knife.` : `${c(e.who)} got the Knife.`
     case 'handed': return `${c(e.who)} couldn’t do it, and gave the Knife to the raccoon.`
     case 'unused': return `${c(e.who)} never used the Knife, so the raccoon did.`
     case 'cut': return e.how === 'knife' ? `${c(e.by)} cut ${n(e.who)}.` : e.how === 'floor' ? `So ${n(e.who)} got cut.` : e.chance ? `The raccoon cut ${n(e.who)}.` : `The dead told the raccoon to cut ${n(e.who)}.`
@@ -234,8 +234,8 @@ export const push = {
   hurryFloor: (o, when) => ['The Knife’s still on the floor.', `You and ${list(o)} have till ${when}. If you don’t tap anything, you left it.`],
   hurryKnife: (o, when) => ['You’ve still got the Knife.', `Cut ${o.length > 3 ? 'anybody' : list(o, 'or')} by ${when}, or the raccoon does it.`],
   tie: (o, when) => ['The Knife’s on the floor.', `You and ${list(o)} tied. Grab it or leave it${when ? ` by ${when}` : ''}.`], third: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, you’re cut.`],
-  knife: (o, when) => ['You’ve got the Knife.', `Cut ${o.length > 3 ? 'anybody' : list(o, 'or')}${when ? ` by ${when}` : ''}.`],
-  risk: (h, o) => [`${h}’s got the Knife.`, o.length === 1 ? `It’s you or ${o[0]}. Beg.` : 'It could be you. Beg.'],
+  knife: (o, when, grabbed) => ['You’ve got the Knife.', `${grabbed ? 'You grabbed it.' : 'You got the most saves.'} Cut ${o.length > 3 ? 'anybody' : list(o, 'or')}${when ? ` by ${when}` : ''}.`],
+  risk: (h, o, grabbed) => [`${h}’s got the Knife.`, `${h} ${grabbed ? 'grabbed it.' : 'got the most saves.'} ${o.length === 1 ? `It’s you or ${o[0]}. Beg.` : 'It could be you. Beg.'}`],
   raccoon: (when) => ['Who do I cut, boss?', `The raccoon’s waiting on the dead.${when ? ` Tell him by ${when}.` : ''}`],
   back: (n, me) => (me ? ['You’re back from the dead.', 'You’ve got the Knife. Cut anybody.'] : [`${n}’s back from the dead.`, 'With the Knife.']),
   cut: (line, me) => (me ? ['You’re dead.', `${line} Now you know everything.`] : [line, 'No hard feelings.']),

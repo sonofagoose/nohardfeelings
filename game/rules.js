@@ -296,7 +296,7 @@ function toKnife(room, id, ctx) {
   r.knife = id; room.stage = 'knife'; room.due = until(room, ctx, 'knife'); nudge(room, ctx)
   // whoever might get cut gets to beg first
   room.opens = r.times ? null : ctx.now + SHOW + spans(paceOf(room, ctx.now), living(room).length).beg
-  feed(room, ctx, 'knife', { who: id })
+  feed(room, ctx, 'knife', { who: id, ...(r.kind === 'cut' && !r.tie ? { most: 1 } : {}) })
   tell(room, 'knife', [id], { risk: options(room) })
   tell(room, 'risk', options(room), { who: id, risk: options(room) })
   if (seatOf(room, id).left) toRaccoon(room, ctx)
