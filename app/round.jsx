@@ -28,6 +28,8 @@ export function Save(g) {
   const small = back ? W.save.back.small + (dead || up ? '' : ' ' + W.save.back.dead) : up ? W.save.up.small(others.map(name)) : W.save.not.small
   // your name came out: your phone says so out loud, so everybody looks at the three of you
   useEffect(() => { if (up && !back) play('pop') }, [])
+  // once you've saved somebody, all that's left is begging, so what to say goes first
+  const plea = up && near && <Say key="plea" g={g} kind="plea" to="all" names={ab(others.map(name))} />
   const first = near && r.n === 1 && !done, hint = first ? W.save.up.hide : near && up && !back && r.n <= 2 && v.people.length >= 8 ? W.save.up.wave : null
   return (
     <Spot k={back ? 'back' : up ? 'up' : dead ? 'trash' : 'table'} top={<>
@@ -43,11 +45,12 @@ export function Save(g) {
         {up && !back && <div class="pair small"><Btn onClick={() => open({ k: 'beg' })}>{W.save.beg}</Btn><Btn onClick={() => open({ k: 'deal' })}>{W.deal.open}</Btn></div>}
         {up && back && <Btn k="wide" onClick={() => open({ k: 'beg' })}>{W.save.beg}</Btn>}
       </>}>
+      {done && plea}
       <div class="rows">{mixed(others, 'save' + v.game + r.n).map((id, i) => <div class="row" key={id}>
         <div class="rowname"><Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly" />{v.offers?.[id] && <p class="offer">“{v.offers[id] === 'spare' ? W.deal.spare : W.deal.cut(N(v.offers[id]))}”</p>}</div>
         <div class="acts">{!done && <Btn k="go" onClick={async () => { const x = await act({ t: 'save', who: id }); if (!x?.no) { setEdit(false); buzz(20) } }}>{W.save.save}<span class="sr"> {name(id)}</span></Btn>}
           <Btn class="gotbtn" onClick={() => open({ k: 'got', to: id })}>{v.mine.told.includes(id) ? '✓ ' : ''}{GOT}<span class="sr"> to {name(id)}</span></Btn></div></div>)}</div>
-      {up && near && <Say g={g} kind="plea" to="all" names={ab(others.map(name))} />}
+      {!done && plea}
       {done && tip && <p class="lead center">{tip}</p>}
       {done && TapMe}
       {last?.words?.fact && <LastWords r={last} name={name} N={N} small />}
@@ -116,8 +119,8 @@ export function Hold(g) {
       <div class={'chop n' + Math.min(4, opts.length)} ref={box}>
         {opts.map((id, i) => <button type="button" class={'cutme' + (cut === id ? ' cutting' : '')} disabled={wait} data-cut={id} key={id} onClick={() => { setAsk(id); above(id) }} aria-label={W.knife.cut(name(id))}><Slip name={name(id)} tilt={tilts[i % 6]} /><span class="half" aria-hidden="true"><Slip name={name(id)} tilt={tilts[i % 6]} /></span></button>)}
       </div>
-      {wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(opts.map(name), W.BEG[v.pace], opts.some(by))}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
-      {opts.length <= 4 && <div class={'blade' + (wait ? ' wait' : '')} ref={blade} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}><Knife /></div>}
+      <div class="grip">{wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(opts.map(name), W.BEG[v.pace], opts.some(by))}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
+      {opts.length <= 4 && <div class={'blade' + (wait ? ' wait' : '')} ref={blade} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}><Knife /></div>}</div>
     </Spot>
   )
 }

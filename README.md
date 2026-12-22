@@ -1,0 +1,38 @@
+# No Hard Feelings
+
+A game for 2 to 20 people who think they know each other.
+
+Three names come out of the trash. Everybody secretly saves one of them, and tells them all “I got you.” Whoever gets the most saves has to cut one of the other two, look right at them, and say “No hard feelings.”
+
+You play it in one room, on your own phones. Or with pen and paper, and a spoon.
+
+- **[The rules](RULEBOOK.md).** Seven lines you read out loud, and then everything else.
+- **[The games it came from](playthroughs/README.md).** Five of them written out like stories, who was playing, and where every rule, word and screen came from. They’re all made-up people. Nobody real has played it yet.
+
+## Running it
+
+```
+npm install
+npm run dev
+```
+
+Then open the address it gives you. A private window counts as somebody else’s phone.
+
+`npm run build:practice` makes a copy that doesn’t need a server. It’s you and up to nineteen pretend people, and it goes in `dist/`.
+
+`npm test` plays a few hundred games and checks that nobody’s phone ever got told something it shouldn’t have.
+
+## What’s where
+
+| | |
+| --- | --- |
+| `game/` | The rules, the clocks, and every word. No screens in here. |
+| `server/` | Looks after the games, and only sends each phone what that phone’s allowed to know. |
+| `app/` | What’s on your phone. |
+| `tests/` | The checks, and a few ways to look at every screen without finding seven friends. |
+| `playthroughs/` | How it got this way. |
+| `raw-material/` | The old game. This one replaced it. |
+
+## Putting it online
+
+It goes to [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev) by itself, every time something’s pushed here and the tests pass. It needs one thing first: a Cloudflare key, saved in this repo’s settings under **Secrets and variables → Actions** with the name `CLOUDFLARE_API_TOKEN`. Until that’s there, it runs the tests and stops.

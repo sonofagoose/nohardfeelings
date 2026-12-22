@@ -91,6 +91,8 @@ export function Play({ conn, onLeave, site, friend }) {
   // A sound comes out of the phone it's about. If that phone isn't in the room, one that is makes it instead. Practice only has the one.
   const here = v.people.filter((p) => p.here && !p.left && inRoom(p.id)), speaker = (here.find((p) => p.host) || here[0])?.id
   const rings = (...ids) => conn.pretend || !near || ids.includes(mine) || (speaker === mine && !ids.some((x) => here.some((p) => p.id === x)))
+  // with the Knife in your hand, or yours on the floor, what they're saying to you is already on the page
+  const heardIt = toast?.to === mine && !['got', 'deal', 'ask'].includes(toast.k) && (holder || (v.stage === 'floor' && r.kind !== 'duel' && r.tie.who.includes(mine)))
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
   const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
@@ -110,7 +112,7 @@ export function Play({ conn, onLeave, site, friend }) {
       {gap !== null && !slow && v.stage !== 'over' && <button type="button" class="strip" onClick={() => { open({ k: 'gone', from: gap }); setGap(null) }}>{W.slow.strip} <u>{W.slow.missed}</u></button>}
       <Asks {...g} />
       <Screen {...g} slow={slow} />
-      {toast && !hush && <button type="button" class="toast" role="status" onClick={() => { setToast(null); allRead(); open({ k: 'talk', to: toast.at }) }}><Magnet m={person[toast.from]?.magnet} /><span><b>{name(toast.from)}{toast.at === 'dead' ? ' to the dead' : ''}: </b>{toast.k === 'got' && <b>“I got you.” </b>}{toast.text}</span></button>}
+      {toast && !hush && !heardIt && <button type="button" class="toast" role="status" onClick={() => { setToast(null); allRead(); open({ k: 'talk', to: toast.at }) }}><Magnet m={person[toast.from]?.magnet} /><span><b>{name(toast.from)}{toast.at === 'dead' ? ' to the dead' : ''}: </b>{toast.k === 'got' && <b>“I got you.” </b>}{toast.text}</span></button>}
       {oops && <p class="oops" role="alert">{oops}</p>}
       {v.hold && <div class="shade hold"><div class="sheet"><Raccoon mood="boss" /><h2>{v.hold.by ? W.hold.on(N(v.hold.by, true)) : W.hold.nobody}</h2><Btn k="ink wide" onClick={() => act({ t: 'unhold' })}>{W.hold.go}</Btn></div></div>}
       {sheet && <Sheets {...g} sheet={sheet} close={() => open(null)} onLeave={onLeave} />}
