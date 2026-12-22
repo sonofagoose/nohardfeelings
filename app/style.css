@@ -176,7 +176,7 @@ button { touch-action: manipulation; }
 .happened { display: grid; gap: 1.1rem; font-size: 1.12rem; } .happened section { display: grid; gap: .35rem; }
 .known { display: grid; gap: .45rem; background: #ece7f3; border-radius: .9rem; padding: .75rem .95rem; } .known ul { display: grid; gap: .4rem; } .known .more { justify-self: start; padding: 0; } .sheet .opts { margin-top: .2rem; }
 .pickup { display: grid; gap: .5rem; }
-.peekbar { position: sticky; top: 0; z-index: 20; display: flex; gap: .4rem; align-items: center; overflow-x: auto; background: var(--ink); color: #fff; padding: .45rem .7rem; font-size: .95rem; white-space: nowrap; } .peekbar button { background: none; border: 2px solid #fff6; border-radius: 99px; color: #fff; padding: .3rem .75rem; min-height: 2.4rem; cursor: pointer; } .peekbar button[aria-pressed='true'] { background: #fff; color: var(--ink); } .peekbar .skip { margin-left: auto; background: var(--leaf); color: var(--ink); border-color: var(--leaf); font-weight: 700; }
+.peekbar { position: sticky; top: 0; z-index: 20; display: flex; gap: .4rem; align-items: center; overflow-x: auto; background: var(--ink); color: #fff; padding: .45rem .7rem; font-size: .95rem; white-space: nowrap; } .peekbar button { background: none; border: 2px solid #fff6; border-radius: 99px; color: #fff; padding: .3rem .75rem; min-height: 2.4rem; cursor: pointer; } .peekbar button[aria-pressed='true'] { background: #fff; color: var(--ink); } .peekbar .skip { margin-left: auto; position: sticky; right: 0; flex: none; background: var(--leaf); color: var(--ink); border-color: var(--leaf); font-weight: 700; box-shadow: 0 0 0 .45rem var(--ink), .8rem 0 0 .45rem var(--ink); }
 
 .reply { margin-top: .6rem; padding-top: .6rem; border-top: 2px dashed #1b142655; font-weight: 700; }
 .pop { animation: rise .5s cubic-bezier(.2, 1.4, .5, 1); } .shake { animation: shake .5s infinite; } .party .raccoon { animation: party .6s ease-in-out infinite alternate; }
@@ -233,6 +233,7 @@ button { touch-action: manipulation; }
 @media print { .noprint { display: none } .rulespage { padding: 0; max-width: none; font-size: 11pt } .rulespage h2 { break-after: avoid } .rulespage section > *, .rulespage li, .rulespage tr { break-inside: avoid } body { background: #fff } }
 .peekbar .dot { background: #ff2440; color: #fff; margin-left: .45rem }
 .peekbar ~ .spot, .peekbar ~ .app { min-height: calc(100 * var(--vh) - 3.3rem) }
+.peekbar ~ .app .toast { top: 3.45rem }
 .rulespage .note { box-shadow: none; border: 3px solid #1b1426; transform: none }
 
 /* Phones that stopped updating around 2020 don't put gaps between things, so this does. */
