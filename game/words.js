@@ -46,7 +46,7 @@ export const reading = [
 ]
 export const read = {
   big: 'Read this out loud.', done: 'Done. Pull three names', pass: 'Somebody else read it', fresh: (n) => `Read this to ${list(n)}.`,
-  look: (n) => `Look at ${n}.`, small: (n) => `Phone down. ${n}’s going to read you something short.`, rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
+  look: (n) => `Look at ${n}.`, small: (n) => `Phone down. ${n}’s going to read you something short.`, here: 'Can’t hear? Read it here.', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
   alone: { big: 'Here’s how this works.', ok: 'Okay' },
 }
 // In one room your phone hands you something and you say it. Anywhere else, it sends it.
@@ -76,7 +76,7 @@ export const save = {
   back: { up: 'You might be coming back. Get saved.', big: (u) => `${list(u)} are dead. Save one.`, small: 'Whoever gets the most saves is alive again, gets the Knife, and cuts anybody.', raccoon: 'The raccoon’s in the wrong trash.', dead: 'And they know what you did.' },
   save: 'Save', beg: 'Beg somebody', done: 'Done. Act natural.', peek: 'Hold to see who you saved', // one a round, once you've saved somebody and you're waiting
   tips: { 2: 'Somebody wants proof? Save them right in front of them. Then change it.', 3: 'Ask all three who they’d cut. Then compare notes.', 4: 'Tap “Everybody,” then a name. It remembers what they told you.' }, loudly: 'You can just say it, too. But then everybody hears.', saved: (n) => `You saved ${n}.`, change: 'Change it', means: '“I got you” means “I’m saving you.” Nobody checks. Until somebody’s dead.',
-  waiting: (n) => (n.length === 0 ? 'Everybody’s in. You can still change your mind.' : n.length > 3 ? `Waiting on ${n.length} people.` : `Waiting on ${list(n)}.`), onyou: 'Everybody’s waiting on you.', lastcall: 'Everybody’s in. Last chance to beg.',
+  waiting: (n) => (n.length === 0 ? 'Everybody’s in. You can still change your mind.' : n.length > 3 ? `Waiting on ${n.length} people.` : `Waiting on ${list(n)}.`), onyou: 'Everybody’s waiting on you.', lastcall: 'Everybody’s in. Last chance to beg.', nowait: 'They’re not waiting for you. Save somebody.', sigh: 'Most of you still haven’t saved anybody. He sighed, and gave you one more minute.',
 }
 const FEW = ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten']
 const NUM = ['Nobody', 'One person', 'Two people', 'Three people', 'Four people', 'Five people', 'Six people', 'Seven people', 'Eight people', 'Nine people', 'Ten people']

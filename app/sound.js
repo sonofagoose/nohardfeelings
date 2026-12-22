@@ -48,6 +48,8 @@ export const SOUNDS = {
   ding(c, o, t) { [[0, 1319], [0.13, 1760], [0.26, 2217]].forEach(([d, f]) => { tone(c, o, t + d, { f, peak: 0.3, long: 0.9 }); tone(c, o, t + d, { f: f * 2.01, peak: 0.1, long: 0.4 }) }) },
   // the raccoon would like a word
   chitter(c, o, t) { let a = t; for (let i = 0; i < 11; i++) { const f = 700 + Math.random() * 900; tone(c, o, a, { f, to: f * (Math.random() < 0.5 ? 1.7 : 0.6), type: 'square', peak: 0.34, long: 0.06, soft: 0.006 }); hiss(c, o, a, { f: f * 2, q: 4, peak: 0.5, long: 0.05 }); a += 0.055 + Math.random() * 0.035 + (i === 5 ? 0.13 : 0) } },
+  // everybody's waiting on this phone
+  knock(c, o, t) { [0, 0.17, 0.34].forEach((d) => { tone(c, o, t + d, { f: 520, to: 190, type: 'triangle', peak: 0.8, long: 0.09 }); hiss(c, o, t + d, { f: 1300, q: 1.2, peak: 0.7, long: 0.035 }) }) },
   // your name, out of the trash
   pop(c, o, t) { [0, 0.05, 0.09, 0.15].forEach((d) => hiss(c, o, t + d, { f: 2400 + Math.random() * 2600, q: 1.2, peak: 0.45, long: 0.045 })); tone(c, o, t + 0.2, { f: 330, to: 990, type: 'triangle', peak: 0.7, long: 0.16 }) },
   // the wrong trash, and there's something in it

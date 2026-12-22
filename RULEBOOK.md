@@ -71,11 +71,11 @@ If nobody’s dead yet, or the dead won’t say, the raccoon does it by luck.
 
 ## The trash
 
-A name that’s been pulled stays out of the trash until there are fewer than three names left in it. Then everybody who’s alive goes back in. The dead can pick you whether or not your name’s in there.
+A name that’s been pulled stays out until the trash is empty. Then everybody who’s alive goes back in. So if you haven’t been up yet, you’re next. The dead can pick you whether or not your name’s in there.
 
 When three people are left, all three are up.
 
-**The wrong trash.** Once a game, when the trash runs low and at least three people are dead, the raccoon gets the wrong trash and pulls three dead names. Everybody saves one of them. Whoever gets the most is alive again, gets the Knife, and cuts anybody who’s alive. If it’s a tie, luck decides.
+**The wrong trash.** Once a game, when there are fewer than three names left in the trash and at least three people are dead, the raccoon gets the wrong trash and pulls three dead names. Everybody saves one of them. Whoever gets the most is alive again, gets the Knife, and cuts anybody who’s alive. If it’s a tie, luck decides.
 
 ## The end
 
@@ -103,6 +103,7 @@ First to three. Decide before you start what the loser has to do. If you both ge
 - **Somebody has to go.** They’re dead, in a nice way.
 - **Somebody wanders off.** If they miss two counts in a row, they’re dead. They can still come back and be dead with everybody else.
 - **Somebody needs a minute.** Anybody can say “hold on,” and everything stops until anybody says “keep going.”
+- **Everybody’s yelling and nobody’s saving.** When time’s nearly up, the phones that haven’t saved anybody start knocking. If that’s most of you, the raccoon gives you one more minute. Once a round.
 - **You’re not done yelling.** Say so, and you get another minute before the next three names.
 - **Somebody’s phone dies.** Open the game on any other phone, type the code and the same name. Or share a friend’s phone and hand it back and forth: it’s in the menu. Either way, two other people have to say it’s really you.
 
@@ -131,11 +132,12 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 ## With pen and paper
 
 - **The trash:** everybody’s name on a slip, folded, in a cup. Pull three.
-- **Saving:** tear off a slip. Write who you’re saving on the outside and your own name on the inside, then fold it. When everybody’s is in, somebody reads the outsides out loud and nothing else.
-- **The envelope:** after every count, the slips go in the envelope. Only the dead open it. That’s how they know.
+- **Saving:** lay the three names in a row. One dot saves the first, two dots the second, three dots the third. Put your dots on the outside of a slip and your own name on the inside, and fold it. Dots, because somebody here knows your handwriting.
+- **Counting:** count the slips first, because somebody always forgets. Then somebody counts the dots out loud, and doesn’t open a thing.
+- **The envelope:** after every count, wrap the slips in a piece of paper with the three names on it, in order, and put it in the envelope. Only the dead open it. That’s how they know.
 - **Last words:** take one slip out of the envelope, read out both sides, and say who they’d told “I got you.”
 - **The Knife:** a spoon. Hold it when you say it.
-- **The floor:** put the spoon on the floor. Hands behind your backs. On three: a fist is grab it, an open hand is leave it.
+- **The floor:** put the spoon on the floor. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.
 - **Luck:** put the names in the cup and pull one.
 - **Taking forever?** Somebody dead keeps the time. They’ve got nothing else on.

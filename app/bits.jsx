@@ -13,6 +13,10 @@ export const dayTime = (ms, now = Date.now()) => C.dayTime(ms, now, undefined, L
 export const fullDay = (ms) => new Intl.DateTimeFormat(LANG, { weekday: 'long', month: 'long', day: 'numeric', hour: 'numeric', minute: '2-digit' }).format(ms)
 const mmss = (ms) => { const s = Math.ceil(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}` }
 export const tilts = [-3, 2.4, -1.4, 3, -2.2, 1.6]
+// Everybody's sitting right there, watching where your thumb goes. So every phone puts things in its own order.
+const orders = new Map()
+let whose = ''
+export const mixed = (ids, what) => { const k = whose + ' ' + what + ids; if (!orders.has(k)) orders.set(k, ids.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1])); return orders.get(k) }
 export const buzz = (p) => { try { navigator.vibrate?.(p) } catch {} }
 
 // The clock at the top, and what it's counting down to.
@@ -52,7 +56,6 @@ export function Sheet({ title, onClose, children, class: c = '' }) {
 // What you were typing when something happened is still there when you get back to it.
 // It belongs to whoever typed it, even when two people share a phone.
 const drafts = new Map()
-let whose = ''
 export const holding = (id) => { whose = id }
 export function useDraft(what) { const id = useRef(whose + ' ' + what).current, [t, set] = useState(drafts.get(id) || ''); return [t, (x) => { x ? drafts.set(id, x) : drafts.delete(id); set(x) }] }
 

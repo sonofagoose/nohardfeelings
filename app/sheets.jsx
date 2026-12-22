@@ -66,7 +66,7 @@ export function Happened({ feed, N, offset, newest }) {
   return <div class="happened">{(newest ? by.reverse() : by).map((x) => <section><h3>{x.n ? W.know.round(x.n) : 'Before that'}</h3>{x.lines.map((l) => <p>{l}</p>)}</section>)}</div>
 }
 
-const state = (p, { v, me, name }) => { const r = v.round; return p.left ? 'had to go' : !p.alive ? (p.late ? 'came late, so dead' : p.died?.how === 'knife' ? `cut by ${p.died.by === me ? 'you' : name(p.died.by)}, round ${p.died.n}` : p.died?.how === 'raccoon' ? `cut by the raccoon, round ${p.died.n}` : p.died?.how === 'floor' ? `cut, round ${p.died.n}` : p.died?.how === 'wander' ? 'wandered off' : 'dead') : r?.knife === p.id && v.stage === 'knife' ? 'has the Knife' : r?.up?.includes(p.id) && !['after', 'over'].includes(v.stage) ? 'up now' : p.back ? 'back from the dead' : p.trash ? 'name’s in the trash' : 'been up already' }
+const state = (p, { v, me, name }) => { const r = v.round; return p.left ? 'had to go' : !p.alive ? (p.late ? 'came late, so dead' : p.died?.how === 'knife' ? `cut by ${p.died.by === me ? 'you' : name(p.died.by)}, round ${p.died.n}` : p.died?.how === 'raccoon' ? `cut by the raccoon, round ${p.died.n}` : p.died?.how === 'floor' ? `cut, round ${p.died.n}` : p.died?.how === 'wander' ? 'wandered off' : 'dead') : r?.knife === p.id && v.stage === 'knife' ? 'has the Knife' : r?.up?.includes(p.id) && !['after', 'over'].includes(v.stage) ? 'up now' : p.back ? 'back from the dead' : p.trash ? 'still in the trash' : 'been up already' }
 
 function People(g) {
   const { v, me, mail, open } = g

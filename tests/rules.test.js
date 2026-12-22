@@ -101,7 +101,7 @@ test('coming late means you\'re dead, you know everything, and somebody has to o
   const t = table(5); t.go()
   const early = G.arrive(t.room, { name: 'Marcus' }, t.ctx).door; t.act(t.ids[0], { t: 'door', id: early, ok: true })
   assert.equal(G.seatOf(t.room, early).alive, true, 'still typing your name when it starts: nobody was counted yet, so you\'re in'); assert.ok(t.room.trash.includes(early))
-  t.due(); assert.ok(G.now3(t.room).counted)
+  while (!G.now3(t.room).counted) t.due()
   const { door } = G.arrive(t.room, { name: 'Fern' }, t.ctx)
   assert.equal(G.view(t.room, t.ids[1], t.ctx).doors[0].name, 'Fern'); t.act(t.ids[1], { t: 'door', id: door, ok: true })
   const v = G.view(t.room, door, t.ctx); assert.equal(v.you.alive, false); assert.equal(v.you.late, true); assert.ok(v.truth); while (t.room.stage !== 'save') t.due(); t.act(door, { t: 'save', who: G.now3(t.room).up[0] })
@@ -195,4 +195,33 @@ test('the rulebook says what the phones say', () => {
   assert.equal(spans('fast', 7).beg, 10 * SEC); assert.match(book, /ten seconds to beg/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
   assert.equal(G.TO, 3); assert.match(book, /First to three/); assert.equal(G.MOST, 20); assert.match(book, /2 to 20 people/)
   assert.ok(!/\bvot(e|ing)\b/i.test(book), 'you save somebody, you never vote')
+})
+
+test('nobody comes out of the trash twice before everybody has come out once', () => {
+  for (const n of [5, 7, 9, 12, 20]) for (let seed = 1; seed < 12; seed++) {
+    const t = table(n, { seed }), seen = {}; t.go()
+    for (let i = 0; i < 400 && t.room.stage !== 'over'; i++) {
+      const r = G.now3(t.room); if (r.kind !== 'cut') break
+      if (t.room.stage === 'save' && !seen[r.n]) { seen[r.n] = r.up; const on = G.living(t.room), k = (x) => Object.values(seen).filter((u) => u.includes(x)).length, c = on.map(k); assert.ok(Math.max(...c) - Math.min(...c) <= 1, `${n} people, round ${r.n}: ${c}`) }
+      t.later(Math.max(1000, G.nextAlarm(t.room) - t.ctx.now))
+    }
+    assert.ok(Object.keys(seen).length >= 2)
+  }
+})
+
+test('everybody talking and nobody saving gets one more minute, once', () => {
+  const t = table(7); t.go(); const r = G.now3(t.room), due = t.room.due
+  t.later(due - t.ctx.now + 1); assert.equal(t.room.stage, 'save'); assert.equal(r.sigh, true); assert.equal(G.view(t.room, t.ids[0], t.ctx).round.sigh, true)
+  t.later(MIN - 1000); assert.equal(t.room.stage, 'save'); t.later(2000); assert.notEqual(t.room.stage, 'save')
+  const u = table(7); u.go(); const q = G.now3(u.room); for (const id of u.ids.slice(0, 4)) u.act(id, { t: 'save', who: q.up.find((x) => x !== id) })
+  u.later(u.room.due - u.ctx.now + 1); assert.notEqual(u.room.stage, 'save', 'most of them have, so it goes on without the rest')
+})
+test('nobody waits for the dead', () => {
+  const t = table(5); t.go()
+  for (let i = 0; i < 200 && !G.dead(t.room).length; i++) t.later(Math.max(1000, G.nextAlarm(t.room) - t.ctx.now))
+  while (t.room.stage !== 'save') t.later(Math.max(1000, G.nextAlarm(t.room) - t.ctx.now))
+  const r = G.now3(t.room), d = G.dead(t.room)[0]
+  assert.ok(!G.view(t.room, t.ids[0], t.ctx).waiting.includes(d))
+  for (const id of G.living(t.room)) t.act(id, { t: 'save', who: r.up.find((x) => x !== id) })
+  assert.ok(t.room.due - t.ctx.now <= 45 * SEC); assert.equal(r.saves[d], undefined); assert.deepEqual(G.view(t.room, d, t.ctx).waiting, [])
 })

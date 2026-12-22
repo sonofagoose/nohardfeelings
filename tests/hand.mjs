@@ -1,0 +1,85 @@
+// Playing by hand. For every round I write down what each person's going to do, whatever might happen, and then the
+// real rules say what does. The plans are in playthroughs/by-hand, and this plays one of them again and says what happened.
+//   node tests/hand.mjs playthroughs/by-hand/seven.json [only the last so many lines]
+import { readFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
+import * as G from '../game/rules.js'
+import * as W from '../game/words.js'
+import { clockTime, dayTime, momentIn, SEC, MIN } from '../game/clock.js'
+
+const TZ = 'America/Chicago'
+export function playByHand(game) {
+const S = { now: 0, dice: 0, log: [], room: null }
+const rnd = () => { let a = (S.dice = (S.dice + 0x6d2b79f5) >>> 0); let t = Math.imul(a ^ (a >>> 15), a | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
+const ctx = () => ({ now: S.now, rnd, online: null }), ID = (n) => S.room.seats.find((s) => s.name === n)?.id, nm = (id) => (id === 'raccoon' ? 'the raccoon' : S.room.seats.find((s) => s.id === id)?.name)
+const say = (...x) => S.log.push(x.join(' ').trimEnd()), at = () => (S.room.days ? new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: '2-digit' }).format(S.now) : clockTime(S.now, TZ) + (S.now % MIN ? '' : ''))
+const act = (n, a) => { try { G.act(S.room, ID(n), a, ctx()); return true } catch (e) { if (e instanceof G.Nope) { S.log.push(`   ! ${n} ${JSON.stringify(a)} -> ${e.message}`); return false } throw e } }
+const later = (ms) => { S.now += ms; G.tick(S.room, ctx()) }, due = () => { S.now = Math.max(S.now, G.nextAlarm(S.room)); G.tick(S.room, ctx()) }
+const names = (l) => W.list(l.map(nm)), r = () => G.now3(S.room), first = (l, ok) => (Array.isArray(l) ? l : [l]).find((n) => ok.includes(ID(n)))
+function next() {
+  const x = r(); if (S.room.stage === 'over') return say(`${at()}  THE END: ${W.winLine(S.room.result, !!S.room.duel, nm)}`, S.room.duel ? JSON.stringify(Object.fromEntries(Object.entries(S.room.duel.score).map(([k, v]) => [nm(k), v]))) : '')
+  if (S.room.stage === 'rest') return say(`${at()}  everybody waits for the last night, ${dayTime(S.room.finale, S.now, TZ)}`)
+  const lost = x.lost?.length ? ` (gone: ${names(x.lost)})` : ''
+  if (x.kind === 'duel' || x.kind === 'last') return say(`${at()}  ${x.kind === 'last' ? 'THE LAST TWO' : `go ${x.n}`}: ${names(x.up)}, the Knife's on the floor${lost}`)
+  say(`${at()}  round ${x.n}, ${G.living(S.room).length} alive${lost}. ${x.kind === 'back' ? 'WRONG TRASH: ' : 'Up: '}${names(x.up)}${x.pick ? ` (the dead picked ${nm(x.pick)})` : ''}. Counts by ${S.room.days ? dayTime(S.room.due, S.now, TZ) : clockTime(S.room.due, TZ)}${x.kind === 'cut' ? `. Still in the trash: ${S.room.trash.map(nm).join(', ') || 'nobody'}` : ''}`)
+}
+{
+  const [d, t] = game.when.split('T'), [y, m, dd] = d.split('-').map(Number), [h, mi] = t.split(':').map(Number)
+  S.now = momentIn(TZ, y, m, dd, h, mi); S.dice = game.seed; S.room = G.create({ code: 'SOUPTAXI', now: S.now, tz: TZ })
+  for (const n of game.people) G.arrive(S.room, { name: n, tz: TZ }, ctx())
+  const host = game.people[0]; if (game.apart) act(host, { t: 'where', apart: true })
+  act(host, { t: 'go' }); say(`${at()}  ${host} starts it. ${S.room.seats.length} people.`)
+  if (S.room.stage === 'read') { later(50 * SEC); act(nm(S.room.reader), { t: 'read' }); say(`${at()}  ${host} has read it out loud.`) }
+  next()
+}
+for (const p of game.rounds) {
+  if (S.room.stage === 'over') break
+  const sleep = new Set(p.asleep || []), awake = (n) => !sleep.has(n)
+  for (const n of p.bye || []) { act(n, { t: 'bye' }); say(`${at()}  ${n} has to go`) }
+  for (const n of p.late || []) { const d = G.arrive(S.room, { name: n, tz: TZ }, ctx()); act(S.room.seats[0].name, { t: 'door', id: d.door, ok: true }); say(`${at()}  ${n} comes late, ${G.seatOf(S.room, d.door).alive ? 'and is in' : 'so is dead'}`) }
+  if (S.room.stage === 'save') {
+    const x = r(), up = x.up, ends = (p.talk || 75) * SEC; later(3 * SEC)
+    for (const [n, l] of Object.entries(p.got || {})) for (const to of l) { later(500); act(n, { t: 'got', to: ID(to), text: '', made: 1 }) }
+    for (const [n, d] of Object.entries(p.deal || {})) for (const [to, cut] of Object.entries(d)) { later(500); act(n, { t: 'deal', to: ID(to), cut: cut ? ID(cut) : null, text: cut ? W.deal.cut(cut) : W.deal.spare }) }
+    if (!S.room.days) later(ends)
+    for (const s of S.room.seats) { if (!awake(s.name) || s.left) continue; const n = s.name, want = first(p.save?.[n] ?? game.like?.[n] ?? [], up.filter((y) => y !== s.id)) || nm(up.filter((y) => y !== s.id)[Math.floor(rnd() * up.filter((y) => y !== s.id).length)]); act(n, { t: 'save', who: ID(want) }) }
+    const say1 = Object.entries(x.told).filter(([, l]) => l.length).map(([a, l]) => `${nm(a)} to ${names(l)}`).join('; '), say2 = Object.entries(x.deals).map(([a, d]) => `${nm(a)}: ${Object.entries(d).map(([to, c]) => `to ${nm(to)}, "${c === 'spare' ? "won't cut you" : 'cut ' + nm(c)}"`).join(', ')}`).join('; ')
+    if (say1) say(`   “I got you”: ${say1}`); if (say2) say(`   deals: ${say2}`)
+    while (S.room.stage === 'save') due()
+    const by = {}; for (const [a, b] of Object.entries(x.saves)) (by[b] ||= []).push(nm(a))
+    say(`${at()}  the count: ${up.map((u) => `${nm(u)} ${x.tally[u]}${by[u] ? ` (${by[u].join(', ')})` : ''}`).join('; ')}`)
+    if (x.kind === 'back') say(`   ${nm(x.knife)} is back from the dead`)
+  }
+  if (S.room.stage === 'floor') {
+    const x = r(), t = x.tie; if (x.kind === 'cut') say(`   the Knife's on the floor: ${names(t.who)}${t.third ? `. If they both leave it, ${nm(t.third)}'s cut` : ''}`)
+    S.now = Math.max(S.now, S.room.opens) + (p.floorTalk || 20) * SEC
+    for (const id of t.who) { const v = p.tap?.[nm(id)]; if (v && !t.how) act(nm(id), { t: 'tap', v }) }
+    while (S.room.stage === 'floor') due()
+    say(`${at()}  ${t.who.map((id) => `${nm(id)} ${t.taps[id] === 'grab' ? 'GRABBED it' : 'left it'}`).join(', ')}`)
+  }
+  if (S.room.stage === 'knife') {
+    const x = r(), h = nm(x.knife), plan = p.knife?.[h], ok = G.options(S.room); say(`${at()}  ${h} has the Knife over ${ok.length > 3 ? 'everybody' : names(ok)}`)
+    if (awake(h) || plan) { S.now = Math.max(S.now, S.room.opens || 0) + (p.holdTalk || 12) * SEC; if (plan === 'hand') { act(h, { t: 'hand' }); say(`${at()}  ${h} gives it to the raccoon`) } else act(h, { t: 'cut', who: ID(first(plan || [], ok) || nm(ok[Math.floor(rnd() * ok.length)])) }) } else { due(); say(`${at()}  ${h} never used it`) }
+  }
+  if (S.room.stage === 'raccoon') {
+    const ok = G.options(S.room); say(`${at()}  the raccoon asks the dead: ${names(ok)}`); later(12 * SEC)
+    for (const id of G.dead(S.room)) if (awake(nm(id)) && S.room.stage === 'raccoon') { const w = first(p.order?.[nm(id)] || p.order?.all || [], ok); if (w) act(nm(id), { t: 'order', who: ID(w) }) }
+    while (S.room.stage === 'raccoon') due(); const o = {}; for (const [a, b] of Object.entries(r().orders)) (o[nm(b)] ||= []).push(nm(a)); say(`   the dead say ${Object.entries(o).map(([a, l]) => `${a} (${l.join(', ')})`).join('; ') || 'nothing'}`)
+  }
+  if (S.room.stage === 'after' && !S.room.duel) {
+    const x = r(), d = nm(x.cut); say(`${at()}  ${d} IS CUT${x.how === 'knife' ? ` by ${nm(x.by)}` : x.how === 'raccoon' ? ` by the raccoon${x.chance ? ', by luck' : ''}` : ''}`)
+    const things = G.lastWordsList(S.room, x.cut), about = p.words?.[d]
+    say(`   what ${d} could show: ${things.slice(0, 6).map((f) => `[${f.id.split(':')[0]}] ${W.fact(f, (i) => nm(i))}`).join(' | ') || 'nothing'}`)
+    later(15 * SEC); const f = about === 'none' ? null : things.find((y) => !about || (nm(y.who) === (about.who || about) && (!about.n || about.n === y.n))) || things[0]
+    act(d, { t: 'words', fact: f ? f.id : 'none' }); say(`${at()}  last words: ${f ? W.fact(f, (i) => nm(i)) : 'none'}`)
+    for (const n of p.more ? [p.more].flat() : []) act(n, { t: 'more' })
+    later(6 * SEC)
+    if (S.room.stage === 'after' && G.picking(S.room)) { for (const id of G.dead(S.room)) if (awake(nm(id))) { const w = first(p.pick?.[nm(id)] || p.pick?.all || [], G.canPick(S.room)); if (w) act(nm(id), { t: 'pick', who: ID(w) }) } const o = {}; for (const [a, b] of Object.entries(x.picks)) (o[nm(b)] ||= []).push(nm(a)); say(`   the dead pick: ${Object.entries(o).map(([a, l]) => `${a} (${l.join(', ')})`).join('; ') || 'nobody'}`) }
+    const n = S.room.rounds.length; while (S.room.stage === 'after' && S.room.rounds.length === n) due()
+  } else if (S.room.stage === 'after') { say(`   ${JSON.stringify(Object.fromEntries(Object.entries(S.room.duel.score).map(([k, v]) => [nm(k), v])))}`); later(20 * SEC); for (const s of S.room.seats) act(s.name, { t: 'next' }) }
+  next()
+  if (S.room.stage === 'over' && !S.room.duel) { const a = G.awards(S.room), t = {}; for (const s of S.room.seats) { let said = 0, meant = 0; for (const y of S.room.rounds) if (y.counted) for (const q of y.told[s.id] || []) { said++; if (y.saves[s.id] === q) meant++ } if (said) t[s.name] = `${meant}/${said}` } say('   kept/said:', JSON.stringify(t), a.loyal ? `loyal: ${nm(a.loyal.id)} to ${nm(a.loyal.to)}` : '') }
+}
+return S
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(playByHand(JSON.parse(readFileSync(process.argv[2], 'utf8'))).log.slice(-(Number(process.argv[3]) || 1e6)).join('\n'))

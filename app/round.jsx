@@ -3,7 +3,7 @@ import { useState, useEffect, useRef, useMemo } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { list, GOT } from '../game/words.js'
 import { Raccoon, Knife, Can, Magnet } from './art.jsx'
-import { Big, Btn, Loud, Say, Slip, Spot, buzz, dayTime, reads, tilts, useLeft } from './bits.jsx'
+import { Big, Btn, Loud, Say, Slip, Spot, buzz, dayTime, mixed, reads, tilts, useLeft } from './bits.jsx'
 import { play } from './sound.js'
 
 const rest = (ids, me) => ids.filter((x) => x !== me)
@@ -26,21 +26,24 @@ export function Save(g) {
   const wait = v.waiting || [], done = mine && !edit, allIn = wait.length === 0
   const big = back ? (up ? W.save.back.up : W.save.back.big(others.map(name))) : up ? W.save.up.big : W.save.not.big(others.map(name))
   const small = back ? W.save.back.small + (dead || up ? '' : ' ' + W.save.back.dead) : up ? W.save.up.small(others.map(name)) : W.save.not.small
+  // your name came out: your phone says so out loud, so everybody looks at the three of you
+  useEffect(() => { if (up && !back) play('pop') }, [])
   const first = near && r.n === 1 && !done, hint = first ? W.save.up.hide : near && up && !back && r.n <= 2 && v.people.length >= 8 ? W.save.up.wave : null
   return (
     <Spot k={back ? 'back' : up ? 'up' : dead ? 'trash' : 'table'} top={<>
       {r.lost?.map((x) => <p class="tiny">{person[x]?.died?.how === 'bye' ? W.after.bye(name(x)) : W.after.wander(name(x))}</p>)}
       {v.tonight && <p class="tiny"><b>{W.slow.tonight}</b></p>}
+      {r.sigh && wait.length > 0 && <p class="tiny"><b>{W.save.sigh}</b></p>}
       {!back && r.pick && <p class="tiny">{r.pick === me ? W.save.up.picked : W.save.not.picked(name(r.pick))}</p>}
       <Big>{big}</Big><p class="lead">{small}</p></>}
       foot={<>
         {done ? <div class="did"><div><b>{W.save.done}</b><button type="button" class="peek" onPointerDown={() => setPeek(true)} onPointerUp={() => setPeek(false)} onPointerLeave={() => setPeek(false)} onContextMenu={(e) => e.preventDefault()} onKeyDown={(e) => (e.key === ' ' || e.key === 'Enter') && setPeek(true)} onKeyUp={() => setPeek(false)}>{peek ? W.save.saved(name(mine)) : W.save.peek}</button></div><Btn k="small" onClick={() => setEdit(true)}>{W.save.change}</Btn></div>
           : <p class="tiny">{hint && <b>{hint} </b>}{up ? W.save.up.one : (dead && !back ? W.save.dead + ' ' : '') + W.save.not.one}</p>}
-        <p class="waiting">{allIn ? (up && live ? W.save.lastcall : W.save.waiting([])) : wait.includes(me) && wait.length === 1 ? W.save.onyou : done || !dead ? W.save.waiting(rest(wait, me).map(name)) : ''}</p>
+        <p class="waiting">{allIn && dead && !mine ? W.save.nowait : allIn ? (up && live ? W.save.lastcall : W.save.waiting([])) : wait.includes(me) && wait.length === 1 ? W.save.onyou : done || !dead ? W.save.waiting(rest(wait, me).map(name)) : ''}</p>
         {up && !back && <div class="pair small"><Btn onClick={() => open({ k: 'beg' })}>{W.save.beg}</Btn><Btn onClick={() => open({ k: 'deal' })}>{W.deal.open}</Btn></div>}
         {up && back && <Btn k="wide" onClick={() => open({ k: 'beg' })}>{W.save.beg}</Btn>}
       </>}>
-      <div class="rows">{others.map((id, i) => <div class="row" key={id}>
+      <div class="rows">{mixed(others, 'save' + v.game + r.n).map((id, i) => <div class="row" key={id}>
         <div class="rowname"><Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly" />{v.offers?.[id] && <p class="offer">“{v.offers[id] === 'spare' ? W.deal.spare : W.deal.cut(N(v.offers[id]))}”</p>}</div>
         <div class="acts">{!done && <Btn k="go" onClick={async () => { const x = await act({ t: 'save', who: id }); if (!x?.no) { setEdit(false); buzz(20) } }}>{W.save.save}<span class="sr"> {name(id)}</span></Btn>}
           <Btn class="gotbtn" onClick={() => open({ k: 'got', to: id })}>{v.mine.told.includes(id) ? '✓ ' : ''}{GOT}<span class="sr"> to {name(id)}</span></Btn></div></div>)}</div>
@@ -165,7 +168,7 @@ export function Floor(g) {
     <Spot k={lie ? 'trash floorish' : 'floor'} top={<><Big>{big}</Big>{read ? <Loud lines={last ? W.aloud.last(t.who.map(name)) : W.aloud.tie({ who: t.who.map(name), third: t.third && name(t.third), nobody })} /> : lie ? <p class="lead">{W.floor.deadWhy(v.people.filter((p) => !p.alive).length)}</p> : <Rules rows={rows} />}{duel && <><p class="lead">{W.floor.first}</p><Score v={v} N={N} /></>}</>}
       foot={in_ ? (v.mine.tap ? <p class="waiting big2">{W.floor.done} {W.floor.waiting(others.map(name))}</p> : <>
         <p class="tiny">{W.floor.talk} {W.floor.noTap}</p>
-        <div class="pair"><Btn k="red" disabled={wait > 0} onClick={() => act({ t: 'tap', v: 'grab' })}>{W.floor.grab}</Btn><Btn disabled={wait > 0} onClick={() => act({ t: 'tap', v: 'leave' })}>{W.floor.leave}</Btn></div>
+        <div class="pair">{mixed(['grab', 'leave'], 'tap' + v.game + r.n).map((x) => <Btn k="ink" key={x} disabled={wait > 0} onClick={() => act({ t: 'tap', v: x })}>{W.floor[x]}</Btn>)}</div>
         {wait > 0 && <p class="waiting">{W.floor.wait}. 0:{String(wait).padStart(2, '0')}</p>}</>)
         : t.third === me && <p class="tiny">{W.floor.third}</p>}>
       <div class={'tiles' + (in_ ? ' tight' : ' short')}><div class="lino" /><Slip name={name(t.who[0])} you={t.who[0] === me} tilt={-5} class="left" /><Knife class="onfloor" /><Slip name={name(t.who[1])} you={t.who[1] === me} tilt={4} class="right" />{three && <Slip name={name(t.who[2])} you={t.who[2] === me} tilt={-2} class="mid3" />}</div>
@@ -199,7 +202,7 @@ export function Boss(g) {
   const up = v.risk.includes(me), others = rest(v.risk, me)
   if (dead) return <Spot k="trash" top={<><Big>{W.raccoon.dead}</Big><p class="lead">{why} {W.raccoon.deadSmall}</p></>} foot={<Btn k="wide" onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}>
     <div class="bossrow"><Raccoon mood="boss" vest paws={false} /><Knife class="his" /></div>
-    <div class="picks">{v.risk.map((id) => <Btn k={v.mine.order === id ? 'red' : ''} aria-pressed={v.mine.order === id} onClick={() => act({ t: 'order', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></Spot>
+    <div class="picks">{mixed(v.risk, 'boss' + v.game + r.n).map((id) => <Btn k={v.mine.order === id ? 'red' : ''} aria-pressed={v.mine.order === id} onClick={() => act({ t: 'order', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></Spot>
   return <Spot k={up ? 'risk' : 'table'} top={<><Big>{up ? (v.risk.length > 3 ? W.raccoon.youAll : W.raccoon.you(others.map(name))) : W.raccoon.living}</Big><p class="lead">{why} {up ? W.raccoon.youSmall : W.raccoon.livingSmall(v.risk.map(name))}</p></>}>
     <div class="bossrow"><Raccoon mood="boss" paws={false} /><Knife class="his" /></div>
     <Say g={g} kind={up ? 'bribe' : 'stir'} k="beg" to="dead" names={ab((up ? others : v.risk).slice(0, 2).map(name), seat)} /></Spot>

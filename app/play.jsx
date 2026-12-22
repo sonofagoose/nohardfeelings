@@ -8,6 +8,7 @@ import { Boss, Count, Floor, FloorShow, Hold, Point, Risk, Save, Watch, Wrong } 
 import { After, Dying, End, Rest } from './after.jsx'
 import { Happened, Sheets } from './sheets.jsx'
 import { knowsRules, seenIn, keepSeen } from './net.js'
+import { play } from './sound.js'
 import { TapMe, useTaps } from './taps.jsx'
 
 // Is there something this person hasn't done yet?
@@ -56,6 +57,13 @@ export function Play({ conn, onLeave, site, friend }) {
   useWake(v && v.pace !== 'days' && !['lobby', 'over'].includes(v?.stage))
   const mine = v?.you.id, r = v?.round, holder = r?.knife === mine && v?.stage === 'knife', risky = v?.stage === 'knife' && v.risk?.includes(mine)
   useEffect(() => { if (holder) buzz([60, 40, 160]); else if (risky) buzz([30, 30, 30, 30, 200]) }, [holder, risky])
+  // Time's nearly up and it's waiting on you: your phone knocks, and everybody finds out whose it is.
+  const late = v && !v.hold && !['days', 'slow'].includes(v.pace) && v.stage !== 'after' && owes(v) ? v.due : null
+  useEffect(() => {
+    if (!late) return
+    const left = late - Date.now() - (st.offset || 0), t = [20e3, 10e3, 4e3].filter((x) => x < left).map((x) => setTimeout(() => { play('knock'); buzz([60, 80, 60, 80, 60]) }, left - x))
+    return () => t.forEach(clearTimeout)
+  }, [late])
   // The count's the count, so whatever you had open gets out of the way. What you were typing keeps.
   useEffect(() => { if (sheetRef.current && !['menu', 'how', 'book', 'keep', 'kick', 'magnet'].includes(sheetRef.current.k)) open(null) }, [v?.game, r?.n, !!r?.tally, !!r?.tie?.how, v?.stage === 'over'])
   // back from wandering off, or from saying bye

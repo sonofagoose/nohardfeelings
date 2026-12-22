@@ -46,10 +46,10 @@ function Stake({ v, act }) {
 
 // In one place, one phone has something to read and every other phone says to look at them.
 export function Read({ v, me, name, act }) {
-  const fresh = (v.fresh || []).filter((x) => x !== v.reader)
+  const fresh = (v.fresh || []).filter((x) => x !== v.reader), [here, setHere] = useState(false)
   useEffect(() => { knowsRules(true) }, [])
   if (v.reader === me) return <Spot k="table" top={<Big>{fresh.length ? W.read.fresh(fresh.map(name)) : W.read.big}</Big>} foot={<><Btn k="go wide" onClick={() => act({ t: 'read' })}>{W.read.done}</Btn><Btn k="wide quiet" onClick={() => act({ t: 'pass' })}>{W.read.pass}</Btn></>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
-  return <Spot k="table" top={<><Big>{W.read.look(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small(name(v.reader))}</p></>}><div class="mid pop"><Raccoon mood="grin" /></div></Spot>
+  return <Spot k="table" top={<><Big>{W.read.look(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small(name(v.reader))}</p></>} foot={!here && <button type="button" class="more" onClick={() => setHere(true)}>{W.read.here}</button>}>{here ? <figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure> : <div class="mid pop"><Raccoon mood="grin" /></div>}</Spot>
 }
 // Everybody somewhere else reads it to themselves.
 export const Intro = ({ done }) => <Spot k="table" top={<Big>{W.read.alone.big}</Big>} foot={<Btn k="go wide" onClick={done}>{W.read.alone.ok}</Btn>}><figure class="note loud">{W.reading.slice(0, -1).map((l) => <p>{l}</p>)}</figure></Spot>

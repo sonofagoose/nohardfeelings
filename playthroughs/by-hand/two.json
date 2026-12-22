@@ -1,0 +1,8 @@
+{"people": ["Imani", "Dom"], "when": "2027-01-13T18:50", "seed": 11, "rounds": [
+  {"tap": {"Imani": "grab", "Dom": "grab"}, "floorTalk": 25},
+  {"tap": {"Imani": "leave", "Dom": "leave"}, "floorTalk": 40},
+  {"tap": {"Imani": "grab", "Dom": "leave"}, "floorTalk": 30},
+  {"tap": {"Imani": "grab", "Dom": "grab"}, "floorTalk": 35},
+  {"tap": {"Imani": "leave", "Dom": "grab"}, "floorTalk": 45},
+  {"tap": {"Imani": "grab", "Dom": "leave"}, "floorTalk": 60}
+]}
