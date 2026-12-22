@@ -172,6 +172,11 @@ test('proving you saved somebody who had nothing to do with it puts nobody on th
   for (const x of t.ids) assert.throws(() => t.act(x, { t: 'explain', text: 'hm' }), /late/)
 })
 
+test('a line that only works with two names isn’t handed out when the Knife’s over everybody', () => {
+  const back = W.linesFor('ghost', { h: 'Fern' }), two = W.linesFor('ghost', { h: 'Fern', a: 'Wes', b: 'Bea' })
+  assert.ok(back.length >= 5); assert.ok(!back.some((l) => /those two|One of them|\{/.test(l))); assert.ok(two.some((l) => /those two/.test(l)))
+})
+
 test('at the end it names whoever saved somebody every time: cut for it first, then a gang, then one nobody noticed', () => {
   const round = (n, up, saves, x = {}) => ({ n, kind: 'cut', counted: true, up: up.split(''), saves: Object.fromEntries(saves.split(' ').map((s) => s.split(''))), told: {}, ...x })
   const room = { seats: 'abcdefg'.split('').map((id) => ({ id })), mail: [], rounds: [round(1, 'bex', 'ab ce de fe ge eb'), round(2, 'bgy', 'ab cb dg fg eb'), round(3, 'egz', 'ce de fg gz ae'), round(4, 'xyz', 'ax bx')] }
