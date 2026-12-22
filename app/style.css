@@ -19,6 +19,7 @@ body[data-spot~='lid'] { --wall: #a9bccb; }
 h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote, fieldset { margin: 0; padding: 0; border: 0; }
 ul, ol { list-style: none; }
 button, input { font: inherit; color: inherit; }
+button { touch-action: manipulation; }
 :focus-visible { outline: 4px solid #2176ff; outline-offset: 2px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 

@@ -1,3 +1,5 @@
+> Everything in this folder is about an older game with the same name. The rules now are in [RULEBOOK.md](../RULEBOOK.md).
+
 # Raw material
 
 Nothing in this folder is decided. It's what earlier sessions made, kept so the next one can look through it. Keep it, change it or throw it out. `HANDOFF.md` at the top of the repo says what is decided.

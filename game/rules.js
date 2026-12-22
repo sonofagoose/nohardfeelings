@@ -477,6 +477,9 @@ const acts = {
 function letIn(room, d, ctx) {
   if (room.stage === 'lobby') { sit(room, d, ctx, false); return }
   if (room.duel || room.stage === 'over') { toLobby(room); sit(room, d, ctx, false); return }
+  // still typing their name when somebody tapped Start: nobody's been counted yet, so they're in
+  const r = cur(room)
+  if (r.n === 1 && r.kind === 'cut' && !r.counted) { sit(room, d, ctx, false); room.trash.push(d.id); return feed(room, ctx, 'joined', { who: d.id }) }
   sit(room, d, ctx, true)
   feed(room, ctx, 'late', { who: d.id }); tell(room, 'late', [d.id], {})
 }

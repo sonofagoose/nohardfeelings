@@ -95,9 +95,13 @@ test('miss two counts in a row and you wander off, but you can still do dead thi
   const d = G.seatOf(t.room, z).died; assert.ok(['wander', 'knife', 'raccoon', 'floor'].includes(d.how))
 })
 test('coming late means you\'re dead, you know everything, and somebody has to open the door', () => {
-  const t = table(5); t.go(); const { door } = G.arrive(t.room, { name: 'Fern' }, t.ctx)
+  const t = table(5); t.go()
+  const early = G.arrive(t.room, { name: 'Marcus' }, t.ctx).door; t.act(t.ids[0], { t: 'door', id: early, ok: true })
+  assert.equal(G.seatOf(t.room, early).alive, true, 'still typing your name when it starts: nobody was counted yet, so you\'re in'); assert.ok(t.room.trash.includes(early))
+  t.due(); assert.ok(G.now3(t.room).counted)
+  const { door } = G.arrive(t.room, { name: 'Fern' }, t.ctx)
   assert.equal(G.view(t.room, t.ids[1], t.ctx).doors[0].name, 'Fern'); t.act(t.ids[1], { t: 'door', id: door, ok: true })
-  const v = G.view(t.room, door, t.ctx); assert.equal(v.you.alive, false); assert.equal(v.you.late, true); assert.ok(v.truth); t.act(door, { t: 'save', who: G.now3(t.room).up[0] })
+  const v = G.view(t.room, door, t.ctx); assert.equal(v.you.alive, false); assert.equal(v.you.late, true); assert.ok(v.truth); while (t.room.stage !== 'save') t.due(); t.act(door, { t: 'save', who: G.now3(t.room).up[0] })
   const no = G.arrive(t.room, { name: 'Stranger' }, t.ctx); t.act(t.ids[2], { t: 'door', id: no.door, ok: false }); assert.equal(G.seatOf(t.room, no.door), undefined)
 })
 test('a new phone needs two people who say it\'s really you, one no stops it, and your old phone can answer alone', () => {
