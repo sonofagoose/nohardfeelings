@@ -9,7 +9,8 @@ const quiet = () => { try { return localStorage.getItem(QUIET) === '1' } catch {
 const setQuiet = (on) => { try { on ? localStorage.setItem(QUIET, '1') : localStorage.removeItem(QUIET) } catch {} }
 export const onHome = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true
 const apple = /iP(hone|ad|od)/.test(agent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1)
-const able = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window
+// some browsers won't even let a page look
+const able = () => { try { return !!navigator.serviceWorker && 'PushManager' in window && 'Notification' in window } catch { return false } }
 // ask: we can. home: not until it's on the Home Screen. inside: it's open in some other app. no: they said no. cant: it can't.
 const might = () => (able() ? (Notification.permission === 'denied' ? 'no' : 'ask') : /FBAN|FBAV|Instagram|Snapchat|TikTok|musical_ly|Line\/|; wv\)/.test(agent) || (apple && !onHome() && !/Safari\//.test(agent)) ? 'inside' : apple && !onHome() ? 'home' : 'cant')
 

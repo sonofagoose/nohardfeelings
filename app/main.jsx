@@ -126,5 +126,5 @@ function Practice({ name, n, days, home }) {
   return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Look at</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'your phone' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }
 
-if (SERVER && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {})
+try { if (SERVER) navigator.serviceWorker?.register('/sw.js').catch(() => {}) } catch {}
 render(<App />, document.getElementById('app'))

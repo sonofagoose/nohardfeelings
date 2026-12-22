@@ -166,6 +166,7 @@ They came from thinking about it. If real people trip over one of them, it shoul
 - **It only asks if you’re all in one place when there’s nine or more of you.** Eight people are in a kitchen. Twenty could be anywhere.
 - **The dead can’t pick the same person twice running.** They’d do it, too.
 - **Practice with pretend people.** So you can see what it is before you’ve talked anybody into it.
+- **It says “the raccoon,” every time.** Your phone used to buzz at work and say “He counts at noon.” Who does?
 - **One tip a round,** for the three rounds after the first one. Never two.
 - **Strangers.** The old codes were short enough to guess. There’s about seven thousand of these, so forty wrong guesses gets you told to wait ten minutes, and once a game’s going somebody inside has to let you in.
 - **How long it says it’ll take.** That’s a guess.

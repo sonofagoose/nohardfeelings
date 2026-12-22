@@ -29,6 +29,7 @@ button { touch-action: manipulation; }
 
 .app, .home, .form { max-width: 30rem; margin: 0 auto; }
 .app { min-height: calc(100 * var(--vh)); display: flex; flex-direction: column; }
+.hush { visibility: hidden; }
 .bar { display: flex; align-items: center; gap: .6rem; padding: calc(.55rem + env(safe-area-inset-top)) .9rem .35rem; }
 .code { font: 400 .95rem/1 var(--letters); opacity: .75; }
 .tools { margin-left: auto; display: flex; gap: .4rem; }
@@ -192,15 +193,21 @@ button { touch-action: manipulation; }
 @keyframes chopL { to { transform: translate(-26px, -10px) rotate(-11deg); } }
 @keyframes chopR { to { transform: translate(26px, 16px) rotate(12deg); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
-@media (max-height: 760px) { .scene .loud { font-size: 1.18rem; gap: .6rem; } .square.huge { width: min(46vw, 11rem); } }
+@media (max-height: 760px) { .scene .loud { font-size: 1.18rem; gap: .6rem; } .square.huge { width: min(46vw, 11rem); } .chop.n2 { grid-template-columns: 1fr 1fr; gap: .4rem; padding: 1.1rem .6rem 1.2rem; } .chop.n2::after { display: none; } .chop.n2 .nm.long { font-size: 1.3rem; } .chop.n2 .slip { padding-left: .7rem; padding-right: .7rem; } }
 /* short phones: the thing you have to do comes before the drawing of it */
 @media (max-height: 700px) {
   .raccoon { width: 9rem; } .scene { padding: .75rem 1.1rem; gap: .7rem; } .wall { padding: .2rem 1.1rem .7rem; } .foot { padding: .6rem 1.1rem calc(.7rem + env(safe-area-inset-bottom)); gap: .45rem; } .lead { margin-top: .35rem; font-size: 1.06rem; }
   .rows { gap: .7rem; } .row { grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; } .acts { flex-direction: row; gap: .45rem; } .acts .btn { padding: .4rem .7rem; font-size: 1rem; white-space: nowrap; } .row .nm { font-size: 1.75rem; } .row .nm.long { font-size: 1.3rem; } .row .slip { padding: .45rem .7rem .55rem; }
   .chop { padding: .8rem; gap: .8rem; } .chop .nm { font-size: 1.9rem; } .chop.n4 .nm { font-size: 1.5rem; } .blade { width: 3.7rem; margin-top: -.2rem; } .dragme { font-size: 1rem; }
   .swing { width: 2.5rem; } .hanging { padding: 0; } .line blockquote { font-size: 1.5rem; line-height: 1.8rem; background: none; }
+  .scene .loud { font-size: 1.08rem; line-height: 1.26; gap: .42rem; padding-top: .8rem; padding-bottom: .9rem; }
   .tiles.tight { display: none; } .tiles.short { min-height: 8rem; } .onboard { padding: .4rem 0; gap: .7rem; }
 }
+
+/* narrow phones: a long name shrinks before it snaps in half */
+@media (max-width: 374px) { .row .nm.long { font-size: 1.4rem; } .row .slip { padding-left: .8rem; padding-right: .8rem; } }
+@media (max-width: 374px) and (max-height: 700px) { .row .nm.long { font-size: 1.15rem; } .row .slip { padding-left: .6rem; padding-right: .6rem; } }
+@media (max-width: 340px) { .row .nm.long { font-size: 1rem; } .row .slip { padding-left: .5rem; padding-right: .5rem; } .acts .btn { padding: .4rem .5rem; font-size: .95rem; } }
 
 /* "Tap me when it's my turn" */
 .tapme { display: grid; gap: 0.6rem; max-width: 26rem; margin: 0.4rem auto 0; padding: 0.9rem 1rem; background: #fff; color: #1b1426; border-radius: 0.35rem 1.1rem 0.5rem 0.9rem; box-shadow: 0 0.25rem 0 rgb(27 20 38 / 0.25); text-align: center; transform: rotate(-0.6deg) }
@@ -222,7 +229,7 @@ button { touch-action: manipulation; }
 .peekbar .asking { flex: 1; font-size: 0.95rem }
 @media print { .noprint { display: none } .rulespage { padding: 0; max-width: none; font-size: 11pt } .rulespage h2 { break-after: avoid } .rulespage section > *, .rulespage li, .rulespage tr { break-inside: avoid } body { background: #fff } }
 .peekbar .dot { background: #ff2440; color: #fff; margin-left: .45rem }
-.peekbar ~ .spot { min-height: calc(100 * var(--vh) - 3.3rem) }
+.peekbar ~ .spot, .peekbar ~ .app { min-height: calc(100 * var(--vh) - 3.3rem) }
 .rulespage .note { box-shadow: none; border: 3px solid #1b1426; transform: none }
 
 /* Phones that stopped updating around 2020 don't put gaps between things, so this does. */

@@ -78,7 +78,7 @@ export function Count(g) {
 }
 
 // ---------- the Knife ----------
-const Inbox = ({ mail, r, me, name, person }) => { const m = mail.filter((x) => x.n === r.n && x.to === me && !['got', 'deal', 'ask'].includes(x.k)).slice(-3); return m.length ? <ul class="inbox">{m.map((x) => <li key={x.i}><Magnet m={person[x.from]?.magnet} /><span><b>{name(x.from)}: </b>{x.text}</span></li>)}</ul> : null }
+const Inbox = ({ mail, r, me, name, person, most = 3 }) => { const m = mail.filter((x) => x.n === r.n && x.to === me && !['got', 'deal', 'ask'].includes(x.k)).slice(-most); return m.length ? <ul class="inbox">{m.map((x) => <li key={x.i}><Magnet m={person[x.from]?.magnet} /><span><b>{name(x.from)}: </b>{x.text}</span></li>)}</ul> : null }
 const Ten = ({ left }) => <span class="ten" role="timer" key={left}>{left > 59 ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : left}</span>
 
 export function Hold(g) {
@@ -112,7 +112,7 @@ export function Hold(g) {
       foot={ask === 'hand' ? <div class="sure"><p>{W.knife.handWarn(name(me), nobody)}</p><Btn k="ink" onClick={() => act({ t: 'hand' })}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(null)}>{W.knife.no}</Btn></div>
         : ask ? <div class="sure"><p>{W.knife.sure(name(ask))}</p><Btn k="red" onClick={() => doCut(ask)}>{W.knife.cut(name(ask))}</Btn><Btn onClick={() => { setAsk(null); above(null) }}>{W.knife.no}</Btn></div>
           : <Btn k="wide quiet" disabled={wait} onClick={() => setAsk('hand')}>{W.knife.hand}</Btn>}>
-      <Inbox mail={mail} r={r} me={me} name={name} person={person} />
+      <Inbox mail={mail} r={r} me={me} name={name} person={person} most={v.pace === 'days' ? 3 : 1} />
       <div class={'chop n' + Math.min(4, opts.length)} ref={box}>
         {opts.map((id, i) => <button type="button" class={'cutme' + (cut === id ? ' cutting' : '')} disabled={wait} data-cut={id} key={id} onClick={() => { setAsk(id); above(id) }} aria-label={W.knife.cut(name(id))}><Slip name={name(id)} tilt={tilts[i % 6]} /><span class="half" aria-hidden="true"><Slip name={name(id)} tilt={tilts[i % 6]} /></span></button>)}
       </div>
@@ -196,7 +196,7 @@ export function Point({ v, act, name, N, me }) {
 // ---------- the raccoon has the Knife ----------
 export function Boss(g) {
   const { v, act, name, me, open } = g
-  const r = v.round, dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(name(r.handed)) : r.unused ? W.raccoon.why.unused(name(r.unused)) : r.tie?.who.length === 3 ? W.raccoon.why.three : W.raccoon.why.tie, n = {}, seat = v.people.findIndex((p) => p.id === me)
+  const r = v.round, dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(name(r.handed)) : r.unused ? W.raccoon.why.unused(name(r.unused)) : r.tie?.who.length === 3 ? W.raccoon.why.three(Object.values(r.tie.taps || {}).filter((x) => x === 'grab').length) : W.raccoon.why.tie, n = {}, seat = v.people.findIndex((p) => p.id === me)
   useEffect(() => { if (dead) play('chitter') }, [])
   if (dead) for (const x of Object.values(v.orders || {})) n[x] = (n[x] || 0) + 1
   const up = v.risk.includes(me), others = rest(v.risk, me)

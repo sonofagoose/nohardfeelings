@@ -1,4 +1,4 @@
-// Every word in the game. One set, in one place: the screens, the notifications and the rulebook all say it this way.
+// Nearly every word in the game, in one place. The screens, the notifications and the rulebook all say it this way. A few plain buttons ("Okay," "Send") are typed where they’re used.
 
 export const list = (a, and = 'and') => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ` ${and} ` + a[a.length - 1])
 // The same, but whoever's phone it is comes first: "You and Ray", "you, Kelsey and Wes". N turns somebody into a name, or into "you".
@@ -73,7 +73,7 @@ export const aloud = {
 }
 
 // What the clock at the top is counting down to. Long ones say a time of day (t) instead.
-export const clock = (stage, whose, t) => { const on = !t ? ' in' : at(t) === t ? '' : ' at'; return { save: 'He counts' + on, after: 'More names' + on, end: 'The last two' + on, again: 'Again' + on, rest: 'The last night’s' }[stage] ?? `${whose} got${t ? ' until' : ''}` }
+export const clock = (stage, whose, t) => { const on = !t ? ' in' : at(t) === t ? '' : ' at'; return { save: 'The raccoon counts' + on, after: 'More names' + on, end: 'The last two' + on, again: 'Again' + on, rest: 'The last night’s' }[stage] ?? `${whose} got${t ? ' until' : ''}` }
 // how long anybody gets to beg before the Knife can move
 export const BEG = { fast: 'ten seconds', finale: 'fifteen seconds', slow: 'two minutes', days: 'a while' }
 
@@ -85,7 +85,7 @@ export const save = {
   back: { up: 'You might be coming back. Get saved.', big: (u) => `${list(u)} are dead. Save one.`, small: 'Whoever gets the most saves is alive again, gets the Knife, and cuts anybody.', raccoon: 'The raccoon’s in the wrong trash.', dead: 'And they know what you did.' },
   save: 'Save', beg: 'Beg somebody', done: 'Done. Act natural.', peek: 'Hold to see who you saved', // one a round, once you've saved somebody and you're waiting
   tips: { 2: 'Somebody wants proof? Save them right in front of them. Then change it.', 3: 'Ask all three who they’d cut. Then compare notes.', 4: 'Tap “Everybody,” then a name. It remembers what they told you.' }, loudly: 'You can just say it, too. But then everybody hears.', saved: (n) => `You saved ${n}.`, change: 'Change it', means: '“I got you” means “I’m saving you.” Nobody checks. Until somebody’s dead.',
-  waiting: (n) => (n.length === 0 ? 'Everybody’s in. You can still change your mind.' : n.length > 3 ? `Waiting on ${n.length} people.` : `Waiting on ${list(n)}.`), onyou: 'Everybody’s waiting on you.', lastcall: 'Everybody’s in. Last chance to beg.', nowait: 'They’re not waiting for you. Save somebody.', sigh: 'Most of you still haven’t saved anybody. He sighed, and gave you one more minute.',
+  waiting: (n) => (n.length === 0 ? 'Everybody’s in. You can still change your mind.' : n.length > 3 ? `Waiting on ${n.length} people.` : `Waiting on ${list(n)}.`), onyou: 'Everybody’s waiting on you.', lastcall: 'Everybody’s in. Last chance to beg.', nowait: 'They’re not waiting for you. Save somebody.', sigh: 'Most of you still haven’t saved anybody. The raccoon sighed, and gave you one more minute.',
 }
 const FEW = ['None', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten']
 const NUM = ['Nobody', 'One person', 'Two people', 'Three people', 'Four people', 'Five people', 'Six people', 'Seven people', 'Eight people', 'Nine people', 'Ten people']
@@ -146,7 +146,7 @@ export const floor = {
 }
 
 export const raccoon = {
-  dead: 'Who do I cut, boss?', deadSmall: 'The raccoon’s got the Knife, and he works for you. Most taps goes.', why: { handed: (n) => `${n} couldn’t do it.`, unused: (n) => `${n} never used it.`, tie: 'They both grabbed it.', three: 'Nobody got it clean.' },
+  dead: 'Who do I cut, boss?', deadSmall: 'The raccoon’s got the Knife, and he works for you. Most taps goes.', why: { handed: (n) => `${n} couldn’t do it.`, unused: (n) => `${n} never used it.`, tie: 'They both grabbed it.', three: (n) => (n === 0 ? 'Nobody grabbed it.' : n === 2 ? 'Two of them grabbed it.' : 'All three grabbed it.') },
   you: (o) => `The raccoon’s got the Knife. It’s you, ${list(o, 'or')}.`, youAll: 'The raccoon’s got the Knife, and it could be anybody.', youSmall: 'He’s asking the dead who to cut. Be nice to the dead.', living: 'The raccoon’s got the Knife. He’s asking the dead.', livingSmall: (o) => (o.length === 3 ? `It’s ${list(o, 'or')}.` : 'It could be anybody.'), 
 }
 
@@ -227,10 +227,10 @@ export function story(e, N, when) {
 
 // What a tap on the shoulder says. Short, because it's on a lock screen, and never a secret.
 export const push = {
-  names: (up, others, when) => (up ? ['You’re up.', `It’s you, ${list(others, 'or')}. Get saved or get cut.`] : ['Save one.', `${list(others, 'or')}. ${when ? `He counts ${at(when)}.` : 'He’s waiting.'}`]),
+  names: (up, others, when) => (up ? ['You’re up.', `It’s you, ${list(others, 'or')}. Get saved or get cut.`] : ['Save one.', `${list(others, 'or')}. ${when ? `The raccoon counts ${at(when)}.` : 'The raccoon’s waiting.'}`]),
   tonight: (up) => ['It’s the last night.', up ? 'It’s starting, and you’re up.' : 'It’s starting. Where are you?'],
-  wrong: (up, others) => (up ? ['You might be coming back.', 'Get saved.'] : ['The raccoon got the wrong trash.', `${list(others, 'or')} might come back. Save one.`]),
-  hurry: (when) => ['You haven’t saved anybody.', `He counts ${when ? at(when) : 'any second'}.`],
+  wrong: (up, others) => (up ? ['You might come back from the dead.', 'Get saved.'] : ['The raccoon got the wrong trash.', `${list(others, 'or')} might come back from the dead. Save one.`]),
+  hurry: (when) => ['You haven’t saved anybody.', `The raccoon counts ${when ? at(when) : 'any second'}.`],
   hurryFloor: (o, when) => ['The Knife’s still on the floor.', `You and ${list(o)} have till ${when}. If you don’t tap anything, you left it.`],
   hurryKnife: (o, when) => ['You’ve still got the Knife.', `Cut ${o.length > 3 ? 'anybody' : list(o, 'or')} by ${when}, or the raccoon does it.`],
   tie: (o, when) => ['The Knife’s on the floor.', `You and ${list(o)} tied. Grab it or leave it${when ? ` by ${when}` : ''}.`], third: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, you’re cut.`],

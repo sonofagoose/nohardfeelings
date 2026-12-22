@@ -56,7 +56,9 @@ export function Play({ conn, onLeave, site, friend }) {
 
   useWake(v && v.pace !== 'days' && !['lobby', 'over'].includes(v?.stage))
   const mine = v?.you.id, r = v?.round, holder = r?.knife === mine && v?.stage === 'knife', risky = v?.stage === 'knife' && v.risk?.includes(mine)
-  useEffect(() => { if (holder) buzz([60, 40, 160]); else if (risky) buzz([30, 30, 30, 30, 200]) }, [holder, risky])
+  // while he's counting, nothing else on this phone gets to give it away: not the clock, not the list of people, not the buzz
+  const hush = v && !['lobby', 'read', 'rest'].includes(v.stage) ? playing(v, seen) : null
+  useEffect(() => { if (hush) return; if (holder) buzz([60, 40, 160]); else if (risky) buzz([30, 30, 30, 30, 200]) }, [holder, risky, !hush])
   // Time's nearly up and it's waiting on you: your phone knocks, and everybody finds out whose it is.
   const late = v && !v.hold && !['days', 'slow'].includes(v.pace) && v.stage !== 'after' && owes(v) ? v.due : null
   useEffect(() => {
@@ -96,7 +98,7 @@ export function Play({ conn, onLeave, site, friend }) {
   const slow = v.pace === 'days' || v.pace === 'slow'
   return (
     <div class={'app' + (v.people.length > 9 ? ' many' : '')}>
-      {v.stage !== 'lobby' && <header class="bar">
+      {v.stage !== 'lobby' && <header class={'bar' + (hush ? ' hush' : '')}>
         {!['over', 'read'].includes(v.stage) && <Clock v={v} offset={st.offset} stage={stage} whose={whose} />}
         <span class="tools">
           <button type="button" class="chip" onClick={() => { open({ k: 'people' }); allRead() }} aria-label={`Everybody${unread ? `, ${unread} new` : ''}`}>Everybody{unread > 0 && <b class="dot">{unread}</b>}</button>
@@ -136,6 +138,11 @@ function Asks({ v, act, name, me, conn }) {
   </>
 }
 
+// Three things play out by themselves, once each, before you're shown what to do about them.
+function playing(v, seen) {
+  const r = v.round, saw = (w) => seen[`${v.game}:${r.n}:${w}`]
+  return !r ? null : r.kind === 'back' && v.stage === 'save' && !saw('wrong') ? 'wrong' : r.tally && !saw('count') ? 'count' : r.tie?.how && r.kind !== 'duel' && !saw('floor') ? 'floor' : null
+}
 function Screen(g) {
   const { v, me, seen, mark, k, gap, caughtUp, slow } = g, r = v.round, once = (w) => !seen[`${v.game}:${w}`], did = (w) => () => mark(`${v.game}:${w}`)
   if (v.stage === 'lobby') return <Lobby {...g} />
@@ -144,8 +151,7 @@ function Screen(g) {
   if (!v.duel && v.stage !== 'over' && !knowsRules()) return <Intro done={() => { knowsRules(true); did('intro')() }} />
   if (gap !== null && slow && v.stage !== 'over') return <Spot k={v.you.alive ? 'table' : 'trash'} top={<Big>{W.slow.gone}</Big>} foot={<Btn k="go wide" onClick={caughtUp}>{W.slow.ok}</Btn>}><Happened {...g} feed={v.feed.slice(gap)} /></Spot>
   if (v.stage === 'rest') return <Rest {...g} />
-  // three things play out by themselves, once each, before you're shown what to do about them
-  const show = r.kind === 'back' && v.stage === 'save' && !seen[k('wrong')] ? 'wrong' : r.tally && !seen[k('count')] ? 'count' : r.tie?.how && r.kind !== 'duel' && !seen[k('floor')] ? 'floor' : null
+  const show = playing(v, seen)
   g.conn.showing = show && (() => mark(k(show)))
   if (show) { const It = { wrong: Wrong, count: Count, floor: FloorShow }[show]; return <It {...g} key={k(show)} done={() => mark(k(show))} /> }
   if (v.stage === 'over') return <End {...g} />
