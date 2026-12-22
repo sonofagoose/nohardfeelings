@@ -172,6 +172,15 @@ test('proving you saved somebody who had nothing to do with it puts nobody on th
   for (const x of t.ids) assert.throws(() => t.act(x, { t: 'explain', text: 'hm' }), /late/)
 })
 
+test('at the end it names whoever saved somebody every time: cut for it first, then a gang, then one nobody noticed', () => {
+  const round = (n, up, saves, x = {}) => ({ n, kind: 'cut', counted: true, up: up.split(''), saves: Object.fromEntries(saves.split(' ').map((s) => s.split(''))), told: {}, ...x })
+  const room = { seats: 'abcdefg'.split('').map((id) => ({ id })), mail: [], rounds: [round(1, 'bex', 'ab ce de fe ge eb'), round(2, 'bgy', 'ab cb dg fg eb'), round(3, 'egz', 'ce de fg gz ae'), round(4, 'xyz', 'ax bx')] }
+  assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['ae', 'b', false], ['c', 'e', false]])
+  room.rounds[1].cut = 'a'; room.rounds[1].by = 'b'
+  assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['a', 'b', true], ['cd', 'e', false]])
+  assert.equal(W.end.loyal(['Ann'], 'Bo', true), 'Ann saved Bo every single time. Bo cut Ann.'); assert.equal(W.end.loyal(['Ann'], 'Bo'), 'Ann saved Bo every single time. Nobody noticed.')
+})
+
 test('in one place, one person reads the rules out loud first, and can make somebody else do it', () => {
   const t = table(5, { heard: false }); t.go(); const [a, b] = t.ids; assert.equal(t.room.stage, 'read'); assert.equal(t.room.reader, a); assert.equal(t.room.rounds.length, 0)
   assert.throws(() => t.act(b, { t: 'read' }), /late/); t.act(a, { t: 'pass' }); assert.notEqual(t.room.reader, a)

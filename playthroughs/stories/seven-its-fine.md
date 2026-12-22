@@ -480,13 +480,13 @@ Dom’s got Theo by the shoulders and he’s shaking him. Theo’s got his hands
 
 They all say it. Ren says it last. It’s calm and it’s short, and nobody in that room has any idea.
 
-> **Everybody’s phone:** Biggest liar: Theo. Said “I got you” 12 times. Meant it 6 times. Theo saved Ren every single time. Ren cut Theo. Lied to the most: Theo. Heard “I got you” 7 times from people who didn’t. Never said “I got you” to anybody: Kelsey. Rude.
+> **Everybody’s phone:** Biggest liar: Theo. Said “I got you” 12 times. Meant it 6 times. Theo saved Ren every single time. Ren cut Theo. Kelsey saved Tasha every single time. Tasha cut Kelsey. Lied to the most: Theo. Heard “I got you” 7 times from people who didn’t. Never said “I got you” to anybody: Kelsey. Rude.
 
 Theo reads the second one out loud. Then he reads it again. Ren goes over to the window and sits on him.
 
-There’s a button for what everybody really did, and Tasha’s going back through it with her thumb, a round at a time, still a bit out of breath. She gets to the end and goes back to the start.
+Tasha’s still dancing. It takes her that long to get to the next line, and then she stops.
 
-“Kelsey,” she says. “KELSEY. You saved me? *Every time?* You didn’t *say* anything?”
+“Kelsey,” she says. “KELSEY. *Every time?* You didn’t SAY anything?”
 
 “It’s fine,” says Kelsey.
 
@@ -501,6 +501,7 @@ It’s 8:43. The sitter’s good until 9:30. Somebody’s already pressed Again.
 - **“You can go watch your game.”** He did. So nobody ever waits for the dead. If they want to save somebody they can, and if they don’t, the count goes ahead without them.
 - **Wes only reads the big words,** and he got through the whole thing on those. That’s the test for every screen in this game: if all you read is the top line, you still know what to do.
 - **They needed another minute.** The next three names used to land in the middle of the yelling, and the yelling’s the game. Now anybody can press “We’re not done yelling.”
+- **Kelsey would never have brought it up.** The last screen used to name one person who’d saved somebody every single time. It said Theo, and nobody would’ve known about Kelsey. Now it names two, and anybody who got cut for it goes first.
 - **Seven people lied to Theo.** That’s what the phones said at the end, and there are only six other people. It was counting lies. Now it says so.
 - **“That’s how she looked at me.”** I didn’t change anything about that one. A lie you told in round five costs you the game in round seven, when you’re finally telling the truth.
 - It took 23 minutes, but that’s my guess at how long they’d talk. The games where everybody was played by a separate mind ran longer, so the rulebook still says about 40.

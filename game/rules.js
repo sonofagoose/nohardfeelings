@@ -696,7 +696,8 @@ export function awards(room) {
     ...crushes(room),
   }
 }
-// Who saved somebody every single time they were up, and who got lied to the most.
+// Who saved somebody every single time they were up, and who got lied to the most. Anybody who got cut for it goes first,
+// then whoever had a whole gang doing it, then somebody who did it for a person who didn't always do it back.
 function crushes(room) {
   const c = room.rounds.filter((r) => r.counted && r.kind === 'cut'), all = [], lied = {}
   for (const a of room.seats) for (const b of room.seats) {
@@ -705,6 +706,16 @@ function crushes(room) {
     if (up.length >= 2 && up.every((r) => r.saves[a.id] === b.id)) all.push({ id: a.id, to: b.id, n: up.length, cut: room.rounds.some((r) => r.cut === a.id && r.by === b.id) })
   }
   for (const r of room.rounds) if (r.counted) for (const [from, to] of Object.entries(r.told)) for (const x of to) if (r.saves[from] !== x) lied[x] = (lied[x] || 0) + 1
-  const most = Object.entries(lied).sort((a, b) => b[1] - a[1])[0]
-  return { loyal: all.sort((a, b) => b.cut - a.cut || b.n - a.n)[0] || null, lied: most && most[1] >= 3 ? most : null }
+  const most = Object.entries(lied).sort((a, b) => b[1] - a[1])[0], by = (f) => all.filter(f).sort((a, b) => b.n - a.n), one = (x) => ({ who: [x.id], to: x.to, n: x.n, cut: x.cut })
+  const loyal = by((x) => x.cut).slice(0, 2).map(one)
+  if (loyal.length < 2) {
+    const gangs = {}; for (const x of by((x) => !x.cut)) { const g = (gangs[x.to] ||= { who: [], to: x.to, n: x.n, cut: false }); g.who.push(x.id) }
+    const gang = Object.values(gangs).filter((g) => g.who.length > 1).sort((a, b) => b.n - a.n || b.who.length - a.who.length)[0]
+    if (gang) loyal.push(gang)
+  }
+  if (loyal.length < 2) {
+    const back = (x) => all.some((y) => y.id === x.to && y.to === x.id), in_ = (x) => loyal.some((g) => g.to === x.to && g.who.includes(x.id)), l = by((x) => !in_(x))
+    const x = l.find((x) => !back(x) && x.n === l[0].n) || l[0]; if (x) loyal.push(one(x))
+  }
+  return { loyal, lied: most && most[1] >= 3 ? most : null }
 }

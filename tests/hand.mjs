@@ -87,7 +87,7 @@ for (const p of game.rounds) {
     const n = S.room.rounds.length; while (S.room.stage === 'after' && S.room.rounds.length === n) due()
   } else if (S.room.stage === 'after') { say(`   ${JSON.stringify(Object.fromEntries(Object.entries(S.room.duel.score).map(([k, v]) => [nm(k), v])))}`); later(20 * SEC); for (const s of S.room.seats) act(s.name, { t: 'next' }) }
   next(); if (S.room.stage === 'over') stop('end')
-  if (S.room.stage === 'over' && !S.room.duel) { const a = G.awards(S.room), t = {}; for (const s of S.room.seats) { let said = 0, meant = 0; for (const y of S.room.rounds) if (y.counted) for (const q of y.told[s.id] || []) { said++; if (y.saves[s.id] === q) meant++ } if (said) t[s.name] = `${meant}/${said}` } say('   kept/said:', JSON.stringify(t), a.loyal ? `loyal: ${nm(a.loyal.id)} to ${nm(a.loyal.to)}` : '') }
+  if (S.room.stage === 'over' && !S.room.duel) { const a = G.awards(S.room), t = {}; for (const s of S.room.seats) { let said = 0, meant = 0; for (const y of S.room.rounds) if (y.counted) for (const q of y.told[s.id] || []) { said++; if (y.saves[s.id] === q) meant++ } if (said) t[s.name] = `${meant}/${said}` } say('   kept/said:', JSON.stringify(t), a.loyal.map((x) => W.end.loyal(x.who.map(nm), nm(x.to), x.cut)).join(' ')) }
 }
 return S
 }

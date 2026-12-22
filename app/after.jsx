@@ -39,7 +39,7 @@ export function After(g) {
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{big}</Big>{lead && <p class={'lead' + (say ? ' sayit' : '')}>{lead}</p>}{promise && !mine && !hush && !told && <p class="lead">{promise}</p>}</>}
     foot={<>
       {(!w || next) && <p class="waiting">{!w ? W.after.picking(name(r.cut)) : next}</p>}
-      {r.more?.length > 0 && <p class="waiting">{W.after.yelling(r.more.map((x) => (x === me ? 'You' : name(x)))).replace(/^You isn’t/, 'You’re not').replace('You aren’t', 'You’re not')}</p>}
+      {r.more?.length > 0 && <p class="waiting">{W.after.yelling(r.more.filter((x) => x !== me).map(name), r.more.includes(me))}</p>}
       {w && quick && !r.more?.includes(me) && <Btn k="wide quiet" onClick={() => act({ t: 'more' })}>{W.after.yell}</Btn>}
       {dead && w && <div class={beside.length ? '' : 'pair small'}>{!beside.length && <Btn onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}<Btn k={beside.length ? 'wide quiet' : ''} onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn></div>}
     </>}>
@@ -63,7 +63,7 @@ export function End(g) {
   const toldMe = (v.truth || []).some((t) => Object.values(t.told || {}).some((x) => x.includes(me)))
   const a = v.awards || {}, aw = []
   if (a.liar) aw.push(W.end.liar(name(a.liar.id), a.liar.said, a.liar.meant)); else if (!duel && v.people.length > 3) aw.push(W.end.boring)
-  if (a.loyal) aw.push(W.end.loyal(name(a.loyal.id), name(a.loyal.to), a.loyal.n, a.loyal.cut))
+  for (const x of a.loyal || []) aw.push(W.end.loyal(x.who.map(name), name(x.to), x.cut))
   if (a.lied) aw.push(W.end.lied(name(a.lied[0]), a.lied[1]))
   if (a.honest?.length) aw.push(W.end.honest(a.honest.map(name)))
   if (a.nice) aw.push(W.end.nice(name(a.nice[0]), a.nice[1]))
