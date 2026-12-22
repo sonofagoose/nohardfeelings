@@ -25,7 +25,7 @@ export function tapFor(room, id, e, now) {
     risk: () => W.push.risk(name(r.knife), others(options(room))),
     raccoon: () => W.push.raccoon(when),
     cut: () => W.push.cut(W.cutLine(r, id, name, N), r.cut === id),
-    words: () => W.push.words(name(e.by), W.fact(e.words, N), e.words.who === id),
+    words: () => W.push.words(name(e.by), W.fact(e.words, N), e.words.about === id),
     over: () => W.push.over(W.winLine(room.result, false, N, id)),
     soon: () => W.push.soon(at(room.finale)), sooner: () => W.push.sooner(at(room.finale)),
     late: () => W.push.late, door: () => W.push.door(e.name), claim: () => W.push.claim(e.name, e.seat === id),

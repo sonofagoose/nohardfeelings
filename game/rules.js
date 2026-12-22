@@ -378,9 +378,8 @@ export function facts(room, id) {
   for (const r of room.rounds) {
     if (!r.counted || (s.knows !== 'all' && r.n > s.knows) || !r.saves) continue
     for (const x of room.seats) {
-      if (x.id === id) continue
       const saved = r.saves[x.id] || null, told = r.told[x.id] || []
-      if (!saved && !told.length) continue
+      if (!saved && (x.id === id || !told.length)) continue
       out.push({ id: r.n + ':' + x.id, n: r.n, who: x.id, saved, broke: told.filter((t) => t !== saved) })
     }
   }
@@ -390,10 +389,14 @@ const shownAlready = (room) => new Set(room.rounds.map((r) => r.words && r.words
 
 // Best ones first: people who lied to you, then anybody else who lied, then who you never thanked.
 // Fresh lies beat old ones, and a lie by somebody who's still alive beats a lie by somebody who isn't.
+// What you did yourself goes last, unless you saved the very person who cut you. That's always second.
 export function lastWordsList(room, id) {
-  const used = shownAlready(room), n = cur(room).n
-  const score = (f) => (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 120 : 0) + (f.n === n ? 60 : 0) - 40 * (n - f.n) + (seatOf(room, f.who).alive ? 250 : 0)
-  return facts(room, id).filter((f) => !used.has(f.id)).sort((a, b) => score(b) - score(a))
+  const used = shownAlready(room), { n, by } = cur(room)
+  const score = (f) => (f.who === id ? f.n - 1e5 : (f.broke.includes(id) ? 1000 : 0) + (f.broke.length ? 300 + 20 * f.broke.length : 0) + (f.saved === id ? 120 : 0) + (f.n === n ? 60 : 0) - 40 * (n - f.n) + (seatOf(room, f.who).alive ? 250 : 0))
+  const list = facts(room, id).filter((f) => !used.has(f.id)).sort((a, b) => score(b) - score(a))
+  const i = by ? list.findIndex((f) => f.who === id && f.saved === by) : -1
+  if (i > 1) list.splice(1, 0, ...list.splice(i, 1))
+  return list
 }
 
 // ---------- what people do ----------
@@ -493,16 +496,18 @@ const acts = {
     else {
       const f = lastWordsList(room, me.id).find((x) => x.id === a.fact)
       if (!f) nope('odd')
-      r.words = { fact: f.id, n: f.n, who: f.who, saved: f.saved, broke: f.broke, by: me.id, at: ctx.now }
+      // who has to say something about it: whoever it's about, or, if you saved the person who cut you, them
+      const about = f.who !== me.id ? f.who : r.by && f.saved === r.by ? r.by : null
+      r.words = { fact: f.id, n: f.n, who: f.who, saved: f.saved, broke: f.broke, about, by: me.id, at: ctx.now }
       tell(room, 'words', room.seats.filter((s) => !s.left && s.id !== me.id).map((s) => s.id), { by: me.id, words: r.words })
     }
     feed(room, ctx, 'words', { who: me.id, words: r.words })
     wrapUp(room, ctx)
   },
-  // whoever the last words were about gets to say one thing back, to everybody
+  // whoever the last words put on the spot gets to say one thing back, to everybody
   explain(room, me, a) {
     const r = room.stage === 'after' ? cur(room) : room.stage === 'save' ? room.rounds[room.rounds.length - 2] : null
-    if (!r || !r.words || r.words.who !== me.id) nope('late')
+    if (!r || !r.words || !r.words.fact || r.words.about !== me.id) nope('late')
     if (r.words.reply) nope('once')
     const text = clean(a.text, 140); if (!text) nope('empty')
     r.words.reply = text

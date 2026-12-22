@@ -159,6 +159,19 @@ test('whoever the last words are about says one thing back, and everybody sees i
   assert.equal(G.view(t.room, e, t.ctx).round.words.reply, 'Ask me WHY I lied.'); assert.equal(G.view(t.room, b, t.ctx).heard[1].meant, 0); assert.equal(G.view(t.room, b, t.ctx).heard[1].said[0], d)
 })
 
+test('you can prove you saved the person who cut you, and they have to say something about it', () => {
+  const t = table(6); t.go(); const [a, b, c, d, e, f] = t.ids; set3(t, [a, b, c]); for (const x of [d, e]) t.act(x, { t: 'got', to: b }); saveAll(t, { [a]: c, [b]: a, [c]: a, [d]: a, [e]: a, [f]: a }); t.act(a, { t: 'cut', who: b })
+  const list = G.view(t.room, b, t.ctx).trueThings; assert.equal(list[1].who, b, 'right after the best lie'); assert.equal(list[1].saved, a); assert.equal(list.filter((x) => x.who === b).length, 1)
+  t.act(b, { t: 'words', fact: '1:' + b }); const w = G.view(t.room, e, t.ctx).round.words; assert.equal(w.about, a); assert.equal(W.fact(w, (x) => x), `${b} tried to save ${a}.`)
+  assert.throws(() => t.act(b, { t: 'explain', text: 'told you' }), /late/); t.act(a, { t: 'explain', text: 'Well, now I feel weird.' }); assert.equal(G.view(t.room, d, t.ctx).round.words.reply, 'Well, now I feel weird.')
+})
+
+test('proving you saved somebody who had nothing to do with it puts nobody on the spot', () => {
+  const t = table(6); t.go(); const [a, b, c, d, e, f] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: c, [b]: c, [c]: a, [d]: a, [e]: a, [f]: a }); t.act(a, { t: 'cut', who: b })
+  const list = G.view(t.room, b, t.ctx).trueThings; assert.equal(list.at(-1).who, b); t.act(b, { t: 'words', fact: '1:' + b }); assert.equal(G.view(t.room, c, t.ctx).round.words.about, null)
+  for (const x of t.ids) assert.throws(() => t.act(x, { t: 'explain', text: 'hm' }), /late/)
+})
+
 test('in one place, one person reads the rules out loud first, and can make somebody else do it', () => {
   const t = table(5, { heard: false }); t.go(); const [a, b] = t.ids; assert.equal(t.room.stage, 'read'); assert.equal(t.room.reader, a); assert.equal(t.room.rounds.length, 0)
   assert.throws(() => t.act(b, { t: 'read' }), /late/); t.act(a, { t: 'pass' }); assert.notEqual(t.room.reader, a)

@@ -13,11 +13,11 @@ const kept = ({ v, me, name }) => { const r = v.round, h = r.by || r.handed || r
 // You've been cut. One true thing, and then you're one of them.
 export function Dying(g) {
   const { v, act, name, N, me } = g, r = v.round, f = v.trueThings || [], [all, set] = useState(false), promise = kept(g)
-  const tag = (x) => (x.broke.includes(me) ? W.dead.lied : x.broke.length ? W.dead.liedOther : x.saved === me ? W.dead.saved : W.dead.other)
+  const tag = (x) => (x.who === me ? (r.by && x.saved === r.by ? W.dead.feel(name(r.by)) : W.dead.mine) : x.broke.includes(me) ? W.dead.lied : x.broke.length ? W.dead.liedOther : x.saved === me ? W.dead.saved : W.dead.other)
   useEffect(() => { play('lid'); buzz(400) }, [])
-  return <Spot k="trash" top={<><p class="tiny">{cutLine(r, me, name, N)}{promise && ' ' + promise}</p><Big>{W.dead.big}</Big><p class="lead">{f.length ? W.dead.small : W.dead.nothing}</p></>} foot={<Btn k="wide quiet" onClick={() => act({ t: 'words', fact: 'none' })}>{W.dead.none}</Btn>}>
+  return <Spot k="trash" top={<><p class="tiny">{promise && r.how === 'knife' ? promise : cutLine(r, me, name, N) + (promise ? ' ' + promise : '')}</p><Big>{W.dead.big}</Big><p class="lead">{f.length ? W.dead.small : W.dead.nothing}</p></>} foot={<Btn k="wide quiet" onClick={() => act({ t: 'words', fact: 'none' })}>{W.dead.none}</Btn>}>
     <ul class="things">{(all ? f : f.slice(0, 5)).map((x) => <li><button type="button" class="note thing" onClick={() => act({ t: 'words', fact: x.id })}><small>{tag(x)}{x.n !== v.round.n ? `, round ${x.n}` : ''}</small>{W.fact(x, N)}<b>{W.dead.show}</b></button></li>)}</ul>
-    {!all && f.length > 5 && <Btn k="wide" onClick={() => set(true)}>{f.length - 5} more true things</Btn>}
+    {!all && f.length > 5 && <Btn k="wide" onClick={() => set(true)}>{W.dead.more(f.length - 5)}</Btn>}
   </Spot>
 }
 
@@ -27,15 +27,15 @@ export function After(g) {
   const { v, act, name, N, me, open, near, by, spread, rings, offset, seen, mark, k } = g
   const r = v.round, w = r.words, dead = !v.you.alive, mine = r.cut === me, room = near && !spread, there = (id) => room && by(id)
   // in one room they read it out themselves, so for a moment every other phone just points at them
-  const hush = useLeft(w?.fact && there(r.cut) && !mine ? w.at + 3500 : null, offset) > 0, told = !!w?.fact && !hush, about = told && w.who === me, bad = told && w.broke.length > 0
-  useEffect(() => { if (told && (spread || rings(w.who))) { play(bad ? 'womp' : 'ding'); if (about) buzz([80, 50, 80]) } }, [told])
+  const hush = useLeft(w?.fact && there(r.cut) && !mine ? w.at + 3500 : null, offset) > 0, told = !!w?.fact && !hush, spot = w?.about || r.cut, guilt = told && w.who === w.by && !!w.about, about = told && w.about === me, bad = told && !guilt && w.broke.length > 0
+  useEffect(() => { if (told && (spread || rings(spot))) { play(bad || guilt ? 'womp' : 'ding'); if (about) buzz([80, 50, 80]) } }, [told])
   useEffect(() => { if (!w && !room && !mine) play('chop') }, [])
-  if (mine && w?.fact && room && !seen[k('said')]) return <Spot k="trash" top={<Big>{W.dead.loud}</Big>} foot={<Btn k="go wide" onClick={() => mark(k('said'))}>{W.dead.said}</Btn>}><Loud title={W.after.words(name(me))} lines={[W.fact(w, (id) => (id === me ? 'me' : name(id)))]} /></Spot>
+  if (mine && w?.fact && room && !seen[k('said')]) return <Spot k="trash" top={<Big>{W.dead.loud}</Big>} foot={<Btn k="go wide" onClick={() => mark(k('said'))}>{W.dead.said}</Btn>}><Loud title={W.after.words(name(me))} lines={[W.fact(w, (id, cap) => (id === me ? (cap ? 'I' : 'me') : name(id)))]} /></Spot>
 
   const quick = v.pace === 'fast' || v.pace === 'finale', company = v.people.filter((p) => !p.alive && p.id !== me && !p.left), others = company.map((p) => p.name), beside = company.filter((p) => by(p.id)).map((p) => p.name), promise = kept(g), say = there(r.cut) && !w && r.how === 'knife' && r.by === me
-  const next = v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next }[v.next]
-  const big = mine ? W.dead.welcome : hush ? W.after.look(name(r.cut)) : about ? (bad ? W.after.you : W.after.youNice) : told && there(w.who) ? W.after.look(name(w.who)) : say ? W.knife.now(name(r.cut)) : cutLine(r, me, name, N)
-  const lead = mine ? (beside.length ? W.dead.sitWith(beside) : others.length ? W.dead.company(others) : near ? W.dead.sit : W.dead.first) : hush ? W.after.lookWords : about ? '' : told && room ? (bad ? W.after.lookExplain(name(w.who)) : W.after.lookBow(name(w.who))) : say || r.how === 'knife' ? `“${W.after.nhf}”` : ''
+  const next = v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next(company.map((p) => p.name)) }[v.next]
+  const big = mine ? W.dead.welcome : hush ? W.after.look(name(r.cut)) : about ? (guilt ? W.after.youGuilt(name(r.cut)) : bad ? W.after.you : W.after.youNice) : told && there(spot) ? W.after.look(name(spot)) : say ? W.knife.now(name(r.cut)) : cutLine(r, me, name, N)
+  const lead = mine ? (beside.length ? W.dead.sitWith(beside) : others.length ? W.dead.company(others) : near ? W.dead.sit : W.dead.first) : hush ? W.after.lookWords : about ? '' : told && room ? (guilt ? W.after.lookGuilt(name(spot), name(r.cut)) : bad ? W.after.lookExplain(name(spot)) : W.after.lookBow(name(spot))) : say || r.how === 'knife' ? `“${W.after.nhf}”` : ''
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{big}</Big>{lead && <p class={'lead' + (say ? ' sayit' : '')}>{lead}</p>}{promise && !mine && !hush && !told && <p class="lead">{promise}</p>}</>}
     foot={<>
       {(!w || next) && <p class="waiting">{!w ? W.after.picking(name(r.cut)) : next}</p>}
@@ -44,7 +44,7 @@ export function After(g) {
       {dead && w && <div class={beside.length ? '' : 'pair small'}>{!beside.length && <Btn onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}<Btn k={beside.length ? 'wide quiet' : ''} onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn></div>}
     </>}>
     {told ? <LastWords r={r} name={name} N={N} plain={mine} /> : w?.none ? <p class="lead center">{W.after.none(name(r.cut))}</p> : !mine && <div class="mid"><Can eyes class={hush ? '' : 'shake'} /></div>}
-    {about && !w.reply && <Say g={g} kind={bad ? 'explain' : 'bow'} to="all" names={{ a: name(r.cut) }} onSend={(text) => act({ t: 'explain', text })} />}
+    {about && !w.reply && <Say g={g} kind={guilt ? 'sorry' : bad ? 'explain' : 'bow'} to="all" names={{ a: name(r.cut) }} onSend={(text) => act({ t: 'explain', text })} />}
     {dead && v.canPick && !hush && <Picks {...g} />}
     {mine && <div class="job"><Raccoon mood="grin" vest /><p>{W.dead.works} {W.dead.job}</p>{near && <p>{W.dead.hush}</p>}</div>}
   </Spot>

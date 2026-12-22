@@ -58,7 +58,7 @@ If you don’t choose, you left it.
 
 When you’re cut, you know everything. You see who everybody really saved, this round and every round before it. And you’ve got things to do:
 
-- **Last words.** Read one true thing out loud: who one person really saved, and who they’d told “I got you.” It can’t be something somebody’s already shown. Then that person has some explaining to do.
+- **Last words.** Read one true thing out loud: who one person really saved, and who they’d told “I got you.” It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it.
 - **Sit together.** The first one dead picks the spot. You all know the same things now, so talk.
 - **You still save somebody every round.** Your save counts the same as anybody’s.
 - **You pick who’s up.** Every round, the dead choose one of the three. Whoever the most of you pick is up, and a split is luck. Not the same person twice in a row. The raccoon pulls the other two out of the trash.
@@ -137,7 +137,7 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **Saving:** lay the three names in a row. One dot saves the first, two dots the second, three dots the third. Put your dots on the outside of a slip and your own name on the inside, and fold it. Dots, because somebody here knows your handwriting.
 - **Counting:** count the slips first, because somebody always forgets. Then somebody counts the dots out loud, and doesn’t open a thing.
 - **The envelope:** after every count, wrap the slips in a piece of paper with the three names on it, in order, and put it in the envelope. Only the dead open it. That’s how they know.
-- **Last words:** take one slip out of the envelope, read out both sides, and say who they’d told “I got you.”
+- **Last words:** take one slip out of the envelope, yours counts, read out both sides, and say who they’d told “I got you.”
 - **The Knife:** a spoon. Hold it when you say it.
 - **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.

@@ -69,9 +69,9 @@ export function practice(name, n, { seed, days } = {}) {
     if (v.stage === 'raccoon' && v.you.alive && v.risk.includes(id) && b.bribed !== r.n) { b.bribed = r.n; return act(id, { t: 'note', to: 'dead', text: line('bribe', about(v.risk.filter((x) => x !== id))), k: 'beg', made: 1 }) }
     if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return act(id, { t: 'order', who: worst(v.risk.filter((x) => x !== id).length ? v.risk.filter((x) => x !== id) : v.risk) })
     if (v.stage === 'after') {
-      if (v.trueThings) { b.last ??= now + 3500; if (now > b.last) { b.last = null; return act(id, { t: 'words', fact: v.trueThings[0]?.id || 'none' }) } return }
+      if (v.trueThings) { b.last ??= now + 3500; if (now > b.last) { b.last = null; return act(id, { t: 'words', fact: (v.trueThings[1]?.who === id && rnd() < 0.5 ? v.trueThings[1] : v.trueThings[0])?.id || 'none' }) } return }
       if (v.canPick && !v.mine.pick && rnd() < 0.5) return act(id, { t: 'pick', who: rnd() < 0.7 ? worst(v.canPick) : one(v.canPick) })
-      if (r.words?.who === id && !r.words.reply && rnd() < 0.5) return act(id, { t: 'explain', text: line(r.words.broke.length ? 'explain' : 'bow', { a: nm(r.words.by) }) })
+      if (r.words?.about === id && !r.words.reply && rnd() < 0.5) return act(id, { t: 'explain', text: line(r.words.who === r.words.by ? 'sorry' : r.words.broke.length ? 'explain' : 'bow', { a: nm(r.words.by) }) })
       if (v.duel && !v.ready.includes(id) && rnd() < 0.4) return act(id, { t: 'next' })
     }
     const chat = DEADCHAT.filter((x) => !used.has(x))

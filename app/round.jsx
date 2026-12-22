@@ -54,7 +54,7 @@ export function Save(g) {
     </Spot>
   )
 }
-export const LastWords = ({ r, name, N, small, plain }) => <figure class={'note' + (small ? ' smallnote' : '')}>{!plain && <figcaption>{W.after.words(name(r.words.by))}</figcaption>}<blockquote>{W.fact(r.words, N)}</blockquote>{!plain && <b>{W.after.real}</b>}{r.words.reply && <p class="reply">{W.after.says(N(r.words.who, true) === 'You' ? 'You' : name(r.words.who)).replace('You says', 'You said')} “{r.words.reply}”</p>}</figure>
+export const LastWords = ({ r, name, N, small, plain }) => <figure class={'note' + (small ? ' smallnote' : '')}>{!plain && <figcaption>{W.after.words(name(r.words.by))}</figcaption>}<blockquote>{W.fact(r.words, N)}</blockquote>{!plain && <b>{W.after.real}</b>}{r.words.reply && <p class="reply">{W.after.says(N(r.words.about, true) === 'You' ? 'You' : name(r.words.who)).replace('You says', 'You said')} “{r.words.reply}”</p>}</figure>
 
 // ---------- the count ----------
 // The saves land out loud, on the phones of the three people they're for. Whoever got the Knife, theirs rings.
