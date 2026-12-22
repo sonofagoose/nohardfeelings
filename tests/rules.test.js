@@ -113,6 +113,13 @@ test('a new phone needs two people who say it\'s really you, one no stops it, an
   t.room.out.length = 0; k = G.claim(t.room, { name: 'P1' }, t.ctx); t.act(b, { t: 'claim', id: k.claim, ok: true }); t.act(c, { t: 'claim', id: k.claim, ok: false }); assert.equal(t.room.claims.length, 0); assert.ok(t.room.out.some((e) => e.k === 'noclaim'))
   k = G.claim(t.room, { name: 'P1' }, t.ctx); t.act(a, { t: 'claim', id: k.claim, ok: true }); assert.ok(t.room.out.some((e) => e.k === 'claimed'))
 })
+test('a friend\'s phone: whoever asks can\'t be the one who says yes, and with two people you find a charger', () => {
+  const t = table(4); t.go(); const [a, b, c, d] = t.ids
+  G.claim(t.room, { name: 'P2', by: a }, t.ctx); const v = G.view(t.room, c, t.ctx).claims[0]; assert.equal(v.by, a); assert.equal(v.need, 2)
+  assert.throws(() => t.act(a, { t: 'claim', id: v.id, ok: true }), /odd/); t.act(c, { t: 'claim', id: v.id, ok: true }); assert.equal(t.room.claims.length, 1); t.act(d, { t: 'claim', id: v.id, ok: true }); assert.equal(t.room.claims.length, 0); assert.ok(t.room.out.some((e) => e.k === 'claimed' && e.seat === b))
+  const three = table(3); three.go(); G.claim(three.room, { name: 'P2', by: three.ids[0] }, three.ctx); assert.equal(G.view(three.room, three.ids[2], three.ctx).claims[0].need, 1)
+  const two = table(2); two.go(); assert.throws(() => G.claim(two.room, { name: 'P2', by: two.ids[0] }, two.ctx), /charger/); assert.throws(() => G.claim(two.room, { name: 'P1', by: two.ids[0] }, two.ctx), /odd/)
+})
 test('hold on stops the clock and keep going gives the time back', () => { const t = table(4); t.go(); const due = t.room.due; t.act(t.ids[2], { t: 'hold' }); t.ctx.now += 10 * MIN; G.tick(t.room, t.ctx); assert.equal(t.room.stage, 'save'); assert.throws(() => t.act(t.ids[1], { t: 'save', who: G.now3(t.room).up.find((x) => x !== t.ids[1]) }), /hold/); t.act(t.ids[1], { t: 'unhold' }); assert.equal(t.room.due, due + 10 * MIN) })
 test('every page closed in a live game: the game waits', () => { const t = table(4); t.go(); t.ctx.online = new Set(); t.ctx.now += HOUR; G.tick(t.room, t.ctx); assert.ok(t.room.hold && t.room.hold.by === null); assert.equal(t.room.stage, 'save') })
 test('having to go: you\'re dead by the next round, and with two people the other one wins', () => {

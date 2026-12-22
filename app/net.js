@@ -1,18 +1,23 @@
 // One phone's line to the room. Taps go up, this phone's own version of the game comes down.
 // It drops and comes back all the time, because phones do.
 
-const KEEP = 'nhf.games'
+const KEEP = 'nhf.games', DONE = 'nhf.done'
 const read = () => { try { return JSON.parse(localStorage.getItem(KEEP) || '{}') || {} } catch { return {} } }
 const write = (o) => { try { localStorage.setItem(KEEP, JSON.stringify(o)) } catch {} }
 export const games = () => Object.entries(read()).map(([code, g]) => ({ code, ...g })).sort((a, b) => b.at - a.at)
 export const remember = (code, g) => { const all = read(); all[code] = { ...all[code], ...g, at: Date.now() }; for (const k of Object.keys(all)) if (Date.now() - all[k].at > 60 * 864e5) { delete all[k]; try { localStorage.removeItem(SEEN + k) } catch {} } write(all) }
-export const forget = (code) => { const all = read(); delete all[code]; write(all); try { localStorage.removeItem(SEEN + code) } catch {} }
+// Somebody else's seat on this phone, because their battery died. It gets its own line to the room.
+export const guests = (code) => read()[code]?.more || []
+export const setGuests = (code, more) => { const all = read(); if (all[code]) { all[code].more = more; write(all) } }
+export const forget = (code) => { const all = read(); delete all[code]; write(all); try { localStorage.removeItem(SEEN + code); localStorage.setItem(DONE, [code, ...(localStorage.getItem(DONE) || '').split(',')].slice(0, 40).join(',')) } catch {} }
+// a game this phone's finished with, so an old Home Screen icon doesn't keep walking back into it
+export const finished = (code) => { try { return (localStorage.getItem(DONE) || '').split(',').includes(code) } catch { return false } }
 
 // What this phone has already shown you, so nothing plays twice and nothing gets missed.
 const SEEN = 'nhf.seen.', READ = 'nhf.read'
 let told = false
-export function seenIn(conn, who) { if (conn.pretend) return ((conn.mem ||= {})[who] ||= {}); try { return JSON.parse(localStorage.getItem(SEEN + conn.code) || '{}') || {} } catch { return {} } }
-export function keepSeen(conn, who, o) { if (conn.pretend) return void (conn.mem[who] = o); try { localStorage.setItem(SEEN + conn.code, JSON.stringify(o)) } catch {} }
+export function seenIn(conn, who) { if (conn.pretend) return ((conn.mem ||= {})[who] ||= {}); try { return JSON.parse((conn.guest ? sessionStorage : localStorage).getItem(SEEN + conn.code + (conn.guest || '')) || '{}') || {} } catch { return {} } }
+export function keepSeen(conn, who, o) { if (conn.pretend) return void (conn.mem[who] = o); try { (conn.guest ? sessionStorage : localStorage).setItem(SEEN + conn.code + (conn.guest || ''), JSON.stringify(o)) } catch {} }
 // somebody's read you the rules, or you've read them yourself
 export function knowsRules(yes) { if (yes) { told = true; try { localStorage.setItem(READ, '1') } catch {} } try { return told || localStorage.getItem(READ) === '1' } catch { return told } }
 export const keyFor = (code) => read()[code]?.key || null
@@ -25,11 +30,11 @@ export async function call(path, body, key) {
   } catch { return { no: 'net' } } finally { clearTimeout(t) }
 }
 
-export function connect(code, key) {
+export function connect(code, key, guest = '') {
   let ws = null, dead = false, tries = 0, timer = 0, beat = 0, pong = 0, rev = 0, quiet = 0
   const subs = new Set(), state = { view: null, mail: [], status: 'joining', waiting: null, no: null, offset: 0 }
   const say = () => { for (const f of subs) f({ ...state }) }
-  const stop = (no) => { if (dead) return; state.no = no; dead = true; forget(code); say() }
+  const stop = (no) => { if (dead) return; state.no = no; dead = true; if (!guest) forget(code); say() }
   // The room sends what's changed since last time. A tap's own answer is a whole view, and counts only if it's newer.
   const got = (m) => {
     if (m.no) return stop(m.no)
@@ -67,7 +72,8 @@ export function connect(code, key) {
   beat = setInterval(() => { if (ws?.readyState === 1 && document.visibilityState !== 'hidden') { if (Date.now() - pong > 25000) { ws.close(); ws = null; open() } else ws.send('ping') } }, 9000)
   open()
   return {
-    code,
+    code, key, guest,
+    tapMe: (to, first) => call(`r/${code}/tap`, { to, first }, key),
     hover(id) { try { ws?.readyState === 1 && ws.send(JSON.stringify({ over: id })) } catch {} },
     sub(f) { subs.add(f); f({ ...state }); return () => subs.delete(f) },
     async act(a) {

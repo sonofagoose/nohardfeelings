@@ -6,8 +6,10 @@ import { Raccoon, Magnet, MAGNET } from './art.jsx'
 import { Btn, Letters, Lines, Sheet, Who, dayTime, useDraft } from './bits.jsx'
 import { Square, linkTo } from './before.jsx'
 import { know } from './know.js'
+import { How } from './book.jsx'
 import { prettyCode } from '../game/codes.js'
 import { setSound, soundOn } from './sound.js'
+import { Keep, canKeep } from './taps.jsx'
 
 const ab = (l) => ({ a: l[0], b: l[1] })
 
@@ -24,6 +26,8 @@ export function Sheets(g) {
   if (s.k === 'story') return <Sheet title={W.slow.story} onClose={close}>{v.feed.length ? <Happened {...g} feed={v.feed} newest /> : <p>{W.slow.empty}</p>}</Sheet>
   if (s.k === 'gone') return <Sheet title={W.slow.gone} onClose={close}><Happened {...g} feed={v.feed.slice(s.from)} /></Sheet>
   if (s.k === 'how') return <Sheet title={W.home.how} onClose={close}><How /></Sheet>
+  if (s.k === 'keep') return <Sheet title={W.tap.keep} onClose={close}><Keep conn={g.conn} /></Sheet>
+  if (s.k === 'friend') return <Sheet title={W.friend.big} onClose={close}><p class="tiny">{W.friend.small}</p><div class="picks">{v.people.filter((p) => p.id !== me && !p.left && !g.friend.has(p.name)).sort((a, b) => a.here - b.here).map((p) => <Btn onClick={() => { g.friend.ask(p.name); close() }}><Who p={p} /></Btn>)}</div></Sheet>
   if (s.k === 'people') return <Sheet title="Everybody" onClose={close}><People {...g} /></Sheet>
   if (s.k === 'talk') return <Talk {...g} key={s.to} />
   if (s.k === 'menu') return <Menu {...g} />
@@ -40,19 +44,21 @@ function Deal({ sheet, v, me, name, act, open, close }) {
   return <Sheet title={W.deal.what(name(to))} onClose={close}>{could.includes(to) && <Btn k="wide" onClick={() => say(null, W.deal.spare)}>“{W.deal.spare}”</Btn>}{could.filter((x) => x !== to).slice(0, 12).map((x) => <Btn k="wide" onClick={() => say(x, W.deal.cut(name(x)))}>“{W.deal.cut(name(x))}”</Btn>)}<p class="tiny">{W.deal.means}</p></Sheet>
 }
 
-function Menu({ v, act, open, close, sheet, conn, near, onLeave, site }) {
+function Menu({ v, act, open, close, sheet, conn, near, onLeave, site, taps, friend }) {
   const [on, set] = useState(soundOn()), live = !['lobby', 'over'].includes(v.stage)
   return <Sheet title={W.TITLE} onClose={close}><div class="menu">
     {!conn.pretend && <div class="letin small"><Square text={linkTo(v.code)} /><div><b>{W.lobby.show}</b><Letters text={prettyCode(v.code)} class="codeletters two" /><small>{site}</small></div></div>}
     {live && v.pace !== 'days' && <Btn k="wide" onClick={() => { act({ t: 'hold' }); close() }}>{W.hold.ask}</Btn>}
+    {live && friend && v.people.length > 2 && <Btn k="wide" onClick={() => open({ k: 'friend' })}>{W.friend.menu}</Btn>}
     <Btn k="wide" onClick={() => open({ k: 'how' })}>{W.home.how}</Btn>
     {v.stage !== 'lobby' && <Btn k="wide" onClick={() => open({ k: 'story' })}>{W.slow.story}</Btn>}
+    {taps.is === 'ask' && <Btn k="wide" onClick={taps.on}>{W.tap.ask}</Btn>}{taps.is === 'on' && <Btn k="wide" onClick={taps.off}>{W.tap.off}</Btn>}
+    {!conn.pretend && canKeep() && <Btn k="wide" onClick={() => open({ k: 'keep' })}>{W.tap.keep}</Btn>}
     <Btn k="wide" onClick={() => { setSound(!on); set(!on) }}>{on ? W.sound.on : W.sound.off}</Btn>
     {sheet.sure ? <div class="sure"><p>{!live || conn.pretend ? 'Leave this game?' : 'You’ll be dead. It’s roomy.'}</p><Btn k="red" onClick={async () => { if (!conn.pretend) await act({ t: 'bye' }); onLeave() }}>Leave</Btn><Btn onClick={close}>Stay</Btn></div> : <Btn k="wide quiet" onClick={() => open({ k: 'menu', sure: true })}>I have to go</Btn>}
   </div></Sheet>
 }
 
-export const How = () => <div class="how"><div class="note loud">{W.reading.slice(0, -1).map((l) => <p>{l}</p>)}</div><h3>And then it gets worse</h3><dl>{W.how.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></div>
 
 // What happened, round by round.
 export function Happened({ feed, N, offset, newest }) {

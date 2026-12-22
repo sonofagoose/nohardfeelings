@@ -1,13 +1,12 @@
 // Somebody's dead, and everything that comes of it. And then somebody's won.
 import { useState, useEffect } from 'preact/hooks'
 import * as W from '../game/words.js'
-import { list } from '../game/words.js'
+import { list, cutLine } from '../game/words.js'
 import { Raccoon, Can } from './art.jsx'
 import { Big, Btn, Loud, Say, Slip, Spot, buzz, dayTime, useLeft } from './bits.jsx'
 import { LastWords, Score, tieLine } from './round.jsx'
 import { play } from './sound.js'
 
-const cutLine = (r, me, name, N) => (r.how === 'floor' ? W.after.cut.floor(name(r.cut), r.tie.who.includes(me), r.cut === me) : r.how === 'raccoon' ? W.after.cut.raccoon(N(r.cut), r.chance) : W.after.cut.knife(N(r.by, true), N(r.cut)))
 // what whoever had the Knife promised you, and what they did
 const kept = ({ v, me, name }) => { const r = v.round, h = r.by || r.handed || r.unused, promise = h && h !== me && v.offers?.[h]; return promise ? W.deal.kept({ from: h, promise, cut: r.cut, name, me, how: r.how }) : null }
 
@@ -52,13 +51,12 @@ export function After(g) {
 }
 
 // So many people wandered off that the last night's sooner.
-export const Rest = ({ v, name, offset }) => <Spot k="table" top={<><Big>{W.after.quiet}</Big><p class="lead">{W.after.quietSmall(dayTime(v.finale, Date.now() + offset))}</p></>}><div class="mid"><Raccoon mood="idle" /><p class="lead center">{list(v.people.filter((p) => p.alive).map((p) => p.name))} {v.people.filter((p) => p.alive).length > 1 ? 'are' : 'is'} still in.</p></div></Spot>
+export const Rest = ({ v, name, offset, TapMe }) => <Spot k="table" top={<><Big>{W.after.quiet}</Big><p class="lead">{W.after.quietSmall(dayTime(v.finale, Date.now() + offset))}</p></>}><div class="mid"><Raccoon mood="idle" /><p class="lead center">{list(v.people.filter((p) => p.alive).map((p) => p.name))} {v.people.filter((p) => p.alive).length > 1 ? 'are' : 'is'} still in.</p>{TapMe}</div></Spot>
 
 // ---------- the end ----------
 export function End(g) {
   const { v, act, name, N, me, open, near, site } = g
   const res = v.result, won = res.who.includes(me), duel = !!v.duel, two = v.round.up, rac = duel && res.how === 'dead', loser = two.find((x) => !res.who.includes(x)), bin = res.how === 'dead' || rac || res.how === 'nobody', [sent, setSent] = useState(false)
-  const wins = (M) => (rac ? W.end.raccoon : res.how === 'both' ? W.end.both(res.who.map((x, i) => M(x, !i))) : res.how === 'dead' ? (M === N ? (won ? W.end.dead : W.end.notdead) : 'The dead win.') : res.how === 'nobody' ? W.end.nobody : res.how === 'alone' ? W.end.alone(M(res.who[0], true)).replace('You wins', 'You win') : W.end.one(M(res.who[0], true)).replace('You wins', 'You win'))
   const how = res.how === 'both' ? (won ? W.end.bothYou : W.end.bothSmall) : res.how === 'dead' && !duel ? `${W.end.bothGrab} ${W.end.losers(two.map(name))}` : res.how === 'one' && !duel ? W.end.oneSmall(N(res.who[0], true), N(loser, true)) : ''
   const stake = duel && v.stake ? (rac ? W.end.stakeRaccoon(v.stake) : res.how === 'both' ? W.end.stakeBoth(v.stake) : W.end.stakeOne(name(loser), v.stake)) : null
   const lied = {}; for (const t of v.truth || []) for (const [w, told] of Object.entries(t.told || {})) if (told.includes(me) && t.saves[w] !== me && w !== me) lied[w] = (lied[w] || 0) + 1
@@ -73,8 +71,8 @@ export function End(g) {
   if (a.raccoon > 1) aw.push(W.end.raccoonCut(a.raccoon)); else if (a.quiet?.length) aw.push(W.end.quiet(a.quiet.map(name)))
   useEffect(() => { if (won || !near) play(bin ? 'chitter' : 'win'); if (won) buzz([60, 60, 60, 60, 300]) }, [])
   const again = v.people.filter((p) => p.again).length
-  const share = async () => { const text = [W.TITLE + ': ' + wins((x) => name(x)), stake, ...aw, site].filter(Boolean).join('\n'); try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); setSent(true) } } catch {} }
-  return <Spot k={(bin ? 'trash' : 'fridge') + ' won'} top={<><Big class="end">{wins(N)}</Big>{duel && v.round.tie?.how && <p class="lead">{tieLine(v.round, me, name)}</p>}{how && <p class="lead">{how}</p>}<p class="lead">{near && !duel ? W.end.everybody : W.end.nhf}</p>{stake && <p class="stakeline">{stake}</p>}{duel && <Score v={v} N={N} />}</>}
+  const share = async () => { const text = [W.TITLE + ': ' + W.winLine(res, duel, name), stake, ...aw, site].filter(Boolean).join('\n'); try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); setSent(true) } } catch {} }
+  return <Spot k={(bin ? 'trash' : 'fridge') + ' won'} top={<><Big class="end">{W.winLine(res, duel, N, me)}</Big>{duel && v.round.tie?.how && <p class="lead">{tieLine(v.round, me, name)}</p>}{how && <p class="lead">{how}</p>}<p class="lead">{near && !duel ? W.end.everybody : W.end.nhf}</p>{stake && <p class="stakeline">{stake}</p>}{duel && <Score v={v} N={N} />}</>}
     foot={<><Btn k="go wide" disabled={v.you.again} onClick={() => act({ t: 'again' })}>{v.you.again ? W.end.againMine : W.end.again}{again > 0 && !v.you.again && <small>{W.end.againWait(again)}</small>}</Btn>{!duel && <Btn k="wide" onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn>}{!duel && <Btn k="wide quiet" onClick={share}>{sent ? W.end.sent : W.end.send}</Btn>}</>}>
     {bin ? <div class="mid party"><Raccoon mood="grin" vest /></div> : <div class="trophy">{res.who.map((x, i) => <Slip name={name(x)} you={x === me} tilt={i ? 4 : -4} />)}</div>}
     {!duel && <div class="after">{Object.keys(lied).length ? <section class="paper"><h2>{W.end.liedTo}</h2><ul>{Object.entries(lied).sort((x, y) => y[1] - x[1]).map(([w, n]) => <li>{name(w)}{n > 1 ? `, ${W.times(n)}` : ''}</li>)}</ul></section> : toldMe ? <p class="lead center">{W.end.neverLied}</p> : null}

@@ -3,8 +3,11 @@
 // Two phones or twenty, one game or a thousand: it's the same code, and no game shares anything with another.
 import { DurableObject } from 'cloudflare:workers'
 import * as G from '../game/rules.js'
-import { newCode, plainCode } from '../game/codes.js'
-import { DAY, MIN } from '../game/clock.js'
+import * as T from '../game/taps.js'
+import * as P from './push.js'
+import { tap as TAP, TITLE } from '../game/words.js'
+import { newCode, plainCode, linkCode } from '../game/codes.js'
+import { DAY, HOUR, MIN, SEC } from '../game/clock.js'
 
 const json = (o, status = 200, headers = {}) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', 'x-content-type-options': 'nosniff', ...headers } })
 const no = (key, status = 400) => json({ no: key }, status)
@@ -32,11 +35,12 @@ export default {
     if (from && from !== url.origin) return no('odd', 403)
     const gate = env.GATE.get(env.GATE.idFromName(req.headers.get('cf-connecting-ip') || 'here'))
     try {
+      if (p[1] === 'tap' && req.method === 'GET') return json({ key: await theStamp(env).key() })
       if (p[1] === 'new' && req.method === 'POST') {
         if (!(await gate.may('new'))) return no('slow', 429)
         const body = await small(req); if (!body) return no('odd')
         for (let i = 0; i < 12; i++) {
-          const code = plainCode(newCode(rnd)), made = await env.ROOM.get(env.ROOM.idFromName(code)).open(code, { name: body.name, tz: body.tz })
+          const code = plainCode(newCode(rnd)), made = await env.ROOM.get(env.ROOM.idFromName(code)).open(code, { name: body.name, tz: body.tz }, url.origin)
           if (made.busy) continue
           return made.no ? no(made.no) : json(made, 200, setCookie(url, code, made.key))
         }
@@ -44,6 +48,12 @@ export default {
       }
       if (p[1] === 'r' && p[2]) {
         const code = plainCode(p[2]); if (code !== p[2]) return no('nocode', 404)
+        // An iPhone's Home Screen remembers nothing the page knew, so its copy starts with your seat already in the address.
+        if (p[3] === 'app.webmanifest') {
+          const me = url.searchParams.get('me') || ''; if (!/^[\w-]{32}$/.test(me)) return no('odd', 404)
+          const app = await (await env.ASSETS.fetch(new URL('/manifest.webmanifest', url))).json()
+          return new Response(JSON.stringify({ ...app, id: '/', scope: '/', start_url: `/${linkCode(code)}?me=${me}`, icons: app.icons.map((i) => ({ ...i, src: '/' + i.src })) }), { headers: { 'content-type': 'application/manifest+json', 'cache-control': 'no-store' } })
+        }
         // A tap from somebody inside goes straight to their game. Anybody still outside is counted, and so is every wrong guess.
         if (p[3] !== 'do' && !(await gate.may('look')) && !(p[3] === 'live' && readCookie(req, code))) return no('slow', 429)
         const res = await env.ROOM.get(env.ROOM.idFromName(code)).fetch(req)
@@ -61,26 +71,42 @@ export class Gate extends DurableObject {
   miss() { this.wrong.push(Date.now()); return this.may('look') }
 }
 
+const theStamp = (env) => env.STAMP.get(env.STAMP.idFromName('the one'))
+// Signs for the game when it knocks on Google's or Apple's door. It makes its own key, once, and the key never leaves here.
+export class Stamp extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env)
+    ctx.blockConcurrencyWhile(async () => { this.pair = await ctx.storage.get('pair'); this.passes = (await ctx.storage.get('passes')) || {}; if (!this.pair) await ctx.storage.put('pair', (this.pair = await P.newPair())) })
+  }
+  key() { return this.pair.pub }
+  async pass(where, site) {
+    const t = Date.now(), had = this.passes[where]; if (had?.site === site && t - had.at < 6 * HOUR) return had.pass
+    const pass = await P.pass(this.pair, where, site, t); this.passes[where] = { at: t, site, pass }; await this.ctx.storage.put('passes', this.passes); return pass
+  }
+}
+
 export class Room extends DurableObject {
-  room = null; keys = {}; saved = 0; skew = 0; seen = []; told = new Map(); rev = 0
+  room = null; keys = {}; saved = 0; skew = 0; seen = []; told = new Map(); rev = 0; mornings = {}; site = ''
 
   constructor(ctx, env) {
     super(ctx, env)
     ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong'))
     ctx.blockConcurrencyWhile(async () => {
       ctx.storage.sql.exec('CREATE TABLE IF NOT EXISTS mail (game INTEGER, i INTEGER, j TEXT, PRIMARY KEY (game, i))')
-      const got = await ctx.storage.get(['room', 'keys', 'skew'])
-      this.keys = got.get('keys') || {}; this.skew = got.get('skew') || 0; this.room = got.get('room') || null
+      const got = await ctx.storage.get(['room', 'keys', 'skew', 'mornings', 'site'])
+      this.mornings = got.get('mornings') || {}; this.site = got.get('site') || ''; this.keys = got.get('keys') || {}; this.skew = got.get('skew') || 0; this.room = got.get('room') || null
       if (this.room) { this.room.mail = ctx.storage.sql.exec('SELECT j FROM mail WHERE game = ? ORDER BY i', this.room.game).toArray().map((r) => JSON.parse(r.j)); this.saved = this.room.mail.length }
     })
   }
 
   now() { return Date.now() + this.skew }
-  online() { const s = new Set(); for (const ws of this.ctx.getWebSockets()) { const a = ws.deserializeAttachment(); if (a?.on && a.seat && a.here) s.add(a.seat) } return s }
+  // Whose page is open and in front of them. A phone checks in every nine seconds, so one that hasn't for a while is dead or in a tunnel.
+  online() { const s = new Set(); for (const ws of this.ctx.getWebSockets()) { const a = ws.deserializeAttachment(); if (a?.on && a.seat && a.here && Date.now() - Math.max(a.at || 0, +(this.ctx.getWebSocketAutoResponseTimestamp(ws) || 0)) < 40 * SEC) s.add(a.seat) } return s }
   env2() { return { now: this.now(), rnd, online: this.online() } }
 
-  async open(code, who) {
+  async open(code, who, site) {
     if (this.room) return { busy: true }
+    this.site = site; await this.ctx.storage.put('site', site)
     this.room = G.create({ code, now: this.now(), tz: who.tz })
     try {
       const { seat } = G.arrive(this.room, who, this.env2()), key = newKey()
@@ -91,7 +117,8 @@ export class Room extends DurableObject {
   }
 
   async who(key) { return key ? this.keys[await hash(key)] || null : null }
-  async caller(req) { return (await this.who((req.headers.get('authorization') || '').replace(/^Bearer /, ''))) || (await this.who(readCookie(req, this.room.code))) }
+  // a phone that says who it is, is that and nobody else. The cookie's for one that's forgotten.
+  async caller(req) { return this.who((req.headers.get('authorization') || '').replace(/^Bearer /, '') || readCookie(req, this.room.code)) }
 
   async fetch(req) {
     const url = new URL(req.url), what = url.pathname.split('/').filter(Boolean)[3] || ''
@@ -110,10 +137,12 @@ export class Room extends DurableObject {
     try {
       const ctx = this.env2(), code = this.room.code; G.tick(this.room, ctx)
       if (what === 'in' || what === 'me') {
-        const got = what === 'in' ? G.arrive(this.room, body, ctx) : G.claim(this.room, body, ctx)
+        // a friend's phone looking after somebody whose battery's dead: it says who's asking, and it keeps its own seat
+        const by = body.friend ? (await this.caller(req))?.seat : null; if (body.friend && !by) return no('nobody', 401)
+        const got = what === 'in' ? G.arrive(this.room, body, ctx) : G.claim(this.room, { name: body.name, by }, ctx)
         if (!got) return no('nobody')
         const key = newKey(); this.keys[await hash(key)] = what === 'in' ? got : { claim: got.claim }
-        await this.done(); return json({ code, key }, 200, setCookie(url, code, key))
+        await this.done(); return json({ code, key }, 200, by ? {} : setCookie(url, code, key))
       }
       const me = await this.caller(req)
       if (!me?.seat) return no('nobody', 401)
@@ -122,6 +151,15 @@ export class Room extends DurableObject {
         if (typeof body.id === 'string' && body.id.length < 40) { const id = me.seat + body.id; if (this.seen.includes(id)) return json({ ok: 1 }); this.seen.push(id); if (this.seen.length > 200) this.seen.shift() }
         const seat = me.seat; G.act(this.room, seat, body.a, ctx); await this.done()
         return json({ ok: 1, rev: this.rev, view: G.seatOf(this.room, seat) ? G.view(this.room, seat, this.env2()) : undefined })
+      }
+      if (what === 'tap') { // where to knock when this phone's page is closed, or never mind
+        const to = body.to ? P.goodPlace(body.to, this.env.TEST_CLOCK === '1') : null
+        if (body.to && !to) return no('cant', 200)
+        for (const k of Object.values(this.keys)) if (k.seat === me.seat && k.tap && k.tap.endpoint === to?.endpoint) delete k.tap
+        if (to) me.tap = to; else delete me.tap
+        await this.ctx.storage.put('keys', this.keys)
+        if (to && body.first) this.ctx.waitUntil(this.knock([[me, { title: TITLE, body: TAP.test, tag: 'game', ttl: 60 }]]))
+        return json({ ok: 1 })
       }
       if (what === 'skip' && this.env.TEST_CLOCK === '1') { this.skew += Number(body.ms) || 0; await this.ctx.storage.put('skew', this.skew); G.tick(this.room, this.env2()); await this.done(); return json({ ok: 1 }) }
       return no('odd', 404)
@@ -134,9 +172,9 @@ export class Room extends DurableObject {
     if (!m || typeof m !== 'object') return
     const a = ws.deserializeAttachment(); if (!a) return
     if (m.hello) {
-      const me = (typeof m.key === 'string' && (await this.who(m.key))) || this.keys[a.cookie]
+      const me = typeof m.key === 'string' && m.key ? await this.who(m.key) : this.keys[a.cookie]
       if (!me || !this.room) { ws.send(JSON.stringify({ no: this.room ? 'signedout' : 'gone' })); return ws.close(4001, 'nobody') }
-      ws.serializeAttachment({ sid: a.sid, ...me, here: m.here !== false, on: true })
+      ws.serializeAttachment({ sid: a.sid, seat: me.seat, door: me.door, claim: me.claim, here: m.here !== false, on: true, at: Date.now() })
       this.tellAll(ws); return this.send(ws, this.env2(), { game: m.game, alive: m.alive, m: Number(m.m) })
     }
     if ('over' in m) {
@@ -146,7 +184,7 @@ export class Room extends DurableObject {
       this.swung = t; for (const w of this.ctx.getWebSockets()) if (w !== ws && w.deserializeAttachment()?.seat) try { w.send(JSON.stringify({ over })) } catch {}
       return
     }
-    if ('here' in m && a.on) { ws.serializeAttachment({ ...a, here: !!m.here }); this.tellAll() }
+    if ('here' in m && a.on) { ws.serializeAttachment({ ...a, here: !!m.here, at: Date.now() }); this.tellAll() }
   }
   webSocketClose(ws) { this.left(ws) }
   webSocketError(ws) { this.left(ws) }
@@ -181,7 +219,7 @@ export class Room extends DurableObject {
     for (const e of out) {
       if (e.k === 'claimed') { // the old phone's out, the new one's in
         for (const ws of whose('seat', e.seat)) bye(ws, 'signedout')
-        for (const [h, v] of Object.entries(this.keys)) if (v.seat === e.seat) delete this.keys[h]; else if (v.claim === e.claim) this.keys[h] = { seat: e.seat }
+        for (const [h, v] of Object.entries(this.keys)) if (v.seat === e.seat) delete this.keys[h]; else if (v.claim && v.claim === e.claim) this.keys[h] = { seat: e.seat }
         for (const ws of whose('claim', e.claim)) { const { claim, ...a } = ws.deserializeAttachment(); ws.serializeAttachment({ ...a, seat: e.seat }) }
       }
       if (e.k === 'noclaim' || e.k === 'nodoor') { const f = e.k.slice(2); for (const [h, v] of Object.entries(this.keys)) if (v[f] === e[f]) delete this.keys[h]; for (const ws of whose(f, e[f])) bye(ws, e.k) }
@@ -194,15 +232,33 @@ export class Room extends DurableObject {
     if (room.mail.length < this.saved) { sql.exec('DELETE FROM mail'); this.saved = 0 }
     for (const m of room.mail.slice(this.saved)) sql.exec('INSERT OR REPLACE INTO mail VALUES (?, ?, ?)', room.game, m.i, JSON.stringify(m))
     this.saved = room.mail.length
-    const { mail, ...rest } = room
-    await this.ctx.storage.put({ room: rest, keys: this.keys })
+    const { mail, ...rest } = room, by = T.taps(room, out, this.online(), this.now(), this.mornings)
+    await this.ctx.storage.put({ room: rest, keys: this.keys, mornings: this.mornings })
     this.tellAll()
-    await this.ctx.storage.setAlarm(Math.max(Date.now() + 20, Math.min(G.nextAlarm(room) ?? Infinity, sweepAt(room)) - this.skew))
+    this.ctx.waitUntil(this.knock(Object.values(this.keys).filter((k) => k.tap && by[k.seat]).flatMap((k) => Object.values(by[k.seat]).map((n) => [k, n]))))
+    await this.ctx.storage.setAlarm(Math.max(Date.now() + 20, Math.min(G.nextAlarm(room) ?? Infinity, sweepAt(room), ...Object.values(this.mornings)) - this.skew))
+  }
+
+  async knock(list) {
+    if (!list.length) return
+    const stamp = theStamp(this.env), passes = {}, page = `${this.site}/${linkCode(this.room.code)}`, seats = {}
+    for (const k of Object.values(this.keys)) if (k.tap) (seats[k.tap.endpoint] ||= new Set()).add(k.seat)
+    let lost = false
+    await Promise.all(list.map(async ([k, n]) => {
+      try {
+        const to = k.tap, where = new URL(to.endpoint).origin, two = seats[to.endpoint]?.size > 1 // two people on one phone: say whose it is
+        if (await P.knock(to, { ...n, title: two ? `${G.seatOf(this.room, k.seat)?.name}: ${n.title}` : n.title, tag: two ? k.seat + ' ' + n.tag : n.tag, turn: undefined, navigate: page }, await (passes[where] ||= stamp.pass(where, this.site)))) return
+        if (k.tap === to) { delete k.tap; lost = true }
+      } catch (e) { console.warn('a tap got lost', String(e?.name)) }
+    }))
+    if (lost && this.room) await this.ctx.storage.put('keys', this.keys)
   }
 
   async alarm() {
     const room = this.room; if (!room) return
     if (this.now() >= sweepAt(room)) { for (const ws of this.ctx.getWebSockets()) ws.close(4001, 'gone'); await this.ctx.storage.deleteAll(); this.room = null; this.keys = {}; return }
-    G.tick(room, this.env2()); await this.done()
+    G.tick(room, this.env2())
+    for (const [id, at] of Object.entries(this.mornings)) if (this.now() >= at) { delete this.mornings[id]; const e = T.todo(room, id); if (e) room.out.push({ ...e, to: [id] }) }
+    await this.done()
   }
 }

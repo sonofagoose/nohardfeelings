@@ -71,7 +71,7 @@ const scenes = {
   'on the floor, you': () => wait(until(7, at('floor', (x) => x.kind === 'cut' && x.tie.who.length === 2 && x.n > 1 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 8 * SEC),
   'on the floor, reading it out': () => until(7, at('floor', (x, room) => x.kind === 'cut' && x.tie.who.length === 2 && !Object.keys(x.tie.taps).length && room.rounds.filter((y) => y.tie).length === 1 && G.dead(room).length && [...room.seats].filter((s) => !s.alive).sort((a, b) => b.died.at - a.died.at)[0].id)),
   'on the floor, not you': () => until(7, at('floor', (x, room) => x.kind === 'cut' && x.tie.third && x.tie.third)),
-  'three on the floor': () => wait(until(7, at('floor', (x) => x.kind === 'cut' && x.tie.who.length === 3 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 25 * SEC),
+  'three on the floor': () => wait(until(6, at('floor', (x) => x.kind === 'cut' && x.tie.who.length === 3 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 25 * SEC),
   'hands up': () => ({ ...until(7, at('knife', (x, room) => x.tie?.how === 'one' && not(room, x.tie.who))), no: ['floor'], ms: 2300 }),
   'who do I cut, boss': () => until(7, at('raccoon', (x, room) => Object.keys(x.orders).length && not(room, x.up, (s) => !s.alive))),
   'be nice to the dead': () => until(7, at('raccoon', (x) => x.up[0])),

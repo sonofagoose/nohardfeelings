@@ -2,20 +2,24 @@
 import { useState, useEffect, useRef } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { Raccoon, Magnet } from './art.jsx'
-import { Big, Btn, Clock, Spot, buzz } from './bits.jsx'
+import { Big, Btn, Clock, Spot, buzz, holding } from './bits.jsx'
 import { Lobby, Read, Intro } from './before.jsx'
 import { Boss, Count, Floor, FloorShow, Hold, Point, Risk, Save, Watch, Wrong } from './round.jsx'
 import { After, Dying, End, Rest } from './after.jsx'
 import { Happened, Sheets } from './sheets.jsx'
 import { knowsRules, seenIn, keepSeen } from './net.js'
+import { TapMe, useTaps } from './taps.jsx'
 
-export function Play({ conn, onLeave, site }) {
+// Is there something this person hasn't done yet?
+export const owes = (v) => { const r = v?.round, me = v?.you.id; return !!r && ((v.stage === 'save' && !v.mine.save) || (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap) || (v.stage === 'knife' && r.knife === me) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
+
+export function Play({ conn, onLeave, site, friend }) {
   const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null)
   const who = useRef(conn.who?.() || '').current, [seen, setSeen] = useState(() => seenIn(conn, who))
   const heard = useRef(null), bell = useRef(0), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
   sheetRef.current = sheet
   useEffect(() => conn.sub(setSt), [conn])
-  const v = st?.view, mail = st?.mail || []
+  const v = st?.view, mail = st?.mail || [], taps = useTaps(conn, !!v && (v.days || v.pace === 'slow') && !['lobby', 'over'].includes(v.stage))
   status.current = st?.status
   const mark = (...ks) => setSeen((s) => { const n = { ...s, eyes: eyes.current }; for (const x of ks) n[x] = 1; keepSeen(conn, who, n); return n })
   const act = async (a) => { const r = await conn.act(a); if (r?.no) { setOops(W.nopes[r.no] || W.nopes.odd); setTimeout(() => setOops(null), 3200) } return r }
@@ -53,7 +57,7 @@ export function Play({ conn, onLeave, site }) {
   const mine = v?.you.id, r = v?.round, holder = r?.knife === mine && v?.stage === 'knife', risky = v?.stage === 'knife' && v.risk?.includes(mine)
   useEffect(() => { if (holder) buzz([60, 40, 160]); else if (risky) buzz([30, 30, 30, 30, 200]) }, [holder, risky])
   // The count's the count, so whatever you had open gets out of the way. What you were typing keeps.
-  useEffect(() => { if (sheetRef.current && !['menu', 'how', 'kick', 'magnet'].includes(sheetRef.current.k)) open(null) }, [v?.game, r?.n, !!r?.tally, !!r?.tie?.how, v?.stage === 'over'])
+  useEffect(() => { if (sheetRef.current && !['menu', 'how', 'book', 'keep', 'kick', 'magnet'].includes(sheetRef.current.k)) open(null) }, [v?.game, r?.n, !!r?.tally, !!r?.tie?.how, v?.stage === 'over'])
   // back from wandering off, or from saying bye
   const strayed = v?.people.find((p) => p.id === mine), stray = strayed && (strayed.away || strayed.left) && !['lobby', 'over'].includes(v.stage)
   useEffect(() => { if (stray && !conn.pretend) conn.act({ t: 'wave' }) }, [stray])
@@ -62,6 +66,7 @@ export function Play({ conn, onLeave, site }) {
   if (st.no) return <Plain big={W.nopes[st.no] || W.nopes.gone} mood="oops"><Btn k="ink" onClick={onLeave}>Okay</Btn></Plain>
   if (st.waiting) return <Plain big={st.waiting === 'door' ? W.late.waiting : W.phone.waiting} mood="idle" />
   if (!v) return <Plain big={st.status === 'off' ? W.nopes.net : 'Finding your seat.'} />
+  holding(v.you.id)
 
   const person = Object.fromEntries(v.people.map((p) => [p.id, p])), name = (id) => person[id]?.name || 'Somebody'
   const N = (id, cap) => (id === mine ? (cap ? 'You' : 'you') : name(id))
@@ -72,7 +77,7 @@ export function Play({ conn, onLeave, site }) {
   const near = !v.apart && !conn.pretend, far = near && v.pace === 'slow'
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
-  const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, far, over, hover, gap, setGap, caughtUp, site, offset: st.offset }
+  const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, far, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
   const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
   const whose = v.stage === 'knife' ? (holder ? 'You’ve' : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.includes(mine) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
   const slow = v.pace === 'days' || v.pace === 'slow'
@@ -113,7 +118,7 @@ function useWake(on) {
 function Asks({ v, act, name, me }) {
   return <>
     {v.doors.map((d) => <div class="ask" role="alert"><p>{W.late.door(d.name)}</p><Btn k="ink" onClick={() => act({ t: 'door', id: d.id, ok: true })}>{W.late.yes}</Btn><Btn onClick={() => act({ t: 'door', id: d.id, ok: false })}>{W.late.no}</Btn></div>)}
-    {v.claims.map((c) => <div class="ask" role="alert"><p>{c.seat === me ? W.phone.askYou : W.phone.ask(name(c.seat))}{c.mine && ' ' + W.phone.more}</p>{!c.mine && <Btn k="ink" onClick={() => act({ t: 'claim', id: c.id, ok: true })}>{c.seat === me ? W.phone.yesYou : W.phone.yes}</Btn>}<Btn onClick={() => act({ t: 'claim', id: c.id, ok: false })}>{c.seat === me ? W.phone.noYou : W.phone.no}</Btn></div>)}
+    {v.claims.filter((c) => c.by !== me).map((c) => <div class="ask" role="alert"><p>{c.seat === me ? W.phone.askYou : c.by ? W.friend.ask(name(c.by), name(c.seat)) : W.phone.ask(name(c.seat))}{c.mine && ' ' + W.phone.more}</p>{!c.mine && <Btn k="ink" onClick={() => act({ t: 'claim', id: c.id, ok: true })}>{c.seat === me ? W.phone.yesYou : W.phone.yes}</Btn>}<Btn onClick={() => act({ t: 'claim', id: c.id, ok: false })}>{c.seat === me ? W.phone.noYou : W.phone.no}</Btn></div>)}
   </>
 }
 

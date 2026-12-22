@@ -196,3 +196,26 @@ button { touch-action: manipulation; }
   .swing { width: 2.5rem; } .hanging { padding: 0; } .line blockquote { font-size: 1.5rem; line-height: 1.8rem; background: none; }
   .tiles.tight { display: none; } .tiles.short { min-height: 8rem; } .onboard { padding: .4rem 0; gap: .7rem; }
 }
+
+/* "Tap me when it's my turn" */
+.tapme { display: grid; gap: 0.6rem; max-width: 26rem; margin: 0.4rem auto 0; padding: 0.9rem 1rem; background: #fff; color: #1b1426; border-radius: 0.35rem 1.1rem 0.5rem 0.9rem; box-shadow: 0 0.25rem 0 rgb(27 20 38 / 0.25); text-align: center; transform: rotate(-0.6deg) }
+.tapme p { margin: 0 }
+.steps { margin: 0; padding-left: 1.6rem; list-style: decimal; display: grid; gap: 0.8rem; font-size: 1.15rem }
+
+/* the rulebook, folded up in the game and flat on its own page */
+.book :is(p, ul) { margin: 0 0 0.8rem; line-height: 1.45 }
+.book ul { padding-left: 1.2rem; display: grid; gap: 0.45rem }
+.book table { border-collapse: collapse; margin: 0 0 0.8rem; width: 100%; max-width: 24rem }
+.book :is(th, td) { text-align: left; padding: 0.3rem 0.8rem 0.3rem 0; border-bottom: 2px solid rgb(27 20 38 / 0.15) }
+.book details { border-top: 2px solid rgb(27 20 38 / 0.15); padding: 0.2rem 0 }
+.book summary { font-family: var(--loud, 'Bagel Fat One'), sans-serif; font-size: 1.15rem; padding: 0.55rem 0; cursor: pointer; min-height: 2.75rem }
+.rulespage { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.2rem 3rem; background: #fff; color: #1b1426; min-height: 100dvh }
+.rulespage h1 { font-size: 2.6rem; line-height: 1; margin: 0 0 1.2rem }
+.rulespage h2 { font-size: 1.5rem; margin: 1.8rem 0 0.6rem }
+.rulespage :is(h1, h2) { font-family: 'Bagel Fat One', sans-serif; font-weight: 400 }
+.noprint { display: grid; gap: 0.6rem; margin-top: 2rem }
+.peekbar .asking { flex: 1; font-size: 0.95rem }
+@media print { .noprint { display: none } .rulespage { padding: 0; max-width: none; font-size: 11pt } .rulespage h2 { break-after: avoid } .rulespage :is(section > *, li, tr) { break-inside: avoid } body { background: #fff } }
+.peekbar .dot { background: #ff2440; color: #fff; margin-left: .45rem }
+.peekbar ~ .spot { min-height: calc(100dvh - 3.3rem) }
+.rulespage .note { box-shadow: none; border: 3px solid #1b1426; transform: none }

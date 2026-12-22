@@ -50,8 +50,11 @@ export function Sheet({ title, onClose, children, class: c = '' }) {
 }
 
 // What you were typing when something happened is still there when you get back to it.
+// It belongs to whoever typed it, even when two people share a phone.
 const drafts = new Map()
-export function useDraft(id) { const [t, set] = useState(drafts.get(id) || ''); return [t, (x) => { x ? drafts.set(id, x) : drafts.delete(id); set(x) }] }
+let whose = ''
+export const holding = (id) => { whose = id }
+export function useDraft(what) { const id = useRef(whose + ' ' + what).current, [t, set] = useState(drafts.get(id) || ''); return [t, (x) => { x ? drafts.set(id, x) : drafts.delete(id); set(x) }] }
 
 const used = new Set()
 // Three ready-made lines, three more if you hate those, or type your own.

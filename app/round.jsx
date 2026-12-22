@@ -25,11 +25,12 @@ export function Save(g) {
   const [edit, setEdit] = useState(false), [peek, setPeek] = useState(false), last = v.rounds[v.rounds.length - 2]
   const wait = v.waiting || [], done = mine && !edit, allIn = wait.length === 0
   const big = back ? (up ? W.save.back.up : W.save.back.big(others.map(name))) : up ? W.save.up.big : W.save.not.big(others.map(name))
-  const small = back ? W.save.back.small : up ? W.save.up.small(others.map(name)) : W.save.not.small
+  const small = back ? W.save.back.small + (dead || up ? '' : ' ' + W.save.back.dead) : up ? W.save.up.small(others.map(name)) : W.save.not.small
   const first = near && r.n === 1 && !done, hint = first ? W.save.up.hide : near && up && !back && r.n <= 2 && v.people.length >= 8 ? W.save.up.wave : null
   return (
     <Spot k={back ? 'back' : up ? 'up' : dead ? 'trash' : 'table'} top={<>
       {r.lost?.map((x) => <p class="tiny">{person[x]?.died?.how === 'bye' ? W.after.bye(name(x)) : W.after.wander(name(x))}</p>)}
+      {v.tonight && <p class="tiny"><b>{W.slow.tonight}</b></p>}
       {!back && r.pick && <p class="tiny">{r.pick === me ? W.save.up.picked : W.save.not.picked(name(r.pick))}</p>}
       <Big>{big}</Big><p class="lead">{small}</p></>}
       foot={<>

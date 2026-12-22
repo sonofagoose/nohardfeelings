@@ -104,7 +104,7 @@ First to three. Decide before you start what the loser has to do. If you both ge
 - **Somebody wanders off.** If they miss two counts in a row, they’re dead. They can still come back and be dead with everybody else.
 - **Somebody needs a minute.** Anybody can say “hold on,” and everything stops until anybody says “keep going.”
 - **You’re not done yelling.** Say so, and you get another minute before the next three names.
-- **Somebody’s phone dies.** Open the game on any other phone, type the code and the same name. The people playing get asked if it’s really you.
+- **Somebody’s phone dies.** Open the game on any other phone, type the code and the same name. Or share a friend’s phone and hand it back and forth: it’s in the menu. Either way, two other people have to say it’s really you.
 
 ## How long it takes
 

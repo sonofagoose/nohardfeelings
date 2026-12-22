@@ -1,6 +1,6 @@
 /* global __SERVER__ */
 import { render } from 'preact'
-import { useState, useEffect, useMemo } from 'preact/hooks'
+import { useState, useEffect, useMemo, useRef } from 'preact/hooks'
 import '@fontsource/bagel-fat-one/latin-400.css'
 import '@fontsource/bagel-fat-one/latin-ext-400.css'
 import '@fontsource/caveat-brush/latin-400.css'
@@ -14,9 +14,9 @@ import * as W from '../game/words.js'
 import { plainCode, prettyCode, linkCode } from '../game/codes.js'
 import { Raccoon } from './art.jsx'
 import { Btn, Letters, Sheet } from './bits.jsx'
-import { Play } from './play.jsx'
-import { How } from './sheets.jsx'
-import { call, connect, games, keyFor, remember, forget } from './net.js'
+import { Play, Plain, owes } from './play.jsx'
+import { Book, How } from './book.jsx'
+import { call, connect, games, guests, setGuests, keyFor, remember, forget, finished } from './net.js'
 import { practice } from './practice.js'
 
 const SERVER = typeof __SERVER__ === 'undefined' ? true : __SERVER__
@@ -24,10 +24,27 @@ const tz = () => Intl.DateTimeFormat().resolvedOptions().timeZone
 const site = () => location.host
 const path = (code) => { if (SERVER) history.replaceState(null, '', code ? '/' + linkCode(code) : '/') }
 
+// Which game is this phone in? The address says, and an iPhone's Home Screen icon says which seat too.
+function where() {
+  if (SERVER && location.pathname === '/rules') return { at: 'rules' }
+  let c = SERVER ? plainCode(location.pathname) : ''
+  if (!c || !prettyCode(c).includes(' ')) return { at: 'home' }
+  const me = new URLSearchParams(location.search).get('me')
+  if (me) {
+    history.replaceState(null, '', location.pathname)
+    if (/^[\w-]{32}$/.test(me) && !keyFor(c) && !finished(c)) remember(c, { key: me })
+    // the icon always opens the game it was made in, so go to whichever one you were in last
+    const last = games()[0]; if (!last) { path(null); return { at: 'home' } }
+    if (last.code !== c) path((c = last.code))
+  }
+  return keyFor(c) ? { at: 'game', code: c, k: keyFor(c) } : { at: 'join', code: c }
+}
+
 function App() {
-  const [r, go] = useState(() => { const c = SERVER ? plainCode(location.pathname) : ''; return c && prettyCode(c).includes(' ') ? (keyFor(c) ? { at: 'game', code: c, k: keyFor(c) } : { at: 'join', code: c }) : { at: 'home' } })
+  const [r, go] = useState(where)
   const home = () => { path(null); go({ at: 'home' }) }
-  if (r.at === 'game') return <Game key={r.code} code={r.code} k={r.k} home={home} />
+  if (r.at === 'game') return <Game key={r.code + r.k} code={r.code} k={r.k} home={home} go={go} />
+  if (r.at === 'rules') return <Rules home={home} />
   if (r.at === 'practice') return <Practice {...r} home={home} />
   if (r.at === 'new') return <Name title="What do they call you?" button="Make the room" back={home} send={async (name) => { const x = await call('new', { name, tz: tz() }); if (x.no) return x; remember(x.code, { key: x.key, name }); path(x.code); go({ at: 'game', code: x.code, k: x.key }) }} />
   if (r.at === 'join') return <Join code={r.code} home={home} inn={(code, k, name) => { if (k) remember(code, { key: k, name }); path(code); go({ at: 'game', code, k }) }} />
@@ -63,10 +80,39 @@ function Join({ code: given, home, inn }) {
     <Btn k="go wide" type="submit" disabled={busy || !code.trim()}>{busy ? 'Looking' : 'Next'}</Btn><Btn k="wide quiet" onClick={home}>Back</Btn></div></form></main>
 }
 
-function Game({ code, k, home }) {
-  const conn = useMemo(() => connect(code, k || keyFor(code)), [code])
-  useEffect(() => () => conn.close(), [conn])
-  return <Play conn={conn} site={site()} onLeave={() => { forget(code); home() }} />
+// One game on one phone. Usually that's one person. If somebody's battery died it's two, and they hand it back and forth.
+function Game({ code, k, home, go }) {
+  const sit = (s) => ({ ...s, conn: connect(code, s.key, s.key.slice(0, 8)) })
+  const mine = useMemo(() => connect(code, k || keyFor(code)), []), [more, setMore] = useState(() => guests(code).map(sit)), [on, setOn] = useState(mine), [give, setGive] = useState(null), [say, setSay] = useState(null), [, again] = useState(0)
+  const all = [{ conn: mine }, ...more], every = useRef(all); every.current = all
+  const tell = (t) => { setSay(t); setTimeout(() => setSay(null), 5000) }
+  const drop = (conn) => { conn.close(); setMore((l) => { const left = l.filter((s) => s.conn !== conn); setGuests(code, left.map(({ key, name }) => ({ key, name }))); return left }); setGive((g) => (g?.conn === conn ? null : g)); setOn((o) => (o === conn ? mine : o)) }
+  useEffect(() => () => every.current.forEach((s) => s.conn.close()), [])
+  // keep an eye on both, so it can say whose turn it is, and when somebody's phone comes back
+  useEffect(() => { const off = all.map((s) => s.conn.sub((st) => { s.conn.last = st; if (st.no && s.name) { tell(st.no === 'signedout' ? W.friend.back(s.name) : W.friend.nope(s.name)); drop(s.conn) } else if (more.length) again((n) => n + 1) })); return () => off.forEach((f) => f()) }, [more])
+  const friend = {
+    has: (name) => more.some((s) => s.name === name),
+    async ask(name) { const x = await call(`r/${code}/me`, { name, friend: 1 }, on.key); if (x.no) return tell(W.nopes[x.no] || W.nopes.odd); setMore((l) => { const out = [...l, sit({ key: x.key, name })]; setGuests(code, out.map((s) => ({ key: s.key, name: s.name }))); return out }) },
+  }
+  const leave = () => {
+    if (on !== mine) return drop(on)
+    const next = more.find((s) => s.conn.last?.view); forget(code)
+    if (next) { remember(code, { key: next.key, name: next.name }); setGuests(code, more.filter((s) => s !== next).map(({ key, name }) => ({ key, name }))); return go({ at: 'game', code, k: next.key }) }
+    home()
+  }
+  const nameOf = (s) => s.name || s.conn.last?.view?.you.name || 'You'
+  return <>
+    {more.length > 0 && <nav class="peekbar" aria-label={W.friend.whose}>{all.map((s) => (s.conn.last?.waiting || (s.name && !s.conn.last?.view) ? <span class="asking">{W.friend.asking(s.name)}</span> : <button type="button" aria-pressed={on === s.conn && !give} onClick={() => on !== s.conn && setGive(s)}>{nameOf(s)}{on !== s.conn && owes(s.conn.last?.view) && <b class="dot" aria-label="has something to do">!</b>}</button>))}</nav>}
+    {say && <p class="oops" role="status">{say}</p>}
+    {give ? <Plain big={W.friend.give(nameOf(give))} mood="idle"><p class="lead center">{W.friend.giveSmall}</p><Btn k="go wide" onClick={() => { setOn(give.conn); setGive(null) }}>{W.friend.im(nameOf(give))}</Btn><Btn k="wide quiet" onClick={() => setGive(null)}>{W.friend.never}</Btn></Plain>
+      : <Play key={on.key} conn={on} site={site()} friend={friend} onLeave={leave} />}
+  </>
+}
+
+// The rulebook on its own page, for paper.
+function Rules({ home }) {
+  useEffect(() => { document.body.dataset.spot = 'fridge'; document.documentElement.classList.add('reading'); return () => document.documentElement.classList.remove('reading') }, [])
+  return <main class="rulespage"><Book /><div class="noprint"><Btn k="ink wide" onClick={() => print()}>Print it</Btn><Btn k="go wide" onClick={home}>Play it on phones</Btn></div></main>
 }
 
 function Pretend({ home, start }) {
@@ -80,4 +126,5 @@ function Practice({ name, n, days, home }) {
   return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Look at</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'your phone' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }
 
+if (SERVER && 'serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {})
 render(<App />, document.getElementById('app'))

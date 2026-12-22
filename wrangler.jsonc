@@ -6,7 +6,8 @@
   "workers_dev": false,
   "routes": [{ "pattern": "nohardfeelings.ampactor.dev", "custom_domain": true }],
   "assets": { "directory": "./dist", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
-  "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }, { "name": "GATE", "class_name": "Gate" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room", "Gate"] }],
-  "observability": { "enabled": true }
+  "durable_objects": { "bindings": [{ "name": "ROOM", "class_name": "Room" }, { "name": "GATE", "class_name": "Gate" }, { "name": "STAMP", "class_name": "Stamp" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room", "Gate", "Stamp"] }],
+  // errors, yes. Who opened which game, no.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false } }
 }
