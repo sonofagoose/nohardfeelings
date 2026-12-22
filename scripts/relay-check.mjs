@@ -11,13 +11,14 @@ import mqtt from "mqtt";
 import { MqttRelay, PUBLIC_RELAYS, makeIdentity, randomId } from "../src/net.js";
 import { Host, Client } from "../src/session.js";
 import { votersOf, votesNeeded, cuttable, inPlayers, runnerId, jurors } from "../src/engine.js";
+import { FAVORS } from "../src/names.js";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const notice = (title, msg) => {
   console.log(`${title}: ${msg}`);
   if (process.env.GITHUB_ACTIONS) console.log(`::notice title=${title}::${msg}`);
 };
-const host = (url) => url.replace(/^wss:\/\/([^@/]*@)?/, "").replace(/[:/].*$/, "");
+const host = (url) => url.replace(/^wss?:\/\/([^@/]*@)?/, "").replace(/[:/].*$/, "");
 
 function connect(url) {
   return new Promise((resolve) => {
@@ -120,8 +121,10 @@ async function playThrough(urls) {
       actor(v).do({ t: "vote", choices: Array.from({ length: votesNeeded(s, v) }, () => pick([null, ...s.cands.filter((c) => c !== v)])) });
     } else if (s.phase === "tie") actor(run).do({ t: "tie", id: pick(s.tie.ids) });
     else if (s.phase === "suckup") {
-      const giver = inPlayers(s).find((q) => !q.gave && !(q.favor === "dd" && q.ddSpent) && q.favor !== "smoke");
-      if (giver && clock.t < s.clock.endsAt - 5000 && Math.random() < 0.7) actor(giver.id).do({ t: "give", to: pick(s.players.filter((q) => q.id !== giver.id)).id });
+      // Only a give the rules allow: a refused move would never be answered.
+      const giver = inPlayers(s).find((q) => !q.gave && !(q.favor === "dd" && q.ddSpent) && !(q.favor === "shot" && s.flipped));
+      const takers = giver ? s.players.filter((q) => q.id !== giver.id && !(FAVORS[giver.favor].to === "notknife" && q.id === s.knife)) : [];
+      if (takers.length && clock.t < s.clock.endsAt - 5000 && Math.random() < 0.7) actor(giver.id).do({ t: "give", to: pick(takers).id });
       else {
         clock.t = s.cutAt + 10;
         actor(s.knife).do({ t: "cut", target: pick(cuttable(s)) });
@@ -148,8 +151,10 @@ async function playThrough(urls) {
   return { moves, worst, joinMs, deadGotReceipts };
 }
 
+// NHF_RELAYS=ws://localhost:9001,wss://… checks other relays than the built-in ones.
+const RELAYS = process.env.NHF_RELAYS ? process.env.NHF_RELAYS.split(",") : PUBLIC_RELAYS;
 const results = [];
-for (const url of PUBLIC_RELAYS) {
+for (const url of RELAYS) {
   const r = await checkOne(url).catch((e) => ({ url, up: false, why: String(e.message || e) }));
   results.push(r);
   notice(
