@@ -6,13 +6,14 @@ import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, HOUR,
 export const dice = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
 export const T0 = Date.UTC(2027, 0, 5, 2, 0) // Monday January 4, 8 PM in Chicago
 
-export function table(n, { seed = 1, apart = false, start = T0, brisk = false, heard = true } = {}) {
+export function table(n, { seed = 1, apart = false, start = T0, brisk = false, heard = true, far = [] } = {}) {
   const ctx = { now: start, rnd: dice(seed), online: null }
   const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.brisk = brisk
   const ids = Array.from({ length: n }, (_, i) => G.arrive(room, { name: 'P' + (i + 1), tz: 'America/Chicago' }, ctx).seat)
   for (const s of room.seats) s.heard = heard
   const act = (id, a) => G.act(room, id, a, ctx)
   if (apart) act(ids[0], { t: 'where', apart: true })
+  for (const i of far) act(ids[i], { t: 'far', v: true })
   return { room, ctx, ids, act, go: () => act(ids[0], { t: 'go' }), later: (ms) => { ctx.now += ms; G.tick(room, ctx) }, due: () => { ctx.now = Math.max(ctx.now, G.nextAlarm(room) ?? ctx.now); G.tick(room, ctx) } }
 }
 export const pick = (rnd, a) => a[Math.floor(rnd() * a.length)]

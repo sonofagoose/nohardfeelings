@@ -14,8 +14,8 @@ import { Keep, canKeep } from './taps.jsx'
 const ab = (l) => ({ a: l[0], b: l[1] })
 
 export function Sheets(g) {
-  const { sheet: s, close, v, act, name, me, open, person, near } = g, up = v.round?.up || []
-  if (s.k === 'got') return <Sheet title={`Tell ${name(s.to)} ${GOT}`} onClose={close}><p class="tiny">{W.save.means}{near && ' ' + W.save.loudly}</p><Lines kind="got" id={'got' + s.to} front="I got you." onSend={(text, made) => { act({ t: 'got', to: s.to, text, made }); close() }} /></Sheet>
+  const { sheet: s, close, v, act, name, me, open, person, by } = g, up = v.round?.up || []
+  if (s.k === 'got') return <Sheet title={`Tell ${name(s.to)} ${GOT}`} onClose={close}><p class="tiny">{W.save.means}{by(s.to) && ' ' + W.save.loudly}</p><Lines kind="got" id={'got' + s.to} front="I got you." onSend={(text, made) => { act({ t: 'got', to: s.to, text, made }); close() }} /></Sheet>
   if (s.k === 'beg') return s.to ? <Sheet title={`Beg ${name(s.to)}`} onClose={close}><Lines kind="plea" id={'beg' + s.to} names={ab(up.filter((x) => x !== me && x !== s.to).map(name))} onSend={(text, made) => { act({ t: 'note', to: s.to, text, made, k: 'beg' }); close() }} /></Sheet>
     : <Sheet title={W.save.beg} onClose={close}><Choose {...g} pick={(to) => open({ k: 'beg', to })} /></Sheet>
   if (s.k === 'deal') return <Deal {...g} key={s.to} />
@@ -49,6 +49,7 @@ function Menu({ v, act, open, close, sheet, conn, near, onLeave, site, taps, fri
   return <Sheet title={W.TITLE} onClose={close}><div class="menu">
     {!conn.pretend && <div class="letin small"><Square text={linkTo(v.code)} /><div><b>{W.lobby.show}</b><Letters text={prettyCode(v.code)} class="codeletters two" /><small>{site}</small></div></div>}
     {live && v.pace !== 'days' && <Btn k="wide" onClick={() => { act({ t: 'hold' }); close() }}>{W.hold.ask}</Btn>}
+    {live && v.pace !== 'days' && !conn.pretend && <Btn k="wide" onClick={() => { act({ t: 'far', v: !v.you.far }); close() }}>{v.you.far ? W.room.now : W.room.leave}</Btn>}
     {live && friend && v.people.length > 2 && <Btn k="wide" onClick={() => open({ k: 'friend' })}>{W.friend.menu}</Btn>}
     <Btn k="wide" onClick={() => open({ k: 'how' })}>{W.home.how}</Btn>
     {v.stage !== 'lobby' && <Btn k="wide" onClick={() => open({ k: 'story' })}>{W.slow.story}</Btn>}
@@ -69,14 +70,14 @@ export function Happened({ feed, N, offset, newest }) {
 const state = (p, { v, me, name }) => { const r = v.round; return p.left ? 'had to go' : !p.alive ? (p.late ? 'came late, so dead' : p.died?.how === 'knife' ? `cut by ${p.died.by === me ? 'you' : name(p.died.by)}, round ${p.died.n}` : p.died?.how === 'raccoon' ? `cut by the raccoon, round ${p.died.n}` : p.died?.how === 'floor' ? `cut, round ${p.died.n}` : p.died?.how === 'wander' ? 'wandered off' : 'dead') : r?.knife === p.id && v.stage === 'knife' ? 'has the Knife' : r?.up?.includes(p.id) && !['after', 'over'].includes(v.stage) ? 'up now' : p.back ? 'back from the dead' : p.trash ? 'still in the trash' : 'been up already' }
 
 function People(g) {
-  const { v, me, mail, open } = g
+  const { v, me, mail, open, near } = g, isnt = (p) => state(p, g) + (near && p.far && !p.left ? `, ${W.room.isnt}` : '')
   const last = (id) => mail.filter((m) => (id === 'dead' || id === 'all' ? m.to === id : (m.from === id && m.to === me) || (m.to === id && m.from === me))).slice(-1)[0]
   const row = (id, magnet, label, sub, off) => { const m = last(id); return <li class={off ? 'off' : ''}><button type="button" onClick={() => open({ k: 'talk', to: id })}>{magnet}<span class="mainline"><b>{label}</b><small>{sub}</small>{m && <small class="lastline">{m.from === me ? 'You: ' : ''}{m.k === 'got' ? '“I got you.” ' : ''}{m.text}</small>}</span></button></li> }
   return <ul class="people">
-    {v.apart && row('all', <span class="ic" aria-hidden="true">📣</span>, 'Everybody', 'one big chat')}
+    {(v.pace === 'days' || v.people.some((p) => p.far && !p.left)) && row('all', <span class="ic" aria-hidden="true">📣</span>, 'Everybody', 'one big chat')}
     {row('dead', <Raccoon class="mini" paws={false} />, 'The dead', v.you.alive ? 'slide a note under the lid' : 'just us in here')}
-    {v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, state(p, g)))}
-    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, state(p, g), true))}
+    {v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p)))}
+    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p), true))}
   </ul>
 }
 

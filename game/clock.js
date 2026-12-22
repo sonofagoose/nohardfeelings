@@ -34,10 +34,10 @@ export function goodZone(tz) {
   try { new Intl.DateTimeFormat('en-US', { timeZone: String(tz) }); return String(tz) } catch { return 'UTC' }
 }
 export function clockIn(tz, ms) {
-  if (!zones.has(tz)) zones.set(tz, new Intl.DateTimeFormat('en-US', { timeZone: tz, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }))
+  if (!zones.has(tz)) zones.set(tz, new Intl.DateTimeFormat('en-US', { timeZone: tz, hour12: false, year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }))
   const o = {}
   for (const p of zones.get(tz).formatToParts(ms)) o[p.type] = Number(p.value)
-  return { y: o.year, m: o.month, d: o.day, h: o.hour, min: o.minute }
+  return { y: o.year, m: o.month, d: o.day, h: o.hour % 24, min: o.minute } // some phones call midnight 24
 }
 // The moment it's that time on that day there.
 export function momentIn(tz, y, m, d, h, min = 0) {
@@ -87,8 +87,8 @@ export function dayTime(ms, now, tz, lang = 'en-US') {
   return `${new Intl.DateTimeFormat(lang, { timeZone: tz, weekday: 'long' }).format(on)} at ${t}`
 }
 
-// What to tell people before they start. Minutes in one place, counted from the times above.
-export function aboutHowLong(n) {
+// What to tell people before they start. Minutes in one place, counted from the times above. Longer if one of you has to type.
+export function aboutHowLong(n, typing) {
   const known = { 2: 5, 3: 10, 4: 15, 5: 20, 6: 30, 7: 40, 8: 50, 9: 60, 10: 75, 11: 90, 12: 105, 13: 135, 14: 165, 15: 210, 16: 270, 17: 345, 18: 435, 19: 555, 20: 690 }
-  return known[Math.min(20, Math.max(2, n))]
+  return Math.round(known[Math.min(20, Math.max(2, n))] * (typing ? 1.3 : 1) / 5) * 5
 }

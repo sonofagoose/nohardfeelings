@@ -36,6 +36,8 @@ function next() {
 for (const p of game.rounds) {
   if (S.room.stage === 'over') break
   const sleep = new Set(p.asleep || []), awake = (n) => !sleep.has(n)
+  // who's actually in the room tonight
+  if (p.here) for (const x of S.room.seats) act(x.name, { t: 'far', v: !p.here.includes(x.name) })
   for (const n of p.bye || []) { act(n, { t: 'bye' }); say(`${at()}  ${n} has to go`) }
   for (const n of p.late || []) { const d = G.arrive(S.room, { name: n, tz: TZ }, ctx()); act(S.room.seats[0].name, { t: 'door', id: d.door, ok: true }); say(`${at()}  ${n} comes late, ${G.seatOf(S.room, d.door).alive ? 'and is in' : 'so is dead'}`) }
   if (S.room.stage === 'save') {

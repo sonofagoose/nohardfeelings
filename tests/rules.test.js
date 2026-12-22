@@ -242,3 +242,32 @@ test('wander off over the days and the wrong trash comes round again, with whoev
   }
   assert.ok(been.length >= 3); assert.ok(kept >= 1)
 })
+test('one of you is at work: everybody gets longer while they\'re alive, and nobody asks them to read out loud', () => {
+  const t = table(7, { heard: false }), [a, b, c, d] = t.ids; t.act(a, { t: 'far', v: true }); t.go()
+  assert.equal(t.room.stage, 'read'); assert.notEqual(t.room.reader, a); assert.ok(G.view(t.room, b, t.ctx).people.find((p) => p.id === a).far); assert.ok(!G.view(t.room, b, t.ctx).you.far)
+  for (let i = 0; i < 5; i++) t.act(t.room.reader, { t: 'pass' }); assert.throws(() => t.act(t.room.reader, { t: 'pass' }), /onlyyou/); assert.notEqual(t.room.reader, a)
+  t.act(t.room.reader, { t: 'read' }); assert.equal(G.paceOf(t.room, t.ctx.now), 'finale'); t.act(b, { t: 'note', to: 'all', text: 'She can\'t hear us.' }) // there's a big chat, because one of you needs it
+  set3(t, [a, b, c]); saveAll(t, Object.fromEntries(t.ids.map((x) => [x, x === b ? c : b]))); t.later(6 * SEC); t.act(b, { t: 'cut', who: a }); assert.equal(G.paceOf(t.room, t.ctx.now), 'fast', 'dead, so nobody waits for them to type')
+  // they get home in the middle of it
+  t.later(SEC); t.act(a, { t: 'far', v: false }); assert.ok(!G.view(t.room, d, t.ctx).people.find((p) => p.id === a).far); assert.throws(() => t.act(d, { t: 'note', to: 'all', text: 'hi' }), /odd/)
+  // everybody somewhere else: nobody reads anything out loud
+  const q = table(4, { heard: false }); q.ids.forEach((x) => q.act(x, { t: 'far', v: true })); q.go(); assert.equal(q.room.stage, 'save')
+  // whoever's reading it says they're not there after all
+  const z = table(4, { heard: false }); z.go(); const was = z.room.reader; z.act(was, { t: 'far', v: true }); assert.equal(z.room.stage, 'read'); assert.notEqual(z.room.reader, was)
+})
+test('came by a link somebody sent: your phone asks if you\'re in the room, and until you say it guesses you are', () => {
+  const t = table(4), x = G.arrive(t.room, { name: 'Nadia', sent: true }, t.ctx).seat, you = () => G.view(t.room, x, t.ctx).you
+  assert.ok(you().ask && !you().far); assert.ok(!G.view(t.room, t.ids[1], t.ctx).you.ask); t.act(x, { t: 'far', v: true }); assert.ok(!you().ask && you().far)
+  const f = G.arrive(t.room, { name: 'Fern', sent: true }, t.ctx).seat; t.act(t.ids[0], { t: 'where', apart: true }); assert.ok(G.view(t.room, f, t.ctx).you.far && !G.view(t.room, f, t.ctx).you.ask, 'you\'re all somewhere else, so there\'s nothing to ask')
+})
+test('the last night asks everybody whether they turned up', () => {
+  const t = table(12, { apart: true, seed: 4 }), rnd = dice(11); t.go(); const ask = () => t.ids.filter((x) => G.view(t.room, x, t.ctx).you.ask).length
+  assert.equal(ask(), 0); for (let i = 0; i < 4000 && G.paceOf(t.room, t.ctx.now) === 'days'; i++) { for (const s of t.room.seats) s.missed = 0; const id = t.ids[Math.floor(rnd() * 12)], a = maybe(G.view(t.room, id, t.ctx), rnd); if (a && a.t !== 'note') try { t.act(id, a) } catch {} ; if (i % 40 === 0) t.due(); else t.later(SEC) }
+  while (t.room.stage !== 'save' && t.room.stage !== 'floor') t.due()
+  assert.equal(ask(), 12); assert.equal(G.paceOf(t.room, t.ctx.now), 'finale'); const on = G.living(t.room); for (const x of t.ids) t.act(x, { t: 'far', v: x === on[0] })
+  assert.equal(ask(), 0); assert.equal(G.paceOf(t.room, t.ctx.now), 'finale'); t.act(on[0], { t: 'far', v: false }); assert.equal(G.paceOf(t.room, t.ctx.now), 'fast', 'all on the same couch, so talking\'s enough')
+})
+test('a friend\'s phone puts you wherever your friend is', () => {
+  const t = table(5), [a, b, c, d] = t.ids; t.act(a, { t: 'far', v: true }); t.go(); const { claim } = G.claim(t.room, { name: 'P1', by: b }, t.ctx)
+  t.act(c, { t: 'claim', id: claim, ok: true }); t.act(d, { t: 'claim', id: claim, ok: true }); assert.ok(!G.view(t.room, c, t.ctx).people.find((p) => p.id === a).far)
+})

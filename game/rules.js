@@ -23,6 +23,10 @@ const one = (list, ctx) => list[Math.min(list.length - 1, Math.floor(ctx.rnd() *
 const draw = (list, n, ctx) => { const a = list.slice(), out = []; while (out.length < n && a.length) out.push(a.splice(a.indexOf(one(a, ctx)), 1)[0]); return out }
 const online = (ctx, id) => !ctx.online || ctx.online.has(id)
 const gone = (s) => s.left || s.missed >= 2
+// Can they hear the rest of you? In a normal game that's everybody, so nobody's asked. Somebody at work says so themselves.
+// A game over days guesses you're all wherever you are, until the last night, when it asks.
+export const isFar = (room, s) => s.far ?? room.apart
+const near = (room) => room.seats.filter((s) => !s.left && !isFar(room, s))
 const tell = (room, k, to, more) => room.out.push({ k, to, ...more })
 const feed = (room, ctx, k, more) => room.feed.push({ at: ctx.now, n: room.rounds.length, k, ...more })
 
@@ -41,23 +45,24 @@ export function goodName(room, raw, but) {
   return name
 }
 
-function sit(room, { id, name, tz }, ctx, late) {
+function sit(room, { id, name, tz, sent }, ctx, late) {
   const free = Array.from({ length: MAGNETS }, (_, i) => i).filter((i) => !room.seats.some((s) => s.magnet === i))
-  const s = { id: id || 's' + ++room.ids, name, magnet: one(free, ctx), tz: goodZone(tz || room.tz), alive: !late, died: late ? { n: room.rounds.length, how: 'late' } : null, late: !!late, heard: false, left: false, missed: 0, knows: late ? 'all' : 0, again: false }
+  const s = { id: id || 's' + ++room.ids, name, magnet: one(free, ctx), tz: goodZone(tz || room.tz), alive: !late, died: late ? { n: room.rounds.length, how: 'late' } : null, late: !!late, heard: false, left: false, missed: 0, knows: late ? 'all' : 0, again: false, far: null, ask: !!sent }
   room.seats.push(s)
   if (!room.host) room.host = s.id
   return s
 }
 
 // Somebody with the code. Before the game they're in. Once it's going, somebody inside has to open the door.
-export function arrive(room, { name, tz }, ctx) {
+// If they came by a link somebody sent them, they might be anywhere, so their phone asks.
+export function arrive(room, { name, tz, sent }, ctx) {
   room.touched = ctx.now
   if (room.seats.length + room.doors.length >= MOST) nope('full')
   const good = goodName(room, name)
   if (room.doors.some((d) => same(d.name, good))) nope('taken')
-  if (room.stage === 'lobby') { const s = sit(room, { name: good, tz }, ctx, false); return { seat: s.id } }
+  if (room.stage === 'lobby') { const s = sit(room, { name: good, tz, sent }, ctx, false); return { seat: s.id } }
   if (room.doors.length >= 5) nope('crowd')
-  const d = { id: 's' + ++room.ids, name: good, tz: goodZone(tz || room.tz), at: ctx.now }
+  const d = { id: 's' + ++room.ids, name: good, tz: goodZone(tz || room.tz), sent: !!sent, at: ctx.now }
   room.doors.push(d)
   tell(room, 'door', room.seats.filter((s) => !s.left).map((s) => s.id), { name: good })
   return { door: d.id }
@@ -84,8 +89,9 @@ export const claimNeeds = (room, c) => (room.stage === 'lobby' ? 1 : Math.min(2,
 
 export function paceOf(room, now) {
   if (room.days && now < room.finale) return 'days'
-  if (room.days || (room.apart && !room.duel)) return 'finale'
-  return living(room).length > 12 && !room.brisk ? 'slow' : 'fast'
+  if (!room.days && living(room).length > 12 && !room.brisk) return 'slow'
+  // one person typing slows it down for everybody, but only while they're alive
+  return !room.duel && room.seats.some((s) => s.alive && !s.left && isFar(room, s)) ? 'finale' : 'fast'
 }
 function until(room, ctx, stage) {
   const p = paceOf(room, ctx.now), r = cur(room)
@@ -118,9 +124,9 @@ function start(room, ctx) {
   if (room.days && (!room.finale || room.finale < ctx.now + 12 * HOUR)) room.finale = suggestFinale(room.tz, ctx.now, ids.length)
   if (!room.days) room.finale = null
   soonAt(room, ctx)
-  // In one place, one person reads the rules out loud and everybody else looks up. Only if somebody hasn't heard them.
-  const fresh = room.seats.filter((s) => !s.heard)
-  if (room.apart || room.duel || room.brisk || !fresh.length) return begin(room, ctx)
+  // In one place, one person reads the rules out loud and everybody else looks up. Only if somebody there hasn't heard them.
+  const here = near(room)
+  if (room.days || room.duel || room.brisk || here.length < 2 || here.every((s) => s.heard)) return begin(room, ctx)
   room.stage = 'read'; room.passed = []; room.reader = null; room.due = ctx.now + 2 * MIN; room.opens = null; room.warn = null
   nextReader(room, ctx)
 }
@@ -128,9 +134,10 @@ function start(room, ctx) {
 function soonAt(room, ctx) { room.soon = room.days ? [room.finale - 26 * HOUR, room.finale - HOUR].filter((t) => t > ctx.now + HOUR) : [] }
 // Whoever started it, unless it's them who hasn't heard it and somebody else has.
 function nextReader(room, ctx) {
-  const here = room.seats.filter((s) => !s.left && !room.passed.includes(s.id)), good = [(s) => online(ctx, s.id) && s.heard, (s) => online(ctx, s.id), () => true]
+  const here = near(room).filter((s) => !room.passed.includes(s.id)), good = [(s) => online(ctx, s.id) && s.heard, (s) => online(ctx, s.id), () => true]
   const from = good.map((f) => here.filter(f)).find((l) => l.length) || []
-  if (from.length) room.reader = (from.find((s) => s.id === room.host) || one(from, ctx)).id
+  if (!from.length || near(room).length < 2) return haveRead(room, ctx)
+  room.reader = (from.find((s) => s.id === room.host) || one(from, ctx)).id
 }
 function haveRead(room, ctx) {
   for (const s of room.seats) if (!s.left) s.heard = true
@@ -194,15 +201,18 @@ function begin(room, ctx) {
     r.up = draw(r.up, 3, ctx)
   }
   room.rounds.push(r)
-  if (paceOf(room, ctx.now) === 'days') r.times = dayTimes(room.tz, ctx.now, r.n === 1, room.finale)
+  // the first live round of a last night: who's actually turned up, and who's at work?
+  const tonight = room.days && !early && !!prev?.times
+  if (tonight) for (const s of room.seats) { s.far = null; s.ask = true }
+  if (early) r.times = dayTimes(room.tz, ctx.now, r.n === 1, room.finale)
   if (r.kind === 'duel' || r.kind === 'last') { feed(room, ctx, r.kind === 'last' ? 'last' : 'duel', { up: r.up }); return toFloor(room, r.up, ctx) }
   room.stage = 'save'; room.opens = null
   room.due = r.times ? r.times.count : until(room, ctx, 'save')
   // the first live round of a last night waits a little longer, because somebody's always parking
-  if (room.days && !r.times && prev && prev.times) room.due += 6 * MIN
+  if (tonight) room.due += 6 * MIN
   room.warn = r.times ? r.times.count - 2 * HOUR : paceOf(room, ctx.now) === 'slow' ? room.due - 5 * MIN : null
   feed(room, ctx, r.kind === 'back' ? 'wrong' : 'names', { up: r.up, pick: r.pick })
-  tell(room, r.kind === 'back' ? 'wrong' : 'names', room.seats.filter((s) => !s.left).map((s) => s.id), { up: r.up, pick: r.pick, first: r.n === 1, tonight: room.days && !r.times && !!(prev && prev.times) })
+  tell(room, r.kind === 'back' ? 'wrong' : 'names', room.seats.filter((s) => !s.left).map((s) => s.id), { up: r.up, pick: r.pick, first: r.n === 1, tonight })
 }
 
 // The dead count, but nobody waits for them. Somebody always goes off to watch TV.
@@ -394,6 +404,8 @@ const acts = {
   where(room, me, a, ctx) { if (room.stage !== 'lobby') nope('late'); if (me.id !== room.host) nope('host'); room.apart = !!a.apart; if (!room.apart) room.finale = null },
   finale(room, me, a, ctx) { if (room.stage !== 'lobby') nope('late'); if (me.id !== room.host) nope('host'); const t = Number(a.at); if (!Number.isFinite(t) || t < ctx.now + 12 * HOUR || t > ctx.now + 21 * 24 * HOUR) nope('finale'); room.finale = t },
   stake(room, me, a) { if (room.stage !== 'lobby') nope('late'); room.stake = clean(a.text, 40) || null },
+  // in the room with everybody else, or not. Anybody can say so about themselves, any time.
+  far(room, me, a, ctx) { me.far = !!a.v; me.ask = false; if (room.stage === 'read' && me.far && room.reader === me.id) nextReader(room, ctx) },
   kick(room, me, a) { if (room.stage !== 'lobby') nope('late'); if (me.id !== room.host) nope('host'); if (a.id === me.id) nope('odd'); if (!seatOf(room, a.id)) nope('odd'); room.seats = room.seats.filter((s) => s.id !== a.id); tell(room, 'kicked', [], { who: a.id }) },
   go(room, me, a, ctx) { if (room.stage !== 'lobby') nope('late'); if (me.id !== room.host && room.seats.some((s) => s.id === room.host && online(ctx, s.id))) nope('host'); start(room, ctx) },
 
@@ -401,7 +413,7 @@ const acts = {
   read(room, me, a, ctx) { if (room.stage !== 'read' || me.id !== room.reader) nope('late'); haveRead(room, ctx) },
   pass(room, me, a, ctx) {
     if (room.stage !== 'read' || me.id !== room.reader) nope('late')
-    if (room.seats.filter((s) => !s.left && !room.passed.includes(s.id)).length < 2) nope('onlyyou')
+    if (near(room).filter((s) => !room.passed.includes(s.id)).length < 2) nope('onlyyou')
     room.passed.push(me.id); nextReader(room, ctx)
   },
 
@@ -427,7 +439,7 @@ const acts = {
   note(room, me, a, ctx) {
     if (room.stage === 'lobby') nope('early')
     const to = a.to
-    if (to === 'all') { if (!room.apart) nope('odd') } else if (to !== 'dead') { if (to === me.id || !seatOf(room, to)) nope('odd') }
+    if (to === 'all') { if (!room.days && !room.seats.some((s) => !s.left && isFar(room, s))) nope('odd') } else if (to !== 'dead') { if (to === me.id || !seatOf(room, to)) nope('odd') }
     const k = ['beg', 'nice', 'stir', 'ask', 'note'].includes(a.k) ? a.k : 'note'
     if (!clean(a.text, 240)) nope('empty')
     post(room, me, { to, k, text: a.text, made: a.made }, ctx)
@@ -562,13 +574,14 @@ const acts = {
     if (!c.yes.includes(me.id)) c.yes.push(me.id)
     if (c.seat === me.id || c.yes.length >= claimNeeds(room, c)) {
       room.claims = room.claims.filter((x) => x !== c)
-      const s = seatOf(room, c.seat); s.left = false; s.missed = 0
+      const s = seatOf(room, c.seat), by = c.by && seatOf(room, c.by); s.left = false; s.missed = 0; if (by) { s.far = by.far; s.ask = false } // on a friend's phone, so wherever the friend is
       feed(room, ctx, 'phone', { who: c.seat }); tell(room, 'claimed', [], { claim: c.id, seat: c.seat })
     }
   },
 }
 
 function letIn(room, d, ctx) {
+  if (room.days) d.sent = true // so the last night asks them too
   if (room.stage === 'lobby') { sit(room, d, ctx, false); return }
   if (room.duel || room.stage === 'over') { toLobby(room); sit(room, d, ctx, false); return }
   // still typing their name when somebody tapped Start: nobody's been counted yet, so they're in
@@ -581,7 +594,7 @@ function letIn(room, d, ctx) {
 function toLobby(room) {
   room.stage = 'lobby'; room.due = null; room.opens = null; room.warn = null; room.hold = null; room.duel = null; room.reader = null; room.days = false; room.finale = null; room.soon = []
   room.seats = room.seats.filter((s) => !s.left)
-  for (const s of room.seats) Object.assign(s, { alive: true, died: null, late: false, again: false, missed: 0 })
+  for (const s of room.seats) Object.assign(s, { alive: true, died: null, late: false, again: false, missed: 0 }, room.apart ? { far: null, ask: false } : {})
   if (!seatOf(room, room.host)) room.host = room.seats[0]?.id || null
 }
 
@@ -596,9 +609,9 @@ function post(room, me, { to, k, text, made, cut }, ctx) {
 export function act(room, id, a, ctx) {
   const me = seatOf(room, id)
   if (!me) nope('nobody')
-  if (!a || typeof a !== 'object' || typeof a.t !== 'string' || !Object.hasOwn(acts, a.t)) nope('odd')
+  if (!a || typeof a !== 'object' || typeof a.t !== 'string' || !Object.prototype.hasOwnProperty.call(acts, a.t)) nope('odd')
   tick(room, ctx)
-  if (room.hold && !['unhold', 'note', 'door', 'claim', 'bye', 'wave'].includes(a.t)) nope('hold')
+  if (room.hold && !['unhold', 'note', 'door', 'claim', 'bye', 'wave', 'far'].includes(a.t)) nope('hold')
   if (a.t !== 'bye' && a.t !== 'wave' && me.left) me.left = false
   room.touched = ctx.now
   acts[a.t](room, me, a, ctx)
@@ -623,9 +636,9 @@ const truth = (r) => ({ n: r.n, kind: r.kind, up: r.up, knife: r.knife, cut: r.c
 export function view(room, id, ctx) {
   const me = seatOf(room, id), r = cur(room), on = living(room), pace = paceOf(room, ctx.now), st = room.stage
   const v = {
-    code: room.code, now: ctx.now, stage: st, game: room.game, you: { id: me.id, name: me.name, alive: me.alive, late: me.late, host: room.host === id, back: me.back || null, died: me.died, again: me.again },
+    code: room.code, now: ctx.now, stage: st, game: room.game, you: { id: me.id, name: me.name, alive: me.alive, late: me.late, host: room.host === id, back: me.back || null, died: me.died, again: me.again, far: isFar(room, me), ask: me.ask && pace !== 'days' && !(st === 'lobby' && room.apart) },
     apart: room.apart, days: room.days, pace, tz: room.tz, finale: room.finale, stake: room.stake, due: room.due, opens: room.opens, hold: room.hold, living: on.length,
-    people: room.seats.map((s) => ({ id: s.id, name: s.name, magnet: s.magnet, alive: s.alive, died: s.died, late: s.late, back: s.back || null, left: s.left, away: st !== 'lobby' && s.missed >= 2, trash: s.alive && room.trash.includes(s.id), here: online(ctx, s.id), host: s.id === room.host })),
+    people: room.seats.map((s) => ({ id: s.id, name: s.name, magnet: s.magnet, alive: s.alive, died: s.died, late: s.late, back: s.back || null, left: s.left, away: st !== 'lobby' && s.missed >= 2, trash: s.alive && room.trash.includes(s.id), here: online(ctx, s.id), far: isFar(room, s), host: s.id === room.host })),
     doors: room.doors.map((d) => ({ id: d.id, name: d.name })), claims: room.claims.map((c) => ({ id: c.id, seat: c.seat, by: c.by || null, yes: c.yes.length, need: claimNeeds(room, c), mine: c.yes.includes(id) })),
     feed: room.feed, rounds: room.rounds.filter((x) => x.counted || x.tie?.how || x === r).map(openRound), round: r ? openRound(r) : null, backDone: !!room.back, duel: room.duel, result: room.result,
   }

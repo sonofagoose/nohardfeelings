@@ -24,24 +24,24 @@ export function Dying(g) {
 const Picks = ({ v, act, name, me }) => { const n = {}; for (const x of Object.values(v.picks || {})) n[x] = (n[x] || 0) + 1; return <section class="pickup"><h2>{W.dead.pick}</h2><p>{W.dead.pickSmall}</p><div class="picks">{v.canPick.map((id) => <Btn k={v.mine.pick === id ? 'go' : ''} aria-pressed={v.mine.pick === id} onClick={() => act({ t: 'pick', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></section> }
 
 export function After(g) {
-  const { v, act, name, N, me, open, near, far, offset, seen, mark, k } = g
-  const r = v.round, w = r.words, dead = !v.you.alive, mine = r.cut === me, room = near && !far
+  const { v, act, name, N, me, open, near, by, spread, rings, offset, seen, mark, k } = g
+  const r = v.round, w = r.words, dead = !v.you.alive, mine = r.cut === me, room = near && !spread, there = (id) => room && by(id)
   // in one room they read it out themselves, so for a moment every other phone just points at them
-  const hush = useLeft(w?.fact && room && !mine ? w.at + 3500 : null, offset) > 0, told = !!w?.fact && !hush, about = told && w.who === me, bad = told && w.broke.length > 0
-  useEffect(() => { if (told && (about || !room)) { play(bad ? 'womp' : 'ding'); if (about) buzz([80, 50, 80]) } }, [told])
+  const hush = useLeft(w?.fact && there(r.cut) && !mine ? w.at + 3500 : null, offset) > 0, told = !!w?.fact && !hush, about = told && w.who === me, bad = told && w.broke.length > 0
+  useEffect(() => { if (told && (spread || rings(w.who))) { play(bad ? 'womp' : 'ding'); if (about) buzz([80, 50, 80]) } }, [told])
   useEffect(() => { if (!w && !room && !mine) play('chop') }, [])
   if (mine && w?.fact && room && !seen[k('said')]) return <Spot k="trash" top={<Big>{W.dead.loud}</Big>} foot={<Btn k="go wide" onClick={() => mark(k('said'))}>{W.dead.said}</Btn>}><Loud title={W.after.words(name(me))} lines={[W.fact(w, (id) => (id === me ? 'me' : name(id)))]} /></Spot>
 
-  const quick = v.pace === 'fast' || v.pace === 'finale', others = v.people.filter((p) => !p.alive && p.id !== me && !p.left).map((p) => p.name), promise = kept(g), say = room && !w && r.how === 'knife' && r.by === me
+  const quick = v.pace === 'fast' || v.pace === 'finale', company = v.people.filter((p) => !p.alive && p.id !== me && !p.left), others = company.map((p) => p.name), beside = company.filter((p) => by(p.id)).map((p) => p.name), promise = kept(g), say = there(r.cut) && !w && r.how === 'knife' && r.by === me
   const next = v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next }[v.next]
-  const big = mine ? W.dead.welcome : hush ? W.after.look(name(r.cut)) : about ? (bad ? W.after.you : W.after.youNice) : told && room ? W.after.look(name(w.who)) : say ? W.knife.now(name(r.cut)) : cutLine(r, me, name, N)
-  const lead = mine ? (near ? (others.length ? W.dead.sitWith(others) : W.dead.sit) : others.length ? W.dead.company(others) : W.dead.first) : hush ? W.after.lookWords : about ? '' : told && room ? (bad ? W.after.lookExplain(name(w.who)) : W.after.lookBow(name(w.who))) : say || r.how === 'knife' ? `“${W.after.nhf}”` : ''
+  const big = mine ? W.dead.welcome : hush ? W.after.look(name(r.cut)) : about ? (bad ? W.after.you : W.after.youNice) : told && there(w.who) ? W.after.look(name(w.who)) : say ? W.knife.now(name(r.cut)) : cutLine(r, me, name, N)
+  const lead = mine ? (beside.length ? W.dead.sitWith(beside) : others.length ? W.dead.company(others) : near ? W.dead.sit : W.dead.first) : hush ? W.after.lookWords : about ? '' : told && room ? (bad ? W.after.lookExplain(name(w.who)) : W.after.lookBow(name(w.who))) : say || r.how === 'knife' ? `“${W.after.nhf}”` : ''
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{big}</Big>{lead && <p class={'lead' + (say ? ' sayit' : '')}>{lead}</p>}{promise && !mine && !hush && !told && <p class="lead">{promise}</p>}</>}
     foot={<>
       {(!w || next) && <p class="waiting">{!w ? W.after.picking(name(r.cut)) : next}</p>}
       {r.more?.length > 0 && <p class="waiting">{W.after.yelling(r.more.map((x) => (x === me ? 'You' : name(x)))).replace(/^You isn’t/, 'You’re not').replace('You aren’t', 'You’re not')}</p>}
       {w && quick && !r.more?.includes(me) && <Btn k="wide quiet" onClick={() => act({ t: 'more' })}>{W.after.yell}</Btn>}
-      {dead && w && <div class={near ? '' : 'pair small'}>{!near && <Btn onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}<Btn k={near ? 'wide quiet' : ''} onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn></div>}
+      {dead && w && <div class={beside.length ? '' : 'pair small'}>{!beside.length && <Btn onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}<Btn k={beside.length ? 'wide quiet' : ''} onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn></div>}
     </>}>
     {told ? <LastWords r={r} name={name} N={N} plain={mine} /> : w?.none ? <p class="lead center">{W.after.none(name(r.cut))}</p> : !mine && <div class="mid"><Can eyes class={hush ? '' : 'shake'} /></div>}
     {about && !w.reply && <Say g={g} kind={bad ? 'explain' : 'bow'} to="all" names={{ a: name(r.cut) }} onSend={(text) => act({ t: 'explain', text })} />}
@@ -55,7 +55,7 @@ export const Rest = ({ v, name, offset, TapMe }) => <Spot k="table" top={<><Big>
 
 // ---------- the end ----------
 export function End(g) {
-  const { v, act, name, N, me, open, near, site } = g
+  const { v, act, name, N, me, open, near, rings, site } = g
   const res = v.result, won = res.who.includes(me), duel = !!v.duel, two = v.round.up, rac = duel && res.how === 'dead', loser = two.find((x) => !res.who.includes(x)), bin = res.how === 'dead' || rac || res.how === 'nobody', [sent, setSent] = useState(false)
   const how = res.how === 'both' ? (won ? W.end.bothYou : W.end.bothSmall) : res.how === 'dead' && !duel ? `${W.end.bothGrab} ${W.end.losers(two.map(name))}` : res.how === 'one' && !duel ? W.end.oneSmall(N(res.who[0], true), N(loser, true)) : ''
   const stake = duel && v.stake ? (rac ? W.end.stakeRaccoon(v.stake) : res.how === 'both' ? W.end.stakeBoth(v.stake) : W.end.stakeOne(name(loser), v.stake)) : null
@@ -69,7 +69,7 @@ export function End(g) {
   if (a.nice) aw.push(W.end.nice(name(a.nice[0]), a.nice[1]))
   if (a.knife && a.knife[1] > 1) aw.push(W.end.knife(name(a.knife[0]), a.knife[1]))
   if (a.raccoon > 1) aw.push(W.end.raccoonCut(a.raccoon)); else if (a.quiet?.length) aw.push(W.end.quiet(a.quiet.map(name)))
-  useEffect(() => { if (won || !near) play(bin ? 'chitter' : 'win'); if (won) buzz([60, 60, 60, 60, 300]) }, [])
+  useEffect(() => { if (rings(...res.who)) play(bin ? 'chitter' : 'win'); if (won) buzz([60, 60, 60, 60, 300]) }, [])
   const again = v.people.filter((p) => p.again).length
   const share = async () => { const text = [W.TITLE + ': ' + W.winLine(res, duel, name), stake, ...aw, site].filter(Boolean).join('\n'); try { if (navigator.share) await navigator.share({ text }); else { await navigator.clipboard.writeText(text); setSent(true) } } catch {} }
   return <Spot k={(bin ? 'trash' : 'fridge') + ' won'} top={<><Big class="end">{W.winLine(res, duel, N, me)}</Big>{duel && v.round.tie?.how && <p class="lead">{tieLine(v.round, me, name)}</p>}{how && <p class="lead">{how}</p>}<p class="lead">{near && !duel ? W.end.everybody : W.end.nhf}</p>{stake && <p class="stakeline">{stake}</p>}{duel && <Score v={v} N={N} />}</>}

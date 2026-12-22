@@ -20,7 +20,7 @@ export function Play({ conn, onLeave, site, friend }) {
   const heard = useRef(null), bell = useRef(0), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
   sheetRef.current = sheet
   useEffect(() => conn.sub(setSt), [conn])
-  const v = st?.view, mail = st?.mail || [], taps = useTaps(conn, !!v && (v.days || v.pace === 'slow') && !['lobby', 'over'].includes(v.stage))
+  const v = st?.view, mail = st?.mail || [], taps = useTaps(conn, !!v && (v.days || v.pace === 'slow' || v.you.far) && !['lobby', 'over'].includes(v.stage))
   status.current = st?.status
   const mark = (...ks) => setSeen((s) => { const n = { ...s, eyes: eyes.current }; for (const x of ks) n[x] = 1; keepSeen(conn, who, n); return n })
   const act = async (a) => { const r = await conn.act(a); if (r?.no) { setOops(W.nopes[r.no] || W.nopes.odd); setTimeout(() => setOops(null), 3200) } return r }
@@ -81,11 +81,16 @@ export function Play({ conn, onLeave, site, friend }) {
   const k = (w, n = r?.n) => `${v.game}:${n}:${w}`
   const last = mail[mail.length - 1]?.i ?? -1, readTo = seen.mail?.game === v.game ? seen.mail.i : 0, unread = mail.filter((m) => m.from !== mine && m.i >= readTo).length
   const allRead = () => setSeen((s) => { const n = { ...s, mail: { game: v.game, i: last + 1 }, eyes: eyes.current }; keepSeen(conn, who, n); return n })
-  // Everybody can hear each other, unless they've said they can't. With more than twelve still in, they're all over the house.
-  const near = !v.apart && !conn.pretend, far = near && v.pace === 'slow'
+  // Who you could say it to. Nearly always that's everybody. Over days you're all wherever you are, and on any night one of you might be at work.
+  const inRoom = (id) => !conn.pretend && v.pace !== 'days' && !!person[id] && !person[id].far
+  const near = inRoom(mine) && v.people.some((p) => p.id !== mine && !p.left && inRoom(p.id)), by = (id) => near && inRoom(id)
+  const spread = near && v.pace === 'slow' // more than twelve still in, so they're all over the house
+  // A sound comes out of the phone it's about. If that phone isn't in the room, one that is makes it instead.
+  const here = v.people.filter((p) => p.here && !p.left && inRoom(p.id)), speaker = (here.find((p) => p.host) || here[0])?.id
+  const rings = (...ids) => !near || ids.includes(mine) || (speaker === mine && !ids.some((x) => here.some((p) => p.id === x)))
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
-  const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, far, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
+  const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
   const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
   const whose = v.stage === 'knife' ? (holder ? 'You’ve' : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.includes(mine) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
   const slow = v.pace === 'days' || v.pace === 'slow'
@@ -123,8 +128,9 @@ function useWake(on) {
 }
 
 // Things that need a yes from somebody: a latecomer at the door, or one of us on a new phone.
-function Asks({ v, act, name, me }) {
+function Asks({ v, act, name, me, conn }) {
   return <>
+    {v.you.ask && !conn.pretend && <div class="ask" role="alert"><p>{W.room.ask}</p><Btn k="ink" onClick={() => act({ t: 'far', v: false })}>{W.room.yes}</Btn><Btn onClick={() => act({ t: 'far', v: true })}>{W.room.no}</Btn></div>}
     {v.doors.map((d) => <div class="ask" role="alert"><p>{W.late.door(d.name)}</p><Btn k="ink" onClick={() => act({ t: 'door', id: d.id, ok: true })}>{W.late.yes}</Btn><Btn onClick={() => act({ t: 'door', id: d.id, ok: false })}>{W.late.no}</Btn></div>)}
     {v.claims.filter((c) => c.by !== me).map((c) => <div class="ask" role="alert"><p>{c.seat === me ? W.phone.askYou : c.by ? W.friend.ask(name(c.by), name(c.seat)) : W.phone.ask(name(c.seat))}{c.mine && ' ' + W.phone.more}</p>{!c.mine && <Btn k="ink" onClick={() => act({ t: 'claim', id: c.id, ok: true })}>{c.seat === me ? W.phone.yesYou : W.phone.yes}</Btn>}<Btn onClick={() => act({ t: 'claim', id: c.id, ok: false })}>{c.seat === me ? W.phone.noYou : W.phone.no}</Btn></div>)}
   </>

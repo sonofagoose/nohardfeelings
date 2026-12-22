@@ -1,16 +1,16 @@
 // What your phone says while it's in your pocket: what just happened, and what to do about it.
-// It's going to be on a lock screen, so if you're all in one place it never says what somebody wrote.
+// It's going to be on a lock screen, so if you're in the room with everybody it never says what somebody wrote.
 import * as W from './words.js'
-import { seatOf, now3, options, paceOf } from './rules.js'
+import { seatOf, now3, options, paceOf, isFar } from './rules.js'
 import { dayTime, clockIn, nextAt, SEC, MIN, HOUR, DAY } from './clock.js'
 
 const TURN = ['names', 'wrong', 'hurry', 'tie', 'last', 'knife', 'risk', 'raccoon'] // things you can still do something about in the morning
 
 export function tapFor(room, id, e, now) {
-  const me = seatOf(room, id), r = now3(room), p = paceOf(room, now), long = p === 'days' || p === 'slow'
+  const me = seatOf(room, id), r = now3(room), p = paceOf(room, now), long = p === 'days' || p === 'slow', far = me && (p === 'days' || isFar(room, me))
   if (!me || me.left) return null
-  // all in one room, playing fast: only when it's about you. Gone quiet for days: only the big things.
-  if (p === 'fast' && !['tie', 'last', 'knife', 'risk', 'raccoon'].includes(e.k)) return null
+  // right there in the room, playing fast: only when it's about you. Gone quiet for days: only the big things.
+  if (!long && !far && !e.tonight && !['tie', 'last', 'knife', 'risk', 'raccoon'].includes(e.k)) return null
   if (me.missed >= 4 && !['mail', 'claim', 'soon', 'sooner', 'last', 'over'].includes(e.k)) return null
   const name = (x) => seatOf(room, x)?.name || 'Somebody', N = (x, cap) => (x === id ? (cap ? 'You' : 'you') : name(x)), others = (l) => l.filter((x) => x !== id).map(name), at = (t) => dayTime(t, now, me.tz)
   const when = long && room.due ? at(room.due) : null
@@ -33,7 +33,7 @@ export function tapFor(room, id, e, now) {
       const m = room.mail[e.m]; if (!m) return null
       // the dead talk all day. Only somebody living writing to them is news.
       if (m.to === 'dead') return seatOf(room, m.from)?.alive ? W.push.lid(name(m.from), m.text) : null
-      return room.apart ? W.push.mail(name(m.from), (m.k === 'got' ? 'I got you. ' : '') + m.text) : W.push.note(name(m.from))
+      return far ? W.push.mail(name(m.from), (m.k === 'got' ? 'I got you. ' : '') + m.text) : W.push.note(name(m.from))
     },
   }[e.k]?.()
   if (!say) return null

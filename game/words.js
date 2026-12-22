@@ -22,16 +22,23 @@ export const nopes = {
   host: 'Only the person who started it can do that.', hold: 'Everything’s on hold. Somebody has to tap “Keep going.”', fast: 'Slow down.', empty: 'Say something first.', magnet: 'Somebody already has that one.', finale: 'Pick a night that’s at least a day away and not a month away.', kicked: 'You’ve been taken off the list. No hard feelings.', gone: 'That game’s over and swept up.', nodoor: 'They didn’t open the door. Text one of them.', noclaim: 'They said that’s not you. Text one of them.', signedout: 'You’re playing on another phone now. This one’s out.', net: 'No signal. Trying again.', odd: 'That didn’t work. Try again.', early: 'Not yet.', nobody: 'That phone isn’t in this game.', fullmail: 'The mail’s full. All of it.',
 }
 
+const howLong = (m) => { const h = Math.round(m / 30) / 2; return m < 55 ? `About ${m} minutes.` : m < 65 ? 'About an hour.' : m < 100 ? 'About an hour and a half, tops.' : m < 120 ? 'About an hour and three quarters.' : `About ${Math.floor(h)}${h % 1 ? ' and a half' : ''} hours.` }
 export const lobby = {
   go: 'Point a camera at this.', type: (site) => `No camera? Open ${site} and type:`, inn: 'You’re in.', show: 'Somebody’s not in yet? Show them this.',
   alone: 'Just you so far. It’s a hard game to win alone. Also a hard one to lose.',
   waiting: (host) => `Waiting on ${host} to start.`,
-  where: 'Are you all in one place?', yes: 'Yes', no: 'No', call: 'All on one call counts.', apart: 'We’re not all in one place', apartOn: 'You’re not all in one place, so you’ll text it instead of saying it.', together: 'We’re in one place',
-  about: (n, m) => `${s(n, 'person', 'people')}. ${m < 55 ? `About ${m} minutes.` : m < 100 ? 'About an hour and a half, tops.' : `About ${Math.round(m / 60)} hours.`}${n >= 13 ? ' It runs behind the rest of your day.' : ''}`,
+  where: 'Are you all in one place?', yes: 'Yes', no: 'No', call: 'All on one call counts.',
+  about: (n, m) => `${s(n, 'person', 'people')}. ${howLong(m)}${n >= 13 ? ' It runs behind the rest of your day.' : ''}`,
   days: (n, when) => `${n} people. One round a day, and the last night’s ${when}. Everybody has to be there for that one.`,
   start: 'Start', startSub: 'All your names go in the trash.', send: 'Send the link', magnet: 'Tap your magnet to change it',
   stake: 'Loser has to', stakes: ['do the dishes', 'make the coffee', 'get up and get it', 'say something nice, out loud'], pride: 'Nothing. Just pride.',
   two: 'Just the two of you? Then the Knife’s already on the floor.',
+}
+
+// Somebody who isn't in the room with everybody else. Nobody else ever sees any of this.
+export const room = {
+  ask: 'Are you in the room with everybody? All on one call counts.', yes: 'Yes', no: 'No', isnt: 'not in the room',
+  not: 'I’m not in the room with you', far: 'You’re not in the room, so your phone sends it instead of you saying it.', now: 'I’m in the room now', leave: 'I’m leaving, but I’m still playing',
 }
 
 // One person reads this out loud, once, while everybody else looks up. The rulebook starts with the same words.
@@ -47,12 +54,12 @@ export const reading = [
 export const read = {
   big: 'Read this out loud.', done: 'Done. Pull three names', pass: 'Somebody else read it', fresh: (n) => `Read this to ${list(n)}.`,
   look: (n) => `Look at ${n}.`, small: (n) => `Phone down. ${n}’s going to read you something short.`, here: 'Can’t hear? Read it here.', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
-  alone: { big: 'Here’s how this works.', ok: 'Okay' },
+  alone: { big: 'Here’s how this works.', ok: 'Okay' }, same: (n) => `${n}’s reading this out loud to everybody else. This is yours.`,
 }
 // In one room your phone hands you something and you say it. Anywhere else, it sends it.
 export const say = {
   face: (n) => `Say it to ${n}’s face:`, find: (n) => `Go find ${n} and say it:`, dead: 'Say it to the dead:', findDead: 'Go find the dead and say it:', all: 'Say it to everybody:', other: 'Another one', text: (n) => `Text ${n} instead`, textDead: 'Text the dead instead',
-  send: (n) => `Send it to ${n}`, sendDead: 'Send it to the dead', sendAll: 'Send it to everybody', sent: 'Sent.', loud: 'Read this out loud:',
+  send: (n) => `Send it to ${n}`, sendDead: 'Send it to the dead', sendAll: 'Send it to everybody', too: (n) => `Text ${list(n)} too`, sent: 'Sent.', loud: 'Read this out loud:',
 }
 // Something happens for the first time, and the newest dead person tells everybody what it means.
 export const aloud = {
@@ -265,12 +272,13 @@ export const PILE = {
 }
 const pileOf = { leave: ['leave', 'leaveTie'], leaveLast: ['leave', 'leaveLast'], leaveDuel: ['leave'], grabDead: ['grab', 'grabDead'] }
 const hash = (x) => { let h = 2166136261; for (const c of String(x)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0 }
+const fits = (l, n) => (l.match(/\{\w\}/g) || []).every((m) => n?.[m[1]])
 const fill = (l, n) => l.replace(/\{(\w)\}/g, (_, k) => n[k])
-export const linesFor = (kind, n = {}) => (pileOf[kind] || [kind]).flatMap((k) => PILE[k]).filter((l) => [...l.matchAll(/\{(\w)\}/g)].every((m) => n[m[1]])).map((l) => fill(l, n))
+export const linesFor = (kind, n = {}) => (pileOf[kind] || [kind]).flatMap((k) => PILE[k]).filter((l) => fits(l, n)).map((l) => fill(l, n))
 // The line on your phone. Everybody's are dealt from the same shuffled pile, so two people never get the same one at once,
 // and nobody hears one twice until they run out.
 export function lineFor(kind, { seed, n = 0, i = 0, of = 1, again = 0 }, names) {
-  const pile = (pileOf[kind] || [kind]).flatMap((k) => PILE[k]).map((l) => [hash(seed + l), l]).sort((x, y) => x[0] - y[0]).map((x) => x[1]).filter((l) => [...l.matchAll(/\{(\w)\}/g)].every((m) => names?.[m[1]]))
+  const pile = (pileOf[kind] || [kind]).flatMap((k) => PILE[k]).map((l) => [hash(seed + l), l]).sort((x, y) => x[0] - y[0]).map((x) => x[1]).filter((l) => fits(l, names))
   return fill(pile[(n * of + i + again * of) % pile.length], names || {})
 }
 export const pull3 = (kind, used, names, rnd = Math.random) => {

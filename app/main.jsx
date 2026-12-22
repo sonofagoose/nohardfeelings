@@ -37,7 +37,7 @@ function where() {
     const last = games()[0]; if (!last) { path(null); return { at: 'home' } }
     if (last.code !== c) path((c = last.code))
   }
-  return keyFor(c) ? { at: 'game', code: c, k: keyFor(c) } : { at: 'join', code: c }
+  return keyFor(c) ? { at: 'game', code: c, k: keyFor(c) } : { at: 'join', code: c, sent: /[a-z]/.test(location.pathname) } // small letters: somebody sent them the link
 }
 
 function App() {
@@ -47,7 +47,7 @@ function App() {
   if (r.at === 'rules') return <Rules home={home} />
   if (r.at === 'practice') return <Practice {...r} home={home} />
   if (r.at === 'new') return <Name title="What do they call you?" button="Make the room" back={home} send={async (name) => { const x = await call('new', { name, tz: tz() }); if (x.no) return x; remember(x.code, { key: x.key, name }); path(x.code); go({ at: 'game', code: x.code, k: x.key }) }} />
-  if (r.at === 'join') return <Join code={r.code} home={home} inn={(code, k, name) => { if (k) remember(code, { key: k, name }); path(code); go({ at: 'game', code, k }) }} />
+  if (r.at === 'join') return <Join code={r.code} sent={r.sent} home={home} inn={(code, k, name) => { if (k) remember(code, { key: k, name }); path(code); go({ at: 'game', code, k }) }} />
   if (r.at === 'pretend') return <Pretend home={home} start={(name, n, days) => go({ at: 'practice', name, n, days })} />
   return <Home go={go} />
 }
@@ -70,11 +70,11 @@ function Name({ title, button, send, back, extra, initial }) {
     <Btn k="go wide" type="submit" disabled={busy}>{busy ? 'One second' : button}</Btn><Btn k="wide quiet" onClick={back}>Back</Btn></div></form></main>
 }
 
-function Join({ code: given, home, inn }) {
+function Join({ code: given, sent, home, inn }) {
   const [code, set] = useState(given ? prettyCode(given) : ''), [ok, setOk] = useState(null), [no, setNo] = useState(null), [busy, setBusy] = useState(false)
   const look = async (c) => { const p = plainCode(c); if (!p) return setNo('nocode'); setBusy(true); const x = await call('r/' + p, null, keyFor(p)); setBusy(false); if (x.no) return setNo(x.no); if (x.you) return inn(p, keyFor(p), undefined); setOk({ code: p, ...x }) }
   useEffect(() => { document.body.dataset.spot = 'fridge'; if (given) look(given) }, [])
-  if (ok) return <Name title="And you are?" button="I’m in" back={home} extra={<Letters text={prettyCode(ok.code)} class="codeletters" />} send={async (name, me) => { const x = await call(`r/${ok.code}/${me ? 'me' : 'in'}`, { name, tz: tz() }); if (x.no) return x; inn(ok.code, x.key, name) }} />
+  if (ok) return <Name title="And you are?" button="I’m in" back={home} extra={<Letters text={prettyCode(ok.code)} class="codeletters" />} send={async (name, me) => { const x = await call(`r/${ok.code}/${me ? 'me' : 'in'}`, { name, tz: tz(), sent: !!sent && ok.code === given }); if (x.no) return x; inn(ok.code, x.key, name) }} />
   return <main class="spot fridge form"><form onSubmit={(e) => { e.preventDefault(); if (!busy) look(code) }}><div class="wall"><label class="big" for="code">What’s the code?</label><p class="lead">Two silly words. They’re on the phone of whoever started it.</p>
     <input id="code" class="field" value={code} onInput={(e) => { set(e.target.value); setNo(null) }} autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck={false} enterKeyHint="next" placeholder="LIKE THIS" />{no && <p class="err" role="alert">{W.nopes[no] || W.nopes.odd}</p>}
     <Btn k="go wide" type="submit" disabled={busy || !code.trim()}>{busy ? 'Looking' : 'Next'}</Btn><Btn k="wide quiet" onClick={home}>Back</Btn></div></form></main>

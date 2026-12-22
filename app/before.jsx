@@ -4,7 +4,7 @@ import qrcode from 'qrcode-generator'
 import * as W from '../game/words.js'
 import { Raccoon, Magnet } from './art.jsx'
 import { Big, Btn, Letters, Spot, fullDay, tilts } from './bits.jsx'
-import { prettyCode } from '../game/codes.js'
+import { prettyCode, linkCode } from '../game/codes.js'
 import { knowsRules } from './net.js'
 import { aboutHowLong, suggestFinale, DAY } from '../game/clock.js'
 
@@ -12,25 +12,30 @@ export function Square({ text, class: c = '' }) {
   const d = useMemo(() => { const q = qrcode(0, 'M'); q.addData(text); q.make(); const n = q.getModuleCount(); let p = ''; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) p += `M${x + 2} ${y + 2}h1v1h-1z`; return { p, n: n + 4 } }, [text])
   return <svg class={'square ' + c} viewBox={`0 0 ${d.n} ${d.n}`} role="img" aria-label="Point a phone camera at this to get in" shape-rendering="crispEdges"><rect width={d.n} height={d.n} fill="#fff" /><path d={d.p} fill="#1b1426" /></svg>
 }
-export const linkTo = (code) => `${location.origin}/${prettyCode(code).toLowerCase().replace(' ', '-')}`
+// The square says it louder than the link does. Whoever pointed a camera at it is in the room,
+// and whoever got sent the link might not be, so their phone asks.
+export const linkTo = (code, sent) => `${location.origin}/${sent ? linkCode(code) : linkCode(code).toUpperCase()}`
 
 export function Lobby({ v, act, me, site, open, conn }) {
-  const n = v.people.length, host = v.people.find((p) => p.host), iAm = v.you.host, link = linkTo(v.code)
+  const n = v.people.length, host = v.people.find((p) => p.host), iAm = v.you.host, link = linkTo(v.code, true), square = linkTo(v.code), some = v.people.some((p) => p.far)
   const when = v.apart && n > 8 ? v.finale || suggestFinale(v.tz, Date.now(), n) : null
   const send = async () => { try { if (navigator.share) await navigator.share({ title: W.TITLE, text: `No Hard Feelings. The code is ${prettyCode(v.code)}.`, url: link }); else { await navigator.clipboard.writeText(link); open({ k: 'copied', link }) } } catch {} }
-  const about = n === 1 ? W.lobby.alone : n === 2 ? W.lobby.two : when ? W.lobby.days(n, fullDay(when)) : W.lobby.about(n, aboutHowLong(n))
+  const about = n === 1 ? W.lobby.alone : n === 2 ? W.lobby.two : when ? W.lobby.days(n, fullDay(when)) : W.lobby.about(n, aboutHowLong(n, some))
+  // nobody needs this in a normal game, so it's small
+  const isnt = !when && !v.you.ask && !conn.pretend && <button type="button" class="more" onClick={() => act({ t: 'far', v: !v.you.far })}>{v.you.far ? W.room.now : W.room.not}</button>
   return (
     <Spot k="fridge" top={iAm
-      ? <><div class="letin">{!conn.pretend && <Square text={link} class="huge" />}<Big class="mid2">{W.lobby.go}</Big></div><p class="lead">{W.lobby.type(site)}</p><Letters text={prettyCode(v.code)} class="codeletters" /></>
-      : <><Big>{W.lobby.inn}</Big><p class="lead">{W.lobby.waiting(host?.name || 'somebody')}</p><div class="letin small">{!conn.pretend && <Square text={link} />}<div><p><b>{W.lobby.show}</b></p><Letters text={prettyCode(v.code)} class="codeletters two" /></div></div></>}
+      ? <><div class="letin">{!conn.pretend && <Square text={square} class="huge" />}<Big class="mid2">{W.lobby.go}</Big></div><p class="lead">{W.lobby.type(site)}</p><Letters text={prettyCode(v.code)} class="codeletters" /></>
+      : <><Big>{W.lobby.inn}</Big><p class="lead">{W.lobby.waiting(host?.name || 'somebody')}</p><div class="letin small">{!conn.pretend && <Square text={square} />}<div><p><b>{W.lobby.show}</b></p><Letters text={prettyCode(v.code)} class="codeletters two" /></div></div></>}
       foot={iAm ? <>
         <p class="about">{about}</p>
         <Btn k="go wide" disabled={n < 2} onClick={() => act({ t: 'go' })}>{W.lobby.start}{n > 1 && <small>{W.lobby.startSub}</small>}</Btn>
-        <div class="under"><button type="button" class="more" onClick={send}>{W.lobby.send}</button>{n > 2 && n < 9 && <button type="button" class="more" onClick={() => act({ t: 'where', apart: !v.apart })}>{v.apart ? W.lobby.together : W.lobby.apart}</button>}</div></>
+        <div class="under"><button type="button" class="more" onClick={send}>{W.lobby.send}</button>{n > 1 && isnt}</div></>
         : n > 2 ? <p class="about">{about}</p> : <p class="about">{W.home.line}</p>}>
-      <ul class="door">{v.people.map((p, i) => <li key={p.id} style={{ '--t': `${tilts[i % 6]}deg` }}><button type="button" class="stuck" onClick={() => (p.id === me ? open({ k: 'magnet' }) : iAm && open({ k: 'kick', id: p.id }))} aria-label={p.id === me ? `${p.name}. ${W.lobby.magnet}` : p.name}><Magnet m={p.magnet} /><span class="nm">{p.name}</span></button></li>)}</ul>
+      <ul class="door">{v.people.map((p, i) => <li key={p.id} style={{ '--t': `${tilts[i % 6]}deg` }}><button type="button" class="stuck" onClick={() => (p.id === me ? open({ k: 'magnet' }) : iAm && open({ k: 'kick', id: p.id }))} aria-label={(p.id === me ? `${p.name}. ${W.lobby.magnet}` : p.name) + (p.far && !v.apart ? `, ${W.room.isnt}` : '')}><Magnet m={p.magnet} /><span class="nm">{p.name}</span>{p.far && !v.apart && <small class="isnt">{W.room.isnt}</small>}</button></li>)}</ul>
       <p class="hint">{W.lobby.magnet}.</p>
-      {v.apart && n < 9 && <p class="lead center">{W.lobby.apartOn} {W.lobby.call}</p>}
+      {!when && v.you.far && <p class="lead center">{W.room.far}</p>}
+      {!iAm && isnt && <p class="center">{isnt}</p>}
       {iAm && n >= 9 && <fieldset class="where"><legend>{W.lobby.where}</legend><Btn k={!v.apart ? 'ink' : ''} aria-pressed={!v.apart} onClick={() => act({ t: 'where', apart: false })}>{W.lobby.yes}</Btn><Btn k={v.apart ? 'ink' : ''} aria-pressed={v.apart} onClick={() => act({ t: 'where', apart: true })}>{W.lobby.no}</Btn>
         {when ? <><Btn k="small" onClick={() => act({ t: 'finale', at: when - DAY })}>{W.slow.sooner}</Btn><Btn k="small" onClick={() => act({ t: 'finale', at: when + DAY })}>{W.slow.later}</Btn></> : <small>{W.lobby.call}</small>}</fieldset>}
       {iAm && n === 2 && <Stake v={v} act={act} />}
@@ -48,6 +53,7 @@ function Stake({ v, act }) {
 export function Read({ v, me, name, act }) {
   const fresh = (v.fresh || []).filter((x) => x !== v.reader), [here, setHere] = useState(false)
   useEffect(() => { knowsRules(true) }, [])
+  if (v.you.far) return <Spot k="table" top={<><Big>{W.read.alone.big}</Big><p class="lead">{W.read.same(name(v.reader))}</p></>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
   if (v.reader === me) return <Spot k="table" top={<Big>{fresh.length ? W.read.fresh(fresh.map(name)) : W.read.big}</Big>} foot={<><Btn k="go wide" onClick={() => act({ t: 'read' })}>{W.read.done}</Btn><Btn k="wide quiet" onClick={() => act({ t: 'pass' })}>{W.read.pass}</Btn></>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
   return <Spot k="table" top={<><Big>{W.read.look(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small(name(v.reader))}</p></>} foot={!here && <button type="button" class="more" onClick={() => setHere(true)}>{W.read.here}</button>}>{here ? <figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure> : <div class="mid pop"><Raccoon mood="grin" /></div>}</Spot>
 }

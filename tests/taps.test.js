@@ -5,7 +5,7 @@ import * as P from '../server/push.js'
 import * as G from '../game/rules.js'
 import * as W from '../game/words.js'
 import { taps, todo, asleep } from '../game/taps.js'
-import { clockIn, MIN, HOUR, DAY } from '../game/clock.js'
+import { clockIn, SEC, MIN, HOUR, DAY } from '../game/clock.js'
 import { table, maybe, dice } from './table.js'
 
 test('a message is locked exactly like the worked example in RFC 8291', async () => {
@@ -70,4 +70,10 @@ test('everybody hears about the last night, the evening before and an hour befor
 test('behind the rest of the day, there\'s a nudge five minutes before the count', () => {
   const t = table(15, {}); t.go(); t.act(t.ids[0], { t: 'save', who: G.now3(t.room).up.find((x) => x !== t.ids[0]) }); t.room.out = []; t.ctx.now = t.room.due - 5 * MIN; G.tick(t.room, t.ctx)
   const by = taps(t.room, t.room.out, new Set(), t.ctx.now, {}); assert.ok(!by[t.ids[0]]); assert.equal(by[t.ids[1]].game.title, W.push.hurry('x')[0])
+})
+test('one of you isn\'t in the room: their phone says what everybody wrote and what they\'re missing, and nobody else\'s does', () => {
+  const t = table(7, { seed: 3 }), [a, b, c] = t.ids; t.act(a, { t: 'far', v: true }); t.room.out = []; t.go()
+  let by = taps(t.room, t.room.out, new Set(), t.ctx.now, {}); assert.ok(by[a].game && !by[b], 'everybody else can hear the raccoon')
+  t.room.out = []; t.act(c, { t: 'note', to: a, text: 'secret' }); t.later(SEC); t.act(c, { t: 'note', to: b, text: 'secret' }); by = taps(t.room, t.room.out, new Set(), t.ctx.now, {})
+  assert.match(JSON.stringify(by[a]), /secret/); assert.ok(!/secret/.test(JSON.stringify(by[b] || {})))
 })

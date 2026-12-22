@@ -21,7 +21,7 @@ export const canKeep = () => !onHome() && (!!offer || apple)
 
 // The helper and the game's own key, fetched early, because a phone only lets you ask straight from somebody's tap.
 let set = null, getting = null
-const ready = () => (getting ||= Promise.all([navigator.serviceWorker.ready, call('tap')]).then(([reg, x]) => { if (!x.key) throw 0; return (set = { reg, key: Uint8Array.from(atob(x.key.replaceAll('-', '+').replaceAll('_', '/')), (c) => c.charCodeAt(0)) }) }).catch(() => (getting = null)))
+const ready = () => (getting ||= Promise.all([navigator.serviceWorker.ready, call('tap')]).then(([reg, x]) => { if (!x.key) throw 0; return (set = { reg, key: Uint8Array.from(atob(x.key.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0)) }) }).catch(() => (getting = null)))
 const plain = (s) => { const j = s.toJSON(); return { endpoint: j.endpoint, p256dh: j.keys.p256dh, auth: j.keys.auth } }
 async function ask(conn) {
   const how = () => set.reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: set.key })
