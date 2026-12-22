@@ -175,7 +175,7 @@ All twenty-four people, on their own, reading one line on a phone.
 
 **Sam.** “Huh. Alex, you voted for me? All good. What’d I do?” *A bit surprised. Kind of nice, honestly, if Alex picked me. Not sure why.*
 
-**Simone.** “Okay WOW, Casey. Yes. I did that. Alex, in my confessional I’d say it was a resume move.” Quietly to Alex: “ok don’t be mad. my name was up, it was a game thing. talk before the next one?” *Caught. Kind of thrilled somebody noticed, a little nervous how Alex takes it. Keeps quiet: Working on a story for why it was Alex, plus a backup one.*
+**Simone.** “Okay WOW, Casey. Yes. I did that. Alex, in my confessional I’d say it was a resume move.” Just to Alex: “ok don’t be mad. my name was up, it was a game thing. talk before the next one?” *Caught. Kind of thrilled somebody noticed, a little nervous how Alex takes it. Keeps quiet: Working on a story for why it was Alex, plus a backup one.*
 
 > **On Theo, Wes, Ren, Kelsey, Dom, Priya, Tasha, Caleb, Odell, Gloria, Nadia, Mina, Jonah, Ray, Bea, Hollis, Marisol, Greg, Ty, Lorna, Imani, Fern, Simone and Sam’s phones**  
 > Casey is out.  
@@ -226,6 +226,6 @@ All twenty-four people, on their own, reading one line on a phone.
 
 **Fern.** “wait, Alex, you gave ME the knife? where is it” “okay so did I lose it or did I never get it” *Confused. Wait, a knife? For me? Kind of flattered, kind of lost. Squinting at the old iPad, scrolling up for anything.*
 
-**Simone.** “Wait. Alex. You gave ME the Knife? Not Jamie?” “Okay so in my confessional I’d say I’m flattered and also very scared of you.” Quietly to Alex: “okay I see you. why me?? don’t answer out loud. are we a thing now” *Ooh. Thrilled and a little suspicious. Somebody handed me a storyline. Keeps quiet: Already building a theory: Alex wants me as a shield, or Jamie’s lying.*
+**Simone.** “Wait. Alex. You gave ME the Knife? Not Jamie?” “Okay so in my confessional I’d say I’m flattered and also very scared of you.” Just to Alex: “okay I see you. why me?? don’t answer out loud. are we a thing now” *Ooh. Thrilled and a little suspicious. Somebody handed me a storyline. Keeps quiet: Already building a theory: Alex wants me as a shield, or Jamie’s lying.*
 
 **Sam.** “Wait, Alex, you gave it to me? Not Jamie?” “All good. I’m just not sure what I was supposed to do with it.” *Surprised, kind of confused. Little pleased somebody picked me, I guess.*

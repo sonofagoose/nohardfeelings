@@ -59,7 +59,7 @@ export const LastWords = ({ r, name, N, small, plain }) => <figure class={'note'
 // ---------- the count ----------
 // The saves land out loud, on the phones of the three people they're for. Whoever got the Knife, theirs rings.
 export function Count(g) {
-  const { v, name, me, done, person, near, rings } = g
+  const { v, name, N, me, done, person, near, rings } = g
   const r = v.round, t = v.truth?.find((x) => x.n === r.n), total = Object.values(r.tally).reduce((a, b) => a + b, 0), lead = r.lead || [], back = v.people.find((p) => p.back === r.n)?.id
   const order = useMemo(() => { const left = { ...r.tally }, on = Object.fromEntries(r.up.map((x) => [x, 0])), out = []; while (out.length < total) { const x = r.up.filter((u) => left[u] > 0).sort((a, b) => on[a] - on[b])[0]; left[x]--; on[x]++; out.push(x) } return out }, [])
   const real = useMemo(() => { const o = {}; if (t) for (const [w, x] of Object.entries(t.saves)) (o[x] ||= []).push(w); return o }, [])
@@ -69,7 +69,7 @@ export function Count(g) {
     if (all && rings(...(back ? [back] : lead))) play(back ? 'back' : lead.length > 1 ? 'drop' : 'shing')
     const i = setTimeout(() => (all ? done() : set(n + 1)), n < total ? gap : all ? 2700 : 420); return () => clearTimeout(i)
   }, [n])
-  const big = !all ? W.count.big : r.kind === 'back' ? (back === me ? 'You’re back from the dead.' : `${name(back)}’s back from the dead.`) : lead.length > 1 ? W.count.tie(lead.map((x) => (x === me ? 'You' : name(x)))) : lead[0] === me ? W.count.you : W.count.most(name(lead[0]))
+  const big = !all ? W.count.big : r.kind === 'back' ? (back === me ? 'You’re back from the dead.' : `${name(back)}’s back from the dead.`) : lead.length > 1 ? W.count.tie(W.row(lead, N, true)) : lead[0] === me ? W.count.you : W.count.most(name(lead[0]))
   const got = {}; for (const x of order.slice(0, n)) got[x] = (got[x] || 0) + 1
   const told = v.gotYou?.said.length, small = !all ? (r.up.includes(me) && r.kind !== 'back' ? W.count.told(told) : W.count.small) : t ? (near && !v.you.alive ? W.count.deadNear : W.count.dead) : lead.length > 1 && r.kind === 'back' ? W.count.coin(lead.map(name)) : lead[0] === me && lead.length === 1 && v.gotYou ? W.knife.said(told, v.gotYou.meant) : ''
   return <Spot k={r.kind === 'back' ? 'back' : !v.you.alive ? 'trash' : r.up.includes(me) ? 'up' : 'table'} top={<><Big>{big}</Big><p class="lead">{small}</p></>} foot={<Btn k="wide" disabled={!all} onClick={done}>Okay</Btn>}>

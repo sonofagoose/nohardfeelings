@@ -28,7 +28,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 
 **Jonah.** “Scared? Bro it’s a Mafia game. I literally have like 600 hours. Trust, just start it.” *Called out by Bea. Obviously in. Kinda hyped. Keeps quiet: Didn’t read the small print. Phone storage and battery kinda worrying.*
 
-**Hollis.** “Now hold on, hold on. Which one of these is the button?” Quietly to Bea: “Bea, sweetheart, what was that word again? And where do I put it?” *Fine. Full of lunch, a little fuzzy. Glad Bea wants me in. Holding phone at arm’s length, pecking at the Code box. Keeps quiet: I didn’t read the little writing and my battery’s low. Stuck on: Old phone is slow, keyboard covers the button, not sure KNOT has a K.*
+**Hollis.** “Now hold on, hold on. Which one of these is the button?” Just to Bea: “Bea, sweetheart, what was that word again? And where do I put it?” *Fine. Full of lunch, a little fuzzy. Glad Bea wants me in. Holding phone at arm’s length, pecking at the Code box. Keeps quiet: I didn’t read the little writing and my battery’s low. Stuck on: Old phone is slow, keyboard covers the button, not sure KNOT has a K.*
 
 - 3:09 PM Round 1. 5 still in. Up: Hollis, Ray and Jonah.
 
@@ -71,7 +71,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Only the dead can see how you vote.  
 > `Promise Hollis` `Promise Ray` `Promise Jonah` `Vote Hollis` `Vote Ray` `Vote Jonah`  
 
-**Bea.** “ok. dad i’m voting you” “jonah you’re so easy” Quietly to Jonah: “ur my vote” Quietly to Hollis: “knot. like a rope. type it in the code box w ur name” **[votes for Ray, says “I got you” to Ray and Jonah]** *Kinda into it. jonah is so loud. Keeps quiet: told jonah and dad both. jonah’s not getting it.*
+**Bea.** “ok. dad i’m voting you” “jonah you’re so easy” Just to Jonah: “ur my vote” Just to Hollis: “knot. like a rope. type it in the code box w ur name” **[votes for Ray, says “I got you” to Ray and Jonah]** *Kinda into it. jonah is so loud. Keeps quiet: told jonah and dad both. jonah’s not getting it.*
 
 **Gloria.** “‘Who gets the Knife? Hollis, Ray and Jonah.’ Oh, I’m safe! Hollis, honey, I’m voting for you.” “Jonah, baby, you too. I’m your mother, I’m allowed. Ray, just push a name. Did everybody eat?” **[votes for Hollis, says “I got you” to Hollis and Jonah]** *Tickled they’re all sitting here together. Can’t see a thing. Holding phone at arm’s length, reading it all out loud. Keeps quiet: I told two of them yes. Hollis is getting it, poor thing.*
 
@@ -177,7 +177,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Gloria` `Vote Hollis`  
 
-**Bea.** “jonah you’re so easy” “ok mom. vote me and prove you love your child” Quietly to Hollis: “vote me and i wont cut you. mom just called dad cold so shes being weird” **[votes for Hollis]** *Awake now. jonah’s out and im up. kinda hyped. Keeps quiet: i’d cut mom or hollis, whoever. also homework.*
+**Bea.** “jonah you’re so easy” “ok mom. vote me and prove you love your child” Just to Hollis: “vote me and i wont cut you. mom just called dad cold so shes being weird” **[votes for Hollis]** *Awake now. jonah’s out and im up. kinda hyped. Keeps quiet: i’d cut mom or hollis, whoever. also homework.*
 
 ### 3:15 PM, round 2: everybody votes
 
@@ -189,7 +189,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Only the dead can see how you vote.  
 > `Promise Bea` `Promise Gloria` `Promise Hollis` `Vote Bea` `Vote Gloria` `Vote Hollis`  
 
-**Jonah.** “Oh now you all need me. Mom, I got you. Uncle Hollis, you too, trust.” Quietly to Bea: “ok i’ll vote you. no cap” **[votes for Hollis, says “I got you” to Bea and Gloria and Hollis]** *Hyped. I’m dead but everybody needs me. Bea still thinks I’m easy. Keeps quiet: I’m not voting Bea. Telling her I am.*
+**Jonah.** “Oh now you all need me. Mom, I got you. Uncle Hollis, you too, trust.” Just to Bea: “ok i’ll vote you. no cap” **[votes for Hollis, says “I got you” to Bea and Gloria and Hollis]** *Hyped. I’m dead but everybody needs me. Bea still thinks I’m easy. Keeps quiet: I’m not voting Bea. Telling her I am.*
 
 > **On Ray’s phone**  
 > Who gets the Knife?  
@@ -319,7 +319,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Only the dead can see how you vote.  
 > `Promise Gloria` `Promise Ray` `Promise Hollis` `Vote Gloria` `Vote Ray` `Vote Hollis`  
 
-**Bea.** “ok. dad i’m voting for you” “prove it jonah. you got me? you’re so easy” Quietly to Gloria: “ur my vote mom” **[votes for Ray, says “I got you” to Ray and Gloria]** *Kind of into it now. jonah’s still lying lol. Keeps quiet: i can see everyone’s votes. also homework.*
+**Bea.** “ok. dad i’m voting for you” “prove it jonah. you got me? you’re so easy” Just to Gloria: “ur my vote mom” **[votes for Ray, says “I got you” to Ray and Gloria]** *Kind of into it now. jonah’s still lying lol. Keeps quiet: i can see everyone’s votes. also homework.*
 
 **Jonah.** “Bro I’m dead and I still get a vote, trust, Mom I got you.” “Uncle Hollis that was strategy. I literally still love you.” **[votes for Hollis, says “I got you” to Gloria]** *Dead but whatever, I beat Bea. Kinda busted on the Hollis thing. Thumbing the buttons fast, glancing at Bea. Keeps quiet: I’m not actually voting Mom. Also the twenties thing stings a little.*
 
@@ -375,7 +375,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 
 **Hollis.** “Now hold on, hold on. Gloria, Dot would’ve cleaned you all out, but you go on, honey. You’re the one keeps me fed.” **[presses “Say something nice for me”]** *Warm, a little fuzzy. Like that they’re all looking at me. Pie sounds good. Squinting at the phone, thumbing the nice button, reaching for my beer. Keeps quiet: I actually voted for Gloria, and I said “yours” in the tie thing.*
 
-**Jonah.** “mom trust me. I’m dead, I can see all of it. you don’t even wanna know what Bea did” Quietly to Gloria: “mom dad voted for you. hollis did too but trust me its dad. he cut me” *Nervous she finds out I flipped on her, but kinda hyped I know everything. Keeps quiet: I voted Hollis after promising Mom. Hollis also voted her.*
+**Jonah.** “mom trust me. I’m dead, I can see all of it. you don’t even wanna know what Bea did” Just to Gloria: “mom dad voted for you. hollis did too but trust me its dad. he cut me” *Nervous she finds out I flipped on her, but kinda hyped I know everything. Keeps quiet: I voted Hollis after promising Mom. Hollis also voted her.*
 
 ### 3:21 PM, round 3: Gloria has to choose
 
@@ -416,7 +416,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Ray’s last words. This is real:  
 > Round 2: Bea voted for Hollis.  
 
-**Bea.** “prove it” “...ok dad. wow.” Quietly to Gloria: “ok it was me. but jonah lied to us first. keep me informed and ill help u” *Caught but not really. kind of funny. dad snitched on me. Keeps quiet: that the hollis vote is real.*
+**Bea.** “prove it” “...ok dad. wow.” Just to Gloria: “ok it was me. but jonah lied to us first. keep me informed and ill help u” *Caught but not really. kind of funny. dad snitched on me. Keeps quiet: that the hollis vote is real.*
 
 **Jonah.** “LET’S GO. I literally called it, Dad. First thing. Trust.” “Bea voted Hollis, see? She’s not slick either.” *Kinda hyped Dad’s out, but nervous what else gets shown. Keeps quiet: Don’t know for sure Dad was the killer. Acting like I do.*
 
@@ -454,7 +454,7 @@ Gloria, Ray, Jonah, Bea and Uncle Hollis on a Sunday.
 > Say no hard feelings. You don’t have to mean it.  
 > `Promise Gloria` `Promise Hollis` `Vote Gloria` `Vote Hollis`  
 
-**Bea.** “ok. no hard feelings.” Quietly to Gloria: “ur getting my vote” **[votes for Gloria, says “I got you” to Gloria]** *Kinda hyped, i get to pick. jonah’s still so loud. Keeps quiet: i have homework. also told gloria before actually pressing it.*
+**Bea.** “ok. no hard feelings.” Just to Gloria: “ur getting my vote” **[votes for Gloria, says “I got you” to Gloria]** *Kinda hyped, i get to pick. jonah’s still so loud. Keeps quiet: i have homework. also told gloria before actually pressing it.*
 
 **Ray.** “Who, me? I gotta pick again?” “Hollis, you can have pie either way. I’m going with your mother.” **[votes for Gloria, says “I got you” to Gloria]** *Dead and fine with it. A little sorry about Hollis. Want pie. Phone at arm’s length, poking Gloria, glancing at the game.*
 

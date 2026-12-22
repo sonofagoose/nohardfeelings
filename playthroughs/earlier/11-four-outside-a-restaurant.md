@@ -137,7 +137,7 @@ Tasha, Mina, Kelsey, and Kelsey’s ex Caleb, waiting on a table.
 
 **Tasha.** “Oh, so that’s how we’re doing it, Caleb? You’re dead and you’re still talking?” “Mina, no no no, it was nothing personal. I barely know you.” *Called out. Hungry, cold, a little embarrassed Mina heard that. Keeps quiet: Kind of worried Mina takes it out on me now.*
 
-**Kelsey.** “Oh no, sorry Caleb. Wait, Tash, you voted for Mina? I mean, I don’t mind, I just don’t want anyone to feel weird.” Quietly to Mina: “you’re totally fine, he’s not mad. promise 🙂” *Weird and a bit guilty. Caleb’s doing the fine face. Tasha voted Mina? Keeps quiet: He’s a little hurt. I can tell. I’m kind of relieved it wasn’t me.*
+**Kelsey.** “Oh no, sorry Caleb. Wait, Tash, you voted for Mina? I mean, I don’t mind, I just don’t want anyone to feel weird.” Just to Mina: “you’re totally fine, he’s not mad. promise 🙂” *Weird and a bit guilty. Caleb’s doing the fine face. Tasha voted Mina? Keeps quiet: He’s a little hurt. I can tell. I’m kind of relieved it wasn’t me.*
 
 - 6:47 PM Caleb shows everybody: Round 1: Tasha voted for Mina.
 - 6:48 PM Round 2. 3 still in. Up: Kelsey, Mina and Tasha.
@@ -169,7 +169,7 @@ Tasha, Mina, Kelsey, and Kelsey’s ex Caleb, waiting on a table.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Kelsey` `Vote Tasha`  
 
-**Mina.** “Oh no, I’m up? Okay. Um, please be gentle, I already had to kill Caleb.” “Tash, it’s fine, really. Somebody had to get a vote.” Quietly to Kelsey: “ok good 😅 I felt so bad” **[votes for Tasha]** *Nervous. I don’t want to vote against Kelsey, and Tasha was just nice-ish. Keeps quiet: The Tasha vote stung a little more than I’m letting on.*
+**Mina.** “Oh no, I’m up? Okay. Um, please be gentle, I already had to kill Caleb.” “Tash, it’s fine, really. Somebody had to get a vote.” Just to Kelsey: “ok good 😅 I felt so bad” **[votes for Tasha]** *Nervous. I don’t want to vote against Kelsey, and Tasha was just nice-ish. Keeps quiet: The Tasha vote stung a little more than I’m letting on.*
 
 ### 6:49 PM, round 2: everybody votes
 
@@ -181,7 +181,7 @@ Tasha, Mina, Kelsey, and Kelsey’s ex Caleb, waiting on a table.
 > Only the dead can see how you vote.  
 > `Promise Kelsey` `Promise Mina` `Promise Tasha` `Vote Kelsey` `Vote Mina` `Vote Tasha`  
 
-**Caleb.** “Kels. come on. I got you. you know I got you.” Quietly to Mina: “no hard feelings, real talk. I got you too” **[votes for Kelsey, says “I got you” to Kelsey and Mina]** *Kind of stung. Kelsey voted for me to go. Everyone’s looking. Thumbing Promise buttons, glancing up to see if Kelsey’s looking. Keeps quiet: Kelsey voting me out actually got to me.*
+**Caleb.** “Kels. come on. I got you. you know I got you.” Just to Mina: “no hard feelings, real talk. I got you too” **[votes for Kelsey, says “I got you” to Kelsey and Mina]** *Kind of stung. Kelsey voted for me to go. Everyone’s looking. Thumbing Promise buttons, glancing up to see if Kelsey’s looking. Keeps quiet: Kelsey voting me out actually got to me.*
 
 - 6:50 PM Kelsey 1, Mina 1, Tasha 2. Promised: Kelsey 1, Mina 1, Tasha 0. 
   - What really happened: Kelsey voted Tasha; Mina voted Tasha; Tasha voted Mina; Caleb voted Kelsey (promised Kelsey and Mina).

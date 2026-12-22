@@ -136,7 +136,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Jonah I got you` `Tell Gloria I got you` `Save Jonah` `Save Gloria`  
 
-**Bea.** “jonah you’re so easy” Quietly to Jonah: “i got you” **[saves Gloria, says “I got you” to Jonah]** *Awake. this is the good part, jonah’s right there. Keeps quiet: i’m saving mom, not jonah.*
+**Bea.** “jonah you’re so easy” Just to Jonah: “i got you” **[saves Gloria, says “I got you” to Jonah]** *Awake. this is the good part, jonah’s right there. Keeps quiet: i’m saving mom, not jonah.*
 
 > **On Gloria’s phone**  
 > You’re up. Get saved or get cut.  
@@ -217,7 +217,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > It’s you or Gloria. 3 people told you “I got you.” 1 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Jonah.** “bea. bea. I literally didn’t say anything about you. trust.” Quietly to Gloria: “mom i got you fr. i saved you. remember that” **[presses “Beg for me”]** *Hyped but nervous. Bea has the Knife and I’m in this now. Keeps quiet: Dad said he got me and not to tell. Also I’m kind of scared.*
+**Jonah.** “bea. bea. I literally didn’t say anything about you. trust.” Just to Gloria: “mom i got you fr. i saved you. remember that” **[presses “Beg for me”]** *Hyped but nervous. Bea has the Knife and I’m in this now. Keeps quiet: Dad said he got me and not to tell. Also I’m kind of scared.*
 
 **Hollis**: just watches.
 
@@ -277,7 +277,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Gloria I got you` `Tell Ray I got you` `Save Gloria` `Save Ray`  
 
-**Bea.** “ok jonah you’re so easy” “hollis that’s crazy” Quietly to Ray: “i got you dad” **[saves Ray, says “I got you” to Ray]** *Kinda hyped. a little bad about jonah. dad sounded sad. Keeps quiet: i already told mom i’d leave it and do plates. also homework.*
+**Bea.** “ok jonah you’re so easy” “hollis that’s crazy” Just to Ray: “i got you dad” **[saves Ray, says “I got you” to Ray]** *Kinda hyped. a little bad about jonah. dad sounded sad. Keeps quiet: i already told mom i’d leave it and do plates. also homework.*
 
 > **On Ray’s phone**  
 > You’re up. Get saved or get cut.  
@@ -303,7 +303,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Tell all three “I got you.” You only get to save one. You’re dead, and you still count.  
 > `Tell Bea I got you` `Tell Gloria I got you` `Tell Ray I got you` `Save Bea` `Save Gloria` `Save Ray` `Haunt somebody`  
 
-**Jonah.** “BRO. Bea told me ‘I got you’ and saved Mom. I literally called it. She’s a snake, trust.” Quietly to Gloria: “I got you mom” **[saves Gloria, says “I got you” to Gloria]** *Salty Bea played me, kinda hyped I can see everything. Keeps quiet: Saving Mom partly so Bea goes down.*
+**Jonah.** “BRO. Bea told me ‘I got you’ and saved Mom. I literally called it. She’s a snake, trust.” Just to Gloria: “I got you mom” **[saves Gloria, says “I got you” to Gloria]** *Salty Bea played me, kinda hyped I can see everything. Keeps quiet: Saving Mom partly so Bea goes down.*
 
 **Hollis.** “Now hold on, hold on. I don’t remember which one I told what. (laughs, coughs)” “Ray, I got you. Gloria, I got you too. Bea, sweetheart, I got you.” **[saves Bea, says “I got you” to Bea and Gloria and Ray]** *Caught out. Ray didn’t even care much. Still like the company. Squinting at the phone, thumb over Save Bea. Sipping beer.*
 
@@ -354,7 +354,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Jonah.** “Mom I literally saved you. I said I got you and I did. Trust.” Quietly to Bea: “its not me who lied to mom. i actually saved her. dont cut her, cut dad” *Kinda nervous Mom’s gonna think I lied. Also Bea keeps winning, annoying. Keeps quiet: Want Bea to spare Mom without looking like I’m begging Bea.*
+**Jonah.** “Mom I literally saved you. I said I got you and I did. Trust.” Just to Bea: “its not me who lied to mom. i actually saved her. dont cut her, cut dad” *Kinda nervous Mom’s gonna think I lied. Also Bea keeps winning, annoying. Keeps quiet: Want Bea to spare Mom without looking like I’m begging Bea.*
 
 **Hollis**: just watches.
 
@@ -401,7 +401,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 
 **Ray.** “Aw, Glor. Bea, that’s your mother.” “Do I have to push something, or is she still doing it?” *Sorry Gloria’s out. A little lost. Jonah’s a good kid. Holding phone at arm’s length, looking over at Gloria.*
 
-**Bea.** “jonah you tried to save her. that’s crazy” Quietly to Gloria: “sorry. i’m still doing plates” *Kinda bad. mom’s face. also a little won. Keeps quiet: i feel bad about cutting mom.*
+**Bea.** “jonah you tried to save her. that’s crazy” Just to Gloria: “sorry. i’m still doing plates” *Kinda bad. mom’s face. also a little won. Keeps quiet: i feel bad about cutting mom.*
 
 **Jonah.** “SEE. I tried to save her. It’s on all your phones. Dom– Hollis, you seeing this?” “Bea you just cut Mom, bro. Your own mother.” *Kinda hyped I saved Mom and everyone can see it. Bummed I’m dead. Keeps quiet: Really want somebody to say good job.*
 
@@ -419,7 +419,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Bea.** “mom you said take it baby.” “dad you don’t push anything. you’re fine.” Quietly to Gloria: “mom pick me. i’ll still do plates all week” *Hyped. its me and dad. mom’s kinda mad at me tho. Keeps quiet: i kind of feel bad about mom’s face. also homework.*
+**Bea.** “mom you said take it baby.” “dad you don’t push anything. you’re fine.” Just to Gloria: “mom pick me. i’ll still do plates all week” *Hyped. its me and dad. mom’s kinda mad at me tho. Keeps quiet: i kind of feel bad about mom’s face. also homework.*
 
 ### 3:24 PM, the last one: everybody saves one
 
@@ -428,9 +428,9 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Bea or Ray. You’re dead, so it’s up to you.  
 > `Tell Bea I got you` `Tell Ray I got you` `Save Bea` `Save Ray`  
 
-**Jonah.** “See? I literally saved you, Mom. It’s on the screen.” “Oh it’s up to me now? Bea. Bro. Beg.” Quietly to Bea: “I got you” **[saves Ray, says “I got you” to Bea]** *Kinda hyped they need me. Mom called me sweet boy. Still salty at Bea. Keeps quiet: I’m not actually saving Bea.*
+**Jonah.** “See? I literally saved you, Mom. It’s on the screen.” “Oh it’s up to me now? Bea. Bro. Beg.” Just to Bea: “I got you” **[saves Ray, says “I got you” to Bea]** *Kinda hyped they need me. Mom called me sweet boy. Still salty at Bea. Keeps quiet: I’m not actually saving Bea.*
 
-**Gloria.** “‘Save one. That one wins.’ Bea or Ray. Ray, honey, I got you.” Quietly to Bea: “I got you baby. Love Mom” **[saves Bea, says “I got you” to Bea and Ray]** *Tickled. Both my people, and my baby’s begging. Keeps quiet: I’m picking Bea, whatever I tell Ray.*
+**Gloria.** “‘Save one. That one wins.’ Bea or Ray. Ray, honey, I got you.” Just to Bea: “I got you baby. Love Mom” **[saves Bea, says “I got you” to Bea and Ray]** *Tickled. Both my people, and my baby’s begging. Keeps quiet: I’m picking Bea, whatever I tell Ray.*
 
 **Hollis.** “Now hold on, hold on. Which one of these is the button?” “Ray, you old fool, I got you.” **[saves Bea, says “I got you” to Ray]** *A little fuzzy. Tickled Gloria’s hollering. Glad to be in it. Squinting at the phone, thumb hovering, beer in other hand. Keeps quiet: I’m saving Bea, even after telling Ray that.*
 
@@ -447,7 +447,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Hollis. Said “I got you” 6 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Bea.** “jonah you’re so easy” “ok again” *So happy i won. kinda weird about moms face tho. Keeps quiet: i told mom i’d leave it and then cut her. also homework. Best bit: jonah’s face when i cut him. Worst bit: mom’s last words being about jonah and not me. Never understood: nothing. Again? yes, right now. What they’d tell somebody: i beat jonah and my whole family.*
+**Bea.** “jonah you’re so easy” “ok again” *So happy i won. kinda weird about moms face tho. Keeps quiet: i told mom i’d leave it and then cut her. also homework. Best bit: jonah’s face when i cut him. Worst bit: mom’s last words being about jonah and not me. Never understood: nothing. Asked what the Knife does and how you get it: you cut people and they’re out. i had it at the end cause mom left it to me. Again? yes, right now. What they’d tell somebody: i beat jonah and my whole family.*
 
 > **On Ray’s phone**  
 > Bea wins. No hard feelings.  
@@ -455,7 +455,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Hollis. Said “I got you” 6 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Ray.** “Well, good for you, Beazy. Which one do I push, the again one? I don’t have my glasses.” *Fine with it. My girl won. Little tired. Phone at arm’s length, then back to the ball game. Best bit: Gloria saying she got me. Worst bit: Having to pick between my wife and Bea. Never understood: The Knife, and how Hollis died when I said I had him. Again? yes, some other night. What they’d tell somebody: My daughter beat all of us, and she cut her own mother to do it.*
+**Ray.** “Well, good for you, Beazy. Which one do I push, the again one? I don’t have my glasses.” *Fine with it. My girl won. Little tired. Phone at arm’s length, then back to the ball game. Best bit: Gloria saying she got me. Worst bit: Having to pick between my wife and Bea. Never understood: The Knife, and how Hollis died when I said I had him. Asked what the Knife does and how you get it: Bea got it after I saved Gloria. I guess it cuts people out. Don’t know how you get it. Again? yes, some other night. What they’d tell somebody: My daughter beat all of us, and she cut her own mother to do it.*
 
 > **On Jonah’s phone**  
 > Bea wins. No hard feelings.  
@@ -463,7 +463,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Hollis. Said “I got you” 6 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Jonah.** “Bro I literally had the deciding vote. Or like, I was supposed to.” “Run it back. I know how it works now, trust.” *Kinda salty Bea won. But Dad lost and I got to pick, so whatever. Tapping See what everybody did, looking for Bea. Keeps quiet: I didn’t really get how the saves at the end worked. Best bit: I really did save Mom. Worst bit: Bea cutting me, then winning the whole thing. Never understood: How Dad “saved” me and I still got cut. Again? yes, right now. What they’d tell somebody: My sister looked me in the face, said “I got you,” and stabbed me.*
+**Jonah.** “Bro I literally had the deciding vote. Or like, I was supposed to.” “Run it back. I know how it works now, trust.” *Kinda salty Bea won. But Dad lost and I got to pick, so whatever. Tapping See what everybody did, looking for Bea. Keeps quiet: I didn’t really get how the saves at the end worked. Best bit: I really did save Mom. Worst bit: Bea cutting me, then winning the whole thing. Never understood: How Dad “saved” me and I still got cut. Asked what the Knife does and how you get it: Bea had it and cuts people with it. I think someone can leave it for you, like Mom did. Again? yes, right now. What they’d tell somebody: My sister looked me in the face, said “I got you,” and stabbed me.*
 
 > **On Hollis’s phone**  
 > Bea wins. No hard feelings.  
@@ -471,7 +471,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Hollis. Said “I got you” 6 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Hollis.** “Beatrice the Terrible! Dot would’ve cleaned you all out, but you did all right.” “Now hold on, hold on, which one of these is the button? Run it again, I’ll get pie.” *Full and a little foggy. Tickled Bea won. Glad everybody’s still sitting here. Squinting at the phone, thumb hunting for Again, beer nearby. Keeps quiet: Don’t want them getting up and going home yet. Best bit: Gloria hollering when her own girl cut her. Worst bit: Ray saying “I got you” and then going and saving Gloria. Never understood: How that knife worked, and why leaving it for Ray got me cut. Again? yes, right now. What they’d tell somebody: Bea cut her own mama and won the whole thing.*
+**Hollis.** “Beatrice the Terrible! Dot would’ve cleaned you all out, but you did all right.” “Now hold on, hold on, which one of these is the button? Run it again, I’ll get pie.” *Full and a little foggy. Tickled Bea won. Glad everybody’s still sitting here. Squinting at the phone, thumb hunting for Again, beer nearby. Keeps quiet: Don’t want them getting up and going home yet. Best bit: Gloria hollering when her own girl cut her. Worst bit: Ray saying “I got you” and then going and saving Gloria. Never understood: How that knife worked, and why leaving it for Ray got me cut. Asked what the Knife does and how you get it: It cuts somebody out. Me and Ray tied and I let it lay, then the raccoon got me. Don’t know how you get it. Again? yes, right now. What they’d tell somebody: Bea cut her own mama and won the whole thing.*
 
 > **On Gloria’s phone**  
 > Bea wins. No hard feelings.  
@@ -479,4 +479,4 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Hollis. Said “I got you” 6 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Gloria.** “‘Bea wins. No hard feelings.’ Biggest liar, Hollis! Said I got you six times, meant it two. HOLLIS.” “That’s my baby. Jonah, you saved me, I saw. Again, do it again, somebody call Theo.” *Tickled. My baby won and they’re all still in here talking to each other. Keeps quiet: I’d have given Bea the game no matter what anybody did. Best bit: Jonah saying he saved me. He tried to take care of his mother. Worst bit: All that little writing and no glasses. Never understood: Who was cutting who, and why Hollis had a raccoon. Again? yes, right now. What they’d tell somebody: My own daughter cut me and I still handed her the whole game.*
+**Gloria.** “‘Bea wins. No hard feelings.’ Biggest liar, Hollis! Said I got you six times, meant it two. HOLLIS.” “That’s my baby. Jonah, you saved me, I saw. Again, do it again, somebody call Theo.” *Tickled. My baby won and they’re all still in here talking to each other. Keeps quiet: I’d have given Bea the game no matter what anybody did. Best bit: Jonah saying he saved me. He tried to take care of his mother. Worst bit: All that little writing and no glasses. Never understood: Who was cutting who, and why Hollis had a raccoon. Asked what the Knife does and how you get it: You leave it for somebody or they grab it, and then they can cut people. I left mine for Bea. Again? yes, right now. What they’d tell somebody: My own daughter cut me and I still handed her the whole game.*

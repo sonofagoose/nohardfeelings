@@ -37,7 +37,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Kelsey.** “Oh, sure, I don’t mind either way. Mina, you want to? I can show you.” *A bit nervous. Knife and lying, with Caleb here. Don’t want it weird. Typing KNOT and “Kelsey” on slow phone, glancing at Caleb and Mina. Keeps quiet: I’d rather not get Caleb’s name, or have to cut him. Stuck on: Old phone loads slowly; worried it wants an install, but it’s just code and name. In or out? in, to be nice.*
 
-**Priya.** “Point of order, is it K-N-O-T like a rope? And ‘lie to some of them’, which some?” Quietly to Wes: “just put your name in, you can be bad at it, it’s fine” *Interested. A bit watchful about Wes. Keeps quiet: I want to beat Ren. Stuck on: Don’t know whose three names, or if I’m one of them.*
+**Priya.** “Point of order, is it K-N-O-T like a rope? And ‘lie to some of them’, which some?” Just to Wes: “just put your name in, you can be bad at it, it’s fine” *Interested. A bit watchful about Wes. Keeps quiet: I want to beat Ren. Stuck on: Don’t know whose three names, or if I’m one of them.*
 
 - 8:14 PM Round 1. 9 still in. Up: Dom, Ren and Tasha.
 
@@ -68,7 +68,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Dom` `Vote Tasha`  
 
-**Ren.** “Okay, me, Dom and Ren? Cute.” “Tasha, you love me. Just saying.” Quietly to Tasha: “vote Dom. I won’t cut you.” **[votes for Dom]** *Switched on. It’s me, and I’d like to win this. Keeps quiet: I’d cut Dom first if I get the knife.*
+**Ren.** “Okay, me, Dom and Ren? Cute.” “Tasha, you love me. Just saying.” Just to Tasha: “vote Dom. I won’t cut you.” **[votes for Dom]** *Switched on. It’s me, and I’d like to win this. Keeps quiet: I’d cut Dom first if I get the knife.*
 
 ### 8:17 PM, round 1: everybody votes
 
@@ -212,11 +212,11 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Only the dead can see how you vote.  
 > `Promise Caleb` `Promise Wes` `Promise Kelsey` `Vote Caleb` `Vote Wes` `Vote Kelsey`  
 
-**Theo.** “Okay okay okay, Wes, you said you’re good either way, so. No pressure. Who needs a drink?” Quietly to Kelsey: “hey you’re good, I got you. having an ok time?” **[votes for Kelsey, says “I got you” to Kelsey]** *Buzzed and pleased, Dom’s into it. Bit awkward about Caleb and Kelsey. Tapping phone, glancing at Dom, half up for drinks. Keeps quiet: I told Kelsey she’s got my vote mostly because I’m worried about her.*
+**Theo.** “Okay okay okay, Wes, you said you’re good either way, so. No pressure. Who needs a drink?” Just to Kelsey: “hey you’re good, I got you. having an ok time?” **[votes for Kelsey, says “I got you” to Kelsey]** *Buzzed and pleased, Dom’s into it. Bit awkward about Caleb and Kelsey. Tapping phone, glancing at Dom, half up for drinks. Keeps quiet: I told Kelsey she’s got my vote mostly because I’m worried about her.*
 
 **Ren.** “Kels, I got you.” **[votes for Kelsey, says “I got you” to Kelsey]** *Fine. Safe this round. Watching. Keeps quiet: Nothing much. Still thinking about my Dom thing.*
 
-**Mina.** “Wait, so I just pick one? Okay. Sorry, what are the panels?” Quietly to Kelsey: “I’ve got you :) unless you actually don’t want it?” **[votes for Kelsey, says “I got you” to Kelsey]** *A bit nervous, don’t want anyone mad at me. Glad I can’t get cut. Keeps quiet: I don’t really get what the knife does to Kelsey if she doesn’t want it.*
+**Mina.** “Wait, so I just pick one? Okay. Sorry, what are the panels?” Just to Kelsey: “I’ve got you :) unless you actually don’t want it?” **[votes for Kelsey, says “I got you” to Kelsey]** *A bit nervous, don’t want anyone mad at me. Glad I can’t get cut. Keeps quiet: I don’t really get what the knife does to Kelsey if she doesn’t want it.*
 
 > **On Dom’s phone**  
 > Who gets the Knife?  
@@ -228,7 +228,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Dom.** “I’m a ghost! Ghost still votes. Wes, buddy, you said you’re good either way. Congratulations.” **[votes for Wes, says “I got you” to Wes]** *Dead and loving it. Ren voting me stings a tiny bit. Keeps quiet: Ren picking me actually got me a little.*
 
-**Tasha.** “Oh, so that’s how we’re doing it. Kels, no no no, you don’t get to say you don’t mind.” Quietly to Kelsey: “You’re good. I’m not voting you, I promise.” **[votes for Caleb, says “I got you” to Kelsey]** *Relieved I’m safe. Still a little stung Ren voted Dom after “it’s yours.” Holding dying phone, glancing at Ren, checking for sitter texts. Keeps quiet: That Ren voting Dom actually bothered me.*
+**Tasha.** “Oh, so that’s how we’re doing it. Kels, no no no, you don’t get to say you don’t mind.” Just to Kelsey: “You’re good. I’m not voting you, I promise.” **[votes for Caleb, says “I got you” to Kelsey]** *Relieved I’m safe. Still a little stung Ren voted Dom after “it’s yours.” Holding dying phone, glancing at Ren, checking for sitter texts. Keeps quiet: That Ren voting Dom actually bothered me.*
 
 **Priya.** “Point of order, it says you can promise as many as you like. So Kels, Wes, you’ve both got my promise.” **[votes for Wes, says “I got you” to Kelsey and Wes]** *Interested. Bit protective of Wes and Kelsey. Wes looks like he’s just enduring this. Keeps quiet: I’m giving it to Wes. I want him actually playing.*
 
@@ -365,7 +365,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Wes.** “oh. sorry Kels” “you voted me, man?” *Fine. Mildly surprised Caleb voted me. Want to check the score. Glancing at Caleb, then flipping back to the scores app.*
 
-**Priya.** “Kels, no. Okay, point of order, that one says it’s real. So Caleb voted for Wes.” Quietly to Wes: “Caleb voted for you in round 2. That’s confirmed. You okay?” *Bad for Kelsey. Also very interested that Caleb voted Wes.*
+**Priya.** “Kels, no. Okay, point of order, that one says it’s real. So Caleb voted for Wes.” Just to Wes: “Caleb voted for you in round 2. That’s confirmed. You okay?” *Bad for Kelsey. Also very interested that Caleb voted Wes.*
 
 **Dom.** “Kelsey! Welcome to being dead. We have chips.” “Caleb voted for Wes? Caleb. In this house? I would NEVER. today.” *Buzzed, having fun. Little bad for Kelsey, she looked stung.*
 
@@ -373,7 +373,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Caleb.** “Wes, man, that’s ’cause you’re a threat. Real talk. That’s respect.” “Kels. come on.” *Caught. Everyone’s looking. Kind of embarrassed, and it stings she used it on me. Keeps quiet: I told her I had her and didn’t do anything when it counted.*
 
-**Mina.** “Aw, Kelsey, no. You were my one person.” Quietly to Kelsey: “you ok? that looked a little not fine” *Bad for Kelsey. Awkward about the ex thing. A bit relieved it’s not me. Keeps quiet: I don’t know why the Caleb vote matters and I’m scared to ask.*
+**Mina.** “Aw, Kelsey, no. You were my one person.” Just to Kelsey: “you ok? that looked a little not fine” *Bad for Kelsey. Awkward about the ex thing. A bit relieved it’s not me. Keeps quiet: I don’t know why the Caleb vote matters and I’m scared to ask.*
 
 **Tasha.** “No, Kelsey, it’s not fine. Who’s this raccoon? I’m mad for you.” “Caleb. Wes? Oh, so that’s how we’re doing it.” *Bad for Kelsey, pleased I’m still in, still sore at Ren. Keeps quiet: I’m still stung Ren voted Dom after telling me it’s mine.*
 
@@ -397,7 +397,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Theo` `Vote Mina`  
 
-**Priya.** “Okay, point of order, it’s me, Theo and Mina. Most votes gets the knife and cuts one of the other two. So vote me and I won’t cut you, because you’re not one of the other two.” Quietly to Wes: “Vote for me please. It says you only vote once.” **[votes for Mina]** *Excited, I’m up. A bit bad for Kelsey. Keeps quiet: I haven’t decided who I’d cut.*
+**Priya.** “Okay, point of order, it’s me, Theo and Mina. Most votes gets the knife and cuts one of the other two. So vote me and I won’t cut you, because you’re not one of the other two.” Just to Wes: “Vote for me please. It says you only vote once.” **[votes for Mina]** *Excited, I’m up. A bit bad for Kelsey. Keeps quiet: I haven’t decided who I’d cut.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -420,7 +420,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Ren.** “cute. Theo, you got it, babe.” **[votes for Theo, says “I got you” to Theo]** *Safe this round. Kind of enjoying it. Watching Priya. Keeps quiet: I don’t want Priya holding that knife.*
 
-**Wes.** Quietly to Priya: “yeah I’m good. sure” **[votes for Priya, says “I got you” to Priya]** *Fine. Nice that I’m safe. Want to get back to the game. Tapping the vote, then flipping back to the score. Keeps quiet: Mostly watching the score.*
+**Wes.** Just to Priya: “yeah I’m good. sure” **[votes for Priya, says “I got you” to Priya]** *Fine. Nice that I’m safe. Want to get back to the game. Tapping the vote, then flipping back to the score. Keeps quiet: Mostly watching the score.*
 
 **Caleb.** “Wes, man, it’s a game. I got you. you know I got you.” “Theo. I got you, bro.” **[votes for Theo, says “I got you” to Theo]** *Weird about Kels. Kind of relieved I can’t get cut. Thumb on Theo, glancing over at Kels and Ren. Keeps quiet: That Kels’s last words got to me, and I keep checking if she’s looking.*
 
@@ -436,7 +436,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Tasha.** “Caleb. ’Respect.’ Oh, so that’s how we’re doing it.” **[votes for Theo, says “I got you” to Theo]** *Still stung about Ren, but glad nobody can cut me. Tapping Vote Theo, checking battery and the time. Keeps quiet: Still sore Ren said it’s yours and voted Dom.*
 
-**Kelsey.** “I’m good, I’m good! Sorry. I don’t mind being dead, honestly.” Quietly to Mina: “i’m ok!! promise. sorry. are you ok being up there?” **[votes for Mina, says “I got you” to Mina]** *Weird and hot-faced. Everyone’s looking at me and Caleb’s thing. Want it to stop. Holding phone, checking Caleb’s face, then Mina’s. Keeps quiet: That the Caleb thing got to me more than I’m saying.*
+**Kelsey.** “I’m good, I’m good! Sorry. I don’t mind being dead, honestly.” Just to Mina: “i’m ok!! promise. sorry. are you ok being up there?” **[votes for Mina, says “I got you” to Mina]** *Weird and hot-faced. Everyone’s looking at me and Caleb’s thing. Want it to stop. Holding phone, checking Caleb’s face, then Mina’s. Keeps quiet: That the Caleb thing got to me more than I’m saying.*
 
 - 8:35 PM Priya 2, Theo 4, Mina 3. Promised: Priya 1, Theo 4, Mina 1. 
   - What really happened: Priya voted Mina; Theo voted Mina; Mina voted Priya; Ren voted Theo (promised Theo); Dom voted Theo (promised Theo); Wes voted Priya (promised Priya); Kelsey voted Mina (promised Mina); Tasha voted Theo (promised Theo); Caleb voted Theo (promised Theo).
@@ -470,7 +470,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > 1 people promised you their vote. You got 2.  
 > `Beg for me` `Say something nice for me`  
 
-**Priya.** “Theo. Point of order, Mina got three votes and I got two. I’m the smaller threat. It’s just math.” Quietly to Theo: “Keep me and cut Mina. I can promise you my vote. I’m not being difficult, she’s more dangerous.” *Nervous but locked in. Wes sounds off but says yes. Keeps quiet: I voted for Mina, not Theo.*
+**Priya.** “Theo. Point of order, Mina got three votes and I got two. I’m the smaller threat. It’s just math.” Just to Theo: “Keep me and cut Mina. I can promise you my vote. I’m not being difficult, she’s more dangerous.” *Nervous but locked in. Wes sounds off but says yes. Keeps quiet: I voted for Mina, not Theo.*
 
 > **On Mina’s phone**  
 > Theo has the Knife. Beg.  
@@ -478,7 +478,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > 1 people promised you their vote. You got 3.  
 > `Beg for me` `Say something nice for me`  
 
-**Mina.** “Um, okay. I’ve never begged in a living room before. Theo, it’s fine either way, honestly. Priya can stay.” Quietly to Kelsey: “i’m ok! are YOU ok? you don’t have to say sorry” *Nervous, on the spot. Don’t want to beg. Kelsey being sweet helps. Worried about Kelsey. Keeps quiet: I voted for Priya. I’d actually like to stay in.*
+**Mina.** “Um, okay. I’ve never begged in a living room before. Theo, it’s fine either way, honestly. Priya can stay.” Just to Kelsey: “i’m ok! are YOU ok? you don’t have to say sorry” *Nervous, on the spot. Don’t want to beg. Kelsey being sweet helps. Worried about Kelsey. Keeps quiet: I voted for Priya. I’d actually like to stay in.*
 
 **Ren**: just watches.
 
@@ -535,7 +535,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Theo.** “Okay okay, yes, I did, I voted Mina, and I didn’t even have a reason, I just, you were new and I panicked, and then I cut you too. I’m so sorry. Who needs a drink? Mina. You first.” *Caught out. Bit guilty, she was so sweet about it. Laughing, standing up, grabbing Mina’s empty cup, glancing at Dom.*
 
-**Priya.** “Okay, point of order, that one says it’s real. So Theo definitely voted for Mina in round three.” Quietly to Wes: “I’m still in! You okay? You can have the last pepperoni if you stay.” *Relieved, a bit thrilled. Theo cut Mina, not me. Slightly sorry for her. Keeps quiet: I was ready to promise my vote to anybody who’d take it.*
+**Priya.** “Okay, point of order, that one says it’s real. So Theo definitely voted for Mina in round three.” Just to Wes: “I’m still in! You okay? You can have the last pepperoni if you stay.” *Relieved, a bit thrilled. Theo cut Mina, not me. Slightly sorry for her. Keeps quiet: I was ready to promise my vote to anybody who’d take it.*
 
 - 8:38 PM Mina shows everybody: Round 3: Theo voted for Mina.
 
@@ -576,7 +576,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Caleb` `Vote Tasha`  
 
-**Wes.** “Wait, is it my turn? Uh... I’m good either way.” Quietly to Priya: “im good. you take the pepperoni” **[votes for Tasha]** *Fine. Kind of want to see the game. Glancing at the score, thumb over the vote buttons. Keeps quiet: Would be fine getting knocked out and just watching the game.*
+**Wes.** “Wait, is it my turn? Uh... I’m good either way.” Just to Priya: “im good. you take the pepperoni” **[votes for Tasha]** *Fine. Kind of want to see the game. Glancing at the score, thumb over the vote buttons. Keeps quiet: Would be fine getting knocked out and just watching the game.*
 
 - 8:39 PM Fern arrives.
 - 8:39 PM Round 4. 6 still in. Up: Caleb, Tasha and Wes.
@@ -609,9 +609,9 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Kelsey.** “Sorry, I don’t mind either way, honestly. Fern, I think it’s okay, you just still vote.” **[votes for Wes]** *Put on the spot. Caleb’s looking, and Mina just got cut. I feel bad. Keeps quiet: Caleb’s “you know I got you” still gets to me.*
 
-**Ren.** “Tasha, babysitter. Say no more.” Quietly to Caleb: “you’ve got me.” **[votes for Tasha, says “I got you” to Tasha and Caleb]** *Good. Safe, and they want something from me. Bit bad for Mina. Keeps quiet: Told Caleb and Tasha both yes. Only one gets it.*
+**Ren.** “Tasha, babysitter. Say no more.” Just to Caleb: “you’ve got me.” **[votes for Tasha, says “I got you” to Tasha and Caleb]** *Good. Safe, and they want something from me. Bit bad for Mina. Keeps quiet: Told Caleb and Tasha both yes. Only one gets it.*
 
-**Priya.** “Point of order, it says promise as many as you like. So. I promise all three of you.” Quietly to Wes: “ok pepperoni is mine. do you actually want the knife or not” **[votes for Tasha, says “I got you” to Caleb and Tasha and Wes]** *Focused, a bit smug to be safe. Slightly guilty Wes is over this. Keeps quiet: I’m not giving Caleb my vote; he voted Wes last round.*
+**Priya.** “Point of order, it says promise as many as you like. So. I promise all three of you.” Just to Wes: “ok pepperoni is mine. do you actually want the knife or not” **[votes for Tasha, says “I got you” to Caleb and Tasha and Wes]** *Focused, a bit smug to be safe. Slightly guilty Wes is over this. Keeps quiet: I’m not giving Caleb my vote; he voted Wes last round.*
 
 - 8:42 PM Caleb 0, Tasha 7, Wes 3. Promised: Caleb 3, Tasha 6, Wes 1. 
   - What really happened: Caleb voted Wes; Tasha voted Wes; Wes voted Tasha; Theo voted Tasha (promised Tasha and Caleb); Ren voted Tasha (promised Tasha and Caleb); Dom voted Tasha (promised Tasha); Priya voted Tasha (promised Caleb and Tasha and Wes); Kelsey voted Wes; Mina voted Tasha (promised Tasha); Fern voted Tasha (promised Tasha).
@@ -624,7 +624,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > 1 people promised you their vote. You got 3.  
 > `Beg for me` `Say something nice for me`  
 
-**Wes.** “I’m good either way.” Quietly to Priya: “nah im good. pepperoni is yours” *Fine either way. Game’s close, kind of want out. Texting Priya back, then flipping to the score.*
+**Wes.** “I’m good either way.” Just to Priya: “nah im good. pepperoni is yours” *Fine either way. Game’s close, kind of want out. Texting Priya back, then flipping to the score.*
 
 > **On Ren and Theo’s phones**  
 > Caleb or Wes?  
@@ -737,7 +737,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Theo` `Vote Priya`  
 
-**Ren.** “cute. okay, so Theo promises people things and then explains. just saying. vote Theo.” Quietly to Tasha: “vote Theo. he just did you dirty.” **[votes for Theo]** *Switched on. I want this. Kind of annoyed at Theo’s apology tour. Keeps quiet: I want the Knife, and I want Theo watching when I get it.*
+**Ren.** “cute. okay, so Theo promises people things and then explains. just saying. vote Theo.” Just to Tasha: “vote Theo. he just did you dirty.” **[votes for Theo]** *Switched on. I want this. Kind of annoyed at Theo’s apology tour. Keeps quiet: I want the Knife, and I want Theo watching when I get it.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -770,7 +770,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Wes.** “I’m good. Is it my turn or” **[votes for Priya, says “I got you” to Priya]** *Relieved I’m not up. Mostly watching the game. Thumbing between the score and the vote buttons.*
 
-**Fern.** “okay wait I’m already dead and I still get to pick who gets a knife? I brought clementines” Quietly to Theo: “I got you. did you save me a plate” **[votes for Theo, says “I got you” to Theo]** *Happy to be here, a bit lost, kinda bummed I missed it all. Holding clementines, squinting at old iPad.*
+**Fern.** “okay wait I’m already dead and I still get to pick who gets a knife? I brought clementines” Just to Theo: “I got you. did you save me a plate” **[votes for Theo, says “I got you” to Theo]** *Happy to be here, a bit lost, kinda bummed I missed it all. Holding clementines, squinting at old iPad.*
 
 **Kelsey.** “I don’t mind either way, honestly. Theo, it’s okay, just... maybe tell him sorry again.” **[votes for Ren]** *Bad for Caleb. Everybody’s loud at Theo. I don’t want to pile on. Watching Caleb’s face, thumb hovering over the old iPhone. Keeps quiet: I’m a bit mad at Theo for Caleb’s face.*
 
@@ -778,7 +778,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Caleb.** “Nah, Theo, you’re good. Real talk, it’s all love. You still owe me Tuesday though.” **[votes for Priya, says “I got you” to Theo]** *Stung. Theo promised me and did it anyway. Kels is right there. Holding phone, glancing over at Kels, moving toward Fern. Keeps quiet: It actually bugged me that he lied to me.*
 
-**Tasha.** “oh, so that’s how we’re doing it, Theo. No no no, look at me. You had the OVEN on?” Quietly to Ren: “I got you. I will bring up that Dom vote at your birthday though” **[votes for Ren, says “I got you” to Ren]** *Kind of loving this. Nobody can cut me. Little bad for Caleb. Keeps quiet: Still a little stung Ren said it’s mine and voted Dom.*
+**Tasha.** “oh, so that’s how we’re doing it, Theo. No no no, look at me. You had the OVEN on?” Just to Ren: “I got you. I will bring up that Dom vote at your birthday though” **[votes for Ren, says “I got you” to Ren]** *Kind of loving this. Nobody can cut me. Little bad for Caleb. Keeps quiet: Still a little stung Ren said it’s mine and voted Dom.*
 
 - 8:47 PM Ren 4, Theo 3, Priya 3. Promised: Ren 1, Theo 3, Priya 1. 
   - What really happened: Ren voted Theo; Theo voted Ren; Priya voted Ren; Dom voted Theo (promised Theo); Wes voted Priya (promised Priya); Kelsey voted Ren; Tasha voted Ren (promised Ren); Caleb voted Priya (promised Theo); Mina voted Priya; Fern voted Theo (promised Theo).
@@ -812,7 +812,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Priya.** “Ren. Point of order, I voted for you. That’s not a maybe, I actually did.” “And Theo promised Caleb and then voted Tasha. That’s confirmed.” *Nervous but focused. It’s me or Theo, and I want to win. Keeps quiet: I’d want to beat Ren too if it gets that far.*
 
-**Caleb.** “Ren. real talk? take your time. I got no bad blood with anybody.” Quietly to Ren: “real talk, Theo voted you. Priya did too but Theo’s the one saying sorry to everybody. your call” *Kind of caught. Theo burned me but I burned him too, technically. Want Kels to look over. Typing to Ren, glancing up to see if Kels is looking. Keeps quiet: I voted Priya after promising Theo.*
+**Caleb.** “Ren. real talk? take your time. I got no bad blood with anybody.” Just to Ren: “real talk, Theo voted you. Priya did too but Theo’s the one saying sorry to everybody. your call” *Kind of caught. Theo burned me but I burned him too, technically. Want Kels to look over. Typing to Ren, glancing up to see if Kels is looking. Keeps quiet: I voted Priya after promising Theo.*
 
 > **On Theo’s phone**  
 > Ren has the Knife. Beg.  
@@ -820,7 +820,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > 3 people promised you their vote. You got 3.  
 > `Beg for me` `Say something nice for me`  
 
-**Theo.** “Okay okay okay. Ren. Babe. I voted for you, which is, that’s a compliment. The oven’s off, I checked, I did the pizza and then I checked twice.” “Caleb, Tuesday, yes. I’m sorry man. Priya you’re great. Ren I love you, please.” Quietly to Fern: “yes plate. pepperoni, on top of the microwave” **[presses “Beg for me”]** *Sweaty, guilty, kind of loving it. Don’t want Tasha mad or Priya hurt. Keeps quiet: Feel bad about Caleb and about cutting Mina.*
+**Theo.** “Okay okay okay. Ren. Babe. I voted for you, which is, that’s a compliment. The oven’s off, I checked, I did the pizza and then I checked twice.” “Caleb, Tuesday, yes. I’m sorry man. Priya you’re great. Ren I love you, please.” Just to Fern: “yes plate. pepperoni, on top of the microwave” **[presses “Beg for me”]** *Sweaty, guilty, kind of loving it. Don’t want Tasha mad or Priya hurt. Keeps quiet: Feel bad about Caleb and about cutting Mina.*
 
 **Wes**: just watches.
 
@@ -880,7 +880,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Tasha.** “Oh, so that’s how we’re doing it, Priya?” “No no no, look at me. You promised TWO people and picked me?” *Stung. Priya voted me? Of course she did. Kind of gleeful she got exposed. Keeps quiet: I helped give Ren the Knife. Also it actually bugs me it was Priya.*
 
-**Priya.** “Point of order, it says I voted for Tasha after promising. It doesn’t say what I promised.” Quietly to Wes: “ok that’s real but I can explain. don’t be mad” *Caught. Hot face. Also already working out how to word it. Keeps quiet: I did break it, to Wes too, and he didn’t even want to come.*
+**Priya.** “Point of order, it says I voted for Tasha after promising. It doesn’t say what I promised.” Just to Wes: “ok that’s real but I can explain. don’t be mad” *Caught. Hot face. Also already working out how to word it. Keeps quiet: I did break it, to Wes too, and he didn’t even want to come.*
 
 **Caleb.** “Priya. You promised me. Real talk?” “Nah, I’m just saying. It’s all good. Wes, you seeing this?” *Kinda stung. Priya promised me. Also dead, so whatever. Keeps quiet: It bugs me more than it should, people not picking me in front of Kels.*
 
@@ -895,7 +895,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Priya` `Vote Ren`  
 
-**Wes.** “wait is it me? uh, I’m good either way” “it’s fine, it’s just the game” Quietly to Priya: “not mad. all good” **[votes for Ren]** *Bit awkward, she’s my girlfriend, and I want the game back. Glancing at score, tapping Vote Ren. Keeps quiet: mostly checking the score.*
+**Wes.** “wait is it me? uh, I’m good either way” “it’s fine, it’s just the game” Just to Priya: “not mad. all good” **[votes for Ren]** *Bit awkward, she’s my girlfriend, and I want the game back. Glancing at score, tapping Vote Ren. Keeps quiet: mostly checking the score.*
 
 > **On Ren’s phone**  
 > You’re up. Get votes.  
@@ -904,7 +904,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Priya` `Vote Wes`  
 
-**Ren.** “Oh, it’s me. Cute.” “Priya, you promised two people and picked my Tasha. That’s your answer? Okay.” Quietly to Tasha: “vote priya. she came for you. don’t let me get cut” **[votes for Priya]** *Locked in. Little thrill. I’m up and I want to stay. Keeps quiet: How badly I want to win this, and that I liked cutting Theo.*
+**Ren.** “Oh, it’s me. Cute.” “Priya, you promised two people and picked my Tasha. That’s your answer? Okay.” Just to Tasha: “vote priya. she came for you. don’t let me get cut” **[votes for Priya]** *Locked in. Little thrill. I’m up and I want to stay. Keeps quiet: How badly I want to win this, and that I liked cutting Theo.*
 
 > **On Priya’s phone**  
 > You’re up. Get votes.  
@@ -913,7 +913,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Wes` `Vote Ren`  
 
-**Priya.** “Point of order, I never said which round I was promising about. ...Okay. Sorry, Tasha.” “Ren. Look at it this way, I’m the one who told you my real vote.” Quietly to Ren: “Keep me in. I told you my real vote when you had the Knife. Vote Wes with me.” **[votes for Wes]** *Caught, hot-faced, a bit defensive. Still want to win. Keeps quiet: I’m voting Wes while hoping he isn’t upset.*
+**Priya.** “Point of order, I never said which round I was promising about. ...Okay. Sorry, Tasha.” “Ren. Look at it this way, I’m the one who told you my real vote.” Just to Ren: “Keep me in. I told you my real vote when you had the Knife. Vote Wes with me.” **[votes for Wes]** *Caught, hot-faced, a bit defensive. Still want to win. Keeps quiet: I’m voting Wes while hoping he isn’t upset.*
 
 ### 8:51 PM, round 6: everybody votes
 
@@ -929,7 +929,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Mina.** “wait, do the dead people still get to vote? oh, okay, we do” **[votes for Wes, says “I got you” to Wes]** *Nervous, a bit sorry for Priya, glad to still be included. Keeps quiet: I voted Priya last round, and I don’t want anyone upset with me.*
 
-**Caleb.** “Priya. Real talk? You had me. I believed you.” Quietly to Ren: “I got you. you know I got you.” **[votes for Ren, says “I got you” to Ren]** *Kind of stung nobody’s looking at me. Priya played me. Looking at Ren, thumb on phone. Keeps quiet: I want Ren to talk to me again.*
+**Caleb.** “Priya. Real talk? You had me. I believed you.” Just to Ren: “I got you. you know I got you.” **[votes for Ren, says “I got you” to Ren]** *Kind of stung nobody’s looking at me. Priya played me. Looking at Ren, thumb on phone. Keeps quiet: I want Ren to talk to me again.*
 
 > **On Tasha’s phone**  
 > Who gets the Knife?  
@@ -939,7 +939,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Only the dead can see how you vote.  
 > `Promise Priya` `Promise Wes` `Promise Ren` `Vote Priya` `Vote Wes` `Vote Ren`  
 
-**Tasha.** “Oh, so that’s how we’re doing it, Priya. No no, it’s fine. I’m not even mad.” Quietly to Ren: “I got you. She’s done.” **[votes for Priya, says “I got you” to Ren]** *Safe, a bit stung Priya picked me, and Ren needs me. Keeps quiet: That Priya’s vote actually got to me.*
+**Tasha.** “Oh, so that’s how we’re doing it, Priya. No no, it’s fine. I’m not even mad.” Just to Ren: “I got you. She’s done.” **[votes for Priya, says “I got you” to Ren]** *Safe, a bit stung Priya picked me, and Ren needs me. Keeps quiet: That Priya’s vote actually got to me.*
 
 **Dom.** “Priya! Ren! Wes! You all have my vote. Every one of you. I would NEVER lie. Today.” **[votes for Ren, says “I got you” to Priya and Wes and Ren]** *Buzzed, loving this. Priya got caught and my boy’s dead with me.*
 
@@ -1098,11 +1098,11 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Mina.** “oh, I still get a vote? okay. um, no pressure, right?” **[votes for Tasha, says “I got you” to Tasha]** *A bit nervous, everyone wants something. Kind of glad to still matter. Keeps quiet: I don’t really know who should get it.*
 
-**Caleb.** “Tash, I got you. you know I got you.” “Kels. it’s just the game, right?” Quietly to Ren: “real talk? I got you.” **[votes for Ren, says “I got you” to Ren and Tasha]** *Watched, a bit left out being dead. Kels right there. Tapping promise buttons, glancing over at Kelsey. Keeps quiet: Told Tasha and Ren both. Want Ren to stop icing me.*
+**Caleb.** “Tash, I got you. you know I got you.” “Kels. it’s just the game, right?” Just to Ren: “real talk? I got you.” **[votes for Ren, says “I got you” to Ren and Tasha]** *Watched, a bit left out being dead. Kels right there. Tapping promise buttons, glancing over at Kelsey. Keeps quiet: Told Tasha and Ren both. Want Ren to stop icing me.*
 
 **Dom.** “I promise all three of you. I’m a dead man of my word. Put that on my tombstone.” “Tash, I’m asking. WHY’d you lie? Slower.” **[votes for Ren, says “I got you” to Ren and Wes and Tasha]** *Buzzed, loving it. Tash in the hot seat is great. Keeps quiet: Voting Tasha, even though she laughs at all my stuff.*
 
-**Priya.** “Point of order, dead people can talk. Nothing on my phone says hush.” “Wes, I’m not promising anybody anything yet.” Quietly to Wes: “You’re doing fine. You’ve got me, technically.” **[votes for Wes]** *Out, a bit stung, but I still have a vote and I like that. Keeps quiet: I’m voting Wes so he gets the Knife, though he wants out.*
+**Priya.** “Point of order, dead people can talk. Nothing on my phone says hush.” “Wes, I’m not promising anybody anything yet.” Just to Wes: “You’re doing fine. You’ve got me, technically.” **[votes for Wes]** *Out, a bit stung, but I still have a vote and I like that. Keeps quiet: I’m voting Wes so he gets the Knife, though he wants out.*
 
 **Kelsey.** “Oh gosh, um, I don’t mind either way, honestly. You’re all great.” **[votes for Wes]** *Tense. Ren’s counting, Caleb’s watching, I don’t want to pick. Keeps quiet: I saw all the votes. I don’t want to be why anyone’s upset.*
 
@@ -1119,7 +1119,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Ren.** Quietly to Wes: “Okay. I’ll say yours, you say mine. I won’t cut you. Promise.” *Keyed up. So close. I want that knife. Keeps quiet: I’m pressing “It’s mine.”*
+**Ren.** Just to Wes: “Okay. I’ll say yours, you say mine. I won’t cut you. Promise.” *Keyed up. So close. I want that knife. Keeps quiet: I’m pressing “It’s mine.”*
 
 > **On Wes’s phone**  
 > You tied with Ren.  
@@ -1128,7 +1128,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Wes.** “wait, me and Ren? sure. I’m good either way” Quietly to Ren: “yeah sure” **[taps It's yours]** *A bit stuck. Want this done so I can watch the game. Thumb on the button, flicking back to the score. Keeps quiet: Mostly checking the score.*
+**Wes.** “wait, me and Ren? sure. I’m good either way” Just to Ren: “yeah sure” **[taps It's yours]** *A bit stuck. Want this done so I can watch the game. Thumb on the button, flicking back to the score. Keeps quiet: Mostly checking the score.*
 
 **Ren.** **[taps It's mine]** *Focused. Wes said yeah sure. I don’t fully buy it. Keeps quiet: I told Wes yours and I’m tapping mine.*
 
@@ -1224,7 +1224,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 
 **Theo.** “Wes! Welcome to being dead, man. You still vote, you still vote, it’s good.” “Okay who needs a drink. Dead people too.” *Happy it’s loud and going, a bit nervous Dom drifts. Grabbing empties, glancing at Dom’s face, then the oven.*
 
-**Priya.** “Point of order, Ren. You promised Caleb and voted Tasha. So when you cut me for ’my Tasha’...” Quietly to Wes: “ok that was good. are you alright? we’re both dead now, come sit with me” *Indignant and a bit pleased. Ren cut my boyfriend, and Ren’s a liar too. Keeps quiet: I’m sort of relieved Wes played along.*
+**Priya.** “Point of order, Ren. You promised Caleb and voted Tasha. So when you cut me for ’my Tasha’...” Just to Wes: “ok that was good. are you alright? we’re both dead now, come sit with me” *Indignant and a bit pleased. Ren cut my boyfriend, and Ren’s a liar too. Keeps quiet: I’m sort of relieved Wes played along.*
 
 **Caleb.** “Wait, Ren. You voted Tasha? You promised me that?” “Nah, it’s all good. That’s fair. That’s fair.” *Caught off a bit. Ren’s vote against me stings. Glad Kels might be looking. Looking at Ren, half grin, phone in hand, glancing at Kels. Keeps quiet: It bothers me Ren won’t even play straight with me since April.*
 
@@ -1257,13 +1257,13 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Say no hard feelings. You don’t have to mean it.  
 > `Promise Ren` `Promise Tasha` `Vote Ren` `Vote Tasha`  
 
-**Theo.** “Okay okay okay. Ren, no hard feelings. Tasha, also no hard feelings. Who needs a drink?” Quietly to Ren: “got you babe” **[votes for Ren, says “I got you” to Ren]** *Torn. I voted Ren all night. Also Tasha’s right there. Happy Dom’s into it. Standing with a pizza box, thumb over phone, glancing at Dom. Keeps quiet: Ren cutting me for the oven still stings a tiny bit.*
+**Theo.** “Okay okay okay. Ren, no hard feelings. Tasha, also no hard feelings. Who needs a drink?” Just to Ren: “got you babe” **[votes for Ren, says “I got you” to Ren]** *Torn. I voted Ren all night. Also Tasha’s right there. Happy Dom’s into it. Standing with a pizza box, thumb over phone, glancing at Dom. Keeps quiet: Ren cutting me for the oven still stings a tiny bit.*
 
 **Caleb.** “Ren. I got you. you know I got you.” **[votes for Ren, says “I got you” to Ren]** *Bit left out, dead, Kels right there laughing. Holding drink, watching Ren, phone in hand. Keeps quiet: I want Ren to look at me and be normal again.*
 
 **Kelsey.** “Can I say I don’t mind either way? ...No? Okay. Sorry.” **[votes for Tasha]** *Stomach tight. Ren and Tasha are best friends and I have to pick. Keeps quiet: I noticed Ren froze Caleb out for me, sort of.*
 
-**Wes.** “sure, Tasha” Quietly to Priya: “yeah i’m good. coming, game’s close” **[votes for Tasha, says “I got you” to Tasha]** *Fine. Kind of relieved I’m out. Still want the fourth quarter. Thumb on Tasha, then flipping back to the score. Keeps quiet: Mostly watching the score.*
+**Wes.** “sure, Tasha” Just to Priya: “yeah i’m good. coming, game’s close” **[votes for Tasha, says “I got you” to Tasha]** *Fine. Kind of relieved I’m out. Still want the fourth quarter. Thumb on Tasha, then flipping back to the score. Keeps quiet: Mostly watching the score.*
 
 **Fern.** “okay so I missed everything, but Ren I’m voting you. Tasha I love it, what is it, you too” **[votes for Tasha, says “I got you” to Ren and Tasha]** *Happy to be here, a bit lost, wish I’d been here earlier. Holding clementines, squinting at the old iPad, tapping.*
 
@@ -1348,7 +1348,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Biggest liar: Priya.  
 > `Again` `See every vote`  
 
-**Priya.** “Point of order. Biggest liar? It’s counting broken promises. Dom lied to me, it literally says so.” “Okay, I broke six. Promises didn’t bind. ...I’d play again.” Quietly to Wes: “thank you for staying. you kept all three, I saw. we can go whenever” *Called out. “Biggest liar” stings. I want to argue the wording. Keeps quiet: It bothers me that Wes kept every promise and I broke mine to him. Best bit: Seeing every vote and promise laid out, so I can check it. Worst bit: Getting cut over a Tasha vote when Tasha voted me anyway. Never understood: How “biggest liar” is defined. Count of broken promises, or actual lying? Again? yes, some other night. What they’d tell somebody: The app called me the biggest liar. Which is debatable.*
+**Priya.** “Point of order. Biggest liar? It’s counting broken promises. Dom lied to me, it literally says so.” “Okay, I broke six. Promises didn’t bind. ...I’d play again.” Just to Wes: “thank you for staying. you kept all three, I saw. we can go whenever” *Called out. “Biggest liar” stings. I want to argue the wording. Keeps quiet: It bothers me that Wes kept every promise and I broke mine to him. Best bit: Seeing every vote and promise laid out, so I can check it. Worst bit: Getting cut over a Tasha vote when Tasha voted me anyway. Never understood: How “biggest liar” is defined. Count of broken promises, or actual lying? Again? yes, some other night. What they’d tell somebody: The app called me the biggest liar. Which is debatable.*
 
 > **On Dom’s phone**  
 > Tasha wins. No hard feelings.  
@@ -1358,7 +1358,7 @@ A Friday at Theo’s with Mina and Caleb, and Fern coming late.
 > Biggest liar: Priya.  
 > `Again` `See every vote`  
 
-**Dom.** “TWELVE. I promised twelve! Put that on my tombstone. I’m already dead, put it on there.” “Run it back. I would NEVER lie to you people. Again.” Quietly to Ren: “for the record I’m still your favorite. don’t check the thing.” *Buzzed and loving it. Kinda stung Ren lost. Twelve promises, dude. Keeps quiet: Little worried Ren actually checks whether my vote for her was real. Best bit: Seeing “Dom promised 12” up there. That’s my legacy. Worst bit: Being dead and just waiting around to vote. Never understood: How I promised twelve when there’s like ten of us. Again? yes, right now. What they’d tell somebody: Told Imani I lied twelve times and Theo’s girl wanted to kill me.*
+**Dom.** “TWELVE. I promised twelve! Put that on my tombstone. I’m already dead, put it on there.” “Run it back. I would NEVER lie to you people. Again.” Just to Ren: “for the record I’m still your favorite. don’t check the thing.” *Buzzed and loving it. Kinda stung Ren lost. Twelve promises, dude. Keeps quiet: Little worried Ren actually checks whether my vote for her was real. Best bit: Seeing “Dom promised 12” up there. That’s my legacy. Worst bit: Being dead and just waiting around to vote. Never understood: How I promised twelve when there’s like ten of us. Again? yes, right now. What they’d tell somebody: Told Imani I lied twelve times and Theo’s girl wanted to kill me.*
 
 > **On Fern and Mina’s phones**  
 > Tasha wins. No hard feelings.  

@@ -86,7 +86,7 @@ Dom, Nadia, Ty, Fern and Sam.
 > Get it wrong and the raccoon gets it, and he cuts whoever he feels like.  
 > `It's mine` `It's yours`  
 
-**Nadia.** Quietly to Dom: “ok you say yours, I say mine. I get it, I cut someone who isn’t you. swear. next one’s yours and I’ll tell you the worst hospital story I’ve got” *Tired but awake now, this is fun. Keeps quiet: I’m not giving it up; I’m pressing mine.*
+**Nadia.** Just to Dom: “ok you say yours, I say mine. I get it, I cut someone who isn’t you. swear. next one’s yours and I’ll tell you the worst hospital story I’ve got” *Tired but awake now, this is fun. Keeps quiet: I’m not giving it up; I’m pressing mine.*
 
 > **On Dom’s phone**  
 > You and Nadia tied. You both want this Knife.  
@@ -94,9 +94,9 @@ Dom, Nadia, Ty, Fern and Sam.
 > Get it wrong and the raccoon gets it, and he cuts whoever he feels like.  
 > `It's mine` `It's yours`  
 
-**Dom.** “Me and Nadia are having a moment. Nobody look at us.” Quietly to Nadia: “ok deal. I say yours, you say mine. you get it. don’t cut me, I want that hospital story” **[taps It's yours]** *Buzzing. Wait, me and Nadia want the same knife. Love it.*
+**Dom.** “Me and Nadia are having a moment. Nobody look at us.” Just to Nadia: “ok deal. I say yours, you say mine. you get it. don’t cut me, I want that hospital story” **[taps It's yours]** *Buzzing. Wait, me and Nadia want the same knife. Love it.*
 
-**Nadia.** “nobody’s dying, so I’m having a great time” Quietly to Dom: “yep. deal” **[taps It's mine]** *Tired, amused, a bit rushed. Thumb on phone, squinting, tapping before time runs out.*
+**Nadia.** “nobody’s dying, so I’m having a great time” Just to Dom: “yep. deal” **[taps It's mine]** *Tired, amused, a bit rushed. Thumb on phone, squinting, tapping before time runs out.*
 
 ### 10:27 AM, round 1: Nadia has the Knife
 
@@ -308,7 +308,7 @@ Dom, Nadia, Ty, Fern and Sam.
 > You give yours to one of them too. Not yourself.  
 > `Tell Dom I got you` `Tell Sam I got you` `Give mine to Dom` `Give mine to Sam`  
 
-**Nadia.** “yep. it was me. Fern you died and went straight to the press” “okay I’m up again. somebody awake ask me nicely” Quietly to Sam: “I got you” **[says “I got you” to Sam]** *Tired, delighted, a bit busted by Fern. Squinting at phone, half turned toward Dom, grinning. Keeps quiet: Giving mine to Dom, after telling Sam I got him.*
+**Nadia.** “yep. it was me. Fern you died and went straight to the press” “okay I’m up again. somebody awake ask me nicely” Just to Sam: “I got you” **[says “I got you” to Sam]** *Tired, delighted, a bit busted by Fern. Squinting at phone, half turned toward Dom, grinning. Keeps quiet: Giving mine to Dom, after telling Sam I got him.*
 
 ### 10:35 AM, round 3: everybody gives it to somebody
 
@@ -360,7 +360,7 @@ Dom, Nadia, Ty, Fern and Sam.
 > 2 people told you “I got you.” None of them did.  
 > `Beg for me` `Say something nice for me`  
 
-**Nadia.** “yep. nobody got anybody. this is the best van I’ve ever been in” Quietly to Sam: “yep. I said I got you. I’m a liar on two hours of sleep” *Tired, amused, a little caught. I told Sam I got him. Typing to Sam, half grinning, watching Dom. Not pressing beg. Keeps quiet: I feel a bit bad it’s Sam who might pay for it.*
+**Nadia.** “yep. nobody got anybody. this is the best van I’ve ever been in” Just to Sam: “yep. I said I got you. I’m a liar on two hours of sleep” *Tired, amused, a little caught. I told Sam I got him. Typing to Sam, half grinning, watching Dom. Not pressing beg. Keeps quiet: I feel a bit bad it’s Sam who might pay for it.*
 
 **Ty**: just watches.
 
@@ -455,12 +455,12 @@ Dom, Nadia, Ty, Fern and Sam.
 
 ### 10:39 AM, on the way out
 
-**Sam.** “Oh. Cool. Thanks, you guys. All good.” “Dom, read me what everybody did, I’m driving.” *Oh. Cool. Glad they kept me in it while I was driving. Both hands on the wheel, eyes on the highway. Best bit: Fern saying she had me, like actually this time. Worst bit: Having to ask Dom to keep me, me or Fern. Never understood: The raccoon, a little. And exactly how the votes worked. Again? yes, some other night. What they’d tell somebody: Won a game on the drive up without taking my hands off the wheel.*
+**Sam.** “Oh. Cool. Thanks, you guys. All good.” “Dom, read me what everybody did, I’m driving.” *Oh. Cool. Glad they kept me in it while I was driving. Both hands on the wheel, eyes on the highway. Best bit: Fern saying she had me, like actually this time. Worst bit: Having to ask Dom to keep me, me or Fern. Never understood: The raccoon, a little. And exactly how the votes worked. Asked what the Knife does and how you get it: Whoever has it picks somebody to cut out of the game. You can hand it to someone. Again? yes, some other night. What they’d tell somebody: Won a game on the drive up without taking my hands off the wheel.*
 
 > **On Ty’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Ty.** “yooo Sam won?? say less. wait lean that over, my phone’s dead” *Yooo that was fun. kinda lost but they kept needing me. Best bit: Dom cutting his own driver. legend. and the baby middle name thing. Worst bit: phone dying so I can’t see what everybody did. Never understood: what I was supposed to do with the Knife besides give it away. Again? yes, right now. What they’d tell somebody: Dom said he’d never cut his driver and then cut his driver.*
+**Ty.** “yooo Sam won?? say less. wait lean that over, my phone’s dead” *Yooo that was fun. kinda lost but they kept needing me. Best bit: Dom cutting his own driver. legend. and the baby middle name thing. Worst bit: phone dying so I can’t see what everybody did. Never understood: what I was supposed to do with the Knife besides give it away. Asked what the Knife does and how you get it: whoever has it can cut somebody and they’re dead. but they still vote. Again? yes, right now. What they’d tell somebody: Dom said he’d never cut his driver and then cut his driver.*
 
 > **On Nadia’s phone**  
 > Sam wins. No hard feelings.  
@@ -468,7 +468,7 @@ Dom, Nadia, Ty, Fern and Sam.
 > Biggest liar: Nadia. Said “I got you” 4 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Nadia.** “yep.” “four times, meant it twice, that’s fifty percent, I’ve slept two hours. again but after I nap” *Wired and wrecked, delighted I got called biggest liar. Squinting at my phone, slumped in the middle row. Best bit: Dom begging the dead with the baby’s middle name. Worst bit: Dom saying he got me and then handing Sam the Knife. Never understood: what Sam being God and only yelling actually did. Again? yes, some other night. What they’d tell somebody: My phone called me the biggest liar in a van after a night shift.*
+**Nadia.** “yep.” “four times, meant it twice, that’s fifty percent, I’ve slept two hours. again but after I nap” *Wired and wrecked, delighted I got called biggest liar. Squinting at my phone, slumped in the middle row. Best bit: Dom begging the dead with the baby’s middle name. Worst bit: Dom saying he got me and then handing Sam the Knife. Never understood: what Sam being God and only yelling actually did. Asked what the Knife does and how you get it: You get given it and you cut somebody, and they’re dead. I cut Ty. Again? yes, some other night. What they’d tell somebody: My phone called me the biggest liar in a van after a night shift.*
 
 > **On Fern’s phone**  
 > Sam wins. No hard feelings.  
@@ -476,7 +476,7 @@ Dom, Nadia, Ty, Fern and Sam.
 > Biggest liar: Nadia. Said “I got you” 4 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Fern.** “wait, Nadia’s the biggest liar? Nadia sewed my thumb on.” “okay I love it. can we go again, I know what it is now. sort of” Quietly to Nadia: “sorry about the knife. i did mean the got you. i think” *Happy, a bit dizzy. I was there for a whole thing, start to end. Keeps quiet: still not totally sure which “I got you” was the one I meant. Best bit: being dead and they still needed me. Worst bit: Nadia getting cut right after I told her I got you. Never understood: the bowing and “too pretty” thing, and what the knife actually did when you got it. Again? yes, right now. What they’d tell somebody: I died in the van and still got to choose who won, and Nadia lied twice.*
+**Fern.** “wait, Nadia’s the biggest liar? Nadia sewed my thumb on.” “okay I love it. can we go again, I know what it is now. sort of” Just to Nadia: “sorry about the knife. i did mean the got you. i think” *Happy, a bit dizzy. I was there for a whole thing, start to end. Keeps quiet: still not totally sure which “I got you” was the one I meant. Best bit: being dead and they still needed me. Worst bit: Nadia getting cut right after I told her I got you. Never understood: the bowing and “too pretty” thing, and what the knife actually did when you got it. Asked what the Knife does and how you get it: You give it to someone after saying you got them, and then somebody gets cut with it. Maybe them. Again? yes, right now. What they’d tell somebody: I died in the van and still got to choose who won, and Nadia lied twice.*
 
 > **On Dom’s phone**  
 > Sam wins. No hard feelings.  
@@ -484,4 +484,4 @@ Dom, Nadia, Ty, Fern and Sam.
 > Biggest liar: Nadia. Said “I got you” 4 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Dom.** “NADIA. Prioritizing?? I offered this man my firstborn. Imani cannot find out I lost the baby AND the game.” “Run it back. Sam, you’re driving, you don’t get to win stuff too.” *Robbed. Kinda loving it. Nadia played me and I played her first, so. Keeps quiet: Little stung nobody picked me. I did cut Nadia after she swore. Best bit: Nadia reading my line out and me begging dead people. Worst bit: Losing to Sam by one. Fern’s “actually this time.” Never understood: Who gave me the one vote, and what all the small writing was. Again? yes, right now. What they’d tell somebody: I offered Sam naming rights to my kid and still lost.*
+**Dom.** “NADIA. Prioritizing?? I offered this man my firstborn. Imani cannot find out I lost the baby AND the game.” “Run it back. Sam, you’re driving, you don’t get to win stuff too.” *Robbed. Kinda loving it. Nadia played me and I played her first, so. Keeps quiet: Little stung nobody picked me. I did cut Nadia after she swore. Best bit: Nadia reading my line out and me begging dead people. Worst bit: Losing to Sam by one. Fern’s “actually this time.” Never understood: Who gave me the one vote, and what all the small writing was. Asked what the Knife does and how you get it: Whoever has it picks somebody to kill off. Ties for it, you bargain or something. Again? yes, right now. What they’d tell somebody: I offered Sam naming rights to my kid and still lost.*

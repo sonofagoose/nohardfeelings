@@ -9,6 +9,7 @@ The same twenty, one cut a night at eight.
 - Thirteen of twenty said the worst part was being out and just watching. Voting wasn’t enough to do.
 - The notes with no name on them were used by one person. They’re gone.
 - Priya: “nobody ever explained what happens on a tie”.
+- After thirteen days all twenty were asked how you get the Knife. Priya was the only one who could say.
 
 *Every person here was played by a separate mind that only knew what that person would know. They’re made up, and so is the evening. [How these were played](../README.md).*
 
@@ -24,43 +25,43 @@ The same twenty, one cut a night at eight.
 
 **Theo.** *Curious, a bit keen. Another thing to get people into, and Dom might like it. Thumbing the cracked Pixel, half watching the oven. Keeps quiet: I don’t really get what “cut” means yet. Asked about notifications: yes, let it notify me.*
 
-**Wes.** Quietly to Theo: “sure. im good either way” *Tired, fine. Mostly watching the game. Thumbing a reply, eyes back on the score. In or out? in, to be nice. Asked about notifications: no.*
+**Wes.** Just to Theo: “sure. im good either way” *Tired, fine. Mostly watching the game. Thumbing a reply, eyes back on the score. In or out? in, to be nice. Asked about notifications: no.*
 
-**Tasha.** Quietly to Theo: “a raccoon?? lol ok I’m in. but if one of yall kills me first I will bring this up at your birthday” *Tired, but kind of pleased somebody included me. Thumbing a reply on the couch, checking battery. Asked about notifications: yes, let it notify me.*
+**Tasha.** Just to Theo: “a raccoon?? lol ok I’m in. but if one of yall kills me first I will bring this up at your birthday” *Tired, but kind of pleased somebody included me. Thumbing a reply on the couch, checking battery. Asked about notifications: yes, let it notify me.*
 
-**Caleb.** Quietly to Theo: “lmao a raccoon. yeah I got you, I’m in. who all’s doing it” *Kind of glad I got asked. Wondering if Kels is in it. On phone, typing Theo back, tapping I’m in. Keeps quiet: Really asking whether Kelsey’s in. Asked about notifications: yes, let it notify me.*
+**Caleb.** Just to Theo: “lmao a raccoon. yeah I got you, I’m in. who all’s doing it” *Kind of glad I got asked. Wondering if Kels is in it. On phone, typing Theo back, tapping I’m in. Keeps quiet: Really asking whether Kelsey’s in. Asked about notifications: yes, let it notify me.*
 
-**Priya.** Quietly to Theo: “point of order. is it save one of the three, and the other two die? or one dies total? you said one a night. also what if it’s a tie” *Interested. Also annoyed the explanation is vague about ties and what “cut” means. Rereading the screen twice, thumb over Your name. Keeps quiet: I already want to win this. Also wondering if Wes will hate it. Asked about notifications: yes, let it notify me.*
+**Priya.** Just to Theo: “point of order. is it save one of the three, and the other two die? or one dies total? you said one a night. also what if it’s a tie” *Interested. Also annoyed the explanation is vague about ties and what “cut” means. Rereading the screen twice, thumb over Your name. Keeps quiet: I already want to win this. Also wondering if Wes will hate it. Asked about notifications: yes, let it notify me.*
 
-**Ren.** “a raccoon. cute.” “say that again, slower. who dies?” Quietly to Theo: “cute. i’m in. don’t expect me to save you just because you sent it” *Tired, a little curious. Sunday night and he wants a game. Reading the big letters, typing my name, tapping I’m in. Keeps quiet: I already want to win this. Asked about notifications: yes, let it notify me.*
+**Ren.** “a raccoon. cute.” “say that again, slower. who dies?” Just to Theo: “cute. i’m in. don’t expect me to save you just because you sent it” *Tired, a little curious. Sunday night and he wants a game. Reading the big letters, typing my name, tapping I’m in. Keeps quiet: I already want to win this. Asked about notifications: yes, let it notify me.*
 
-**Kelsey.** Quietly to Theo: “haha a raccoon, that’s so funny. sure, I’m in! I don’t mind either way honestly. is Mina invited?” *A little nervous. Caleb’s probably in it. Don’t want to be the one saying no. Reading Theo’s text twice, thumb over “I’m in”. Keeps quiet: Wondering if Caleb’s playing, and if picking or not picking him looks weird. In or out? in, to be nice. Asked about notifications: yes, let it notify me.*
+**Kelsey.** Just to Theo: “haha a raccoon, that’s so funny. sure, I’m in! I don’t mind either way honestly. is Mina invited?” *A little nervous. Caleb’s probably in it. Don’t want to be the one saying no. Reading Theo’s text twice, thumb over “I’m in”. Keeps quiet: Wondering if Caleb’s playing, and if picking or not picking him looks weird. In or out? in, to be nice. Asked about notifications: yes, let it notify me.*
 
-**Dom.** “objection. the raccoon has never once picked me for anything good. I’m in. put that on my tombstone” Quietly to Theo: “im in. if you let me die first im telling everybody about the canoe. what am i pressing” *Good, couple hours of couch left. A raccoon. I’m sold. Slouched on couch, talking into cracked phone, grinning at Imani. Asked about notifications: yes, let it notify me.*
+**Dom.** “objection. the raccoon has never once picked me for anything good. I’m in. put that on my tombstone” Just to Theo: “im in. if you let me die first im telling everybody about the canoe. what am i pressing” *Good, couple hours of couch left. A raccoon. I’m sold. Slouched on couch, talking into cracked phone, grinning at Imani. Asked about notifications: yes, let it notify me.*
 
 **Odell.** *Hm. fine. Theo’s gonna ask if it’s fun. Reading it in the kitchen. Thumb on I’m in. Keeps quiet: Kind of want to watch who saves who. In or out? in, to be nice. Asked about notifications: no.*
 
-**Nadia.** Quietly to Theo: “a raccoon. yep. nobody’s actually dying so I’m in” *Mildly amused, a raccoon is deciding who dies. Thumbing my phone on a break, typing my name in. Asked about notifications: yes, let it notify me.*
+**Nadia.** Just to Theo: “a raccoon. yep. nobody’s actually dying so I’m in” *Mildly amused, a raccoon is deciding who dies. Thumbing my phone on a break, typing my name in. Asked about notifications: yes, let it notify me.*
 
-**Mina.** Quietly to Theo: “oh yes I’m in!! is the raccoon a thing here? also do I need to do anything besides the one tap” *Pleased to be included. A bit nervous about the “cut” part. Keeps quiet: Really glad someone besides Kelsey asked me. Worried nobody will save me. Asked about notifications: yes, let it notify me.*
+**Mina.** Just to Theo: “oh yes I’m in!! is the raccoon a thing here? also do I need to do anything besides the one tap” *Pleased to be included. A bit nervous about the “cut” part. Keeps quiet: Really glad someone besides Kelsey asked me. Worried nobody will save me. Asked about notifications: yes, let it notify me.*
 
-**Bea.** Quietly to Theo: “ok. is jonah in” *Mildly into it, mostly want to beat jonah. Thumbing my name in, half watching something else. Keeps quiet: kind of want to know if Ren’s playing. Asked about notifications: yes, let it notify me.*
+**Bea.** Just to Theo: “ok. is jonah in” *Mildly into it, mostly want to beat jonah. Thumbing my name in, half watching something else. Keeps quiet: kind of want to know if Ren’s playing. Asked about notifications: yes, let it notify me.*
 
 **Jonah.** “bro I know how these work. I’m in, trust” *Kinda hyped, this is basically Town of Salem. Thumbing I’m in, phone at 19 percent. Keeps quiet: hoping Dom’s playing and sees I’m good at this. Asked about notifications: yes, let it notify me.*
 
-**Gloria.** “No Hard Feelings. Twenty people, somebody gets cut every night... Theo, what raccoon?” Quietly to Theo: “Who is dying?? Yes I’m in. Are your brother and sister doing it. Love Mom” *Confused, a little pleased Theo included me. Don’t like the dying part. Holding phone out with readers on, reading it aloud, TV going. Asked about notifications: yes, let it notify me.*
+**Gloria.** “No Hard Feelings. Twenty people, somebody gets cut every night... Theo, what raccoon?” Just to Theo: “Who is dying?? Yes I’m in. Are your brother and sister doing it. Love Mom” *Confused, a little pleased Theo included me. Don’t like the dying part. Holding phone out with readers on, reading it aloud, TV going. Asked about notifications: yes, let it notify me.*
 
-**Greg.** Quietly to Theo: “THEO. Love the energy. I’m in!! Is the raccoon us? Either way, great for the team. Not as your boss, just as Greg: I’ll save you.” *Pumped. Theo invited me to a thing. A little confused about the dying. Thumbing in my name, hitting I’m in, swiping away notifications. Keeps quiet: I kind of hope nobody picks me to die first. Asked about notifications: yes, let it notify me.*
+**Greg.** Just to Theo: “THEO. Love the energy. I’m in!! Is the raccoon us? Either way, great for the team. Not as your boss, just as Greg: I’ll save you.” *Pumped. Theo invited me to a thing. A little confused about the dying. Thumbing in my name, hitting I’m in, swiping away notifications. Keeps quiet: I kind of hope nobody picks me to die first. Asked about notifications: yes, let it notify me.*
 
-**Hollis.** Quietly to Theo: “Now hold on. A raccoon? Well all right, I’m in. You eating supper this week?” *A little puzzled, but pleased Theo thought of me. Squinting at the phone, thumb hunting for the button, beer nearby. Keeps quiet: I don’t really follow it. Just like being asked. Asked about notifications: yes, let it notify me.*
+**Hollis.** Just to Theo: “Now hold on. A raccoon? Well all right, I’m in. You eating supper this week?” *A little puzzled, but pleased Theo thought of me. Squinting at the phone, thumb hunting for the button, beer nearby. Keeps quiet: I don’t really follow it. Just like being asked. Asked about notifications: yes, let it notify me.*
 
-**Simone.** Quietly to Theo: “IN. obviously. okay so who else is in this” *Oh my god. yes. this is my thing. Keeps quiet: already opening a new note to track all twenty people. Asked about notifications: yes, let it notify me.*
+**Simone.** Just to Theo: “IN. obviously. okay so who else is in this” *Oh my god. yes. this is my thing. Keeps quiet: already opening a new note to track all twenty people. Asked about notifications: yes, let it notify me.*
 
-**Ty.** Quietly to Theo: “yooo say less im in. raccoon” *Yooo i got invited. kinda stoked. Typing Tyler, hitting I’m in, not reading small print. Asked about notifications: yes, let it notify me.*
+**Ty.** Just to Theo: “yooo say less im in. raccoon” *Yooo i got invited. kinda stoked. Typing Tyler, hitting I’m in, not reading small print. Asked about notifications: yes, let it notify me.*
 
-**Imani.** “Dominic. did you get the raccoon thing.” Quietly to Theo: “mm ok. one tap a day I can do. in” *Feet up, a bit tired. Mildly curious. Could beat Dom. Feet on the couch, thumbing my name in. In or out? in, to be nice. Asked about notifications: yes, let it notify me.*
+**Imani.** “Dominic. did you get the raccoon thing.” Just to Theo: “mm ok. one tap a day I can do. in” *Feet up, a bit tired. Mildly curious. Could beat Dom. Feet on the couch, thumbing my name in. In or out? in, to be nice. Asked about notifications: yes, let it notify me.*
 
-**Lorna.** Quietly to Theo: “just parked. a raccoon?? well ok im in. one tap I can do. dont let it kill me while Im driving” *Tired, parked, kinda glad somebody asked me. Parked in the cab, talking into the phone, tapping I’m in. Asked about notifications: yes, let it notify me.*
+**Lorna.** Just to Theo: “just parked. a raccoon?? well ok im in. one tap I can do. dont let it kill me while Im driving” *Tired, parked, kinda glad somebody asked me. Parked in the cab, talking into the phone, tapping I’m in. Asked about notifications: yes, let it notify me.*
 
 - Day 0 (Sunday): 8 PM. Names: Gloria, Tasha and Dom. 20 in, 0 dead.
 - Day 0 (Sunday): Tasha was up and never looked.
@@ -81,7 +82,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Gloria I got you` `Tell Tasha I got you` `Save Gloria` `Save Tasha` `Write to somebody`  
 
-**Dom.** “Babe. The raccoon got me. Save me or raise this child knowing you didn’t.” To everybody: “objection. i’m beautiful. save dom. i have a baby coming and no other skills” Quietly to Theo: “raccoon got me. save me or i tell everybody about the canoe. i would NEVER. today” **[saves Tasha, says “I got you” to Tasha]** *Hyped. Raccoon picked me, this is my moment.*
+**Dom.** “Babe. The raccoon got me. Save me or raise this child knowing you didn’t.” To everybody: “objection. i’m beautiful. save dom. i have a baby coming and no other skills” Just to Theo: “raccoon got me. save me or i tell everybody about the canoe. i would NEVER. today” **[saves Tasha, says “I got you” to Tasha]** *Hyped. Raccoon picked me, this is my moment.*
 
 **Tasha**: didn’t open it, and their name was up.
 
@@ -97,27 +98,27 @@ The same twenty, one cut a night at eight.
 
 **Odell.** **[saves Dom, says “I got you” to Dom]** *Fine. Kind of stuck on Dom. In the van by Dom, thumb on Save Dom. Keeps quiet: Nothing much.*
 
-**Theo.** “okay so Dom’s threatening me with the canoe” Quietly to Dom: “okay okay I got you. leave the canoe out of this” **[saves Dom, says “I got you” to Dom and Gloria]** *Kind of tickled. Also stuck, mom or Dom. Day off, slightly guilty. On the couch, thumb over Dom’s button, half watching the oven. Keeps quiet: Feel bad picking Dom over my own mom.*
+**Theo.** “okay so Dom’s threatening me with the canoe” Just to Dom: “okay okay I got you. leave the canoe out of this” **[saves Dom, says “I got you” to Dom and Gloria]** *Kind of tickled. Also stuck, mom or Dom. Day off, slightly guilty. On the couch, thumb over Dom’s button, half watching the oven. Keeps quiet: Feel bad picking Dom over my own mom.*
 
 **Kelsey.** **[saves Gloria]** *Bad. I don’t want to pick someone to not save. Rereading the three names, thumb hovering, then tapping Save Gloria.*
 
-**Nadia.** Quietly to Dom: “a baby and no other skills. yep. i got you” **[saves Dom, says “I got you” to Dom]** *Amused, a bit tired, fine. Thumbing Dom’s buttons, snorting at his objection.*
+**Nadia.** Just to Dom: “a baby and no other skills. yep. i got you” **[saves Dom, says “I got you” to Dom]** *Amused, a bit tired, fine. Thumbing Dom’s buttons, snorting at his objection.*
 
-**Jonah.** Quietly to Dom: “trust. I got you bro” **[saves Dom, says “I got you” to Dom and Gloria and Tasha]** *Kinda hyped. Dom asked ME to save him. mom’s in it tho. Thumbing buttons fast, watching battery. Keeps quiet: told mom I got her too, saving Dom.*
+**Jonah.** Just to Dom: “trust. I got you bro” **[saves Dom, says “I got you” to Dom and Gloria and Tasha]** *Kinda hyped. Dom asked ME to save him. mom’s in it tho. Thumbing buttons fast, watching battery. Keeps quiet: told mom I got her too, saving Dom.*
 
-**Priya.** Quietly to Wes: “did you vote? it’s by noon. point of order, most saves gets the knife, it’s not just safe” **[saves Gloria, says “I got you” to Gloria and Tasha and Dom]** *Curious. Want to know the tie rule. Rereading the small print at my desk, phone angled down. Keeps quiet: Telling all three I got them, only saving one.*
+**Priya.** Just to Wes: “did you vote? it’s by noon. point of order, most saves gets the knife, it’s not just safe” **[saves Gloria, says “I got you” to Gloria and Tasha and Dom]** *Curious. Want to know the tie rule. Rereading the small print at my desk, phone angled down. Keeps quiet: Telling all three I got them, only saving one.*
 
-**Caleb.** Quietly to Dom: “I got you. you know I got you” **[saves Gloria, says “I got you” to Dom]** *Relieved it’s not me. kinda wondering about Kels. Thumbing the phone between doors, half reading. Keeps quiet: told Dom I got him but saved Gloria.*
+**Caleb.** Just to Dom: “I got you. you know I got you” **[saves Gloria, says “I got you” to Dom]** *Relieved it’s not me. kinda wondering about Kels. Thumbing the phone between doors, half reading. Keeps quiet: told Dom I got him but saved Gloria.*
 
 **Bea.** **[saves Dom, says “I got you” to Gloria and Dom]** *Kinda into it. dom’s funny. On phone, tapping buttons. Keeps quiet: told mom i got her but saved dom.*
 
-**Hollis.** Quietly to Gloria: “I got you Gloria. You dont have to laugh at all of em” **[saves Gloria, says “I got you” to Gloria]** *All right. Kind of pleased Gloria wrote me. Squinting at the phone in my chair, poking buttons.*
+**Hollis.** Just to Gloria: “I got you Gloria. You dont have to laugh at all of em” **[saves Gloria, says “I got you” to Gloria]** *All right. Kind of pleased Gloria wrote me. Squinting at the phone in my chair, poking buttons.*
 
 **Greg.** **[saves Dom, says “I got you” to Gloria and Tasha and Dom]** *Put on the spot, but kind of loving it. Dom’s funny. Thumbing all three buttons at the bar, then Save Dom. Keeps quiet: Told all three I got them. Only saving Dom.*
 
 **Ty.** To everybody: “yooo say less dom” **[saves Dom, says “I got you” to Dom]** *Yooo I’m still in. kinda stoked. Thumbing Dom’s buttons, half awake.*
 
-**Imani.** “Dominic.” Quietly to Dom: “you don’t have a houseplant” **[saves Tasha, says “I got you” to Dom]** *Amused. Dom’s ridiculous. Feet up, this is fine. Laptop open, thumbing the phone, feet on a chair. Keeps quiet: I’m saving Tasha, not Dom.*
+**Imani.** “Dominic.” Just to Dom: “you don’t have a houseplant” **[saves Tasha, says “I got you” to Dom]** *Amused. Dom’s ridiculous. Feet up, this is fine. Laptop open, thumbing the phone, feet on a chair. Keeps quiet: I’m saving Tasha, not Dom.*
 
 **Ren**: life got in the way all day.
 
@@ -138,7 +139,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Tasha, at 8 tonight. 6 people told you “I got you.” 2 meant it.  
 > `Write to Dom` `Beg for me` `Say something nice for me`  
 
-**Gloria.** “Dom has the knife. I have to beg. Ray, where are my glasses.” Quietly to Dom: “Dom honey it’s Gloria. Please don’t cut me, my kids are finally all playing something. I’ll feed you and that baby. Love Mom” *Oh, it’s me or Tasha. A bit nervous. He’s got a baby coming.*
+**Gloria.** “Dom has the knife. I have to beg. Ray, where are my glasses.” Just to Dom: “Dom honey it’s Gloria. Please don’t cut me, my kids are finally all playing something. I’ll feed you and that baby. Love Mom” *Oh, it’s me or Tasha. A bit nervous. He’s got a baby coming.*
 
 > **On Wes, Nadia, Bea, Mina and Greg’s phones**  
 > Dom has the Knife. It’s Gloria or Tasha.  
@@ -147,13 +148,13 @@ The same twenty, one cut a night at eight.
 
 **Wes.** *Fine. Tired. Game’s on, don’t really care who goes. Glancing at the big line, flipping back to the score.*
 
-**Nadia.** Quietly to Dom: “look at you. a baby coming and now a knife. nobody’s dying so I’m having a great time” *Amused, a little nosy. glad I’m safe. Thumbing a message to Dom before getting ready for work.*
+**Nadia.** Just to Dom: “look at you. a baby coming and now a knife. nobody’s dying so I’m having a great time” *Amused, a little nosy. glad I’m safe. Thumbing a message to Dom before getting ready for work.*
 
-**Bea.** Quietly to Dom: “do tasha” *Kinda interested. mom might get cut, funny. Lying on bed, thumbing a quick message to Dom. Keeps quiet: i don’t want mom cut.*
+**Bea.** Just to Dom: “do tasha” *Kinda interested. mom might get cut, funny. Lying on bed, thumbing a quick message to Dom. Keeps quiet: i don’t want mom cut.*
 
 **Mina.** *A bit nervous. Relieved it’s not me, weird that someone I don’t know gets cut. Reading the screen twice, thumb hovering, then putting phone down. Keeps quiet: I don’t want to stir anything up. I barely know Gloria or Tasha.*
 
-**Greg.** To everybody: “Love the energy team!! Dom no pressure brother, you got this” Quietly to Dom: “Dom!! Glad I could get you through. Not as anybody’s boss, just Greg. I got you. Congrats again on the baby” *Good, Dom’s safe, I did that. Kind of glad it’s not on me. Thumbing a message behind the bar, half watching a tab.*
+**Greg.** To everybody: “Love the energy team!! Dom no pressure brother, you got this” Just to Dom: “Dom!! Glad I could get you through. Not as anybody’s boss, just Greg. I got you. Congrats again on the baby” *Good, Dom’s safe, I did that. Kind of glad it’s not on me. Thumbing a message behind the bar, half watching a tab.*
 
 ### Day 1: Dom chooses
 
@@ -182,7 +183,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins. And once a game, the raccoon brings one of you back.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Tasha.** To everybody: “I’m not even mad.” Quietly to Dom: “oh, so that’s how we’re doing it. I will bring this up at your birthday” *Hurt. Dom? And only two meant it. Kind of done. Keeps quiet: That it actually stung, and I’m wondering if Ren even tried.*
+**Tasha.** To everybody: “I’m not even mad.” Just to Dom: “oh, so that’s how we’re doing it. I will bring this up at your birthday” *Hurt. Dom? And only two meant it. Kind of done. Keeps quiet: That it actually stung, and I’m wondering if Ren even tried.*
 
 - Day 1 (Monday): Tasha’s last words: Day 1: Priya tried to save Gloria, after telling Tasha and Dom “I got you”.
 - Day 1 (Monday): 8 PM. Names: Odell, Theo and Ty. 19 in, 1 dead.
@@ -204,7 +205,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Odell I got you` `Tell Ty I got you` `Save Odell` `Save Ty` `Write to somebody`  
 
-**Theo.** “okay so the raccoon got me. me. can you believe that” To everybody: “okay okay okay. raccoon got me. I make a really good staff meal just saying” Quietly to Dom: “dude the raccoon got me. save me? I’ll feed you” **[saves Ty, says “I got you” to Ty]** *Bit rattled, Tasha’s gone, kinda want to stay in. Thumbing the cracked corner, typing to Dom. Keeps quiet: I’m saving Ty, not really telling Odell anything.*
+**Theo.** “okay so the raccoon got me. me. can you believe that” To everybody: “okay okay okay. raccoon got me. I make a really good staff meal just saying” Just to Dom: “dude the raccoon got me. save me? I’ll feed you” **[saves Ty, says “I got you” to Ty]** *Bit rattled, Tasha’s gone, kinda want to stay in. Thumbing the cracked corner, typing to Dom. Keeps quiet: I’m saving Ty, not really telling Odell anything.*
 
 **Ty**: didn’t open it, and their name was up.
 
@@ -224,25 +225,25 @@ The same twenty, one cut a night at eight.
 
 **Kelsey.** **[saves Theo, says “I got you” to Theo]** *Bad for Tasha. Don’t like picking between three people. Lying in bed, thumb hovering over the three names. Keeps quiet: I can only save one, even if I tell more.*
 
-**Jonah.** Quietly to Theo: “bro i got you. trust” **[saves Theo, says “I got you” to Odell and Theo and Ty]** *Hyped, a bit nervous cause Theo’s up. Thumbing all three I got you buttons, then Save Theo. Keeps quiet: kinda want Dom to notice how I play this.*
+**Jonah.** Just to Theo: “bro i got you. trust” **[saves Theo, says “I got you” to Odell and Theo and Ty]** *Hyped, a bit nervous cause Theo’s up. Thumbing all three I got you buttons, then Save Theo. Keeps quiet: kinda want Dom to notice how I play this.*
 
 **Nadia.** To everybody: “dom put it on the tombstone AND the birth announcement” **[saves Theo, says “I got you” to Odell and Theo and Ty]** *Amused, a bit bad for Tasha, mostly fine. not me. Thumbing the buttons, half smiling at Dom’s tombstone line. Keeps quiet: Told all three I got them. Only saved Theo.*
 
-**Dom.** “babe Theo’s in the trash. raccoon got him” To everybody: “TASHA I WOULD NEVER. today” Quietly to Theo: “I got you. you better feed me. like actual food” **[saves Theo, says “I got you” to Theo and Odell]** *Buzzing a little. Tasha’s gonna get me. Theo’s my guy. Thumbing the cracked phone on the couch. Keeps quiet: Feel a bit bad it’s Odell too, we share the van.*
+**Dom.** “babe Theo’s in the trash. raccoon got him” To everybody: “TASHA I WOULD NEVER. today” Just to Theo: “I got you. you better feed me. like actual food” **[saves Theo, says “I got you” to Theo and Odell]** *Buzzing a little. Tasha’s gonna get me. Theo’s my guy. Thumbing the cracked phone on the couch. Keeps quiet: Feel a bit bad it’s Odell too, we share the van.*
 
 **Priya.** To everybody: “Point of order: I said ‘tried to save’ is accurate. I never said how many people I could save.” **[saves Theo, says “I got you” to Theo]** *Exposed. Tasha outed me and it was true. Still want to play it right. Keeps quiet: Telling all three costs me if someone reveals it again.*
 
-**Gloria.** “Ray, Theo’s in the raccoon thing. ...Ray. Where are my glasses.” Quietly to Theo: “I saved you honey. Eat something. Love Mom” **[saves Theo, says “I got you” to Theo]** *Relieved it’s not me. Then oh no, that’s my Theo. A bit stung about Priya. Squinting at big letters, tapping Theo’s buttons.*
+**Gloria.** “Ray, Theo’s in the raccoon thing. ...Ray. Where are my glasses.” Just to Theo: “I saved you honey. Eat something. Love Mom” **[saves Theo, says “I got you” to Theo]** *Relieved it’s not me. Then oh no, that’s my Theo. A bit stung about Priya. Squinting at big letters, tapping Theo’s buttons.*
 
 **Bea.** **[saves Ty, says “I got you” to Theo]** *Kinda interested. theo’s up lol. Lying on bed, thumbing the buttons.*
 
 **Hollis.** To everybody: “Theo I will eat that staff meal” **[saves Theo, says “I got you” to Theo]** *Easy. Kinda like being asked. Sorry for that Theo boy, he worries. Squinting at the big letters, thumbing Theo’s buttons.*
 
-**Greg.** Quietly to Theo: “Theo!! I got you brother. Not as your boss, just as Greg. Team 💪” **[saves Theo, says “I got you” to Theo]** *Bummed about Tasha. Theo’s up, gotta back my guy. Thumbing Theo’s buttons behind the bar between other notifications.*
+**Greg.** Just to Theo: “Theo!! I got you brother. Not as your boss, just as Greg. Team 💪” **[saves Theo, says “I got you” to Theo]** *Bummed about Tasha. Theo’s up, gotta back my guy. Thumbing Theo’s buttons behind the bar between other notifications.*
 
 **Lorna.** **[saves Theo, says “I got you” to Theo]** *Kinda glad there’s something waiting. Theo’s up, that’s my guy.*
 
-**Simone.** Quietly to Theo: “okay so you have my save. don’t tell Greg. who else have you got?” **[saves Theo, says “I got you” to Theo and Ty and Odell]** *Lit up. Tasha outing Priya is delicious. Also Theo’s my manager, so. Keeps quiet: Telling all three “I got you” but only Theo gets it. Noting who Theo recruits.*
+**Simone.** Just to Theo: “okay so you have my save. don’t tell Greg. who else have you got?” **[saves Theo, says “I got you” to Theo and Ty and Odell]** *Lit up. Tasha outing Priya is delicious. Also Theo’s my manager, so. Keeps quiet: Telling all three “I got you” but only Theo gets it. Noting who Theo recruits.*
 
 **Wes**: didn’t open it.
 
@@ -261,25 +262,25 @@ The same twenty, one cut a night at eight.
 > It’s you or Ty, at 8 tonight. 7 people told you “I got you.” Nobody meant it.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Odell.** Quietly to Theo: “hm. I’m good either way.” *Looked at. Kind of stung, seven of those and zero. Keeps quiet: I’d like to stay in.*
+**Odell.** Just to Theo: “hm. I’m good either way.” *Looked at. Kind of stung, seven of those and zero. Keeps quiet: I’d like to stay in.*
 
 > **On Ren, Priya, Jonah and Simone’s phones**  
 > Theo has the Knife. It’s Odell or Ty.  
 > You’re safe tonight. Make it worse.  
 > `Write to Theo` `Stir it up for me`  
 
-**Ren.** Quietly to Theo: “sixteen. cute. who are you cutting” *Mildly pleased I’m safe. Theo sixteen? Huh. Eating lunch, thumbing a text to Theo. Keeps quiet: A little jealous he got the knife and not me.*
+**Ren.** Just to Theo: “sixteen. cute. who are you cutting” *Mildly pleased I’m safe. Theo sixteen? Huh. Eating lunch, thumbing a text to Theo. Keeps quiet: A little jealous he got the knife and not me.*
 
 > **On Ty’s phone**  
 > Theo has the Knife. Beg.  
 > It’s you or Odell, at 8 tonight. 6 people told you “I got you.” 1 meant it.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Ty.** Quietly to Theo: “yooo theo dont cut me lol. you got me right? i still wanna do the staff meal” *Oh damn, it’s me or Odell. kinda nervous, Theo’s my guy. Thumb typing to Theo before shift, phone low battery.*
+**Ty.** Just to Theo: “yooo theo dont cut me lol. you got me right? i still wanna do the staff meal” *Oh damn, it’s me or Odell. kinda nervous, Theo’s my guy. Thumb typing to Theo before shift, phone low battery.*
 
 **Priya.** To everybody: “Point of order: Odell had 0 and is still up for the cut. Is that how it works?” *Relieved I’m safe. A bit curious what “make it worse” technically does. Rereading the small print twice, thumb hovering, then face down on desk.*
 
-**Jonah.** To everybody: “theo got the knife. i literally called it” Quietly to Theo: “bro i literally saved you. cut ty, trust” *Kinda hyped Theo got the knife. Want him to know I’m part of it. Thumbing a text to Theo between deliveries, phone on 19 percent. Keeps quiet: Didn’t read the small print; not actually sure how Theo got picked.*
+**Jonah.** To everybody: “theo got the knife. i literally called it” Just to Theo: “bro i literally saved you. cut ty, trust” *Kinda hyped Theo got the knife. Want him to know I’m part of it. Thumbing a text to Theo between deliveries, phone on 19 percent. Keeps quiet: Didn’t read the small print; not actually sure how Theo got picked.*
 
 > **On Tasha’s phone**  
 > Theo has the Knife. It’s Odell or Ty.  
@@ -287,9 +288,9 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Tasha.** To everybody: “Priya ‘point of order’ no no no. look at me when you say that” Quietly to Ren: “oh so that’s how we’re doing it. you told Odell and Ty ‘I got you’ 👀 I see everything now. love you” *Out, but kind of loving that I have the receipts. Still salty at Priya. Thumbing a text to Ren under the front desk. Keeps quiet: That I can see Ren told two people “I got you”. Not putting her on blast.*
+**Tasha.** To everybody: “Priya ‘point of order’ no no no. look at me when you say that” Just to Ren: “oh so that’s how we’re doing it. you told Odell and Ty ‘I got you’ 👀 I see everything now. love you” *Out, but kind of loving that I have the receipts. Still salty at Priya. Thumbing a text to Ren under the front desk. Keeps quiet: That I can see Ren told two people “I got you”. Not putting her on blast.*
 
-**Simone.** Quietly to Theo: “okay so in my confessional I’d say you keep Ty. Odell you barely owe anything. what are you thinking? don’t decide yet” **[presses “Stir it up for me”]** *Ooh. Ty’s on the block and I’m safe. Kind of thrilled, little bad. Keeps quiet: I want Theo to owe me a say in this. Making notes on who saved him.*
+**Simone.** Just to Theo: “okay so in my confessional I’d say you keep Ty. Odell you barely owe anything. what are you thinking? don’t decide yet” **[presses “Stir it up for me”]** *Ooh. Ty’s on the block and I’m safe. Kind of thrilled, little bad. Keeps quiet: I want Theo to owe me a say in this. Making notes on who saved him.*
 
 ### Day 2: Theo chooses
 
@@ -300,7 +301,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Odell` `Cut Ty` `I can't. Give it to the raccoon.`  
 
-**Theo.** “okay okay. Ren. I have the knife. I hate the knife.” To everybody: “No hard feelings Odell. I’m so sorry man, first drink’s on me. Thank you guys for the saves, seriously” Quietly to Ty: “i got you. staff meal’s safe” **[cuts Odell]** *Buzzing about sixteen, then stomach drop. I don’t want to cut anybody. Keeps quiet: Picking Odell mostly because he said he’s good either way and I barely know him.*
+**Theo.** “okay okay. Ren. I have the knife. I hate the knife.” To everybody: “No hard feelings Odell. I’m so sorry man, first drink’s on me. Thank you guys for the saves, seriously” Just to Ty: “i got you. staff meal’s safe” **[cuts Odell]** *Buzzing about sixteen, then stomach drop. I don’t want to cut anybody. Keeps quiet: Picking Odell mostly because he said he’s good either way and I barely know him.*
 
 ### Day 2, 8 PM: Odell finds out
 
@@ -332,7 +333,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Simone I got you` `Tell Greg I got you` `Save Simone` `Save Greg` `Write to somebody`  
 
-**Imani.** “Dominic. I’m on the raccoon thing. Save me.” To everybody: “pregnant. feet up. save me.” Quietly to Ren: “raccoon got me. save me?” **[saves Simone]** *Mildly pleased. Feet up. Wouldn’t mind cutting somebody, honestly. Laptop open, thumbing the phone between spreadsheets.*
+**Imani.** “Dominic. I’m on the raccoon thing. Save me.” To everybody: “pregnant. feet up. save me.” Just to Ren: “raccoon got me. save me?” **[saves Simone]** *Mildly pleased. Feet up. Wouldn’t mind cutting somebody, honestly. Laptop open, thumbing the phone between spreadsheets.*
 
 > **On Greg’s phone**  
 > You’re up. Get saved or get cut.  
@@ -340,7 +341,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Imani I got you` `Tell Simone I got you` `Save Imani` `Save Simone` `Write to somebody`  
 
-**Greg.** To everybody: “Team!! Raccoon pulled ol Greg out of the trash 🦝 Love the energy. No pressure but your boy could use a save! No hard feelings either way” Quietly to Theo: “Theo my man! Raccoon got me. Not as your boss, just as Greg, could use a save. I saved you 😉” **[saves Simone, says “I got you” to Simone]** *Fired up, a little nervous. Want them to pick me. Thumbing my giant phone behind the bar. Keeps quiet: I’m saving Simone, partly so she likes it here.*
+**Greg.** To everybody: “Team!! Raccoon pulled ol Greg out of the trash 🦝 Love the energy. No pressure but your boy could use a save! No hard feelings either way” Just to Theo: “Theo my man! Raccoon got me. Not as your boss, just as Greg, could use a save. I saved you 😉” **[saves Simone, says “I got you” to Simone]** *Fired up, a little nervous. Want them to pick me. Thumbing my giant phone behind the bar. Keeps quiet: I’m saving Simone, partly so she likes it here.*
 
 > **On Simone’s phone**  
 > You’re up. Get saved or get cut.  
@@ -348,7 +349,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Imani I got you` `Tell Greg I got you` `Save Imani` `Save Greg` `Write to somebody`  
 
-**Simone.** To everybody: “okay it’s me. I would simply like to live. Simone for Knife, I’m very fair and I have a spreadsheet” Quietly to Ren: “okay so I’m up. save me and I owe you one, a real one. I don’t forget stuff” Quietly to Theo: “boss man. I need your people on me by noon. you’ve got 16 fans, lend me some” **[saves Imani, says “I got you” to Greg]** *OH. my name. Finally. Little sick, mostly thrilled. Keeps quiet: Saving Imani, not Greg. If I get the Knife, Greg’s on the table.*
+**Simone.** To everybody: “okay it’s me. I would simply like to live. Simone for Knife, I’m very fair and I have a spreadsheet” Just to Ren: “okay so I’m up. save me and I owe you one, a real one. I don’t forget stuff” Just to Theo: “boss man. I need your people on me by noon. you’ve got 16 fans, lend me some” **[saves Imani, says “I got you” to Greg]** *OH. my name. Finally. Little sick, mostly thrilled. Keeps quiet: Saving Imani, not Greg. If I get the Knife, Greg’s on the table.*
 
 ### Day 3: everybody saves one by noon
 
@@ -370,15 +371,15 @@ The same twenty, one cut a night at eight.
 
 **Odell.** **[saves Imani]** *Dead. Still watching. Dom saying he had me still sits. Keeps quiet: That Dom’s thing bugged me.*
 
-**Priya.** Quietly to Wes: “you’re dead now, fyi. dead still get to save someone every day. please do it” **[saves Imani, says “I got you” to Imani]** *Bit wound up. Tasha’s quoting me again, and Wes is dead. Keeps quiet: I’m not telling all three I got them.*
+**Priya.** Just to Wes: “you’re dead now, fyi. dead still get to save someone every day. please do it” **[saves Imani, says “I got you” to Imani]** *Bit wound up. Tasha’s quoting me again, and Wes is dead. Keeps quiet: I’m not telling all three I got them.*
 
 **Caleb.** To everybody: “Imani feet up. I got you” **[saves Imani, says “I got you” to Imani and Simone and Greg]** *Kinda fine. A little bugged nobody’s talking to me. On the couch, thumbing through buttons, half checking other texts. Keeps quiet: Telling all three I got them. Wondering if Kels is looking.*
 
-**Ren.** Quietly to Tasha: “that’s your answer? okay. love you too” **[saves Imani, says “I got you” to Imani and Simone and Greg]** *Little caught. Tasha knows I double-promised. Also who told Odell. Keeps quiet: Telling all three “I got you” again. Only saving one.*
+**Ren.** Just to Tasha: “that’s your answer? okay. love you too” **[saves Imani, says “I got you” to Imani and Simone and Greg]** *Little caught. Tasha knows I double-promised. Also who told Odell. Keeps quiet: Telling all three “I got you” again. Only saving one.*
 
 **Dom.** “babe. what did they say about my haircut” To everybody: “objection. my wife is pregnant and i would like to keep sleeping indoors. Imani for knife” **[saves Imani, says “I got you” to Imani]** *Good, couch, a couple drinks short of friday. love my wife. Thumbing the cracked phone on the couch, looking at Imani.*
 
-**Tasha.** To everybody: “Imani I’m not even mad that you’re pregnant and playing that card. ok I got you” Quietly to Ren: “oh, so you told Odell AND Ty ‘I got you’ and saved Theo?? I see everything now. look at me 👀” **[saves Imani, says “I got you” to Imani]** *Little smug seeing everything. Still salty about Dom and Priya. Tired. Thumbing buttons on the couch, watching the battery. Keeps quiet: I can see Ren did the double “I got you” thing.*
+**Tasha.** To everybody: “Imani I’m not even mad that you’re pregnant and playing that card. ok I got you” Just to Ren: “oh, so you told Odell AND Ty ‘I got you’ and saved Theo?? I see everything now. look at me 👀” **[saves Imani, says “I got you” to Imani]** *Little smug seeing everything. Still salty about Dom and Priya. Tired. Thumbing buttons on the couch, watching the battery. Keeps quiet: I can see Ren did the double “I got you” thing.*
 
 **Mina.** **[saves Imani, says “I got you” to Imani]** *A bit nervous, don’t really know these three. Want to be nice. Keeps quiet: That I told more than one person I’ve got them.*
 
@@ -410,7 +411,7 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Wes.** Quietly to Priya: “my bad. ok i will” *Tired, half watching the game. Kind of relieved I’m dead. Thumbs a short reply to Priya, flips back to the score.*
+**Wes.** Just to Priya: “my bad. ok i will” *Tired, half watching the game. Kind of relieved I’m dead. Thumbs a short reply to Priya, flips back to the score.*
 
 > **On Nadia, Ren, Lorna and Caleb’s phones**  
 > Imani has the Knife. It’s Simone or Greg.  
@@ -419,18 +420,18 @@ The same twenty, one cut a night at eight.
 
 **Nadia.** To everybody: “dom your wife is not even in this and she’s carrying you” *Amused, just skimming, a little curious who gets cut. Scrolling the chat on my phone, thumb hovering.*
 
-**Ren.** To everybody: “Imani I got you” Quietly to Tasha: “say that again, slower. who told you” *Oh. Tasha caught me. Little busted, little amused. Imani being pregnant, cute. Lunch in one hand, typing to Tasha with my thumb. Keeps quiet: That I told Odell and Ty the same thing and saved Theo.*
+**Ren.** To everybody: “Imani I got you” Just to Tasha: “say that again, slower. who told you” *Oh. Tasha caught me. Little busted, little amused. Imani being pregnant, cute. Lunch in one hand, typing to Tasha with my thumb. Keeps quiet: That I told Odell and Ty the same thing and saved Theo.*
 
-**Tasha.** To everybody: “Imani feet UP. congrats mama” Quietly to Ren: “wait what answer?? no no no. what did I do. love you, I’m serious” *Ren’s mad at me? What did I say. My stomach dropped a little. Thumbing a message to Ren, watching the battery. Keeps quiet: It stung that she saved Theo and not me.*
+**Tasha.** To everybody: “Imani feet UP. congrats mama” Just to Ren: “wait what answer?? no no no. what did I do. love you, I’m serious” *Ren’s mad at me? What did I say. My stomach dropped a little. Thumbing a message to Ren, watching the battery. Keeps quiet: It stung that she saved Theo and not me.*
 
-**Lorna.** Quietly to Imani: “hey its Lorna just parked. congrats on the baby. dont know them two much so you pick, put your feet up” *Mildly pleased it’s lunch. Imani pregnant, fine. Not much riding on me. Parked, talking into the phone, eating lunch.*
+**Lorna.** Just to Imani: “hey its Lorna just parked. congrats on the baby. dont know them two much so you pick, put your feet up” *Mildly pleased it’s lunch. Imani pregnant, fine. Not much riding on me. Parked, talking into the phone, eating lunch.*
 
 > **On Greg’s phone**  
 > Imani has the Knife. Beg.  
 > It’s you or Simone, at 8 tonight. 6 people told you “I got you.” 1 meant it.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Greg.** To everybody: “love the energy today team. congrats Imani!! 🙌” Quietly to Imani: “Imani! Congrats team, love the energy. Not as your boss, just as Greg, I’d really love to stick around. Feet up!” **[presses “Beg for me”]** *Nervous but kind of pumped. Six people got me? Don’t want to get cut. Thumbing a message to Imani behind the bar. Keeps quiet: Stung that only one of the six “got you”s was real.*
+**Greg.** To everybody: “love the energy today team. congrats Imani!! 🙌” Just to Imani: “Imani! Congrats team, love the energy. Not as your boss, just as Greg, I’d really love to stick around. Feet up!” **[presses “Beg for me”]** *Nervous but kind of pumped. Six people got me? Don’t want to get cut. Thumbing a message to Imani behind the bar. Keeps quiet: Stung that only one of the six “got you”s was real.*
 
 **Caleb.** To everybody: “Imani congrats!! real talk you deserve it. feet up” *Fine, I’m safe. Little kick out of having a button. Tired from doors. Thumbing a quick post, then checking other texts. Keeps quiet: Relieved it isn’t me. Still wondering if Kels saved anybody for me.*
 
@@ -439,7 +440,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Greg, at 8 tonight. 5 people told you “I got you.” 2 meant it.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Simone.** To everybody: “Imani congrats!! feet up queen. I’d like to keep mine in the game pls 🙏” Quietly to Imani: “okay no script. congrats mama. cut Greg, he’ll never know it cost you anything, and I will owe you a real one. I don’t forget, I have notes.” *Okay wired. this is tribal. slightly stressed, 12 to 5 to 3 and it’s me or my boss. Keeps quiet: I’m logging who sent “I got you” and guessing which 3 lied, probably Greg.*
+**Simone.** To everybody: “Imani congrats!! feet up queen. I’d like to keep mine in the game pls 🙏” Just to Imani: “okay no script. congrats mama. cut Greg, he’ll never know it cost you anything, and I will owe you a real one. I don’t forget, I have notes.” *Okay wired. this is tribal. slightly stressed, 12 to 5 to 3 and it’s me or my boss. Keeps quiet: I’m logging who sent “I got you” and guessing which 3 lied, probably Greg.*
 
 ### Day 3: Imani chooses
 
@@ -505,7 +506,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Ren I got you` `Tell Priya I got you` `Save Ren` `Save Priya` `Write to somebody`  
 
-**Mina.** To everybody: “oh no it’s me. no pressure at all but I’d love to stick around 🙂” Quietly to Kelsey: “ok I got pulled?? is it weird to ask you to save me. totally fine if not” **[saves Priya]** *Nervous, a bit flattered, don’t want anyone mad at me. Keeps quiet: I really want to stay, and I don’t want to look like it.*
+**Mina.** To everybody: “oh no it’s me. no pressure at all but I’d love to stick around 🙂” Just to Kelsey: “ok I got pulled?? is it weird to ask you to save me. totally fine if not” **[saves Priya]** *Nervous, a bit flattered, don’t want anyone mad at me. Keeps quiet: I really want to stay, and I don’t want to look like it.*
 
 > **On Ren’s phone**  
 > You’re up. Get saved or get cut.  
@@ -513,7 +514,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Priya I got you` `Save Mina` `Save Priya` `Write to somebody`  
 
-**Ren.** To everybody: “so the raccoon likes me. save me and I’ll be cute about it 🙂” Quietly to Tasha: “nothing, you’re good. love you. I’m up with Mina and Priya, save me?” **[saves Mina, says “I got you” to Priya]** *Alert. A little tight. Caleb, really? And I’m on the block. Keeps quiet: I’m saving Mina, not Priya, whatever I tell them.*
+**Ren.** To everybody: “so the raccoon likes me. save me and I’ll be cute about it 🙂” Just to Tasha: “nothing, you’re good. love you. I’m up with Mina and Priya, save me?” **[saves Mina, says “I got you” to Priya]** *Alert. A little tight. Caleb, really? And I’m on the block. Keeps quiet: I’m saving Mina, not Priya, whatever I tell them.*
 
 ### Day 4: everybody saves one by noon
 
@@ -535,15 +536,15 @@ The same twenty, one cut a night at eight.
 
 **Gloria.** “Save one... Mina, Ren or Priya. Well, Ren. Obviously.” **[saves Ren, says “I got you” to Ren]** *Fine. A little sorry for whoever gets cut. Ready for my nap soon. Readers on, reading screen out loud, tapping Ren.*
 
-**Nadia.** Quietly to Ren: “what did they say about my haircut. who is they” **[saves Ren, says “I got you” to Ren]** *Amused, a bit tired. haircut bait is good. Thumbing the buttons, rereading Ren’s line.*
+**Nadia.** Just to Ren: “what did they say about my haircut. who is they” **[saves Ren, says “I got you” to Ren]** *Amused, a bit tired. haircut bait is good. Thumbing the buttons, rereading Ren’s line.*
 
 **Jonah.** To everybody: “caleb got exposed lmaooo i literally called it” **[saves Ren, says “I got you” to Ren and Priya]** *Kinda hyped, Ren’s in it and she scares me. Thumbing Save Ren, then tapping I got you buttons. Keeps quiet: I’m saving Ren mostly so she doesn’t come for me.*
 
-**Dom.** To everybody: “nadia she’s carrying me AND a baby. put some respect on it” Quietly to Ren: “I got you. you owe me one cute. I expect to see it” **[saves Ren, says “I got you” to Ren]** *Good, loose. Glad it’s not me. Thumbing the cracked phone on the couch.*
+**Dom.** To everybody: “nadia she’s carrying me AND a baby. put some respect on it” Just to Ren: “I got you. you owe me one cute. I expect to see it” **[saves Ren, says “I got you” to Ren]** *Good, loose. Glad it’s not me. Thumbing the cracked phone on the couch.*
 
-**Kelsey.** Quietly to Mina: “not weird at all!! I got you 💛” **[saves Mina, says “I got you” to Mina]** *Stomach knot. Mina’s my responsibility, and saying no to anyone feels mean. Thumb-typing to Mina on the couch, rereading Greg’s last words. Keeps quiet: Saw that Caleb saved Imani after telling two others. I know that face.*
+**Kelsey.** Just to Mina: “not weird at all!! I got you 💛” **[saves Mina, says “I got you” to Mina]** *Stomach knot. Mina’s my responsibility, and saying no to anyone feels mean. Thumb-typing to Mina on the couch, rereading Greg’s last words. Keeps quiet: Saw that Caleb saved Imani after telling two others. I know that face.*
 
-**Caleb.** To everybody: “Greg that’s fair. that’s fair. you went out like a legend man” Quietly to Ren: “got you Ren. real talk” **[saves Ren, says “I got you” to Ren and Priya and Mina]** *Bit caught out by Greg’s thing, but I’m safe so whatever. Thumbing Ren’s buttons, phone in hand between doors. Keeps quiet: want Ren to talk to me again, maybe Kels hears I’m decent.*
+**Caleb.** To everybody: “Greg that’s fair. that’s fair. you went out like a legend man” Just to Ren: “got you Ren. real talk” **[saves Ren, says “I got you” to Ren and Priya and Mina]** *Bit caught out by Greg’s thing, but I’m safe so whatever. Thumbing Ren’s buttons, phone in hand between doors. Keeps quiet: want Ren to talk to me again, maybe Kels hears I’m decent.*
 
 **Bea.** To everybody: “ren obviously” **[saves Ren, says “I got you” to Ren and Mina]** *Kinda into it, kinda bored. Tapping buttons on my phone, scrolling a bit. Keeps quiet: only saving Ren, told Priya too.*
 
@@ -553,7 +554,7 @@ The same twenty, one cut a night at eight.
 
 **Lorna.** To everybody: “just parked. well dang Greg. who’s this fella Caleb” **[saves Mina, says “I got you” to Mina]** *Tired, mildly into it. sorry for Greg I guess. Parked in the cab, thumbing the phone, eating.*
 
-**Simone.** Quietly to Ren: “okay I’m saving you. if you get the Knife, remember who was nice to you 🙂 I got you” **[saves Ren, says “I got you” to Ren]** *Wired. Greg’s gone and I survived. Now I want in on this one. Keeps quiet: Saving Ren to get her on my side, even though she lied before.*
+**Simone.** Just to Ren: “okay I’m saving you. if you get the Knife, remember who was nice to you 🙂 I got you” **[saves Ren, says “I got you” to Ren]** *Wired. Greg’s gone and I survived. Now I want in on this one. Keeps quiet: Saving Ren to get her on my side, even though she lied before.*
 
 **Wes**: didn’t open it.
 
@@ -575,7 +576,7 @@ The same twenty, one cut a night at eight.
 > You have until two. Write to each other. Say nothing and you’ve left it.  
 > `Grab it` `Leave it`  
 
-**Mina.** Quietly to Ren: “hi! it’s Mina. I’m going to leave it, so you can grab it if you want 🙂 no hard feelings” **[taps Leave it]** *Nervous, don’t want Ren to hate me, a bit warmed by Kelsey. Keeps quiet: Ren got caught lying, so I’m a little unsure they’ll do what they say.*
+**Mina.** Just to Ren: “hi! it’s Mina. I’m going to leave it, so you can grab it if you want 🙂 no hard feelings” **[taps Leave it]** *Nervous, don’t want Ren to hate me, a bit warmed by Kelsey. Keeps quiet: Ren got caught lying, so I’m a little unsure they’ll do what they say.*
 
 > **On Ren’s phone**  
 > You and Mina tied. The Knife’s on the floor between you.  
@@ -583,7 +584,7 @@ The same twenty, one cut a night at eight.
 > You have until two. Write to each other. Say nothing and you’ve left it.  
 > `Grab it` `Leave it`  
 
-**Ren.** Quietly to Mina: “okay. I’m grabbing it then. thank you, really” **[taps Grab it]** *Awake now. Wary, a little pleased. She’s making it easy. Keeps quiet: Not totally sure Mina means it. Grabbing either way.*
+**Ren.** Just to Mina: “okay. I’m grabbing it then. thank you, really” **[taps Grab it]** *Awake now. Wary, a little pleased. She’s making it easy. Keeps quiet: Not totally sure Mina means it. Grabbing either way.*
 
 - Day 4 (Thursday): 8 PM. Ren cuts Priya. 15 left.
 
@@ -595,7 +596,7 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Wes.** Quietly to Ren: “hey man if its mina or priya can you not do priya” *Tired, half watching the game. Don’t want to be picking between Priya and anybody. Thumbing a short message to Ren, then back to the score.*
+**Wes.** Just to Ren: “hey man if its mina or priya can you not do priya” *Tired, half watching the game. Don’t want to be picking between Priya and anybody. Thumbing a short message to Ren, then back to the score.*
 
 > **On Imani, Caleb and Theo’s phones**  
 > Ren has the Knife. It’s Mina or Priya.  
@@ -609,7 +610,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Priya, at 8 tonight. 6 people told you “I got you.” 4 meant it.  
 > `Write to Ren` `Beg for me` `Say something nice for me`  
 
-**Mina.** Quietly to Ren: “hey, no hard feelings whichever way you go, really. I’d love to stay if you can, but I get it if it’s me” *Nervous, a bit stung. I let Ren have it and now I’m on the block. Keeps quiet: I really want to stay. It’s how I’m getting to know people.*
+**Mina.** Just to Ren: “hey, no hard feelings whichever way you go, really. I’d love to stay if you can, but I get it if it’s me” *Nervous, a bit stung. I let Ren have it and now I’m on the block. Keeps quiet: I really want to stay. It’s how I’m getting to know people.*
 
 **Caleb.** To everybody: “jonah man. i saved people. thats my crime” “lorna im a delight ask anybody” *Bit stung about Jonah, weirdly tense about Kels not being in it, fine otherwise. Thumbing a reply on someone’s porch step between doors. Keeps quiet: told more than one person I had them, and it doesn’t look great.*
 
@@ -618,9 +619,9 @@ The same twenty, one cut a night at eight.
 > It’s you or Mina, at 8 tonight. 3 people told you “I got you.” Nobody meant it.  
 > `Write to Ren` `Beg for me` `Say something nice for me`  
 
-**Priya.** Quietly to Ren: “Point of order, I never told you ‘I got you’ and I’m not saying it now. I do want to stay. What would it take?” *Stomach drop. Annoyed. Ren grabbed it and now wants me to beg. Keeps quiet: I’m actually scared of going out, and I don’t expect Ren to keep me.*
+**Priya.** Just to Ren: “Point of order, I never told you ‘I got you’ and I’m not saying it now. I do want to stay. What would it take?” *Stomach drop. Annoyed. Ren grabbed it and now wants me to beg. Keeps quiet: I’m actually scared of going out, and I don’t expect Ren to keep me.*
 
-**Theo.** To everybody: “okay okay okay REN. everybody be nice to my girlfriend” Quietly to Ren: “LOOK at you with the knife 🔪 no pressure babe. proud of you. kinda scared of you” *Oh that’s fun, Ren’s got it. Glad I’m not the one choosing. Thumbing a quick text to Ren, phone half in apron.*
+**Theo.** To everybody: “okay okay okay REN. everybody be nice to my girlfriend” Just to Ren: “LOOK at you with the knife 🔪 no pressure babe. proud of you. kinda scared of you” *Oh that’s fun, Ren’s got it. Glad I’m not the one choosing. Thumbing a quick text to Ren, phone half in apron.*
 
 ### Day 4: Ren chooses
 
@@ -631,7 +632,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Mina` `Cut Priya` `I can't. Give it to the raccoon.`  
 
-**Ren.** To everybody: “Mina left it for me. Priya, you never said you got me. No hard feelings.” Quietly to Theo: “cute. you should be a little scared” **[cuts Priya]** *Pleased. A bit tight about it. Priya, really. Keeps quiet: Priya’s “what would it take” made it easier. I like having her ask.*
+**Ren.** To everybody: “Mina left it for me. Priya, you never said you got me. No hard feelings.” Just to Theo: “cute. you should be a little scared” **[cuts Priya]** *Pleased. A bit tight about it. Priya, really. Keeps quiet: Priya’s “what would it take” made it easier. I like having her ask.*
 
 ### Day 4, 8 PM: Priya finds out
 
@@ -662,7 +663,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Caleb I got you` `Tell Jonah I got you` `Save Caleb` `Save Jonah` `Write to somebody`  
 
-**Bea.** To everybody: “jonah you literally can’t have the knife” Quietly to Ren: “i saved you yesterday. save me?” Quietly to Jonah: “i got you” **[saves Caleb, says “I got you” to Jonah]** *Ooh my name. awake now. want to beat jonah. Keeps quiet: saving caleb, not jonah. the i got you is fake.*
+**Bea.** To everybody: “jonah you literally can’t have the knife” Just to Ren: “i saved you yesterday. save me?” Just to Jonah: “i got you” **[saves Caleb, says “I got you” to Jonah]** *Ooh my name. awake now. want to beat jonah. Keeps quiet: saving caleb, not jonah. the i got you is fake.*
 
 > **On Caleb’s phone**  
 > You’re up. Get saved or get cut.  
@@ -670,7 +671,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Bea I got you` `Tell Jonah I got you` `Save Bea` `Save Jonah` `Write to somebody`  
 
-**Caleb.** To everybody: “real talk I’d love to not get cut by a raccoon. whoever saves me I got you” Quietly to Jonah: “yo I got you. save me? raccoon got me lol” **[saves Jonah, says “I got you” to Jonah and Bea]** *Oh shit, I’m up. Thought I was good. Little nervous. Thumbing through the buttons between doors. Keeps quiet: Half hoping Kels saves me without me asking.*
+**Caleb.** To everybody: “real talk I’d love to not get cut by a raccoon. whoever saves me I got you” Just to Jonah: “yo I got you. save me? raccoon got me lol” **[saves Jonah, says “I got you” to Jonah and Bea]** *Oh shit, I’m up. Thought I was good. Little nervous. Thumbing through the buttons between doors. Keeps quiet: Half hoping Kels saves me without me asking.*
 
 > **On Jonah’s phone**  
 > You’re up. Get saved or get cut.  
@@ -678,7 +679,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Caleb I got you` `Tell Bea I got you` `Save Caleb` `Save Bea` `Write to somebody`  
 
-**Jonah.** To everybody: “i literally called it. save me i know how these work, trust” Quietly to Dom: “bro im up. save me, i saved you remember” Quietly to Caleb: “i got you fr. save me back” **[saves Caleb, says “I got you” to Caleb]** *Hyped and a little nervous, me vs Bea, obviously. Keeps quiet: telling Caleb I got him but saving Bea isn’t decided by him.*
+**Jonah.** To everybody: “i literally called it. save me i know how these work, trust” Just to Dom: “bro im up. save me, i saved you remember” Just to Caleb: “i got you fr. save me back” **[saves Caleb, says “I got you” to Caleb]** *Hyped and a little nervous, me vs Bea, obviously. Keeps quiet: telling Caleb I got him but saving Bea isn’t decided by him.*
 
 ### Day 5: everybody saves one by noon
 
@@ -696,19 +697,19 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one.  
 > `Tell Caleb I got you` `Tell Bea I got you` `Tell Jonah I got you` `Save Caleb` `Save Bea` `Save Jonah` `Write to somebody`  
 
-**Theo.** Quietly to Ren: “okay I’m a little scared. proud of you though” **[saves Jonah, says “I got you” to Jonah and Caleb]** *Bit torn. Jonah’s my brother, Bea’s Bea. Also Ren’s scary, kinda love it. Thumbing the cracked Pixel, half watching the oven. Keeps quiet: Telling Jonah and Caleb I got them, only saving one.*
+**Theo.** Just to Ren: “okay I’m a little scared. proud of you though” **[saves Jonah, says “I got you” to Jonah and Caleb]** *Bit torn. Jonah’s my brother, Bea’s Bea. Also Ren’s scary, kinda love it. Thumbing the cracked Pixel, half watching the oven. Keeps quiet: Telling Jonah and Caleb I got them, only saving one.*
 
 **Mina.** **[saves Bea, says “I got you” to Bea]** *Relieved it’s not me, a bit guilty about Priya, still unsure of everyone. Keeps quiet: I barely know any of these three.*
 
-**Ren.** Quietly to Bea: “got you” **[saves Bea, says “I got you” to Caleb and Bea and Jonah]** *Relieved it’s not me. Counting. A little wary of Jonah. Keeps quiet: I’m telling all three I got them and only saving Bea.*
+**Ren.** Just to Bea: “got you” **[saves Bea, says “I got you” to Caleb and Bea and Jonah]** *Relieved it’s not me. Counting. A little wary of Jonah. Keeps quiet: I’m telling all three I got them and only saving Bea.*
 
 **Nadia.** To everybody: “nobody’s dying so i’m having a great time” **[saves Caleb, says “I got you” to Caleb and Bea]** *Amused, a bit tired, awake with nobody to talk to. Thumbing the buttons, rereading Caleb’s raccoon line. Keeps quiet: only saving one of them, obviously.*
 
 **Odell.** **[saves Bea]** *Hm. fine. interested.*
 
-**Dom.** “Jonah’s begging me. Begging. Put that on my tombstone.” To everybody: “jonah with a knife. what could go wrong” Quietly to Jonah: “bro I gave you your first beer. I would NEVER. today” **[saves Jonah, says “I got you” to Jonah and Bea]** *Good. Couple drinks. Jonah’s blowing up my phone, love that for me. Squinting past the crack, thumbing Jonah’s buttons on the couch.*
+**Dom.** “Jonah’s begging me. Begging. Put that on my tombstone.” To everybody: “jonah with a knife. what could go wrong” Just to Jonah: “bro I gave you your first beer. I would NEVER. today” **[saves Jonah, says “I got you” to Jonah and Bea]** *Good. Couple drinks. Jonah’s blowing up my phone, love that for me. Squinting past the crack, thumbing Jonah’s buttons on the couch.*
 
-**Tasha.** To everybody: “caleb ‘i saved people’ oh so that’s how we’re doing it” Quietly to Ren: “oh so NOW you need me. you’re not even on my buttons babe, it’s Caleb Bea or Jonah 😂 love you” **[saves Bea]** *A little stung. Everybody says I got you and then doesn’t. But Ren asked me. Thumbing the phone on the couch, battery at 8 percent. Keeps quiet: Kind of hurt Ren is up with Mina and Priya and not me.*
+**Tasha.** To everybody: “caleb ‘i saved people’ oh so that’s how we’re doing it” Just to Ren: “oh so NOW you need me. you’re not even on my buttons babe, it’s Caleb Bea or Jonah 😂 love you” **[saves Bea]** *A little stung. Everybody says I got you and then doesn’t. But Ren asked me. Thumbing the phone on the couch, battery at 8 percent. Keeps quiet: Kind of hurt Ren is up with Mina and Priya and not me.*
 
 **Ty.** **[saves Caleb, says “I got you” to Caleb and Bea and Jonah]** *Chill, kinda glad it’s not me. Thumbing the buttons in bed, phone low battery.*
 
@@ -718,7 +719,7 @@ The same twenty, one cut a night at eight.
 
 **Greg.** To everybody: “Love the energy team. Not as your boss, just as Greg: I got all three of you 💪” **[saves Caleb, says “I got you” to Caleb and Bea and Jonah]** *Kind of pumped I still get a vote. Little bummed about Theo still. Tapping all three buttons at the bar, then Save Caleb. Keeps quiet: I told all three I got them but only one gets saved.*
 
-**Simone.** To everybody: “jonah ‘trust’ is crazy” Quietly to Ren: “okay the Priya cut was a resume move. no notes. who are you looking at next?” **[saves Bea, says “I got you” to Caleb and Jonah]** *Locked in. Kind of thrilled. Ren is a menace and I want her. Keeps quiet: Saving Bea, but telling Caleb and Jonah I got them.*
+**Simone.** To everybody: “jonah ‘trust’ is crazy” Just to Ren: “okay the Priya cut was a resume move. no notes. who are you looking at next?” **[saves Bea, says “I got you” to Caleb and Jonah]** *Locked in. Kind of thrilled. Ren is a menace and I want her. Keeps quiet: Saving Bea, but telling Caleb and Jonah I got them.*
 
 **Lorna.** To everybody: “just parked. caleb youre a delight I guess. who am I kidding” **[saves Jonah, says “I got you” to Caleb and Bea and Jonah]** *Kinda pulled both ways. Glad there’s something going on at least. Keeps quiet: Not saving Caleb or Bea, whatever I tell them.*
 
@@ -747,27 +748,27 @@ The same twenty, one cut a night at eight.
 > You’re safe tonight. Make it worse.  
 > `Write to Bea` `Stir it up for me`  
 
-**Lorna.** Quietly to Bea: “just parked for a sec. dont you cut jonah hes the baby. caleb i dont even know that fella” *Tickled, something to check at the next stop. nervous for Jonah. Keeps quiet: told Caleb, Bea and Jonah each that I saved them; only saved Jonah.*
+**Lorna.** Just to Bea: “just parked for a sec. dont you cut jonah hes the baby. caleb i dont even know that fella” *Tickled, something to check at the next stop. nervous for Jonah. Keeps quiet: told Caleb, Bea and Jonah each that I saved them; only saved Jonah.*
 
 > **On Caleb’s phone**  
 > Bea has the Knife. Beg.  
 > It’s you or Jonah, at 8 tonight. 9 people told you “I got you.” 5 meant it.  
 > `Write to Bea` `Beg for me` `Say something nice for me`  
 
-**Caleb.** To everybody: “no that’s fair. that’s fair. Bea you look great with a knife btw” Quietly to Bea: “bea. real talk? I’d love to stay. I got you, you know I got you” *Kinda nervous. Tasha’s crack stung. Bea holding it is not ideal. Thumbing a message to Bea between doors. Keeps quiet: Hoping Kels sees this and cares. Not asking her.*
+**Caleb.** To everybody: “no that’s fair. that’s fair. Bea you look great with a knife btw” Just to Bea: “bea. real talk? I’d love to stay. I got you, you know I got you” *Kinda nervous. Tasha’s crack stung. Bea holding it is not ideal. Thumbing a message to Bea between doors. Keeps quiet: Hoping Kels sees this and cares. Not asking her.*
 
 > **On Jonah’s phone**  
 > Bea has the Knife. Beg.  
 > It’s you or Caleb, at 8 tonight. 10 people told you “I got you.” 5 meant it.  
 > `Write to Bea` `Beg for me` `Say something nice for me`  
 
-**Jonah.** To everybody: “bea knows whats good. i literally called it” Quietly to Bea: “bea cut caleb. trust. i literally drive you places” *Bro she has the knife. Bea. of all people. kinda stressed. Keeps quiet: actually worried she picks me just to watch my face.*
+**Jonah.** To everybody: “bea knows whats good. i literally called it” Just to Bea: “bea cut caleb. trust. i literally drive you places” *Bro she has the knife. Bea. of all people. kinda stressed. Keeps quiet: actually worried she picks me just to watch my face.*
 
-**Priya.** Quietly to Bea: “Point of order, I saved you. Also Jonah tried to save Caleb. Caleb said ‘I got you’ to nobody I can see, he told you and then tried to save Jonah.” *Interested. I have the whole list and Ren lied again. Slightly pleased. Keeps quiet: I have the full list of who saved whom. Only passing on part.*
+**Priya.** Just to Bea: “Point of order, I saved you. Also Jonah tried to save Caleb. Caleb said ‘I got you’ to nobody I can see, he told you and then tried to save Jonah.” *Interested. I have the whole list and Ren lied again. Slightly pleased. Keeps quiet: I have the full list of who saved whom. Only passing on part.*
 
-**Greg.** Quietly to Caleb: “Caleb! Not as your boss lol. Heads up, Bea has the Knife. It’s you or Jonah. Go be nice to her. I got you buddy” *Kind of excited I know something. Don’t want Caleb or Jonah mad at me. Thumbing a message to Caleb behind the bar between tickets. Keeps quiet: That I don’t really know what the small writing said.*
+**Greg.** Just to Caleb: “Caleb! Not as your boss lol. Heads up, Bea has the Knife. It’s you or Jonah. Go be nice to her. I got you buddy” *Kind of excited I know something. Don’t want Caleb or Jonah mad at me. Thumbing a message to Caleb behind the bar between tickets. Keeps quiet: That I don’t really know what the small writing said.*
 
-**Ren.** Quietly to Theo: “scared of what. say that again, slower. (cute that you’re proud)” Quietly to Simone: “nobody. I’m retired” *Pleased and a bit wary. Simone’s watching me. Tasha’s fine, little sting. Eating lunch, thumbing replies, humming a little. Keeps quiet: I liked the Priya cut being noticed. Still worried Odell or Ty words come back.*
+**Ren.** Just to Theo: “scared of what. say that again, slower. (cute that you’re proud)” Just to Simone: “nobody. I’m retired” *Pleased and a bit wary. Simone’s watching me. Tasha’s fine, little sting. Eating lunch, thumbing replies, humming a little. Keeps quiet: I liked the Priya cut being noticed. Still worried Odell or Ty words come back.*
 
 ### Day 5: Bea chooses
 
@@ -809,7 +810,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Lorna I got you` `Tell Kelsey I got you` `Save Lorna` `Save Kelsey` `Write to somebody`  
 
-**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. anyway save me i work nights” Quietly to Ren: “raccoon got me. save me or i haunt you at 4am” Quietly to Dom: “dom. i have told you so many gross stories for free. save me” **[saves Kelsey, says “I got you” to Lorna]** *Amused, a bit tired. jonah’s receipts are killing me. On the couch, thumbing through the screen, snorting. Keeps quiet: saving Kelsey, telling Lorna I got her anyway.*
+**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. anyway save me i work nights” Just to Ren: “raccoon got me. save me or i haunt you at 4am” Just to Dom: “dom. i have told you so many gross stories for free. save me” **[saves Kelsey, says “I got you” to Lorna]** *Amused, a bit tired. jonah’s receipts are killing me. On the couch, thumbing through the screen, snorting. Keeps quiet: saving Kelsey, telling Lorna I got her anyway.*
 
 > **On Lorna’s phone**  
 > You’re up. Get saved or get cut.  
@@ -817,7 +818,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nadia I got you` `Tell Kelsey I got you` `Save Nadia` `Save Kelsey` `Write to somebody`  
 
-**Lorna.** To everybody: “just parked. well dang Jonah. also the raccoon got me so save me, I drive all day and need something to look forward to” Quietly to Gloria: “just parked. raccoon got me. save me would ya, I dont ask for much” **[saves Kelsey, says “I got you” to Nadia]** *Bummed Jonah’s gone. Surprised I’m up. A little nervous. Keeps quiet: I told Jonah I got him along with two others.*
+**Lorna.** To everybody: “just parked. well dang Jonah. also the raccoon got me so save me, I drive all day and need something to look forward to” Just to Gloria: “just parked. raccoon got me. save me would ya, I dont ask for much” **[saves Kelsey, says “I got you” to Nadia]** *Bummed Jonah’s gone. Surprised I’m up. A little nervous. Keeps quiet: I told Jonah I got him along with two others.*
 
 > **On Kelsey’s phone**  
 > You’re up. Get saved or get cut.  
@@ -825,7 +826,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Lorna I got you` `Tell Nadia I got you` `Save Lorna` `Save Nadia` `Write to somebody`  
 
-**Kelsey.** To everybody: “sorry Lorna and Nadia!! I don’t mind either way honestly” Quietly to Mina: “hi!! sorry, I’m one of the names today. only if you want to, I don’t mind either way honestly” **[saves Lorna]** *Nervous. I hate that it’s me up there. Caleb and Tasha thing makes my stomach tight. Keeps quiet: I don’t want to win and have to cut anybody.*
+**Kelsey.** To everybody: “sorry Lorna and Nadia!! I don’t mind either way honestly” Just to Mina: “hi!! sorry, I’m one of the names today. only if you want to, I don’t mind either way honestly” **[saves Lorna]** *Nervous. I hate that it’s me up there. Caleb and Tasha thing makes my stomach tight. Keeps quiet: I don’t want to win and have to cut anybody.*
 
 ### Day 6: everybody saves one by noon
 
@@ -835,7 +836,7 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one.  
 > `Tell Lorna I got you` `Tell Nadia I got you` `Tell Kelsey I got you` `Save Lorna` `Save Nadia` `Save Kelsey` `Write to somebody`  
 
-**Theo.** Quietly to Ren: “scared of you. obviously. with a knife. very proud tho” **[saves Kelsey, says “I got you” to Kelsey and Lorna and Nadia]** *Okay, kind of fun. Jonah thing stung a little. tired. In bed thumbing the buttons, then texting Ren.*
+**Theo.** Just to Ren: “scared of you. obviously. with a knife. very proud tho” **[saves Kelsey, says “I got you” to Kelsey and Lorna and Nadia]** *Okay, kind of fun. Jonah thing stung a little. tired. In bed thumbing the buttons, then texting Ren.*
 
 > **On Priya, Jonah, Tasha and Greg’s phones**  
 > Save one: Lorna, Nadia or Kelsey.  
@@ -843,27 +844,27 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one. You’re dead, and you still count.  
 > `Tell Lorna I got you` `Tell Nadia I got you` `Tell Kelsey I got you` `Save Lorna` `Save Nadia` `Save Kelsey` `Write to somebody` `Haunt somebody`  
 
-**Priya.** Quietly to Kelsey: “I saved you. That’s not the button, I actually did it.” **[saves Kelsey, says “I got you” to Kelsey]** *Vindicated about the lying. A bit sorry for Kelsey. Mildly into it. Rereading the small print, then tapping Kelsey twice.*
+**Priya.** Just to Kelsey: “I saved you. That’s not the button, I actually did it.” **[saves Kelsey, says “I got you” to Kelsey]** *Vindicated about the lying. A bit sorry for Kelsey. Mildly into it. Rereading the small print, then tapping Kelsey twice.*
 
-**Mina.** Quietly to Kelsey: “of course I’m saving you!! I got you” **[saves Kelsey, says “I got you” to Kelsey]** *A bit nervous. Kelsey’s in it, so easy pick, but I feel bad for the others.*
+**Mina.** Just to Kelsey: “of course I’m saving you!! I got you” **[saves Kelsey, says “I got you” to Kelsey]** *A bit nervous. Kelsey’s in it, so easy pick, but I feel bad for the others.*
 
-**Caleb.** Quietly to Kelsey: “Kels. you do mind. I got you, real talk” **[saves Kelsey, says “I got you” to Lorna and Nadia and Kelsey]** *Relieved it’s not me. kinda stung Kels is just sitting there being nice. Thumbing the buttons in the truck between doors. Keeps quiet: I want her to notice it was me who saved her.*
+**Caleb.** Just to Kelsey: “Kels. you do mind. I got you, real talk” **[saves Kelsey, says “I got you” to Lorna and Nadia and Kelsey]** *Relieved it’s not me. kinda stung Kels is just sitting there being nice. Thumbing the buttons in the truck between doors. Keeps quiet: I want her to notice it was me who saved her.*
 
-**Ren.** Quietly to Nadia: “got you. no haunting.” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Fine. A bit tense about Nadia. Mostly thinking who gets the Knife. Keeps quiet: I’m telling Lorna and Kelsey “I got you” too, and saving only Nadia.*
+**Ren.** Just to Nadia: “got you. no haunting.” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Fine. A bit tense about Nadia. Mostly thinking who gets the Knife. Keeps quiet: I’m telling Lorna and Kelsey “I got you” too, and saving only Nadia.*
 
 **Jonah.** To everybody: “bro I literally called it. dead and still running this” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Still salty about Bea. kinda like being dead tho, I see everything. Tapping all three I got yous fast, then saving Nadia. Keeps quiet: it stung that Bea got me.*
 
 **Tasha.** To everybody: “oh so now everybody wants to be saved. I see you” To the dead: “jonah you are not getting brought back lol” **[saves Lorna, says “I got you” to Lorna and Nadia and Kelsey]** *Kind of tickled I still count. Still a little salty about Ren. Thumbing buttons, watching my battery.*
 
-**Gloria.** “Ray, Bea cut her own brother. I raised that.” To everybody: “Beatrice. Your BROTHER. Jonah come by I made too much food. Love Mom” Quietly to Lorna: “I got you honey. Now use that coupon before Friday. Love Aunt Gloria” **[saves Lorna, says “I got you” to Lorna and Nadia and Kelsey]** *Sorry for Jonah, a little. Tired, and these three are easy to like. Readers on, reading the screen out loud, tapping buttons. Keeps quiet: Telling Nadia and Kelsey I got them too, when it’s only Lorna.*
+**Gloria.** “Ray, Bea cut her own brother. I raised that.” To everybody: “Beatrice. Your BROTHER. Jonah come by I made too much food. Love Mom” Just to Lorna: “I got you honey. Now use that coupon before Friday. Love Aunt Gloria” **[saves Lorna, says “I got you” to Lorna and Nadia and Kelsey]** *Sorry for Jonah, a little. Tired, and these three are easy to like. Readers on, reading the screen out loud, tapping buttons. Keeps quiet: Telling Nadia and Kelsey I got them too, when it’s only Lorna.*
 
 **Hollis.** To everybody: “now hold on, Jonah got cut? sorry bud. pie’s on me” **[saves Lorna, says “I got you” to Lorna]** *Sorry for Jonah. Kind of nice being asked. Squinting at the phone, thumbing the buttons over coffee.*
 
 **Ty.** **[saves Lorna, says “I got you” to Lorna and Nadia and Kelsey]** *Chill, kinda glad it’s not me. Thumbing the buttons in bed, phone about to die.*
 
-**Greg.** To everybody: “love the energy team!! Jonah you went out like a champ 👏” To the dead: “team, lesson here: trust is earned. love you Jonah” Quietly to Nadia: “Nadia!! not as your boss, just as Greg. I got you 👊” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Kinda stung Jonah got cut, but happy I still get a vote. Behind the bar, thumbing buttons between notifications. Keeps quiet: I’m telling all three I got them again.*
+**Greg.** To everybody: “love the energy team!! Jonah you went out like a champ 👏” To the dead: “team, lesson here: trust is earned. love you Jonah” Just to Nadia: “Nadia!! not as your boss, just as Greg. I got you 👊” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Kinda stung Jonah got cut, but happy I still get a vote. Behind the bar, thumbing buttons between notifications. Keeps quiet: I’m telling all three I got them again.*
 
-**Simone.** Quietly to Ren: “retired my ass. who are you saving? asking for my spreadsheet” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Locked in. A little giddy. This is a Knife vote and I’m counting. Keeps quiet: Telling all three I got them; only Nadia actually gets it.*
+**Simone.** Just to Ren: “retired my ass. who are you saving? asking for my spreadsheet” **[saves Nadia, says “I got you” to Lorna and Nadia and Kelsey]** *Locked in. A little giddy. This is a Knife vote and I’m counting. Keeps quiet: Telling all three I got them; only Nadia actually gets it.*
 
 **Dom**: life got in the way all day.
 
@@ -898,25 +899,25 @@ The same twenty, one cut a night at eight.
 > You’re safe tonight. Make it worse.  
 > `Write to Nadia` `Stir it up for me`  
 
-**Ren.** Quietly to Nadia: “keep kelsey. please. i’m not asking twice” Quietly to Theo: “very proud tho? say that again, slower.” *Pleased. I’m safe, and Kelsey might get cut. Keeps quiet: The game told me I’m safe tonight.*
+**Ren.** Just to Nadia: “keep kelsey. please. i’m not asking twice” Just to Theo: “very proud tho? say that again, slower.” *Pleased. I’m safe, and Kelsey might get cut. Keeps quiet: The game told me I’m safe tonight.*
 
 > **On Lorna’s phone**  
 > Nadia has the Knife. Beg.  
 > It’s you or Kelsey, at 8 tonight. 11 people told you “I got you.” 4 meant it.  
 > `Write to Nadia` `Beg for me` `Say something nice for me`  
 
-**Lorna.** Quietly to Nadia: “hey its Lorna just parked. keep me in would ya, I want something to look at at the next stop. I know you work nights I drive days so were practically a team” *A bit nervous, mostly pleased something’s happening. Kelsey not caring helps.*
+**Lorna.** Just to Nadia: “hey its Lorna just parked. keep me in would ya, I want something to look at at the next stop. I know you work nights I drive days so were practically a team” *A bit nervous, mostly pleased something’s happening. Kelsey not caring helps.*
 
-**Mina.** Quietly to Nadia: “hi it’s Mina! congrats on being saved :) if it’s ok to ask, could you keep Kelsey? totally get it either way” *Relieved it isn’t me. Worried for Kelsey, she’s my one person. Keeps quiet: That I’d rather Lorna go than Kelsey.*
+**Mina.** Just to Nadia: “hi it’s Mina! congrats on being saved :) if it’s ok to ask, could you keep Kelsey? totally get it either way” *Relieved it isn’t me. Worried for Kelsey, she’s my one person. Keeps quiet: That I’d rather Lorna go than Kelsey.*
 
 > **On Kelsey’s phone**  
 > Nadia has the Knife. Beg.  
 > It’s you or Lorna, at 8 tonight. 11 people told you “I got you.” 4 meant it.  
 > `Write to Nadia` `Beg for me` `Say something nice for me`  
 
-**Kelsey.** Quietly to Nadia: “hi sorry! honestly I don’t mind either way, if it’s between me and Lorna keep Lorna. I just don’t want you to feel weird” *Stomach drop. Lorna drives all day and wants it. I don’t want to beg over her. Typing to Nadia, rereading it, adding sorry, sending. Keeps quiet: I’d kind of like to stay in. Also only 4 of 11 meant it, and that stings.*
+**Kelsey.** Just to Nadia: “hi sorry! honestly I don’t mind either way, if it’s between me and Lorna keep Lorna. I just don’t want you to feel weird” *Stomach drop. Lorna drives all day and wants it. I don’t want to beg over her. Typing to Nadia, rereading it, adding sorry, sending. Keeps quiet: I’d kind of like to stay in. Also only 4 of 11 meant it, and that stings.*
 
-**Tasha.** To the dead: “okay but ask me WHY I lied” Quietly to Ren: “oh so that’s how we’re doing it. you told Lorna AND Kelsey you got them?? I will bring this up at your birthday” *Oh, so everybody lied. Me too. Kind of laughing, kind of annoyed Ren didn’t pick me. Reading on the couch, 8 percent, typing to Ren. Keeps quiet: I told Nadia and Kelsey “I got you” too, then tried to save Lorna.*
+**Tasha.** To the dead: “okay but ask me WHY I lied” Just to Ren: “oh so that’s how we’re doing it. you told Lorna AND Kelsey you got them?? I will bring this up at your birthday” *Oh, so everybody lied. Me too. Kind of laughing, kind of annoyed Ren didn’t pick me. Reading on the couch, 8 percent, typing to Ren. Keeps quiet: I told Nadia and Kelsey “I got you” too, then tried to save Lorna.*
 
 ### Day 6: Nadia chooses
 
@@ -927,7 +928,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Lorna` `Cut Kelsey` `I can't. Give it to the raccoon.`  
 
-**Nadia.** To everybody: “no hard feelings Lorna. I’m not mad, I’m prioritizing. drive safe” Quietly to Ren: “yep. keeping her. you owe me an explanation” **[cuts Lorna]** *Ha, I got saved. kind of delighted. Ren being serious about Kelsey is noted. Thumbing Cut Lorna, typing the line, texting Ren.*
+**Nadia.** To everybody: “no hard feelings Lorna. I’m not mad, I’m prioritizing. drive safe” Just to Ren: “yep. keeping her. you owe me an explanation” **[cuts Lorna]** *Ha, I got saved. kind of delighted. Ren being serious about Kelsey is noted. Thumbing Cut Lorna, typing the line, texting Ren.*
 
 ### Day 6, 8 PM: Lorna finds out
 
@@ -961,7 +962,7 @@ The same twenty, one cut a night at eight.
 
 **Priya.** *Fine. A bit sore Ren cut me. Still want my save to count. On the couch near Wes, sorting apps, half checking the time till 8. Keeps quiet: I still want to decide who gets the Knife. Would open it again for: A notification, someone asking for my save, or the three names going up.*
 
-**Hollis.** Quietly to Bea: “Bea did I ever tell you about the dog on Pruett Street” *Easy. Little lonesome. Long afternoon. In my chair with a beer, ballgame on, poking at phone. Keeps quiet: Told a couple people I saved them. Not sure which is so. Would open it again for: Somebody writing me back, or Theo saying it’s time at eight.*
+**Hollis.** Just to Bea: “Bea did I ever tell you about the dog on Pruett Street” *Easy. Little lonesome. Long afternoon. In my chair with a beer, ballgame on, poking at phone. Keeps quiet: Told a couple people I saved them. Not sure which is so. Would open it again for: Somebody writing me back, or Theo saying it’s time at eight.*
 
 - Day 6 (Saturday): Lorna’s last words: Day 6: Nadia tried to save Kelsey, after telling Lorna “I got you”.
 - Day 6 (Saturday): 8 PM. The raccoon’s in the wrong trash. Dead names: Tasha, Wes and Priya. 13 in, 7 dead.
@@ -982,7 +983,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Wes I got you` `Tell Priya I got you` `Save Wes` `Save Priya` `Write to somebody`  
 
-**Tasha.** To everybody: “oh so NOW you all need to pick me. I will bring this up at your birthday” To the dead: “Jonah no no no. trust who” Quietly to Ren: “oh so I’m dead AND in the trash. get me saved. look at me when you say yes” **[saves Wes, says “I got you” to Wes]** *Wait, I might get back in? Still salty everybody lied. Me too, whatever. Keeps quiet: I said “I got you” to Nadia and Kelsey and didn’t exactly mean both.*
+**Tasha.** To everybody: “oh so NOW you all need to pick me. I will bring this up at your birthday” To the dead: “Jonah no no no. trust who” Just to Ren: “oh so I’m dead AND in the trash. get me saved. look at me when you say yes” **[saves Wes, says “I got you” to Wes]** *Wait, I might get back in? Still salty everybody lied. Me too, whatever. Keeps quiet: I said “I got you” to Nadia and Kelsey and didn’t exactly mean both.*
 
 > **On Priya’s phone**  
 > You might be coming back. Get saved.  
@@ -990,7 +991,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Tasha I got you` `Tell Wes I got you` `Save Tasha` `Save Wes` `Write to somebody`  
 
-**Priya.** To everybody: “For the record, I tried to save Kelsey. Never told anyone ‘I got you’ and then did something else. Check it. I’d like to be saved please.” To the dead: “Tasha, why did you lie. I’m asking.” Quietly to Wes: “Point of order, it says you can’t save yourself. So who are you saving? Just asking.” **[saves Wes]** *Alert. Finally a way back, and I’m up against Tasha and Wes. Bit guilty about Wes. Keeps quiet: I want the Knife. Saving Wes because I can’t pick myself and Tasha named me.*
+**Priya.** To everybody: “For the record, I tried to save Kelsey. Never told anyone ‘I got you’ and then did something else. Check it. I’d like to be saved please.” To the dead: “Tasha, why did you lie. I’m asking.” Just to Wes: “Point of order, it says you can’t save yourself. So who are you saving? Just asking.” **[saves Wes]** *Alert. Finally a way back, and I’m up against Tasha and Wes. Bit guilty about Wes. Keeps quiet: I want the Knife. Saving Wes because I can’t pick myself and Tasha named me.*
 
 ### Day 7: everybody saves one by noon
 
@@ -1008,7 +1009,7 @@ The same twenty, one cut a night at eight.
 > They know everything you did.  
 > `Tell Tasha I got you` `Tell Wes I got you` `Tell Priya I got you` `Save Tasha` `Save Wes` `Save Priya` `Write to somebody`  
 
-**Theo.** Quietly to Ren: “veeery. proud. of. you.” **[saves Priya, says “I got you” to Priya]** *Bit bad about Jonah. Priya’s probably right. Sunday, got work soon. Thumbing the cracked Pixel, half watching the clock. Keeps quiet: Told Priya I got you without really thinking about Tasha.*
+**Theo.** Just to Ren: “veeery. proud. of. you.” **[saves Priya, says “I got you” to Priya]** *Bit bad about Jonah. Priya’s probably right. Sunday, got work soon. Thumbing the cracked Pixel, half watching the clock. Keeps quiet: Told Priya I got you without really thinking about Tasha.*
 
 **Kelsey.** **[saves Priya, says “I got you” to Priya]** *Tired and a bit sick about Lorna. Don’t want Tasha or Priya upset. Reading Priya’s message twice, thumb hovering, then tapping Save Priya. Keeps quiet: That I feel bad it was Lorna and not me.*
 
@@ -1016,9 +1017,9 @@ The same twenty, one cut a night at eight.
 
 **Dom.** “babe, Tasha’s dead and she wants to name a sandwich after me” To everybody: “Tasha I want turkey on it. put that on my tombstone” **[saves Tasha, says “I got you” to Tasha]** *Buzzing a bit. Loving that dead people are begging me. On the couch, thumbing Tasha’s buttons over the crack. Keeps quiet: I cut Tasha before and kinda owe her.*
 
-**Ren.** Quietly to Tasha: “yes. looking right at you. you’re getting saved” **[saves Tasha, says “I got you” to Tasha]** *Caught a little. Mostly worried about Tasha. Counting who’s safe to bring back. Keeps quiet: I told both Lorna and Kelsey I had them.*
+**Ren.** Just to Tasha: “yes. looking right at you. you’re getting saved” **[saves Tasha, says “I got you” to Tasha]** *Caught a little. Mostly worried about Tasha. Counting who’s safe to bring back. Keeps quiet: I told both Lorna and Kelsey I had them.*
 
-**Caleb.** Quietly to Tasha: “real talk? I saved you. dont come for me. or Kels” **[saves Priya, says “I got you” to Tasha and Wes and Priya]** *Uneasy. Kels could get picked, or me. Greg thing still stings a bit. Thumbing all three buttons on the phone, then saving one. Keeps quiet: I’m scared Tasha comes back and picks me.*
+**Caleb.** Just to Tasha: “real talk? I saved you. dont come for me. or Kels” **[saves Priya, says “I got you” to Tasha and Wes and Priya]** *Uneasy. Kels could get picked, or me. Greg thing still stings a bit. Thumbing all three buttons on the phone, then saving one. Keeps quiet: I’m scared Tasha comes back and picks me.*
 
 **Jonah.** To the dead: “trust who?? i didnt say anything” “priya i got you” **[saves Priya, says “I got you” to Priya]** *Dead and kinda salty. Want back in. Wait, what did I say to Tasha? Thumbing buttons fast, phone at 19, not reading small print. Keeps quiet: I don’t really get why Tasha is saying no no no.*
 
@@ -1032,9 +1033,9 @@ The same twenty, one cut a night at eight.
 
 **Lorna.** To everybody: “ok Priya you got mine. voice to text so forgive the spelling” **[saves Priya, says “I got you” to Priya]** *Kind of amused. Nadia still stings a little. Parked, so I’m looking.*
 
-**Greg.** To everybody: “Love the energy team!! Even us dead guys are still showing up 💪” To the dead: “Love the energy in here. No hard feelings team, seriously” Quietly to Priya: “I got you Priya!! Not as your boss, just as Greg 👊” **[saves Priya, says “I got you” to Priya]** *Love that I still get a say. Little bummed I’m dead. Thumbing the big iPhone at the bar between notifications.*
+**Greg.** To everybody: “Love the energy team!! Even us dead guys are still showing up 💪” To the dead: “Love the energy in here. No hard feelings team, seriously” Just to Priya: “I got you Priya!! Not as your boss, just as Greg 👊” **[saves Priya, says “I got you” to Priya]** *Love that I still get a say. Little bummed I’m dead. Thumbing the big iPhone at the bar between notifications.*
 
-**Simone.** Quietly to Priya: “okay I saw your post. I got you. who are you cutting if you get back?” **[saves Priya, says “I got you” to Priya and Tasha]** *Buzzing. Three ghosts, one Knife, this is the episode. Slightly worried it comes for me. Keeps quiet: I want to know her target before noon, and I’m noting who else she tells.*
+**Simone.** Just to Priya: “okay I saw your post. I got you. who are you cutting if you get back?” **[saves Priya, says “I got you” to Priya and Tasha]** *Buzzing. Three ghosts, one Knife, this is the episode. Slightly worried it comes for me. Keeps quiet: I want to know her target before noon, and I’m noting who else she tells.*
 
 **Mina**: life got in the way all day.
 
@@ -1050,21 +1051,21 @@ The same twenty, one cut a night at eight.
 > Somebody living dies instead, at 8 tonight. It could be you. Priya knows everything you did.  
 > `Write to Priya` `Beg for me` `Say something nice for me`  
 
-**Theo.** “Babe. Priya’s back. She has the Knife.” To everybody: “PRIYA!! welcome back. we all missed you so much” Quietly to Priya: “okay okay okay. welcome back!! I did save you, just saying. also come eat sometime, on me” *Oh, Priya’s back. Kind of glad, kind of nervous, I did cut her. Reading the big letters, thumbing out a message to Priya. Keeps quiet: Worried she’ll go for Ren, since Ren cut her.*
+**Theo.** “Babe. Priya’s back. She has the Knife.” To everybody: “PRIYA!! welcome back. we all missed you so much” Just to Priya: “okay okay okay. welcome back!! I did save you, just saying. also come eat sometime, on me” *Oh, Priya’s back. Kind of glad, kind of nervous, I did cut her. Reading the big letters, thumbing out a message to Priya. Keeps quiet: Worried she’ll go for Ren, since Ren cut her.*
 
 **Bea.** To everybody: “that’s crazy” **[presses “Say something nice for me”]** *Ok wait. kind of awake now. she knows i didn’t save her. Reading the big letters, thumb over beg, not pressing yet. Keeps quiet: i saved ren, not priya. she can see that.*
 
-**Ren.** “Theo. Priya’s back.” To everybody: “cute.” Quietly to Priya: “okay. welcome back. I did cut you, you know that now. I’m not going to pretend I didn’t.” *Stomach drop. I cut her. She knows. I’m not upset, I’m counting. Keeps quiet: I’m scared she picks me, and I don’t want to beg.*
+**Ren.** “Theo. Priya’s back.” To everybody: “cute.” Just to Priya: “okay. welcome back. I did cut you, you know that now. I’m not going to pretend I didn’t.” *Stomach drop. I cut her. She knows. I’m not upset, I’m counting. Keeps quiet: I’m scared she picks me, and I don’t want to beg.*
 
-**Kelsey.** To everybody: “welcome back Priya!! ❤️” Quietly to Priya: “hi!! so glad you’re back. I’m not going to beg, I don’t want you to feel weird. I’m sorry if I did anything” *Nervous. Priya knows everything, and someone’s going to be upset. Keeps quiet: I’m scared she’ll pick me, or pick Caleb.*
+**Kelsey.** To everybody: “welcome back Priya!! ❤️” Just to Priya: “hi!! so glad you’re back. I’m not going to beg, I don’t want you to feel weird. I’m sorry if I did anything” *Nervous. Priya knows everything, and someone’s going to be upset. Keeps quiet: I’m scared she’ll pick me, or pick Caleb.*
 
 **Dom.** “Babe. Priya’s back from the dead and she’s got a knife. If I go, tell the baby I was beautiful.” To everybody: “PRIYA. welcome back. you look incredible. death really agreed with you” **[presses “Beg for me”]** *Oh no. I cut Tasha and Priya’s got the knife. Kinda thrilled, little nervous. Keeps quiet: Little worried Priya saw I didn’t pick her.*
 
-**Nadia.** To everybody: “dom I’ll bring the turkey to the grave” Quietly to Priya: “welcome back!! nobody’s dying, so I’m having a great time. except apparently somebody. I work tonight, please don’t make it me” *Oh no lol. Priya knows about the Kelsey thing probably. kind of awake now. Tapping Write to Priya, half in bed, snorting at Dom’s tombstone. Keeps quiet: I had the knife and Lorna went because Ren asked for Kelsey.*
+**Nadia.** To everybody: “dom I’ll bring the turkey to the grave” Just to Priya: “welcome back!! nobody’s dying, so I’m having a great time. except apparently somebody. I work tonight, please don’t make it me” *Oh no lol. Priya knows about the Kelsey thing probably. kind of awake now. Tapping Write to Priya, half in bed, snorting at Dom’s tombstone. Keeps quiet: I had the knife and Lorna went because Ren asked for Kelsey.*
 
-**Gloria.** “Priya’s ALIVE. She’s got the knife. Everybody beg, it says.” To everybody: “Welcome back Priya!! Be nice. Theres food. Love Mom” Quietly to Priya: “Priya honey its Gloria. Welcome back. Leave my kids alone please and come eat. Love Mom” *Oh lord, Priya’s back. A little worried she’ll go after one of my kids. Readers on, reading screen out loud, typing to Priya with one finger. Keeps quiet: I saved Theo and Ren, not her. She knows that now.*
+**Gloria.** “Priya’s ALIVE. She’s got the knife. Everybody beg, it says.” To everybody: “Welcome back Priya!! Be nice. Theres food. Love Mom” Just to Priya: “Priya honey its Gloria. Welcome back. Leave my kids alone please and come eat. Love Mom” *Oh lord, Priya’s back. A little worried she’ll go after one of my kids. Readers on, reading screen out loud, typing to Priya with one finger. Keeps quiet: I saved Theo and Ren, not her. She knows that now.*
 
-**Simone.** To everybody: “PRIYA IS BACK. this is the greatest day of my life, and possibly the last” Quietly to Priya: “okay welcome back, legend. I’m not gonna beg, I’m gonna pitch. Greg’s dead, Theo ran the saves. who burned you? I have notes and I’ll compare.” *Oh my god. Thrilled and a little sick. This is real Survivor stuff and I might be on the block. Keeps quiet: I’m checking my notes for whether I ever did her dirty, and have a backup pitch ready.*
+**Simone.** To everybody: “PRIYA IS BACK. this is the greatest day of my life, and possibly the last” Just to Priya: “okay welcome back, legend. I’m not gonna beg, I’m gonna pitch. Greg’s dead, Theo ran the saves. who burned you? I have notes and I’ll compare.” *Oh my god. Thrilled and a little sick. This is real Survivor stuff and I might be on the block. Keeps quiet: I’m checking my notes for whether I ever did her dirty, and have a backup pitch ready.*
 
 ### Day 7: Priya chooses who dies instead
 
@@ -1075,7 +1076,7 @@ The same twenty, one cut a night at eight.
 > Fall asleep and the raccoon does it.  
 > `Cut Theo` `Cut Ren` `Cut Dom` `Cut Kelsey` `Cut Caleb` `Cut Mina` `Cut Nadia` `Cut Gloria` `Cut Bea` `Cut Hollis` `Cut Simone` `Cut Ty` `Cut Imani` `I can't. Give it to the raccoon.`  
 
-**Priya.** “Point of order, I’m alive.” To everybody: “Thank you all. For the record, I know who meant it.” Quietly to Ren: “You said ‘I got you.’ I’m using the Knife on you. It says anybody living, and you’re living.” **[cuts Ren]** *Thrilled, a bit vindicated. Ren lied to me and admitted it. Keeps quiet: How much I’m enjoying this.*
+**Priya.** “Point of order, I’m alive.” To everybody: “Thank you all. For the record, I know who meant it.” Just to Ren: “You said ‘I got you.’ I’m using the Knife on you. It says anybody living, and you’re living.” **[cuts Ren]** *Thrilled, a bit vindicated. Ren lied to me and admitted it. Keeps quiet: How much I’m enjoying this.*
 
 ### Day 7, 8 PM: Ren finds out
 
@@ -1110,7 +1111,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nadia I got you` `Tell Gloria I got you` `Save Nadia` `Save Gloria` `Write to somebody`  
 
-**Ty.** To everybody: “yooo its me. save ty. say less” Quietly to Simone: “yooo im in the trash thing. save me? i got you” **[saves Gloria, says “I got you” to Gloria]** *Yooo I’m up, kinda stoked people might pick me.*
+**Ty.** To everybody: “yooo its me. save ty. say less” Just to Simone: “yooo im in the trash thing. save me? i got you” **[saves Gloria, says “I got you” to Gloria]** *Yooo I’m up, kinda stoked people might pick me.*
 
 **Nadia**: didn’t open it, and their name was up.
 
@@ -1142,21 +1143,21 @@ The same twenty, one cut a night at eight.
 
 **Kelsey.** To everybody: “welcome back priya ❤️” **[saves Gloria]** *Nervous. Someone’s going to be hurt whoever I pick, and Priya knows everything. On the couch, thumb hovering, rereading the three names. Keeps quiet: Kind of scared Priya is annoyed with me.*
 
-**Dom.** “babe Nadia says she’s bringing a turkey to my grave. put that on my tombstone” To everybody: “objection. nobody is putting a turkey on me. im beautiful” Quietly to Priya: “priya. queen. i have a baby coming. i meant all of it. some of it. please” **[saves Nadia, says “I got you” to Ty and Nadia]** *Buzzing a bit. Priya knows everything, but Nadia made me laugh. Thumbing the cracked screen on the couch, talking at Imani. Keeps quiet: Kind of scared Priya’s coming for me.*
+**Dom.** “babe Nadia says she’s bringing a turkey to my grave. put that on my tombstone” To everybody: “objection. nobody is putting a turkey on me. im beautiful” Just to Priya: “priya. queen. i have a baby coming. i meant all of it. some of it. please” **[saves Nadia, says “I got you” to Ty and Nadia]** *Buzzing a bit. Priya knows everything, but Nadia made me laugh. Thumbing the cracked screen on the couch, talking at Imani. Keeps quiet: Kind of scared Priya’s coming for me.*
 
-**Tasha.** To everybody: “oh so that’s how we’re doing it. Priya.” To the dead: “Priya you cut REN. I will bring this up at your birthday” Quietly to Priya: “okay but ask me WHY I lied” **[saves Gloria, says “I got you” to Ty and Nadia and Gloria]** *Oh, so all of you saved Priya. After “I got you.” Little hurt, little entertained. Thumbing through on 8 percent, kids finally down. Keeps quiet: Ren got cut by Priya and I’m mad for her.*
+**Tasha.** To everybody: “oh so that’s how we’re doing it. Priya.” To the dead: “Priya you cut REN. I will bring this up at your birthday” Just to Priya: “okay but ask me WHY I lied” **[saves Gloria, says “I got you” to Ty and Nadia and Gloria]** *Oh, so all of you saved Priya. After “I got you.” Little hurt, little entertained. Thumbing through on 8 percent, kids finally down. Keeps quiet: Ren got cut by Priya and I’m mad for her.*
 
 **Bea.** **[saves Gloria, says “I got you” to Ty and Nadia and Gloria]** *Kinda into it. glad its not me. Keeps quiet: i’m telling all three i got you.*
 
-**Hollis.** Quietly to Gloria: “I got you Gloria. What kind of food is it” **[saves Gloria, says “I got you” to Gloria]** *Fine. Little lonesome. Glad there’s something to push. Squinting at the phone, poking Gloria’s buttons with his thumb.*
+**Hollis.** Just to Gloria: “I got you Gloria. What kind of food is it” **[saves Gloria, says “I got you” to Gloria]** *Fine. Little lonesome. Glad there’s something to push. Squinting at the phone, poking Gloria’s buttons with his thumb.*
 
 **Imani.** **[saves Gloria]** *Fine. Feet up. A bit wary, having had the knife business already. Phone in one hand, laptop open, feet on a chair.*
 
 **Jonah.** To the dead: “bro i literally called it. everybody lies” **[saves Gloria, says “I got you” to Ty and Nadia and Gloria]** *Dead and kinda bored, still salty nobody’s bringing me back. Thumb mashing all three got-you buttons, phone at 19%. Keeps quiet: I’m telling all three I got them.*
 
-**Greg.** To everybody: “Love the energy team!! Welcome back Priya!” Quietly to Ty: “Ty I got you bud. Not as your boss, just as Greg.” **[saves Ty, says “I got you” to Ty and Nadia and Gloria]** *Pumped I still get a vote. Little weird that Simone lied to Tasha. Thumbing buttons behind the bar between hundreds of notifications. Keeps quiet: Nearly fired Ty twice, so I really want him to see I picked him.*
+**Greg.** To everybody: “Love the energy team!! Welcome back Priya!” Just to Ty: “Ty I got you bud. Not as your boss, just as Greg.” **[saves Ty, says “I got you” to Ty and Nadia and Gloria]** *Pumped I still get a vote. Little weird that Simone lied to Tasha. Thumbing buttons behind the bar between hundreds of notifications. Keeps quiet: Nearly fired Ty twice, so I really want him to see I picked him.*
 
-**Simone.** To everybody: “okay Ren got me. that was a good one” Quietly to Ty: “okay I got you. but if you get the knife you do NOT forget who drove you home” **[saves Ty, says “I got you” to Ty]** *Caught by Ren and kind of thrilled, also nervous Priya knows everything. Keeps quiet: I want Ty holding the Knife because he owes me.*
+**Simone.** To everybody: “okay Ren got me. that was a good one” Just to Ty: “okay I got you. but if you get the knife you do NOT forget who drove you home” **[saves Ty, says “I got you” to Ty]** *Caught by Ren and kind of thrilled, also nervous Priya knows everything. Keeps quiet: I want Ty holding the Knife because he owes me.*
 
 **Theo**: didn’t open it.
 
@@ -1176,7 +1177,7 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Wes.** Quietly to Priya: “welcome back. who do i save” *Tired, mostly watching the game. Kind of glad Priya’s back. Thumbing one text, eyes going back to the score.*
+**Wes.** Just to Priya: “welcome back. who do i save” *Tired, mostly watching the game. Kind of glad Priya’s back. Thumbing one text, eyes going back to the score.*
 
 > **On Mina, Caleb, Kelsey, Priya, Theo and Simone’s phones**  
 > Gloria has the Knife. It’s Ty or Nadia.  
@@ -1194,19 +1195,19 @@ The same twenty, one cut a night at eight.
 
 **Nadia.** To everybody: “gloria i work nights and i keep people alive. just saying. also ty seems great” **[presses “Beg for me”]** *Lol of course. a little nervous. Gloria is nice, I might actually live. Thumb on Beg for me, then reading the “I got you”s. Keeps quiet: I put Lorna out for Ren; don’t want that counting against me.*
 
-**Kelsey.** Quietly to Gloria: “hi sorry, I don’t mind either way honestly, I just hope nobody feels weird. you doing ok with the knife?” *Relieved I’m safe, then guilty. I don’t want to make it worse. Typing to Gloria, deleting, retyping. Ignoring the stir button. Keeps quiet: That I’m really glad it isn’t me tonight.*
+**Kelsey.** Just to Gloria: “hi sorry, I don’t mind either way honestly, I just hope nobody feels weird. you doing ok with the knife?” *Relieved I’m safe, then guilty. I don’t want to make it worse. Typing to Gloria, deleting, retyping. Ignoring the stir button. Keeps quiet: That I’m really glad it isn’t me tonight.*
 
 **Ren.** To the dead: “cute. dom told ty ‘i got you’ and then saved nadia” **[presses “Say something nice for me”]** *Satisfied. Gloria’s deciding, and Tasha’s in here yelling at Priya. Kind of fun. Reading the list on my break, thumb on Nadia’s name.*
 
-**Priya.** To everybody: “thank you Kelsey ❤️ point of order, I was cut and now I’m not. it’s all very legal” Quietly to Tasha: “ok. why did you lie?” *Pleased to be back. A bit smug about Ren. Dom is being Dom. Keeps quiet: I don’t actually know what “make it worse” lets me do.*
+**Priya.** To everybody: “thank you Kelsey ❤️ point of order, I was cut and now I’m not. it’s all very legal” Just to Tasha: “ok. why did you lie?” *Pleased to be back. A bit smug about Ren. Dom is being Dom. Keeps quiet: I don’t actually know what “make it worse” lets me do.*
 
-**Theo.** To everybody: “ok mom has the knife. everybody be very nice to my mother” Quietly to Gloria: “hi mom. if it has to be one of them can it not be Ty? love you. did you eat” *Relieved I’m not the one. Ty or Nadia, and I like Ty. Little nervous. Thumb-typing to Mom on the cracked Pixel. Keeps quiet: I’ve covered for Ty with Greg before, and I’m doing it again.*
+**Theo.** To everybody: “ok mom has the knife. everybody be very nice to my mother” Just to Gloria: “hi mom. if it has to be one of them can it not be Ty? love you. did you eat” *Relieved I’m not the one. Ty or Nadia, and I like Ty. Little nervous. Thumb-typing to Mom on the cracked Pixel. Keeps quiet: I’ve covered for Ty with Greg before, and I’m doing it again.*
 
 **Simone.** **[presses “Stir it up for me”]** *Buzzing. I’m safe and there’s a button that says make it worse. Obviously. Keeps quiet: I’m about to nudge Gloria without anyone knowing what I want.*
 
-**Jonah.** To the dead: “bro i literally called it. mom was always winning that” Quietly to Gloria: “mom cut Ty. trust. i know how these work” *Im dead but at least somebody gets to sweat. mom has the knife lol. Thumbing a text to mom, checking battery. Keeps quiet: i told Ty and Nadia i got them and saved Gloria anyway.*
+**Jonah.** To the dead: “bro i literally called it. mom was always winning that” Just to Gloria: “mom cut Ty. trust. i know how these work” *Im dead but at least somebody gets to sweat. mom has the knife lol. Thumbing a text to mom, checking battery. Keeps quiet: i told Ty and Nadia i got them and saved Gloria anyway.*
 
-**Lorna.** To the dead: “just parked. gloria has the knife lol. ty or nadia” Quietly to Gloria: “just parked. heard you got the knife. you doing ok with that auntie” *Ha. I know something for once. Gloria’s on the spot, she half raised me. Parked, talking into the phone, eating something from a bag. Keeps quiet: I know it’s Ty or Nadia. Nadia tried to save Kelsey over me.*
+**Lorna.** To the dead: “just parked. gloria has the knife lol. ty or nadia” Just to Gloria: “just parked. heard you got the knife. you doing ok with that auntie” *Ha. I know something for once. Gloria’s on the spot, she half raised me. Parked, talking into the phone, eating something from a bag. Keeps quiet: I know it’s Ty or Nadia. Nadia tried to save Kelsey over me.*
 
 ### Day 8: Gloria chooses
 
@@ -1217,7 +1218,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Ty` `Cut Nadia` `I can't. Give it to the raccoon.`  
 
-**Gloria.** “Ray, where are my glasses. I got the knife.” To everybody: “No hard feelings Nadia honey. You keep people alive and I drive them to school. Well I tell them where to go. Love Mom” Quietly to Theo: “ok honey not Ty. I ate. Love Mom” **[cuts Nadia]** *Pleased I got saved. Don’t love having to cut somebody. Squinting at the phone, pressing Cut Nadia. Keeps quiet: Theo asking is why Ty stays.*
+**Gloria.** “Ray, where are my glasses. I got the knife.” To everybody: “No hard feelings Nadia honey. You keep people alive and I drive them to school. Well I tell them where to go. Love Mom” Just to Theo: “ok honey not Ty. I ate. Love Mom” **[cuts Nadia]** *Pleased I got saved. Don’t love having to cut somebody. Squinting at the phone, pressing Cut Nadia. Keeps quiet: Theo asking is why Ty stays.*
 
 ### Day 8, 8 PM: Nadia finds out
 
@@ -1248,7 +1249,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Theo I got you` `Tell Simone I got you` `Save Theo` `Save Simone` `Write to somebody`  
 
-**Bea.** To everybody: “save me. i’ve never done anything” Quietly to Theo: “i got you” **[saves Simone, says “I got you” to Theo]** *Awake. i’m up and jonah isn’t. want that knife. Keeps quiet: i’m actually saving simone, not theo.*
+**Bea.** To everybody: “save me. i’ve never done anything” Just to Theo: “i got you” **[saves Simone, says “I got you” to Theo]** *Awake. i’m up and jonah isn’t. want that knife. Keeps quiet: i’m actually saving simone, not theo.*
 
 > **On Theo’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1256,7 +1257,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Simone I got you` `Tell Bea I got you` `Save Simone` `Save Bea` `Write to somebody`  
 
-**Theo.** “okay okay okay. so. the raccoon got me.” Quietly to Bea: “bea its me you and simone in the trash. I got you. save me?? ill make you the pasta” **[saves Bea, says “I got you” to Bea]** *Okay, a bit nervous. kind of pleased I got pulled. bad about Ty stuff. Tapping Beg for Dom and Ren, then Save Bea. Keeps quiet: Nadia’s last words about me trying to save Ty after telling her “I got you”.*
+**Theo.** “okay okay okay. so. the raccoon got me.” Just to Bea: “bea its me you and simone in the trash. I got you. save me?? ill make you the pasta” **[saves Bea, says “I got you” to Bea]** *Okay, a bit nervous. kind of pleased I got pulled. bad about Ty stuff. Tapping Beg for Dom and Ren, then Save Bea. Keeps quiet: Nadia’s last words about me trying to save Ty after telling her “I got you”.*
 
 > **On Simone’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1264,7 +1265,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Theo I got you` `Tell Bea I got you` `Save Theo` `Save Bea` `Write to somebody`  
 
-**Simone.** To everybody: “okay so in my confessional I’d say: save me. Theo’s mom already had a turn, keep the knife out of that family 🔪” Quietly to Ren: “okay I need you. save me and you’re not on my list, ever. you outed me once so you kind of owe me 😌” **[saves Bea, says “I got you” to Theo]** *Oh my god it’s me. Thrilled, a little sick. This is my moment. Keeps quiet: Saving Bea, not Theo, because Theo’s recruiting everyone and will beat me.*
+**Simone.** To everybody: “okay so in my confessional I’d say: save me. Theo’s mom already had a turn, keep the knife out of that family 🔪” Just to Ren: “okay I need you. save me and you’re not on my list, ever. you outed me once so you kind of owe me 😌” **[saves Bea, says “I got you” to Theo]** *Oh my god it’s me. Thrilled, a little sick. This is my moment. Keeps quiet: Saving Bea, not Theo, because Theo’s recruiting everyone and will beat me.*
 
 ### Day 9: everybody saves one by noon
 
@@ -1286,31 +1287,31 @@ The same twenty, one cut a night at eight.
 
 **Caleb.** **[saves Theo, says “I got you” to Theo and Simone and Bea]** *Relieved I’m not up. little bored. Thumbing the buttons between doors.*
 
-**Ren.** To the dead: “gloria cut nadia after all that. cute.” Quietly to Theo: “your mom, huh. I got you.” **[saves Theo, says “I got you” to Theo and Simone and Bea]** *Dead and still a little sore. Kind of enjoying having a say. Lunch is short. Eating at lunch, thumbing the buttons, humming a little. Keeps quiet: I told Simone and Bea I got them too, and I’m only saving Theo.*
+**Ren.** To the dead: “gloria cut nadia after all that. cute.” Just to Theo: “your mom, huh. I got you.” **[saves Theo, says “I got you” to Theo and Simone and Bea]** *Dead and still a little sore. Kind of enjoying having a say. Lunch is short. Eating at lunch, thumbing the buttons, humming a little. Keeps quiet: I told Simone and Bea I got them too, and I’m only saving Theo.*
 
 **Odell.** **[saves Bea]** *Interested. quiet. fine. Keeps quiet: saw Dom tell Ty “i got you” and save Nadia.*
 
 **Kelsey.** **[saves Bea, says “I got you” to Bea]** *Bad for Nadia. Don’t want any of these three upset with me. Reading names, hovering over buttons on the couch.*
 
-**Priya.** Quietly to Wes: “Simone. She saved me. Point of order, you only get one, so only say ‘I got you’ if you mean it.” **[saves Simone, says “I got you” to Simone]** *Pleased to be back and safe. Slightly wary of everyone’s “I got you.”*
+**Priya.** Just to Wes: “Simone. She saved me. Point of order, you only get one, so only say ‘I got you’ if you mean it.” **[saves Simone, says “I got you” to Simone]** *Pleased to be back and safe. Slightly wary of everyone’s “I got you.”*
 
 **Tasha.** To the dead: “REN. you’re in here?? oh so that’s how we’re doing it” “dom I will bring this up at your birthday” **[saves Theo]** *Tired, a little amused. Still salty nobody means “I got you.” Thumbing Save Theo on the couch, watching the battery. Keeps quiet: Nothing really.*
 
 **Mina.** **[saves Theo, says “I got you” to Theo]** *A bit nervous. Glad it’s not me. Don’t want to upset Theo. Keeps quiet: I didn’t answer Simone’s save me.*
 
-**Ty.** Quietly to Simone: “yooo i got you. you drive me home” **[saves Simone, says “I got you” to Simone and Theo]** *Kinda hyped, a little confused, people got me. Thumbing through phone, tapping Simone, battery kinda low.*
+**Ty.** Just to Simone: “yooo i got you. you drive me home” **[saves Simone, says “I got you” to Simone and Theo]** *Kinda hyped, a little confused, people got me. Thumbing through phone, tapping Simone, battery kinda low.*
 
-**Gloria.** “Ray, where are my glasses. Theo and Bea are both in the trash.” Quietly to Bea: “I got you baby. Eat something. Love Mom” **[saves Bea, says “I got you” to Theo and Bea]** *Tickled. My babies both up. Little bad about Nadia. Squinting through readers, reading the screen out loud, tapping buttons. Keeps quiet: I told Theo I got him too, but I’m saving Bea.*
+**Gloria.** “Ray, where are my glasses. Theo and Bea are both in the trash.” Just to Bea: “I got you baby. Eat something. Love Mom” **[saves Bea, says “I got you” to Theo and Bea]** *Tickled. My babies both up. Little bad about Nadia. Squinting through readers, reading the screen out loud, tapping buttons. Keeps quiet: I told Theo I got him too, but I’m saving Bea.*
 
-**Nadia.** Quietly to Ren: “it’s four in the morning and i’m dead and still being asked to vote. thanks for trying to save me” **[saves Simone, says “I got you” to Simone and Bea]** *Amused, a bit sleepy, still a little stung nobody saved me enough. Thumbing the buttons in bed-less 4 AM quiet, snorting at Bea.*
+**Nadia.** Just to Ren: “it’s four in the morning and i’m dead and still being asked to vote. thanks for trying to save me” **[saves Simone, says “I got you” to Simone and Bea]** *Amused, a bit sleepy, still a little stung nobody saved me enough. Thumbing the buttons in bed-less 4 AM quiet, snorting at Bea.*
 
-**Hollis.** Quietly to Bea: “I got you Bea. Who else is gonna ask me about Pruett Street” **[saves Bea, says “I got you” to Bea]** *Sorry about Nadia. Kinda pleased to have something to push. Squinting at the phone, poking Bea’s buttons with one thumb.*
+**Hollis.** Just to Bea: “I got you Bea. Who else is gonna ask me about Pruett Street” **[saves Bea, says “I got you” to Bea]** *Sorry about Nadia. Kinda pleased to have something to push. Squinting at the phone, poking Bea’s buttons with one thumb.*
 
 **Imani.** **[saves Theo, says “I got you” to Theo]** *Tired, feet up. Fine. Not sorry it isn’t me. On the couch, feet up, tapping the phone.*
 
-**Jonah.** To the dead: “i literally called it. mom’s got the knife” Quietly to Theo: “i got you. trust” **[saves Theo, says “I got you” to Theo and Bea]** *Dead and bored but kinda hyped mom has the knife, i called it. Thumbing Save Theo, phone at 19 percent. Keeps quiet: I’m saving Theo, not Bea, and I’ll still tell Bea whatever.*
+**Jonah.** To the dead: “i literally called it. mom’s got the knife” Just to Theo: “i got you. trust” **[saves Theo, says “I got you” to Theo and Bea]** *Dead and bored but kinda hyped mom has the knife, i called it. Thumbing Save Theo, phone at 19 percent. Keeps quiet: I’m saving Theo, not Bea, and I’ll still tell Bea whatever.*
 
-**Greg.** To everybody: “Team, love the energy. Nadia, fair hit. Lesson for all of us on communication 🙏” To the dead: “ok guys in my defense I really did try for Ty” Quietly to Theo: “Theo my man, not as your boss, just as Greg. I got you 👊” **[saves Theo, says “I got you” to Theo]** *Kinda stung Nadia put my name in her last words. Still want in. Thumbing the big iPhone behind the bar between orders. Keeps quiet: Nadia’s last words caught me saying “I got you” and not saving her.*
+**Greg.** To everybody: “Team, love the energy. Nadia, fair hit. Lesson for all of us on communication 🙏” To the dead: “ok guys in my defense I really did try for Ty” Just to Theo: “Theo my man, not as your boss, just as Greg. I got you 👊” **[saves Theo, says “I got you” to Theo]** *Kinda stung Nadia put my name in her last words. Still want in. Thumbing the big iPhone behind the bar between orders. Keeps quiet: Nadia’s last words caught me saying “I got you” and not saving her.*
 
 **Lorna**: didn’t open it.
 
@@ -1327,7 +1328,7 @@ The same twenty, one cut a night at eight.
 
 **Kelsey.** *Relieved it’s not me choosing. Bit bad for Simone and Bea. Reading the big letters, then putting the phone down.*
 
-**Priya.** Quietly to Theo: “Point of order, I’m not telling you what to do. But Simone saved me, so I’d really rather you didn’t cut her.” *Relieved I’m safe. A bit nosy. Simone saved me, so I don’t want her cut. Reading the screen twice at my desk, typing to Theo. Keeps quiet: I’d be fine with Bea going if it keeps Simone.*
+**Priya.** Just to Theo: “Point of order, I’m not telling you what to do. But Simone saved me, so I’d really rather you didn’t cut her.” *Relieved I’m safe. A bit nosy. Simone saved me, so I don’t want her cut. Reading the screen twice at my desk, typing to Theo. Keeps quiet: I’d be fine with Bea going if it keeps Simone.*
 
 > **On Greg, Ren, Tasha and Lorna’s phones**  
 > Theo has the Knife. It’s Simone or Bea.  
@@ -1335,31 +1336,31 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Greg.** To the dead: “love the energy in here team!! Theo’s got this” Quietly to Theo: “Theo!! Big day, chef. Not as your boss, just as Greg, go with your gut. Love you either way.” *Kinda glad it’s not me choosing. Still want in on it. Thumbing a text to Theo at the bar between tickets.*
+**Greg.** To the dead: “love the energy in here team!! Theo’s got this” Just to Theo: “Theo!! Big day, chef. Not as your boss, just as Greg, go with your gut. Love you either way.” *Kinda glad it’s not me choosing. Still want in on it. Thumbing a text to Theo at the bar between tickets.*
 
-**Mina.** Quietly to Theo: “congrats on the knife?? no pressure lol. thanks again for including me earlier” *Relieved I’m safe. Bit uneasy about “make it worse.” Glad it’s Theo, not me. Keeps quiet: I don’t really know Simone or Bea and don’t want a say.*
+**Mina.** Just to Theo: “congrats on the knife?? no pressure lol. thanks again for including me earlier” *Relieved I’m safe. Bit uneasy about “make it worse.” Glad it’s Theo, not me. Keeps quiet: I don’t really know Simone or Bea and don’t want a say.*
 
 > **On Bea’s phone**  
 > Theo has the Knife. Beg.  
 > It’s you or Simone, at 8 tonight. 8 people told you “I got you.” 4 meant it.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Bea.** To everybody: “prove it simone” Quietly to Theo: “simone just said keep the knife out of our family lol. you gonna let her” *Ok kind of into it now. its me or simone and half those i got yous are fake. Keeps quiet: i actually really dont want to get cut.*
+**Bea.** To everybody: “prove it simone” Just to Theo: “simone just said keep the knife out of our family lol. you gonna let her” *Ok kind of into it now. its me or simone and half those i got yous are fake. Keeps quiet: i actually really dont want to get cut.*
 
 > **On Simone’s phone**  
 > Theo has the Knife. Beg.  
 > It’s you or Bea, at 8 tonight. 5 people told you “I got you.” 3 meant it.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Simone.** Quietly to Theo: “okay not gonna beg. cut Bea and you’ve got me, I’ll save you every day you need it. I keep a spreadsheet, I’m useful” *Okay buzzing. 9 to 7 to 4 and my neck’s on the line. Love it, also nervous. Keeps quiet: Only 3 of my 5 were real and I’m already working out which two lied.*
+**Simone.** Just to Theo: “okay not gonna beg. cut Bea and you’ve got me, I’ll save you every day you need it. I keep a spreadsheet, I’m useful” *Okay buzzing. 9 to 7 to 4 and my neck’s on the line. Love it, also nervous. Keeps quiet: Only 3 of my 5 were real and I’m already working out which two lied.*
 
-**Ren.** To the dead: “cute. Tasha you saved Theo too, relax” Quietly to Theo: “both of them tried to save the other one. Simone told you ‘I got you’ and didn’t. so did Bea. cut Bea” *Simone and Bea both said they had Theo, then didn’t. I’m counting. Kind of enjoying this. Keeps quiet: Ren told Simone and Bea “I got you” and saved Theo. That’s me-side stuff I won’t bring up.*
+**Ren.** To the dead: “cute. Tasha you saved Theo too, relax” Just to Theo: “both of them tried to save the other one. Simone told you ‘I got you’ and didn’t. so did Bea. cut Bea” *Simone and Bea both said they had Theo, then didn’t. I’m counting. Kind of enjoying this. Keeps quiet: Ren told Simone and Bea “I got you” and saved Theo. That’s me-side stuff I won’t bring up.*
 
-**Tasha.** To everybody: “gloria cut nadia after ALL that?? oh so that’s how we’re doing it” “Theo I saved you. I will bring this up at your birthday” Quietly to Ren: “oh so we BOTH saved Theo. but you told two people you got them?? look at me when you say that” *Kinda pleased I picked right. Gloria cutting Nadia, lol. Phone dying. Reading on the couch, thumbing a message, hunting for the charger.*
+**Tasha.** To everybody: “gloria cut nadia after ALL that?? oh so that’s how we’re doing it” “Theo I saved you. I will bring this up at your birthday” Just to Ren: “oh so we BOTH saved Theo. but you told two people you got them?? look at me when you say that” *Kinda pleased I picked right. Gloria cutting Nadia, lol. Phone dying. Reading on the couch, thumbing a message, hunting for the charger.*
 
 **Imani.** *Comfy enough. Mildly amused. Glad it’s not me tonight. Feet up, reading the screen, putting the phone down.*
 
-**Lorna.** To the dead: “just parked. what did I miss. theo has the knife now??” Quietly to Theo: “hey cuz its Lorna. I saved you yesterday just saying. no hard feelings either way” *Kinda tickled. Dead but still in it, and Theo’s got the knife, not Gloria. Parked, talking into the phone, squinting at the big letters.*
+**Lorna.** To the dead: “just parked. what did I miss. theo has the knife now??” Just to Theo: “hey cuz its Lorna. I saved you yesterday just saying. no hard feelings either way” *Kinda tickled. Dead but still in it, and Theo’s got the knife, not Gloria. Parked, talking into the phone, squinting at the big letters.*
 
 ### Day 9: Theo chooses
 
@@ -1425,7 +1426,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Priya I got you` `Save Kelsey` `Save Priya` `Write to somebody`  
 
-**Dom.** “Babe. BABE. The raccoon got me. I need everyone to stay calm.” To everybody: “objection. I’m too beautiful to be cut. I have a baby coming and I have never done anything wrong. save dom” Quietly to Tasha: “Tasha. Light of my life. Save me and I will eat that sandwich in your honor” **[saves Kelsey, says “I got you” to Priya and Kelsey]** *Buzzing. It’s me! A little nervous about getting cut. Keeps quiet: Kind of want the knife. Not saying that.*
+**Dom.** “Babe. BABE. The raccoon got me. I need everyone to stay calm.” To everybody: “objection. I’m too beautiful to be cut. I have a baby coming and I have never done anything wrong. save dom” Just to Tasha: “Tasha. Light of my life. Save me and I will eat that sandwich in your honor” **[saves Kelsey, says “I got you” to Priya and Kelsey]** *Buzzing. It’s me! A little nervous about getting cut. Keeps quiet: Kind of want the knife. Not saying that.*
 
 > **On Priya’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1433,7 +1434,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Dom I got you` `Save Kelsey` `Save Dom` `Write to somebody`  
 
-**Priya.** To everybody: “Point of order: I can’t save myself, so someone has to. I have never cut anyone who didn’t cut me first.” Quietly to Wes: “Point of order: I’m up. Please open the game and save me before noon. Please.” Quietly to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Wired, a bit smug to be back. Nervous about Dom getting the Knife. Keeps quiet: Nothing much. If I get the Knife, I haven’t promised Kelsey anything about it beyond that.*
+**Priya.** To everybody: “Point of order: I can’t save myself, so someone has to. I have never cut anyone who didn’t cut me first.” Just to Wes: “Point of order: I’m up. Please open the game and save me before noon. Please.” Just to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Wired, a bit smug to be back. Nervous about Dom getting the Knife. Keeps quiet: Nothing much. If I get the Knife, I haven’t promised Kelsey anything about it beyond that.*
 
 ### Day 10: everybody saves one by noon
 
@@ -1451,7 +1452,7 @@ The same twenty, one cut a night at eight.
 
 **Bea.** To everybody: “theo cut simone lmaooo” **[saves Dom, says “I got you” to Dom and Priya and Kelsey]** *Kinda into it. theo cut simone not me. ren lied to me tho. On her bed, tapping buttons, half watching tiktok. Keeps quiet: that ren thing stung a little.*
 
-**Caleb.** Quietly to Kelsey: “Kels. I got you. real talk” **[saves Kelsey, says “I got you” to Kelsey and Priya and Dom]** *Bit nervous for Kels. kind of liking that I’m safe. Lying in bed, thumbing the buttons, checking for replies. Keeps quiet: Telling all three I got them. Also want Kels to notice it’s me.*
+**Caleb.** Just to Kelsey: “Kels. I got you. real talk” **[saves Kelsey, says “I got you” to Kelsey and Priya and Dom]** *Bit nervous for Kels. kind of liking that I’m safe. Lying in bed, thumbing the buttons, checking for replies. Keeps quiet: Telling all three I got them. Also want Kels to notice it’s me.*
 
 > **On Ren, Jonah, Nadia, Greg, Lorna and Simone’s phones**  
 > Save one: Kelsey, Priya or Dom.  
@@ -1459,21 +1460,21 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one. You’re dead, and you still count.  
 > `Tell Kelsey I got you` `Tell Priya I got you` `Tell Dom I got you` `Save Kelsey` `Save Priya` `Save Dom` `Write to somebody` `Haunt somebody`  
 
-**Ren.** To the dead: “theo has it. let’s see who he believes” Quietly to Tasha: “I’m looking at you. I was saving one, I told three. that’s the job babe” **[saves Kelsey, says “I got you” to Kelsey and Priya and Dom]** *Dead, still into it. Lunch break. A bit smug that I can see everything. Keeps quiet: Telling Priya I got her, and I absolutely don’t.*
+**Ren.** To the dead: “theo has it. let’s see who he believes” Just to Tasha: “I’m looking at you. I was saving one, I told three. that’s the job babe” **[saves Kelsey, says “I got you” to Kelsey and Priya and Dom]** *Dead, still into it. Lunch break. A bit smug that I can see everything. Keeps quiet: Telling Priya I got her, and I absolutely don’t.*
 
-**Jonah.** To the dead: “i literally called it. theo was always getting that knife” Quietly to Dom: “i got you bro. trust” **[saves Dom, says “I got you” to Dom]** *Bored of being dead, kinda hyped I get to see everything. want Dom to notice me. Thumbing Save Dom, phone at 19 percent. Keeps quiet: that I think Dom is the coolest.*
+**Jonah.** To the dead: “i literally called it. theo was always getting that knife” Just to Dom: “i got you bro. trust” **[saves Dom, says “I got you” to Dom]** *Bored of being dead, kinda hyped I get to see everything. want Dom to notice me. Thumbing Save Dom, phone at 19 percent. Keeps quiet: that I think Dom is the coolest.*
 
-**Nadia.** To the dead: “nobody’s dying, so I’m having a great time” “greg. ‘in my defense’. it’s four in the morning and I’m thinking about your defense” Quietly to Dom: “I got you. nobody else is up so you’re stuck with me” **[saves Dom, says “I got you” to Dom and Priya and Kelsey]** *Amused. Wide awake, nobody to talk to. Still a little stung about Gloria. In the break room, thumbing buttons, cold coffee. Keeps quiet: Telling Priya and Kelsey “I got you” too, only saving Dom.*
+**Nadia.** To the dead: “nobody’s dying, so I’m having a great time” “greg. ‘in my defense’. it’s four in the morning and I’m thinking about your defense” Just to Dom: “I got you. nobody else is up so you’re stuck with me” **[saves Dom, says “I got you” to Dom and Priya and Kelsey]** *Amused. Wide awake, nobody to talk to. Still a little stung about Gloria. In the break room, thumbing buttons, cold coffee. Keeps quiet: Telling Priya and Kelsey “I got you” too, only saving Dom.*
 
-**Hollis.** Quietly to Dom: “got a baby coming huh. I got you. did I ever tell you about the dog on Pruett Street” **[saves Dom, says “I got you” to Dom]** *Sorry about Simone. These three I hardly know. Kinda lonesome. Squinting at the phone in his chair, thumbing slow.*
+**Hollis.** Just to Dom: “got a baby coming huh. I got you. did I ever tell you about the dog on Pruett Street” **[saves Dom, says “I got you” to Dom]** *Sorry about Simone. These three I hardly know. Kinda lonesome. Squinting at the phone in his chair, thumbing slow.*
 
 **Greg.** To the dead: “love the energy team. rough one for Simone” **[saves Dom, says “I got you” to Kelsey and Priya and Dom]** *Kinda happy I still count. Bad about Simone. Behind the bar, thumbing through buttons between notifications.*
 
-**Ty.** To everybody: “yooo dom say less” Quietly to Simone: “yooo my bad my bad. you still driving me tho?” **[saves Dom, says “I got you” to Dom]** *Lol Dom. kinda bummed about Simone, she drives me home. Thumbing Dom’s buttons, watching battery.*
+**Ty.** To everybody: “yooo dom say less” Just to Simone: “yooo my bad my bad. you still driving me tho?” **[saves Dom, says “I got you” to Dom]** *Lol Dom. kinda bummed about Simone, she drives me home. Thumbing Dom’s buttons, watching battery.*
 
-**Lorna.** To the dead: “just parked. poor simone” Quietly to Priya: “i got you. voice to text so forgive the spelling” **[saves Priya, says “I got you” to Priya]** *Just parked. Sorry for Simone. Kinda nice having something to tap.*
+**Lorna.** To the dead: “just parked. poor simone” Just to Priya: “i got you. voice to text so forgive the spelling” **[saves Priya, says “I got you” to Priya]** *Just parked. Sorry for Simone. Kinda nice having something to tap.*
 
-**Simone.** Quietly to Priya: “okay ghost report. Dom saved Theo, you tried to save me. I saw that. I got you.” **[saves Priya, says “I got you” to Priya]** *Dead but kind of thrilled. My receipt landed. Ren is so exposed. Keeps quiet: That I also told Theo “I got you” and didn’t.*
+**Simone.** Just to Priya: “okay ghost report. Dom saved Theo, you tried to save me. I saw that. I got you.” **[saves Priya, says “I got you” to Priya]** *Dead but kind of thrilled. My receipt landed. Ren is so exposed. Keeps quiet: That I also told Theo “I got you” and didn’t.*
 
 **Wes**: didn’t open it.
 
@@ -1491,14 +1492,14 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Wes.** Quietly to Dom: “hey dont cut priya ok” *Priya’s on the block, kinda tense for her. Also game’s on. Thumbing a quick message to Dom, then back to the score.*
+**Wes.** Just to Dom: “hey dont cut priya ok” *Priya’s on the block, kinda tense for her. Also game’s on. Thumbing a quick message to Dom, then back to the score.*
 
 > **On Bea and Theo’s phones**  
 > Dom has the Knife. It’s Kelsey or Priya.  
 > You’re safe tonight. Make it worse.  
 > `Write to Dom` `Stir it up for me`  
 
-**Bea.** Quietly to Dom: “cut priya. she knows what everybody did” *Kind of into it. dom’s got the knife and im safe. On the couch, thumbs typing to dom. Keeps quiet: that im pushing dom toward priya.*
+**Bea.** Just to Dom: “cut priya. she knows what everybody did” *Kind of into it. dom’s got the knife and im safe. On the couch, thumbs typing to dom. Keeps quiet: that im pushing dom toward priya.*
 
 **Odell.** “hm.” *Quietly into it. Dom’s next to me all day with that knife. Keeps quiet: I saw Dom told Priya “I got you” and tried to save Kelsey.*
 
@@ -1507,7 +1508,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Priya, at 8 tonight. 10 people told you “I got you.” 5 meant it.  
 > `Write to Dom` `Beg for me` `Say something nice for me`  
 
-**Kelsey.** Quietly to Dom: “hey congrats on the baby!! honestly I don’t mind either way, please don’t feel weird about it” *Stomach drop. I hate asking, and I don’t want Priya cut either. Keeps quiet: I kind of want to stay in, and only 5 of 10 meant it.*
+**Kelsey.** Just to Dom: “hey congrats on the baby!! honestly I don’t mind either way, please don’t feel weird about it” *Stomach drop. I hate asking, and I don’t want Priya cut either. Keeps quiet: I kind of want to stay in, and only 5 of 10 meant it.*
 
 **Ren.** To the dead: “theo told kelsey he had her. he did not.” “cute.” **[presses “Say something nice for me”]** *Pleased I’m not on the block. Kind of humming. Dom lied to Priya, noted. Reading the who-saved-who list twice, slowly, on the couch. Keeps quiet: I know Theo told Kelsey “I got you” and saved Dom instead.*
 
@@ -1516,13 +1517,13 @@ The same twenty, one cut a night at eight.
 > It’s you or Kelsey, at 8 tonight. 9 people told you “I got you.” 3 meant it.  
 > `Write to Dom` `Beg for me` `Say something nice for me`  
 
-**Priya.** Quietly to Dom: “Point of order, I’m not going to beg. I’m also not going to ask you to cut Kelsey. I’m asking you to tell me what you’re deciding on.” *Nervous. Dom of all people. And I need to protect Kelsey but not die. Keeps quiet: I don’t want to be cut, even if that means it’s Kelsey.*
+**Priya.** Just to Dom: “Point of order, I’m not going to beg. I’m also not going to ask you to cut Kelsey. I’m asking you to tell me what you’re deciding on.” *Nervous. Dom of all people. And I need to protect Kelsey but not die. Keeps quiet: I don’t want to be cut, even if that means it’s Kelsey.*
 
-**Theo.** To everybody: “bea it was a hard choice ok” Quietly to Dom: “okay okay okay look at you with the knife. no pressure man. you having fun?” *Relieved I’m safe, a bit weird about that ghost thing, pleased Dom’s into it. Thumbing a message to Dom on the cracked Pixel before prep. Keeps quiet: someone told me not to turn my back on Ren.*
+**Theo.** To everybody: “bea it was a hard choice ok” Just to Dom: “okay okay okay look at you with the knife. no pressure man. you having fun?” *Relieved I’m safe, a bit weird about that ghost thing, pleased Dom’s into it. Thumbing a message to Dom on the cracked Pixel before prep. Keeps quiet: someone told me not to turn my back on Ren.*
 
-**Tasha.** To everybody: “DOM with the knife lord help us” To the dead: “ren i did NOT tell two people i had them. dont put me in it” Quietly to Ren: “oh so thats how we’re doing it. ‘that’s the job babe’ i will bring this up at your birthday” **[presses “Stir it up for me”]** *Confused but kind of into it. Dom’s cracking me up. Ren “told three,” oh okay. Thumbing a text to Ren, watching battery. Keeps quiet: Still a little stung Ren saved Theo.*
+**Tasha.** To everybody: “DOM with the knife lord help us” To the dead: “ren i did NOT tell two people i had them. dont put me in it” Just to Ren: “oh so thats how we’re doing it. ‘that’s the job babe’ i will bring this up at your birthday” **[presses “Stir it up for me”]** *Confused but kind of into it. Dom’s cracking me up. Ren “told three,” oh okay. Thumbing a text to Ren, watching battery. Keeps quiet: Still a little stung Ren saved Theo.*
 
-**Simone.** To the dead: “okay so in my confessional I’d say I was robbed” “I have it all in the spreadsheet. ren told TWO people ‘i got you’ and went for kelsey. icon honestly” Quietly to Ty: “lol yes I’m still driving you. gas money tho” *Bummed I’m dead, but I’m holding all the receipts and that’s kind of delicious. Keeps quiet: I know Dom told Kelsey “I got you” and Kelsey still tried to save him? no, Dom tried her.*
+**Simone.** To the dead: “okay so in my confessional I’d say I was robbed” “I have it all in the spreadsheet. ren told TWO people ‘i got you’ and went for kelsey. icon honestly” Just to Ty: “lol yes I’m still driving you. gas money tho” *Bummed I’m dead, but I’m holding all the receipts and that’s kind of delicious. Keeps quiet: I know Dom told Kelsey “I got you” and Kelsey still tried to save him? no, Dom tried her.*
 
 ### Day 10: Dom chooses
 
@@ -1533,7 +1534,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Kelsey` `Cut Priya` `I can't. Give it to the raccoon.`  
 
-**Dom.** “babe. BABE. I have the knife.” To everybody: “Priya i love you but you know what i did. put that on my tombstone” Quietly to Priya: “objection noted. im deciding on vibes. and you know too much” **[cuts Priya]** *Buzzing. Everybody’s looking at me. Bit bad about cutting anyone. Keeps quiet: Priya knowing everything I did is part of why.*
+**Dom.** “babe. BABE. I have the knife.” To everybody: “Priya i love you but you know what i did. put that on my tombstone” Just to Priya: “objection noted. im deciding on vibes. and you know too much” **[cuts Priya]** *Buzzing. Everybody’s looking at me. Bit bad about cutting anyone. Keeps quiet: Priya knowing everything I did is part of why.*
 
 ### Day 10, 8 PM: Priya finds out
 
@@ -1569,7 +1570,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Caleb I got you` `Tell Imani I got you` `Save Caleb` `Save Imani` `Write to somebody`  
 
-**Hollis.** Quietly to Bea: “Bea its Hollis. the raccoon got me. save me and Ill tell you about the dog on Pruett Street” **[saves Imani, says “I got you” to Imani]** *A little nervous, mostly tickled my name came up. Squinting at the phone, poking buttons with one thumb.*
+**Hollis.** Just to Bea: “Bea its Hollis. the raccoon got me. save me and Ill tell you about the dog on Pruett Street” **[saves Imani, says “I got you” to Imani]** *A little nervous, mostly tickled my name came up. Squinting at the phone, poking buttons with one thumb.*
 
 > **On Caleb’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1577,7 +1578,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Hollis I got you` `Tell Imani I got you` `Save Hollis` `Save Imani` `Write to somebody`  
 
-**Caleb.** Quietly to Hollis: “yo I got you. you know I got you” **[saves Imani, says “I got you” to Hollis]** *Kinda wired. Want people to save me without looking desperate. Thumbing through names on my phone, begging a few people. Keeps quiet: I’m saving Imani, not Hollis, whatever I told Hollis.*
+**Caleb.** Just to Hollis: “yo I got you. you know I got you” **[saves Imani, says “I got you” to Hollis]** *Kinda wired. Want people to save me without looking desperate. Thumbing through names on my phone, begging a few people. Keeps quiet: I’m saving Imani, not Hollis, whatever I told Hollis.*
 
 > **On Imani’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1585,7 +1586,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Hollis I got you` `Tell Caleb I got you` `Save Hollis` `Save Caleb` `Write to somebody`  
 
-**Imani.** “Dominic. You cut Priya.” To everybody: “I’m pregnant and my feet hurt. that’s my whole speech.” Quietly to Dom: “save me. you owe me for the baby campaign.” **[saves Hollis]** *Tired, feet up. Kind of annoyed I’m on the block. Dom, “a baby coming”. Feet up, thumbing the beg button.*
+**Imani.** “Dominic. You cut Priya.” To everybody: “I’m pregnant and my feet hurt. that’s my whole speech.” Just to Dom: “save me. you owe me for the baby campaign.” **[saves Hollis]** *Tired, feet up. Kind of annoyed I’m on the block. Dom, “a baby coming”. Feet up, thumbing the beg button.*
 
 ### Day 11: everybody saves one by noon
 
@@ -1603,23 +1604,23 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one. You’re dead, and you still count.  
 > `Tell Hollis I got you` `Tell Caleb I got you` `Tell Imani I got you` `Save Hollis` `Save Caleb` `Save Imani` `Write to somebody` `Haunt somebody`  
 
-**Ren.** To the dead: “say that again, slower. TWO people?” Quietly to Tasha: “cute. i’m bringing it up at YOUR birthday first” **[saves Imani, says “I got you” to Hollis and Caleb and Imani]** *A little smug, a little bitter. Dead but I can see everything. Thumbing the buttons at lunch, humming a little. Keeps quiet: I’m keeping an eye on who Theo saves and who he lies to.*
+**Ren.** To the dead: “say that again, slower. TWO people?” Just to Tasha: “cute. i’m bringing it up at YOUR birthday first” **[saves Imani, says “I got you” to Hollis and Caleb and Imani]** *A little smug, a little bitter. Dead but I can see everything. Thumbing the buttons at lunch, humming a little. Keeps quiet: I’m keeping an eye on who Theo saves and who he lies to.*
 
 **Mina.** **[saves Imani, says “I got you” to Hollis and Caleb and Imani]** *A bit nervous. Imani being pregnant got me. Poor Priya. Keeps quiet: I’m only really saving Imani, though I told all three.*
 
-**Kelsey.** Quietly to Caleb: “ok ok I’ve got you. you’re a little bit of use” **[saves Caleb, says “I got you” to Caleb]** *Bad about Priya. Embarrassed about Ren. Caleb’s message got to me a bit. Reading Caleb’s message twice, thumb hovering over his name. Keeps quiet: Still knowing exactly what face he made typing that.*
+**Kelsey.** Just to Caleb: “ok ok I’ve got you. you’re a little bit of use” **[saves Caleb, says “I got you” to Caleb]** *Bad about Priya. Embarrassed about Ren. Caleb’s message got to me a bit. Reading Caleb’s message twice, thumb hovering over his name. Keeps quiet: Still knowing exactly what face he made typing that.*
 
 **Odell.** **[saves Imani]** *Fine. Liking this. Nobody looking at me.*
 
-**Wes.** Quietly to Priya: “sorry babe. still did my one” **[saves Imani]** *Fine. Kind of bummed for Priya. Game’s on. Thumbing Save Imani, then back to the score.*
+**Wes.** Just to Priya: “sorry babe. still did my one” **[saves Imani]** *Fine. Kind of bummed for Priya. Game’s on. Thumbing Save Imani, then back to the score.*
 
 **Priya.** **[saves Imani, says “I got you” to Imani]** *Focused. A bit stung that my own boyfriend’s not in that list. Pregnant Imani tugs at me. Keeps quiet: I’m only telling one of them “I got you”, the one I actually save.*
 
-**Tasha.** To the dead: “imani is pregnant and her feet hurt. im not giving caleb a knife. sorry” Quietly to Ren: “theo really said that to kelsey?? oh so that’s how we’re doing it” **[saves Imani, says “I got you” to Imani]** *Dead, tired, a little smug Ren went for Kelsey again. Imani’s note got me. Thumbing Save Imani on 8 percent, on the couch.*
+**Tasha.** To the dead: “imani is pregnant and her feet hurt. im not giving caleb a knife. sorry” Just to Ren: “theo really said that to kelsey?? oh so that’s how we’re doing it” **[saves Imani, says “I got you” to Imani]** *Dead, tired, a little smug Ren went for Kelsey again. Imani’s note got me. Thumbing Save Imani on 8 percent, on the couch.*
 
 **Gloria.** **[saves Hollis, says “I got you” to Hollis and Imani]** *Tired, a little amused. Dom got Priya. My feet hurt for Imani. Readers on, reading the screen out loud, thumb tapping.*
 
-**Jonah.** To the dead: “i literally called it that dom was gonna get the knife” Quietly to Caleb: “i got you bro. trust” **[saves Caleb, says “I got you” to Caleb]** *Bored of being dead but Caleb begging is kinda funny, Bea not my problem today. Lying in bed, thumbing the buttons, phone at 19 percent.*
+**Jonah.** To the dead: “i literally called it that dom was gonna get the knife” Just to Caleb: “i got you bro. trust” **[saves Caleb, says “I got you” to Caleb]** *Bored of being dead but Caleb begging is kinda funny, Bea not my problem today. Lying in bed, thumbing the buttons, phone at 19 percent.*
 
 **Nadia.** To the dead: “not me reading that i also told two people i had them. yep.” “feet up imani has my vote. nobody’s dying, so i’m having a great time” **[saves Imani, says “I got you” to Hollis and Caleb and Imani]** *Amused, a bit sleepy, nosy about this dead chat. Tapping all three buttons, then Save Imani, scrolling dead chat. Keeps quiet: Only one of those three “I got you”s is real.*
 
@@ -1654,25 +1655,25 @@ The same twenty, one cut a night at eight.
 
 **Tasha.** To the dead: “TWO. i said what i said. look at me when you say it wasnt you” “nadia not you too 😭” **[presses “Stir it up for me”]** *Curious, a bit smug Ren’s squirming. Phone’s dying. Thumbing the dead chat under the front desk.*
 
-**Ren.** To the dead: “imani feet up. you have my blessing” “simone what operation. say that again, slower” Quietly to Tasha: “he told caleb he had him too. and saved imani. cute.” *Curious. A little pleased. Theo’s been busy. Reading the list twice on lunch break, thumb on Theo’s line. Keeps quiet: That Theo doing this is bugging me more than I’d admit.*
+**Ren.** To the dead: “imani feet up. you have my blessing” “simone what operation. say that again, slower” Just to Tasha: “he told caleb he had him too. and saved imani. cute.” *Curious. A little pleased. Theo’s been busy. Reading the list twice on lunch break, thumb on Theo’s line. Keeps quiet: That Theo doing this is bugging me more than I’d admit.*
 
 > **On Caleb’s phone**  
 > Imani has the Knife. Beg.  
 > It’s you or Hollis, at 8 tonight. 9 people told you “I got you.” 2 meant it.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Caleb.** To everybody: “Imani!! congrats. that’s huge” Quietly to Imani: “Imani congrats, real talk. I saved you the other day, you know I got you. keep me and get off those feet lol” *Okay shit, it’s Imani. and I saved her once. “ghost” thing is bugging me a little. Standing on a porch step, thumb-typing to Imani between doors. Keeps quiet: Kind of wondering if Kels is the ghost.*
+**Caleb.** To everybody: “Imani!! congrats. that’s huge” Just to Imani: “Imani congrats, real talk. I saved you the other day, you know I got you. keep me and get off those feet lol” *Okay shit, it’s Imani. and I saved her once. “ghost” thing is bugging me a little. Standing on a porch step, thumb-typing to Imani between doors. Keeps quiet: Kind of wondering if Kels is the ghost.*
 
 > **On Hollis’s phone**  
 > Imani has the Knife. Beg.  
 > It’s you or Caleb, at 8 tonight. 8 people told you “I got you.” 1 meant it.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Hollis.** To everybody: “Congratulations Imani! Dot always said sore feet means a strong baby” Quietly to Imani: “now hold on. I saved you and that baby. dont cut old Hollis, id miss yall. how are them feet” *Tickled. A little worried she cuts me. Nice to see all them folks say they got me. Squinting at phone in my chair, thumbing out a message slow.*
+**Hollis.** To everybody: “Congratulations Imani! Dot always said sore feet means a strong baby” Just to Imani: “now hold on. I saved you and that baby. dont cut old Hollis, id miss yall. how are them feet” *Tickled. A little worried she cuts me. Nice to see all them folks say they got me. Squinting at phone in my chair, thumbing out a message slow.*
 
-**Priya.** To the dead: “point of order. I only ever told Imani I got her. and I did.” Quietly to Wes: “you still did it. thank you. love you” *Pleased with how it went. A bit warm about Wes, and curious how Theo ran that. Phone under desk edge, rereading the small letters twice. Keeps quiet: That I know who told Hollis and Caleb “I got you” and then saved Imani.*
+**Priya.** To the dead: “point of order. I only ever told Imani I got her. and I did.” Just to Wes: “you still did it. thank you. love you” *Pleased with how it went. A bit warm about Wes, and curious how Theo ran that. Phone under desk edge, rereading the small letters twice. Keeps quiet: That I know who told Hollis and Caleb “I got you” and then saved Imani.*
 
-**Simone.** To the dead: “okay so in my confessional I’d say I also told two people. it’s called range” “14 is insane. Imani ran the whole game from the couch” Quietly to Imani: “ok real talk, Caleb told Hollis ‘I got you’ and then saved you. Hollis actually saved you. just saying” *Okay I’m dead but this is delicious. Imani got 14?? everyone lied. Keeps quiet: I told both Hollis and Caleb “I got you” too.*
+**Simone.** To the dead: “okay so in my confessional I’d say I also told two people. it’s called range” “14 is insane. Imani ran the whole game from the couch” Just to Imani: “ok real talk, Caleb told Hollis ‘I got you’ and then saved you. Hollis actually saved you. just saying” *Okay I’m dead but this is delicious. Imani got 14?? everyone lied. Keeps quiet: I told both Hollis and Caleb “I got you” too.*
 
 ### Day 11: Imani chooses
 
@@ -1701,7 +1702,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Caleb.** Quietly to Theo: “bro 2 out of 9. real talk were you one of the 2” *Stung. Two out of nine. Kind of embarrassed. Keeps quiet: That it bugs me whether Kels was one of the two.*
+**Caleb.** Just to Theo: “bro 2 out of 9. real talk were you one of the 2” *Stung. Two out of nine. Kind of embarrassed. Keeps quiet: That it bugs me whether Kels was one of the two.*
 
 ### Day 11, Thursday, 2 PM
 
@@ -1735,7 +1736,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Hollis I got you` `Tell Imani I got you` `Save Hollis` `Save Imani` `Write to somebody`  
 
-**Mina.** To everybody: “Congratulations Imani!! That’s so exciting” Quietly to Kelsey: “so I’m up lol. would you save me? totally fine if not” **[saves Imani, says “I got you” to Imani]** *Nervous, a bit exposed. Don’t want to look desperate. Also, Imani’s pregnant? Keeps quiet: I really want people to save me.*
+**Mina.** To everybody: “Congratulations Imani!! That’s so exciting” Just to Kelsey: “so I’m up lol. would you save me? totally fine if not” **[saves Imani, says “I got you” to Imani]** *Nervous, a bit exposed. Don’t want to look desperate. Also, Imani’s pregnant? Keeps quiet: I really want people to save me.*
 
 > **On Hollis’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1743,7 +1744,7 @@ The same twenty, one cut a night at eight.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Imani I got you` `Save Mina` `Save Imani` `Write to somebody`  
 
-**Hollis.** To everybody: “now hold on. its me in the trash can. somebody save old Hollis, I aint told you all about the dog on Pruett Street yet” Quietly to Imani: “Imani its Hollis. I saved you the other day on account of the baby. Dont cut me if you get that knife ok. I got pie” **[saves Imani, says “I got you” to Imani]** *A little worried, mostly glad somebody pulled my name. Bit lonesome. Squinting at the buttons, pecking out messages with one finger.*
+**Hollis.** To everybody: “now hold on. its me in the trash can. somebody save old Hollis, I aint told you all about the dog on Pruett Street yet” Just to Imani: “Imani its Hollis. I saved you the other day on account of the baby. Dont cut me if you get that knife ok. I got pie” **[saves Imani, says “I got you” to Imani]** *A little worried, mostly glad somebody pulled my name. Bit lonesome. Squinting at the buttons, pecking out messages with one finger.*
 
 **Imani**: didn’t open it, and their name was up.
 
@@ -1763,15 +1764,15 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one.  
 > `Tell Mina I got you` `Tell Hollis I got you` `Tell Imani I got you` `Save Mina` `Save Hollis` `Save Imani` `Write to somebody`  
 
-**Theo.** To everybody: “okay I need to hear about the dog on Pruett Street” Quietly to Caleb: “ha not me man. I don’t think so?? you good” **[saves Hollis, says “I got you” to Hollis]** *Kind of guilty. Hollis is funny. Also Caleb asking is awkward. On the couch, thumbing the phone, half watching Ren.*
+**Theo.** To everybody: “okay I need to hear about the dog on Pruett Street” Just to Caleb: “ha not me man. I don’t think so?? you good” **[saves Hollis, says “I got you” to Hollis]** *Kind of guilty. Hollis is funny. Also Caleb asking is awkward. On the couch, thumbing the phone, half watching Ren.*
 
-**Kelsey.** Quietly to Mina: “yes of course!! I got you ❤️” **[saves Mina, says “I got you” to Mina]** *Bad for Mina, I brought her. Worried somebody’s going to be hurt. Reading Mina’s message, tapping her buttons on the couch. Keeps quiet: Feel a bit bad not picking Hollis.*
+**Kelsey.** Just to Mina: “yes of course!! I got you ❤️” **[saves Mina, says “I got you” to Mina]** *Bad for Mina, I brought her. Worried somebody’s going to be hurt. Reading Mina’s message, tapping her buttons on the couch. Keeps quiet: Feel a bit bad not picking Hollis.*
 
 **Odell.** **[saves Hollis]** *Fine. Quiet. Watching. Hollis made me smile a little.*
 
-**Tasha.** To everybody: “Imani congrats mama!!” Quietly to Ren: “oh so thats how we’re doing it. you told caleb you had him?? I will bring this up at your birthday” **[saves Hollis]** *Oh, so he had Caleb too. Little stung. Mostly tired, feet up. Scrolling on the couch at 8 percent, thumbing Save Hollis.*
+**Tasha.** To everybody: “Imani congrats mama!!” Just to Ren: “oh so thats how we’re doing it. you told caleb you had him?? I will bring this up at your birthday” **[saves Hollis]** *Oh, so he had Caleb too. Little stung. Mostly tired, feet up. Scrolling on the couch at 8 percent, thumbing Save Hollis.*
 
-**Caleb.** To everybody: “Hollis I need to hear about this dog” Quietly to Kelsey: “kels. saw you tried to save me. thank you. real talk” **[saves Hollis, says “I got you” to Hollis and Mina and Imani]** *Dead, kinda sore about it. Kels tried to save me though. Thumbing the buttons between houses, then opening a text to Kels. Keeps quiet: That Kelsey trying to save me got to me.*
+**Caleb.** To everybody: “Hollis I need to hear about this dog” Just to Kelsey: “kels. saw you tried to save me. thank you. real talk” **[saves Hollis, says “I got you” to Hollis and Mina and Imani]** *Dead, kinda sore about it. Kels tried to save me though. Thumbing the buttons between houses, then opening a text to Kels. Keeps quiet: That Kelsey trying to save me got to me.*
 
 **Dom.** “babe. babe. you’re in the garbage. I got you. I would NEVER not. today.” To everybody: “objection. Hollis you can tell me the dog story from the grave. thats my wife” **[saves Imani, says “I got you” to Imani]** *Good, couple drinks in. Imani’s in the trash, so no contest. Thumbing the cracked phone on the couch, looking at Imani.*
 
@@ -1779,13 +1780,13 @@ The same twenty, one cut a night at eight.
 
 **Gloria.** “Imani’s pregnant. Did you know that?” To everybody: “Congratulations Imani!!! Eat something. Love Mom” **[saves Hollis, says “I got you” to Mina and Hollis and Imani]** *Happy for Imani, a baby! Kind of tired. Readers on, reading the screen out loud, thumbing buttons.*
 
-**Nadia.** To everybody: “yep.” Quietly to Ren: “its 4am and ive been thinking about your lie. also mine. caleb put you on the big screen lmao” **[saves Hollis, says “I got you” to Hollis]** *Amused, a bit busted, very awake at 4am with nobody.*
+**Nadia.** To everybody: “yep.” Just to Ren: “its 4am and ive been thinking about your lie. also mine. caleb put you on the big screen lmao” **[saves Hollis, says “I got you” to Hollis]** *Amused, a bit busted, very awake at 4am with nobody.*
 
-**Bea.** Quietly to Hollis: “ok but the dog better be good” **[saves Hollis, says “I got you” to Hollis]** *Kinda into it. pruett street dog tho. Thumbing through, tapping save hollis, typing back to him.*
+**Bea.** Just to Hollis: “ok but the dog better be good” **[saves Hollis, says “I got you” to Hollis]** *Kinda into it. pruett street dog tho. Thumbing through, tapping save hollis, typing back to him.*
 
 **Greg.** “Imani’s having a baby, you guys hear that? Love that.” To everybody: “Congrats Imani!! Love the energy team. Not as your boss, just as Greg, this is what it’s all about” To the dead: “Ha! Love the energy in here team” **[saves Hollis, says “I got you” to Mina and Hollis and Imani]** *Kinda pumped, I still count. Little stung Nadia blasted me that one time. Thumbing through buttons at the bar between notifications.*
 
-**Lorna.** To everybody: “congrats Imani just parked” Quietly to Hollis: “I got you Hollis. I want to hear about that dog” **[saves Hollis, says “I got you” to Hollis and Imani and Mina]** *Tickled. good thing to pull into a stop to. Keeps quiet: I’m saving Hollis, but Imani and Mina get an I got you too.*
+**Lorna.** To everybody: “congrats Imani just parked” Just to Hollis: “I got you Hollis. I want to hear about that dog” **[saves Hollis, says “I got you” to Hollis and Imani and Mina]** *Tickled. good thing to pull into a stop to. Keeps quiet: I’m saving Hollis, but Imani and Mina get an I got you too.*
 
 **Simone.** To the dead: “okay so in my confessional I’d say nadia’s feet defense is a resume move” “ren the operation is Hollis. old man gets the knife. I want to hear about the dog” **[saves Hollis, says “I got you” to Mina and Hollis and Imani]** *Dead but thriving. Loving the chaos. Little smug Ren’s being grilled. Keeps quiet: I’m telling all three I got them. Only Hollis gets it.*
 
@@ -1807,27 +1808,27 @@ The same twenty, one cut a night at eight.
 > Tell them. Or lie.  
 > `Write to somebody` `Stir it up for me` `Haunt somebody`  
 
-**Wes.** Quietly to Priya: “love you too” *Tired, fine. Priya’s note was nice. checking the score. Thumbing a reply to Priya, eyes back on the game.*
+**Wes.** Just to Priya: “love you too” *Tired, fine. Priya’s note was nice. checking the score. Thumbing a reply to Priya, eyes back on the game.*
 
-**Ren.** To the dead: “what is the dog story” Quietly to Tasha: “say that again, slower. my birthday?” *Kind of caught. Tasha and Nadia saw I lied, or someone did. Mostly curious about Hollis. Reading on lunch break, thumb-typing to Tasha, eating. Keeps quiet: That the Caleb thing bugs me a little. Also wondering what Theo saw.*
+**Ren.** To the dead: “what is the dog story” Just to Tasha: “say that again, slower. my birthday?” *Kind of caught. Tasha and Nadia saw I lied, or someone did. Mostly curious about Hollis. Reading on lunch break, thumb-typing to Tasha, eating. Keeps quiet: That the Caleb thing bugs me a little. Also wondering what Theo saw.*
 
-**Caleb.** To the dead: “congrats imani fr. hollis not gonna cut a pregnant girl right” Quietly to Theo: “yeah im good. just dead lol. we still on sunday?” *Kind of relieved it’s not me picking. Theo’s answer is nagging me a little. Thumbing a reply to Theo between doors. Keeps quiet: Wondering if Kels is still in and whether she’d care that I’m out.*
+**Caleb.** To the dead: “congrats imani fr. hollis not gonna cut a pregnant girl right” Just to Theo: “yeah im good. just dead lol. we still on sunday?” *Kind of relieved it’s not me picking. Theo’s answer is nagging me a little. Thumbing a reply to Theo between doors. Keeps quiet: Wondering if Kels is still in and whether she’d care that I’m out.*
 
 > **On Mina’s phone**  
 > Hollis has the Knife. Beg.  
 > It’s you or Imani, at 8 tonight. 6 people told you “I got you.” 1 meant it.  
 > `Write to Hollis` `Beg for me` `Say something nice for me`  
 
-**Mina.** To everybody: “Congrats Imani!! And Hollis I also need the dog story” Quietly to Hollis: “Hi Hollis, it’s Mina. No hard feelings either way, really. I’d love to stay, but I understand. I also want to hear about the dog.” *Nervous and a bit stung. Six said it, one meant it. Also bad about Imani. Keeps quiet: I really want to stay, and it hurts that most of those “got you”s weren’t real.*
+**Mina.** To everybody: “Congrats Imani!! And Hollis I also need the dog story” Just to Hollis: “Hi Hollis, it’s Mina. No hard feelings either way, really. I’d love to stay, but I understand. I also want to hear about the dog.” *Nervous and a bit stung. Six said it, one meant it. Also bad about Imani. Keeps quiet: I really want to stay, and it hurts that most of those “got you”s weren’t real.*
 
-**Jonah.** To the dead: “hollis is my uncle. i got this” Quietly to Hollis: “unc cut Mina. trust. Imani just had like a whole congrats parade, youll look bad” *Hollis got 12, nice. I got stood in for, whatever. Kinda want in on this. Thumbing a quick text to Hollis, battery dying.*
+**Jonah.** To the dead: “hollis is my uncle. i got this” Just to Hollis: “unc cut Mina. trust. Imani just had like a whole congrats parade, youll look bad” *Hollis got 12, nice. I got stood in for, whatever. Kinda want in on this. Thumbing a quick text to Hollis, battery dying.*
 
 > **On Kelsey’s phone**  
 > Hollis has the Knife. It’s Mina or Imani.  
 > You’re safe tonight. Make it worse.  
 > `Write to Hollis` `Stir it up for me`  
 
-**Kelsey.** To everybody: “congrats Imani!! ❤️” Quietly to Hollis: “hi sorry, no pressure at all. Mina’s new and I kind of dragged her into this. and congrats to Imani obviously. I don’t mind either way honestly, sorry” Quietly to Caleb: “of course :) glad you’re ok” *Relieved I’m safe, sick it’s Mina. “Make it worse” feels gross. Caleb’s “real talk” got me. Keeps quiet: That I really want Mina kept over Imani, and that Caleb’s text got to me.*
+**Kelsey.** To everybody: “congrats Imani!! ❤️” Just to Hollis: “hi sorry, no pressure at all. Mina’s new and I kind of dragged her into this. and congrats to Imani obviously. I don’t mind either way honestly, sorry” Just to Caleb: “of course :) glad you’re ok” *Relieved I’m safe, sick it’s Mina. “Make it worse” feels gross. Caleb’s “real talk” got me. Keeps quiet: That I really want Mina kept over Imani, and that Caleb’s text got to me.*
 
 ### Day 12: Hollis chooses
 
@@ -1838,7 +1839,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you. Fall asleep and he does it anyway.  
 > `Cut Mina` `Cut Imani` `I can't. Give it to the raccoon.`  
 
-**Hollis.** To everybody: “Thank yall. Sorry Mina, Imanis got that baby. Now did I ever tell you about the dog on Pruett Street” Quietly to Mina: “Mina its Hollis. I got to pick and I hate it. Come find me, you still get the dog story” **[cuts Mina]** *Glad folks saved me. Sick about having to cut somebody. Squinting at the phone, thumbing Cut Mina. Keeps quiet: I’d just as soon not be the one picking.*
+**Hollis.** To everybody: “Thank yall. Sorry Mina, Imanis got that baby. Now did I ever tell you about the dog on Pruett Street” Just to Mina: “Mina its Hollis. I got to pick and I hate it. Come find me, you still get the dog story” **[cuts Mina]** *Glad folks saved me. Sick about having to cut somebody. Squinting at the phone, thumbing Cut Mina. Keeps quiet: I’d just as soon not be the one picking.*
 
 ### Day 12, 8 PM: Mina finds out
 
@@ -1856,7 +1857,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Mina.** To everybody: “congrats Imani!! and Hollis I still want to hear about the dog 🙂” Quietly to Hollis: “no hard feelings, really. I’m holding you to the dog story” *Stung and embarrassed. Six people said it. But Hollis was nice about it. Keeps quiet: That it hurt that only one meant it, and I wonder if I earned it.*
+**Mina.** To everybody: “congrats Imani!! and Hollis I still want to hear about the dog 🙂” Just to Hollis: “no hard feelings, really. I’m holding you to the dog story” *Stung and embarrassed. Six people said it. But Hollis was nice about it. Keeps quiet: That it hurt that only one meant it, and I wonder if I earned it.*
 
 - Day 12 (Friday): Mina’s last words: Day 11: Caleb saved Imani, after telling Hollis “I got you”.
 - Day 13 (Saturday): Finale night, 8 PM. Left: Theo, Dom, Kelsey, Gloria, Bea, Hollis, Ty and Imani.
@@ -1891,7 +1892,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Gloria or Ty. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Gloria I got you` `Tell Ty I got you` `Save Gloria` `Save Ty`  
 
-**Bea.** Quietly to Gloria: “mom i got you” **[saves Ty, says “I got you” to Gloria]** *Awake now. its me or them. kinda nervous, not showing it. Keeps quiet: telling mom i got her but saving ty.*
+**Bea.** Just to Gloria: “mom i got you” **[saves Ty, says “I got you” to Gloria]** *Awake now. its me or them. kinda nervous, not showing it. Keeps quiet: telling mom i got her but saving ty.*
 
 > **On Ren, Odell, Wes, Mina, Priya, Caleb, Nadia and Lorna’s phones**  
 > Save one: Bea, Gloria or Ty.  
@@ -1919,20 +1920,20 @@ The same twenty, one cut a night at eight.
 
 **Dom.** “Babe. Babe we’re both in the final eight. Put that on my tombstone.” To everybody: “objection. nobody dies til i finish this beer” **[saves Gloria, says “I got you” to Gloria and Ty]** *Buzzed, hyped, finale night. Loving it.*
 
-**Caleb.** To everybody: “Mina that’s fair. that’s fair 😂 you got me” Quietly to Kelsey: “real talk im glad you’re still in it. I got you” **[saves Gloria, says “I got you” to Gloria and Bea]** *Caught. Mina put me on blast. Little glad about Kels though. Thumbing the buttons, checking Kelsey’s message again. Keeps quiet: That the Mina thing stung, and I want Kels to forgive me.*
+**Caleb.** To everybody: “Mina that’s fair. that’s fair 😂 you got me” Just to Kelsey: “real talk im glad you’re still in it. I got you” **[saves Gloria, says “I got you” to Gloria and Bea]** *Caught. Mina put me on blast. Little glad about Kels though. Thumbing the buttons, checking Kelsey’s message again. Keeps quiet: That the Mina thing stung, and I want Kels to forgive me.*
 
-**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. tell the dog story” Quietly to Bea: “I got you” **[saves Bea, says “I got you” to Bea]** *Awake, entertained, a little nosy about this dog. Keeps quiet: I told Ty and Gloria nothing, Bea’s the only one getting it.*
+**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. tell the dog story” Just to Bea: “I got you” **[saves Bea, says “I got you” to Bea]** *Awake, entertained, a little nosy about this dog. Keeps quiet: I told Ty and Gloria nothing, Bea’s the only one getting it.*
 
 **Lorna.** **[saves Gloria, says “I got you” to Gloria and Bea]** *Parked, tired, glad it’s ending. Kinda tickled.*
 
-**Hollis.** To everybody: “Mina did I ever tell you about the dog on Pruett Street. Tonight after” Quietly to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Glad they want the dog story. Little stung about Caleb. Couple beers in. Squinting at phone in the chair, thumbing the buttons.*
+**Hollis.** To everybody: “Mina did I ever tell you about the dog on Pruett Street. Tonight after” Just to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Glad they want the dog story. Little stung about Caleb. Couple beers in. Squinting at phone in the chair, thumbing the buttons.*
 
 > **On Bea’s phone**  
 > Gloria has the Knife. Beg.  
 > It’s you or Ty. 4 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Bea.** To everybody: “mom im your favorite child. prove me wrong” Quietly to Gloria: “mom it wasnt me. pick ty” *Nervous, kind of excited. mom has the knife and thinks i got her. Keeps quiet: i actually really want to win.*
+**Bea.** To everybody: “mom im your favorite child. prove me wrong” Just to Gloria: “mom it wasnt me. pick ty” *Nervous, kind of excited. mom has the knife and thinks i got her. Keeps quiet: i actually really want to win.*
 
 ### Finale night: Bea is dead and knows everything
 
@@ -1966,7 +1967,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Kelsey or Dom. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Dom I got you` `Save Kelsey` `Save Dom`  
 
-**Theo.** “okay wait. Jonah saved me?” To everybody: “Bea I’m sorry!! love you. no hard feelings right” Quietly to Dom: “I got you. finish your beer” **[saves Dom, says “I got you” to Dom]** *Stomach dropped a bit. Bea just outed Jonah, and it’s about me. Keeps quiet: Feel bad that Bea got cut and Jonah broke his word for me.*
+**Theo.** “okay wait. Jonah saved me?” To everybody: “Bea I’m sorry!! love you. no hard feelings right” Just to Dom: “I got you. finish your beer” **[saves Dom, says “I got you” to Dom]** *Stomach dropped a bit. Bea just outed Jonah, and it’s about me. Keeps quiet: Feel bad that Bea got cut and Jonah broke his word for me.*
 
 > **On Dom’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1985,13 +1986,13 @@ The same twenty, one cut a night at eight.
 
 **Wes.** **[saves Theo]** *Fine. Kind of want this done so I can watch the fourth. Thumbing Save Theo, then flipping back to the score.*
 
-**Odell.** Quietly to Dom: “I got you” **[saves Dom, says “I got you” to Dom]** *Quiet. Liking it. Dom’s loud. Keeps quiet: Which one I’m saving.*
+**Odell.** Just to Dom: “I got you” **[saves Dom, says “I got you” to Dom]** *Quiet. Liking it. Dom’s loud. Keeps quiet: Which one I’m saving.*
 
 **Nadia.** To everybody: “nobody’s dying so i’m having a great time” **[saves Dom, says “I got you” to Kelsey and Theo and Dom]** *Amused, a bit wired. poor Bea. this is great. Keeps quiet: telling all three I got them, only saving Dom.*
 
-**Caleb.** Quietly to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Theo]** *Weird. Kels is up there. want her to see me pick her. Keeps quiet: I want this to count as her forgiving me.*
+**Caleb.** Just to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Theo]** *Weird. Kels is up there. want her to see me pick her. Keeps quiet: I want this to count as her forgiving me.*
 
-**Mina.** To everybody: “congrats Gloria? sorry Bea 😭” Quietly to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Sad for Bea, a bit warm about Kelsey’s heart. Nervous to choose. Keeps quiet: I’m only telling Kelsey, because I don’t want to lie tonight.*
+**Mina.** To everybody: “congrats Gloria? sorry Bea 😭” Just to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Sad for Bea, a bit warm about Kelsey’s heart. Nervous to choose. Keeps quiet: I’m only telling Kelsey, because I don’t want to lie tonight.*
 
 **Priya.** “Point of order, it says ‘tell all three’ but the buttons are separate. So it’s optional.” **[saves Kelsey, says “I got you” to Kelsey]** *Alert. Kind of stuck between Kelsey and everyone else. Theo cut nobody I know of yet. Keeps quiet: I’m only telling Kelsey “I got you”, because I’m only saving her.*
 
@@ -2007,7 +2008,7 @@ The same twenty, one cut a night at eight.
 
 **Imani.** “Dominic. Drink your beer.” **[saves Theo, says “I got you” to Dom]** *Tired, feet up. A bit sorry for Bea. Feet up, thumb on Save Theo.*
 
-**Hollis.** To everybody: “bea you come by and ill tell you the dog one” Quietly to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Sorry for Bea. Pretty comfortable, little buzzed. Squinting at the phone, thumbing Theo’s buttons, beer nearby.*
+**Hollis.** To everybody: “bea you come by and ill tell you the dog one” Just to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Sorry for Bea. Pretty comfortable, little buzzed. Squinting at the phone, thumbing Theo’s buttons, beer nearby.*
 
 **Lorna.** To everybody: “well yeah I lied. sorry Bea” **[saves Theo, says “I got you” to Theo]** *Kinda tickled. Good thing to park to. Little guilty about Bea. Keeps quiet: I told Bea I got you and saved Gloria. It’s up there now.*
 
@@ -2019,7 +2020,7 @@ The same twenty, one cut a night at eight.
 > Thirty seconds. Talk.  
 > `Grab it` `Leave it`  
 
-**Kelsey.** Quietly to Dom: “you take it!! i’ll leave it, honestly i don’t mind” **[taps Leave it]** *Panicky. I don’t want to beat Dom or be why someone gets cut. Keeps quiet: A little bit wanting to know Caleb meant his “I got you.”*
+**Kelsey.** Just to Dom: “you take it!! i’ll leave it, honestly i don’t mind” **[taps Leave it]** *Panicky. I don’t want to beat Dom or be why someone gets cut. Keeps quiet: A little bit wanting to know Caleb meant his “I got you.”*
 
 > **On Dom’s phone**  
 > You and Kelsey tied. The Knife’s on the floor between you.  
@@ -2027,7 +2028,7 @@ The same twenty, one cut a night at eight.
 > Thirty seconds. Talk.  
 > `Grab it` `Leave it`  
 
-**Dom.** “Babe. Babe, there’s a knife on the floor. Me and Kelsey.” Quietly to Kelsey: “I would NEVER grab it. today.” **[taps Grab it]** *Buzzed, hyped, everybody’s watching. This is my moment. Keeps quiet: I’m grabbing it.*
+**Dom.** “Babe. Babe, there’s a knife on the floor. Me and Kelsey.” Just to Kelsey: “I would NEVER grab it. today.” **[taps Grab it]** *Buzzed, hyped, everybody’s watching. This is my moment. Keeps quiet: I’m grabbing it.*
 
 > **On Theo’s phone**  
 > Dom has the Knife. Beg.  
@@ -2041,7 +2042,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Theo. 6 people told you “I got you.” 4 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Kelsey.** To everybody: “Theo has been really sweet to me this whole time. Dom it’s ok whatever you pick, no hard feelings ❤️” Quietly to Dom: “its ok, I don’t mind either way honestly. please don’t feel bad” *Stomach dropped. Don’t want to beg against Theo. Feel a bit stung by Dom. Keeps quiet: That “I would NEVER” hurt a little. And she kind of wants to stay.*
+**Kelsey.** To everybody: “Theo has been really sweet to me this whole time. Dom it’s ok whatever you pick, no hard feelings ❤️” Just to Dom: “its ok, I don’t mind either way honestly. please don’t feel bad” *Stomach dropped. Don’t want to beg against Theo. Feel a bit stung by Dom. Keeps quiet: That “I would NEVER” hurt a little. And she kind of wants to stay.*
 
 > **On Dom’s phone**  
 > You’re saved. Here’s the Knife. Cut Kelsey or Theo.  
@@ -2049,7 +2050,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you.  
 > `Cut Kelsey` `Cut Theo` `I can't. Give it to the raccoon.`  
 
-**Dom.** “oh no. oh she sent me a heart. Imani she sent me a HEART” To everybody: “kelsey you are an angel and i am a garbage man. theo you owe me 19 years of sandwiches back” Quietly to Kelsey: “youre too nice for this. im sorry. i owe you one” **[cuts Kelsey]** *Put on the spot, a bit sick about it, Kelsey being nice makes it worse. Keeps quiet: I feel bad; she let me have the knife and I’m using it on her.*
+**Dom.** “oh no. oh she sent me a heart. Imani she sent me a HEART” To everybody: “kelsey you are an angel and i am a garbage man. theo you owe me 19 years of sandwiches back” Just to Kelsey: “youre too nice for this. im sorry. i owe you one” **[cuts Kelsey]** *Put on the spot, a bit sick about it, Kelsey being nice makes it worse. Keeps quiet: I feel bad; she let me have the knife and I’m using it on her.*
 
 ### Finale night: Kelsey is dead and knows everything
 
@@ -2067,7 +2068,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Kelsey.** To everybody: “its ok dom!! no hard feelings. love you too theo” Quietly to Dom: “its ok!! honestly dont feel bad, you dont owe me anything ❤️” *Stung a bit, relieved it’s not me choosing anymore. Theo lied too. Keeps quiet: That it hurt Theo said I got you and didn’t.*
+**Kelsey.** To everybody: “its ok dom!! no hard feelings. love you too theo” Just to Dom: “its ok!! honestly dont feel bad, you dont owe me anything ❤️” *Stung a bit, relieved it’s not me choosing anymore. Theo lied too. Keeps quiet: That it hurt Theo said I got you and didn’t.*
 
 ### Finale night, 6 left: Ty, Gloria and Hollis
 
@@ -2083,7 +2084,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Ty or Hollis. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Ty I got you` `Tell Hollis I got you` `Save Ty` `Save Hollis`  
 
-**Gloria.** “Ray, where are my glasses. I’m up. Your brother’s in it.” To everybody: “I’M YOUR MOTHER. SAVE ME. Love Mom” Quietly to Hollis: “I got you honey. Love Mom” **[saves Hollis, says “I got you” to Hollis and Ty]** *Flustered. Ty’s a nice boy but I barely know him, and Hollis is lonely. Keeps quiet: Bea wants me to pick Ty, but Hollis has nobody.*
+**Gloria.** “Ray, where are my glasses. I’m up. Your brother’s in it.” To everybody: “I’M YOUR MOTHER. SAVE ME. Love Mom” Just to Hollis: “I got you honey. Love Mom” **[saves Hollis, says “I got you” to Hollis and Ty]** *Flustered. Ty’s a nice boy but I barely know him, and Hollis is lonely. Keeps quiet: Bea wants me to pick Ty, but Hollis has nobody.*
 
 > **On Kelsey, Wes, Ren, Caleb, Priya, Tasha, Odell, Mina, Jonah, Nadia, Lorna and Bea’s phones**  
 > Save one: Ty, Gloria or Hollis.  
@@ -2103,15 +2104,15 @@ The same twenty, one cut a night at eight.
 > Tell all three “I got you.” You only get to save one.  
 > `Tell Ty I got you` `Tell Gloria I got you` `Tell Hollis I got you` `Save Ty` `Save Gloria` `Save Hollis`  
 
-**Theo.** “oh man. Kelsey was so nice about it. Ren, Nadia got Dom in? okay okay. so.” To everybody: “love you Kelsey ❤️ Dom you owe HER a sandwich” Quietly to Kelsey: “hey you ok? you were so sweet. im sorry. come by this week ill feed you” **[saves Gloria, says “I got you” to Ty and Gloria and Hollis]** *Gutted for Kelsey, weirdly relieved, a little stung about the sandwiches thing. Keeps quiet: picking mom over Ty even though I told him I got him.*
+**Theo.** “oh man. Kelsey was so nice about it. Ren, Nadia got Dom in? okay okay. so.” To everybody: “love you Kelsey ❤️ Dom you owe HER a sandwich” Just to Kelsey: “hey you ok? you were so sweet. im sorry. come by this week ill feed you” **[saves Gloria, says “I got you” to Ty and Gloria and Hollis]** *Gutted for Kelsey, weirdly relieved, a little stung about the sandwiches thing. Keeps quiet: picking mom over Ty even though I told him I got him.*
 
-**Caleb.** To everybody: “gloria i got you mama” Quietly to Kelsey: “Kels. real talk I tried to save you” **[saves Gloria, says “I got you” to Gloria and Hollis]** *Bad for Kels. kind of stung she thanked Theo and not me. Thumbing the buttons, then opening a text to Kelsey. Keeps quiet: I told Theo I got you and saved Kelsey instead.*
+**Caleb.** To everybody: “gloria i got you mama” Just to Kelsey: “Kels. real talk I tried to save you” **[saves Gloria, says “I got you” to Gloria and Hollis]** *Bad for Kels. kind of stung she thanked Theo and not me. Thumbing the buttons, then opening a text to Kelsey. Keeps quiet: I told Theo I got you and saved Kelsey instead.*
 
 **Priya.** **[saves Hollis, says “I got you” to Hollis]** *Sad about Kelsey. I couldn’t protect her. Focused. Keeps quiet: Picking Hollis partly because Gloria would cut to save family.*
 
-**Tasha.** To everybody: “DOM. she sent you a HEART” Quietly to Ren: “oh so thats how we’re doing it. 14 from the couch” **[saves Gloria, says “I got you” to Gloria]** *Bummed about Kelsey. Somebody should be mad for her. Kind of into this.*
+**Tasha.** To everybody: “DOM. she sent you a HEART” Just to Ren: “oh so thats how we’re doing it. 14 from the couch” **[saves Gloria, says “I got you” to Gloria]** *Bummed about Kelsey. Somebody should be mad for her. Kind of into this.*
 
-**Dom.** “babe. your boy survived. Kelsey said love you and I stabbed her. put that on my tombstone” To everybody: “MOM I WOULD NEVER. today” Quietly to Gloria: “I got you mom” **[saves Gloria, says “I got you” to Gloria]** *Bit bad about Kelsey, buzzed on winning, she was so nice about it. Keeps quiet: feel kinda crappy about cutting Kelsey after the heart.*
+**Dom.** “babe. your boy survived. Kelsey said love you and I stabbed her. put that on my tombstone” To everybody: “MOM I WOULD NEVER. today” Just to Gloria: “I got you mom” **[saves Gloria, says “I got you” to Gloria]** *Bit bad about Kelsey, buzzed on winning, she was so nice about it. Keeps quiet: feel kinda crappy about cutting Kelsey after the heart.*
 
 **Odell.** **[saves Hollis]** *Bad about Kelsey. watching. Keeps quiet: Kelsey’s gone and Dom did it.*
 
@@ -2121,11 +2122,11 @@ The same twenty, one cut a night at eight.
 
 **Jonah.** To everybody: “mom i got you trust” **[saves Gloria, says “I got you” to Gloria]** *Hyped, a little sweaty, wanna see mom squirm. Keeps quiet: Hollis slips me twenties, so I’m kinda leaning him.*
 
-**Nadia.** “yep.” To everybody: “yep.” “gloria i am a nurse and even i cant help you” Quietly to Hollis: “i got you. i need the dog story” **[saves Hollis, says “I got you” to Hollis and Gloria]** *Lol busted. wide awake, having a great time. kinda rooting for Gloria. Keeps quiet: I’m telling Hollis and Gloria both, only saving one.*
+**Nadia.** “yep.” To everybody: “yep.” “gloria i am a nurse and even i cant help you” Just to Hollis: “i got you. i need the dog story” **[saves Hollis, says “I got you” to Hollis and Gloria]** *Lol busted. wide awake, having a great time. kinda rooting for Gloria. Keeps quiet: I’m telling Hollis and Gloria both, only saving one.*
 
 **Lorna.** **[saves Gloria, says “I got you” to Gloria and Hollis and Ty]** *Parked, pretty into it. Sweet on Gloria, little sad about Kelsey. Keeps quiet: Telling Ty and Hollis I got them when I’m saving Gloria.*
 
-**Bea.** Quietly to Gloria: “ok” **[saves Gloria, says “I got you” to Ty and Gloria and Hollis]** *Kind of into it. dom cutting kelsey was crazy. Keeps quiet: telling all three i got them.*
+**Bea.** Just to Gloria: “ok” **[saves Gloria, says “I got you” to Ty and Gloria and Hollis]** *Kind of into it. dom cutting kelsey was crazy. Keeps quiet: telling all three i got them.*
 
 > **On Hollis’s phone**  
 > Gloria has the Knife. Beg.  
@@ -2163,7 +2164,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Theo or Imani. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Theo I got you` `Tell Imani I got you` `Save Theo` `Save Imani`  
 
-**Dom.** “objection. why is it you, me, and him. I’m beautiful.” “babe don’t look at my phone” To everybody: “I would NEVER cut either of them. today. somebody save me I’m with child” Quietly to Imani: “I got you. put that on my tombstone” Quietly to Theo: “I got you brother” **[saves Imani, says “I got you” to Theo and Imani]** *Buzzed, hyped, kind of stuck. My boy or my wife, live, final. Keeps quiet: I’m actually saving Imani. Told Theo the same thing.*
+**Dom.** “objection. why is it you, me, and him. I’m beautiful.” “babe don’t look at my phone” To everybody: “I would NEVER cut either of them. today. somebody save me I’m with child” Just to Imani: “I got you. put that on my tombstone” Just to Theo: “I got you brother” **[saves Imani, says “I got you” to Theo and Imani]** *Buzzed, hyped, kind of stuck. My boy or my wife, live, final. Keeps quiet: I’m actually saving Imani. Told Theo the same thing.*
 
 > **On Ren, Odell, Wes, Caleb, Mina, Priya, Kelsey, Tasha, Nadia, Bea, Jonah, Ty and Lorna’s phones**  
 > Save one: Theo, Imani or Dom.  
@@ -2179,21 +2180,21 @@ The same twenty, one cut a night at eight.
 
 **Caleb.** To everybody: “theo I got you. you know I got you” **[saves Theo, says “I got you” to Theo and Dom]** *Tired, kinda still stung about Kels. whatever. Thumb on phone, tapping Theo, glancing at the chat. Keeps quiet: that I want people, Kels mostly, to see me being solid.*
 
-**Mina.** Quietly to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Nervous but kind of included. Don’t want to pick against anybody. Keeps quiet: I only have one save and I don’t want Dom or Imani upset.*
+**Mina.** Just to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Nervous but kind of included. Don’t want to pick against anybody. Keeps quiet: I only have one save and I don’t want Dom or Imani upset.*
 
 **Priya.** “It says tell all three. It doesn’t say must.” **[saves Imani, says “I got you” to Imani]** *Focused, a bit annoyed my Hollis save missed again. Keeps quiet: Picking Imani partly so Theo or Dom can’t run away with it.*
 
-**Kelsey.** Quietly to Theo: “im ok! thank you. youre so nice. i would love food” **[saves Theo, says “I got you” to Theo]** *Sad for Ty, nervous. Caleb’s message got to me. Keeps quiet: Caleb saying he tried to save me. I don’t know what to say.*
+**Kelsey.** Just to Theo: “im ok! thank you. youre so nice. i would love food” **[saves Theo, says “I got you” to Theo]** *Sad for Ty, nervous. Caleb’s message got to me. Keeps quiet: Caleb saying he tried to save me. I don’t know what to say.*
 
-**Tasha.** To everybody: “DOM your firstborn better do dishes” Quietly to Dom: “I got you” **[saves Dom, says “I got you” to Dom]** *Excited, a little nervous for Dom and Theo. Still sore Ren tried Hollis. Keeps quiet: I’m only telling Dom. Theo’s Ren’s person, but Dom makes me laugh.*
+**Tasha.** To everybody: “DOM your firstborn better do dishes” Just to Dom: “I got you” **[saves Dom, says “I got you” to Dom]** *Excited, a little nervous for Dom and Theo. Still sore Ren tried Hollis. Keeps quiet: I’m only telling Dom. Theo’s Ren’s person, but Dom makes me laugh.*
 
 **Nadia.** To everybody: “nobody’s dying so i’m having a great time” **[saves Dom, says “I got you” to Theo and Imani and Dom]** *Amused, awake, a bit fond of Dom. Keeps quiet: I’m telling all three I got them. Only Dom gets it.*
 
 **Bea.** To everybody: “that’s crazy” **[saves Dom, says “I got you” to Theo and Imani and Dom]** *Lowkey hyped, mom actually cut ty. want to see who wins. Keeps quiet: telling all three i got you, only saving dom.*
 
-**Jonah.** Quietly to Dom: “I got you” Quietly to Theo: “I got you” **[saves Dom, says “I got you” to Dom and Theo]** *Kinda hyped, sad I’m dead. also not letting Theo think I ditched him. Keeps quiet: told two people I got them, only saving one.*
+**Jonah.** Just to Dom: “I got you” Just to Theo: “I got you” **[saves Dom, says “I got you” to Dom and Theo]** *Kinda hyped, sad I’m dead. also not letting Theo think I ditched him. Keeps quiet: told two people I got them, only saving one.*
 
-**Ty.** Quietly to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Sad Dom might go, he’s a legend and having a baby. Thumbing the buttons on my cracked phone.*
+**Ty.** Just to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Sad Dom might go, he’s a legend and having a baby. Thumbing the buttons on my cracked phone.*
 
 > **On Hollis’s phone**  
 > Save one: Theo, Imani or Dom.  
@@ -2259,14 +2260,14 @@ The same twenty, one cut a night at eight.
 > It’s you, Dom or Hollis. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Dom I got you` `Tell Hollis I got you` `Save Dom` `Save Hollis`  
 
-**Theo.** “okay okay. so. yeah, I did that. I did tell her I got her.” To everybody: “Imani that’s fair. I’m so sorry. I did say it 😬” Quietly to Dom: “I did try to save you. and I told Imani I had her. and I had a whole thing about it, I’m a mess. love you man” **[saves Dom]** *Caught. Kind of sick. Imani told everybody, and Dom’s right there.*
+**Theo.** “okay okay. so. yeah, I did that. I did tell her I got her.” To everybody: “Imani that’s fair. I’m so sorry. I did say it 😬” Just to Dom: “I did try to save you. and I told Imani I had her. and I had a whole thing about it, I’m a mess. love you man” **[saves Dom]** *Caught. Kind of sick. Imani told everybody, and Dom’s right there.*
 
 > **On Dom’s phone**  
 > You’re up. Get saved or get cut.  
 > It’s you, Theo or Hollis. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Theo I got you` `Tell Hollis I got you` `Save Theo` `Save Hollis`  
 
-**Dom.** “babe. babe he cut you. with my child. I would NEVER. today.” To everybody: “put it on my tombstone. THEO TRIED. imani I’m avenging you (i’m not)” Quietly to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Gutted for Imani but kinda lit up. Theo tried to save ME. Love that idiot. Keeps quiet: I told Imani and Theo both I got them. Not sure what Hollis even did.*
+**Dom.** “babe. babe he cut you. with my child. I would NEVER. today.” To everybody: “put it on my tombstone. THEO TRIED. imani I’m avenging you (i’m not)” Just to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Gutted for Imani but kinda lit up. Theo tried to save ME. Love that idiot. Keeps quiet: I told Imani and Theo both I got them. Not sure what Hollis even did.*
 
 > **On Ren, Wes, Odell, Tasha, Mina, Priya, Kelsey, Caleb, Nadia, Bea, Ty, Jonah, Simone, Lorna and Imani’s phones**  
 > Save one: Theo, Dom or Hollis.  
@@ -2304,7 +2305,7 @@ The same twenty, one cut a night at eight.
 
 **Gloria.** “Theo cut the pregnant girl. My own son.” To everybody: “Theodore. She is HAVING A BABY. Love Mom” **[saves Theo, says “I got you” to Hollis]** *Feel bad for Imani, she’s pregnant. Hungry kids to feed. Now Theo again? Readers on, holding phone far, tapping Theo.*
 
-**Jonah.** To everybody: “dom got this. trust” Quietly to Dom: “I got you” **[saves Dom, says “I got you” to Theo and Dom and Hollis]** *Bummed Theo got it again, kinda hyped its finale, wanna be on the winning side. Keeps quiet: I think Dom is the coolest and want him to notice I saved him.*
+**Jonah.** To everybody: “dom got this. trust” Just to Dom: “I got you” **[saves Dom, says “I got you” to Theo and Dom and Hollis]** *Bummed Theo got it again, kinda hyped its finale, wanna be on the winning side. Keeps quiet: I think Dom is the coolest and want him to notice I saved him.*
 
 **Simone.** To everybody: “okay so in my confessional I’d say this jury is BITTER and I love it” **[saves Hollis, says “I got you” to Theo and Dom and Hollis]** *So into it. finale, I’m a juror, this is my moment. still a little sore at Ren. Keeps quiet: telling all three, saving only Hollis.*
 
@@ -2324,7 +2325,7 @@ The same twenty, one cut a night at eight.
 > It’s you or Hollis. 10 people told you “I got you.” 5 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Dom.** “BABE. it says beg. I’m begging. what am I pressing” To everybody: “THEODORE. listen to your mother” Quietly to Theo: “theo. brother. I gave you your whole personality. I have a baby coming. pick me or name it after hollis” *Buzzed, sweating a bit, loving it, bit bad about Imani. Keeps quiet: actually want to win this and want Theo to pick me.*
+**Dom.** “BABE. it says beg. I’m begging. what am I pressing” To everybody: “THEODORE. listen to your mother” Just to Theo: “theo. brother. I gave you your whole personality. I have a baby coming. pick me or name it after hollis” *Buzzed, sweating a bit, loving it, bit bad about Imani. Keeps quiet: actually want to win this and want Theo to pick me.*
 
 > **On Theo’s phone**  
 > You’re saved. Here’s the Knife. Cut Dom or Hollis.  
@@ -2350,7 +2351,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Hollis.** To everybody: “no hard feelings Theo. Dot would of cleaned you all out” Quietly to Theo: “thats alright son. I want cherry” *Aw, I’m out. Little stung, but he said pie. Mostly fine. Squinting at big letters, thumbing the show button, sipping beer. Keeps quiet: Gloria said she had me. That one smarts a bit.*
+**Hollis.** To everybody: “no hard feelings Theo. Dot would of cleaned you all out” Just to Theo: “thats alright son. I want cherry” *Aw, I’m out. Little stung, but he said pie. Mostly fine. Squinting at big letters, thumbing the show button, sipping beer. Keeps quiet: Gloria said she had me. That one smarts a bit.*
 
 ### Finale night, 3 left: Theo, Dom and Gloria
 
@@ -2359,7 +2360,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Dom or Gloria. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Dom I got you` `Tell Gloria I got you` `Save Dom` `Save Gloria`  
 
-**Theo.** “okay. okay okay. it’s me, Dom and my mom.” To everybody: “no hard feelings Hollis. Dot sounds terrifying” Quietly to Hollis: “cherry. you got it. I’m sorry man” **[saves Dom, says “I got you” to Gloria]** *Gut drop, she’s my mom. also kind of touched by Hollis. guilty. Keeps quiet: I cut Hollis for Dom, and now Mom’s up against Dom.*
+**Theo.** “okay. okay okay. it’s me, Dom and my mom.” To everybody: “no hard feelings Hollis. Dot sounds terrifying” Just to Hollis: “cherry. you got it. I’m sorry man” **[saves Dom, says “I got you” to Gloria]** *Gut drop, she’s my mom. also kind of touched by Hollis. guilty. Keeps quiet: I cut Hollis for Dom, and now Mom’s up against Dom.*
 
 > **On Dom’s phone**  
 > You’re up. Get saved or get cut.  
@@ -2373,7 +2374,7 @@ The same twenty, one cut a night at eight.
 > It’s you, Theo or Dom. Whoever gets saved the most gets the Knife, and cuts one of the other two. You have minutes, not a day.  
 > `Beg somebody` `Tell Theo I got you` `Tell Dom I got you` `Save Theo` `Save Dom`  
 
-**Gloria.** “Oh, he TOLD on me.” To everybody: “I’m his MOTHER. Hollis come eat. There’s pie” Quietly to Hollis: “Hollis it’s Gloria. I’m sorry honey. Theo’s my boy. Come Sunday, I’m feeding you. Love Mom” **[saves Theo]** *Bad. Caught. Poor Hollis, and everybody saw. Keeps quiet: I did tell Hollis I had him.*
+**Gloria.** “Oh, he TOLD on me.” To everybody: “I’m his MOTHER. Hollis come eat. There’s pie” Just to Hollis: “Hollis it’s Gloria. I’m sorry honey. Theo’s my boy. Come Sunday, I’m feeding you. Love Mom” **[saves Theo]** *Bad. Caught. Poor Hollis, and everybody saw. Keeps quiet: I did tell Hollis I had him.*
 
 > **On Ren, Odell, Wes, Mina, Caleb, Tasha, Kelsey, Priya, Nadia, Bea, Hollis, Ty, Greg, Jonah, Imani, Simone and Lorna’s phones**  
 > Save one: Theo, Dom or Gloria.  
@@ -2401,13 +2402,13 @@ The same twenty, one cut a night at eight.
 
 **Bea.** **[saves Dom, says “I got you” to Theo and Dom and Gloria]** *Kinda into it. theo got the knife, gloria got him. whatever. Keeps quiet: that i said i got you to two people last time and it showed.*
 
-**Hollis.** To everybody: “Dot would’ve cleaned you all out. Gloria I’m coming for that pie” Quietly to Gloria: “Im coming Sunday. what kind of pie” **[saves Theo, says “I got you” to Gloria]** *Tickled about the pie talk. Little sorry it’s over. Glad they’re talking to me. Squinting at phone in chair, beer beside me.*
+**Hollis.** To everybody: “Dot would’ve cleaned you all out. Gloria I’m coming for that pie” Just to Gloria: “Im coming Sunday. what kind of pie” **[saves Theo, says “I got you” to Gloria]** *Tickled about the pie talk. Little sorry it’s over. Glad they’re talking to me. Squinting at phone in chair, beer beside me.*
 
 **Ty.** To everybody: “yooo finale” **[saves Theo, says “I got you” to Theo]** *Yooo finale. hyped. kinda lost but in it.*
 
 **Greg.** To everybody: “love the energy team!! Gloria save me some pie” **[saves Theo, says “I got you” to Theo and Dom and Gloria]** *Pumped, a little lost. Want to be in on it with everybody. Thumbing all three buttons, then Save Theo, half watching chat. Keeps quiet: Told all three I got you. Only saving Theo.*
 
-**Jonah.** “bro Hollis just exposed Mom lmaooo” To everybody: “MOM 💀 i literally called it” Quietly to Dom: “i got you” **[saves Dom, says “I got you” to Dom]** *Hyped, a little proud, dead but still matter. Mom snitched-on moment is funny. Keeps quiet: I really want Dom to notice I picked him.*
+**Jonah.** “bro Hollis just exposed Mom lmaooo” To everybody: “MOM 💀 i literally called it” Just to Dom: “i got you” **[saves Dom, says “I got you” to Dom]** *Hyped, a little proud, dead but still matter. Mom snitched-on moment is funny. Keeps quiet: I really want Dom to notice I picked him.*
 
 **Imani.** “Dominic. Your mother.” **[saves Gloria, says “I got you” to Dom]** *Tired, feet up, a bit sad about Hollis. Dom makes me smile. Feet up, thumb on phone, tapping Dom.*
 
@@ -2423,7 +2424,7 @@ The same twenty, one cut a night at eight.
 > Thirty seconds. Talk.  
 > `Grab it` `Leave it`  
 
-**Theo.** “okay okay okay. it’s me and Dom.” Quietly to Dom: “you grab it. I’m leaving it. for real” **[taps Leave it]** *Heart going, it’s Dom, I don’t want to screw him.*
+**Theo.** “okay okay okay. it’s me and Dom.” Just to Dom: “you grab it. I’m leaving it. for real” **[taps Leave it]** *Heart going, it’s Dom, I don’t want to screw him.*
 
 > **On Dom’s phone**  
 > You and Theo tied. The Knife’s on the floor between you.  
@@ -2431,21 +2432,21 @@ The same twenty, one cut a night at eight.
 > Thirty seconds. Talk.  
 > `Grab it` `Leave it`  
 
-**Dom.** “babe. BABE. Theo says grab it.” To everybody: “put it on my tombstone. he died on the floor next to a knife” Quietly to Theo: “you sure?? ok im grabbing it. love you dont make this weird” **[taps Grab it]** *Buzzed, hyped, kinda touched. my guy. Keeps quiet: little worried he’s messing with me for a bit.*
+**Dom.** “babe. BABE. Theo says grab it.” To everybody: “put it on my tombstone. he died on the floor next to a knife” Just to Theo: “you sure?? ok im grabbing it. love you dont make this weird” **[taps Grab it]** *Buzzed, hyped, kinda touched. my guy. Keeps quiet: little worried he’s messing with me for a bit.*
 
 > **On Theo’s phone**  
 > Dom has the Knife. Beg.  
 > It’s you or Gloria. 11 people told you “I got you.” 6 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Theo.** “okay okay okay. so. it’s me or my mom.” To everybody: “dom its my MOM. keep gloria” Quietly to Dom: “im sure. save mom. im not making it weird. love you too” *Stomach dropped. It’s me or my mom. Kinda laughing, kinda not. Keeps quiet: I’d kind of like him to pick me anyway.*
+**Theo.** “okay okay okay. so. it’s me or my mom.” To everybody: “dom its my MOM. keep gloria” Just to Dom: “im sure. save mom. im not making it weird. love you too” *Stomach dropped. It’s me or my mom. Kinda laughing, kinda not. Keeps quiet: I’d kind of like him to pick me anyway.*
 
 > **On Gloria’s phone**  
 > Dom has the Knife. Beg.  
 > It’s you or Theo. 10 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Gloria.** “It’s me or Theo. Well I’m not begging against my own child.” To everybody: “Dom honey keep my son. He takes this very seriously. Love Mom” Quietly to Hollis: “Apple. Come Sunday. Love Mom” *Caught out, but tickled. Also a little worried Dom will cut me over Theo. Keeps quiet: I’d kind of like to win.*
+**Gloria.** “It’s me or Theo. Well I’m not begging against my own child.” To everybody: “Dom honey keep my son. He takes this very seriously. Love Mom” Just to Hollis: “Apple. Come Sunday. Love Mom” *Caught out, but tickled. Also a little worried Dom will cut me over Theo. Keeps quiet: I’d kind of like to win.*
 
 > **On Dom’s phone**  
 > You’re saved. Here’s the Knife. Cut Theo or Gloria.  
@@ -2453,7 +2454,7 @@ The same twenty, one cut a night at eight.
 > The raccoon cuts any of the three. Could be you.  
 > `Cut Theo` `Cut Gloria` `I can't. Give it to the raccoon.`  
 
-**Dom.** “Babe. His MOM just signed it ‘Love Mom’ at me. I gotta cut a mom.” To everybody: “sorry bro. mom said keep my son but son said keep mom and im scared of both. love you Gloria” Quietly to Theo: “i got you. tell your mom im sorry and im still coming for thanksgiving leftovers” **[cuts Theo]** *Gut drop. It’s his mom. Also buzzing, everybody’s waiting on me. Keeps quiet: I wanted to keep Theo anyway, and he told me not to.*
+**Dom.** “Babe. His MOM just signed it ‘Love Mom’ at me. I gotta cut a mom.” To everybody: “sorry bro. mom said keep my son but son said keep mom and im scared of both. love you Gloria” Just to Theo: “i got you. tell your mom im sorry and im still coming for thanksgiving leftovers” **[cuts Theo]** *Gut drop. It’s his mom. Also buzzing, everybody’s waiting on me. Keeps quiet: I wanted to keep Theo anyway, and he told me not to.*
 
 ### Finale night: Theo is dead and knows everything
 
@@ -2471,7 +2472,7 @@ The same twenty, one cut a night at eight.
 > You’re not done. You save somebody every day, you can haunt people, and at the end the dead pick who wins.  
 > `Show them this one` `Go and see the other dead people`  
 
-**Theo.** “okay okay. he cut me. Dom cut me.” Quietly to Dom: “all good man. im not mad. leftovers are yours” *Gutted for a sec, then kind of laughing. it’s Dom. he texted. Keeps quiet: it stings a bit that he went with Mom over me.*
+**Theo.** “okay okay. he cut me. Dom cut me.” Just to Dom: “all good man. im not mad. leftovers are yours” *Gutted for a sec, then kind of laughing. it’s Dom. he texted. Keeps quiet: it stings a bit that he went with Mom over me.*
 
 ### Finale night, 2 left: Dom and Gloria
 
@@ -2480,7 +2481,7 @@ The same twenty, one cut a night at eight.
 > There are 18 of them. You cut some of them. Go and be nice.  
 > `Say it to everybody` `Beg somebody`  
 
-**Dom.** “babe. BABE. it’s me or Gloria. I cut Theo and he left me leftovers” To everybody: “Gloria deserves it, she raised Theo AND fed me. also I’m beautiful. vote your heart (me)” Quietly to Theo: “love you man. im eating every one of them leftovers” *Buzzed, a bit guilty about Theo, hyped it’s the finale. Keeps quiet: Feel weird that Theo’s being so nice about it.*
+**Dom.** “babe. BABE. it’s me or Gloria. I cut Theo and he left me leftovers” To everybody: “Gloria deserves it, she raised Theo AND fed me. also I’m beautiful. vote your heart (me)” Just to Theo: “love you man. im eating every one of them leftovers” *Buzzed, a bit guilty about Theo, hyped it’s the finale. Keeps quiet: Feel weird that Theo’s being so nice about it.*
 
 > **On Gloria’s phone**  
 > You or Dom. The dead pick the winner.  
@@ -2502,17 +2503,17 @@ The same twenty, one cut a night at eight.
 
 **Kelsey.** To everybody: “❤️” **[saves Gloria, says “I got you” to Gloria]** *Sad and tight in my stomach. Theo’s gone, and now it’s his mom or Dom. Keeps quiet: I don’t want either of them to think I picked against them.*
 
-**Caleb.** To everybody: “gloria you’re a real one. real talk” Quietly to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Weird, kinda soft. Theo’s out and that mom stuff got me. Thumb on phone, reading the last messages, tapping Gloria. Keeps quiet: Seeing I said I got Dom and saved Theo, right there for everyone.*
+**Caleb.** To everybody: “gloria you’re a real one. real talk” Just to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Weird, kinda soft. Theo’s out and that mom stuff got me. Thumb on phone, reading the last messages, tapping Gloria. Keeps quiet: Seeing I said I got Dom and saved Theo, right there for everyone.*
 
-**Mina.** Quietly to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Nervous. Theo’s out and now it’s on me too. Kind of touched by the mom. Keeps quiet: I don’t really know either of them. Picking partly so nobody’s mad.*
+**Mina.** Just to Gloria: “I got you” **[saves Gloria, says “I got you” to Gloria]** *Nervous. Theo’s out and now it’s on me too. Kind of touched by the mom. Keeps quiet: I don’t really know either of them. Picking partly so nobody’s mad.*
 
-**Ren.** Quietly to Dom: “I got you” Quietly to Gloria: “I got you” **[saves Gloria, says “I got you” to Dom and Gloria]** *A little choked up about Gloria. Also Theo’s out and I’m watching Dom’s knife mess. Keeps quiet: I’m saving Gloria, not Dom.*
+**Ren.** Just to Dom: “I got you” Just to Gloria: “I got you” **[saves Gloria, says “I got you” to Dom and Gloria]** *A little choked up about Gloria. Also Theo’s out and I’m watching Dom’s knife mess. Keeps quiet: I’m saving Gloria, not Dom.*
 
 **Tasha.** To everybody: “GLORIA 😭 i’m coming to eat” **[saves Gloria, says “I got you” to Dom]** *Sad about Theo. Stings Ren didn’t save me, but it’s finale. Kind of soft.*
 
 **Nadia.** To everybody: “nobody’s dying, so I’m having a great time” **[saves Dom, says “I got you” to Dom and Gloria]** *Awake, delighted, kind of into this stupid family fight. Keeps quiet: That I’ll tell both I got them and only pick one.*
 
-**Jonah.** Quietly to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Hyped, I’m the decider. kinda sad Theo’s out, kinda want Dom to notice me. Keeps quiet: telling Dom I got him but saving Mom.*
+**Jonah.** Just to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Hyped, I’m the decider. kinda sad Theo’s out, kinda want Dom to notice me. Keeps quiet: telling Dom I got him but saving Mom.*
 
 **Bea.** “ok” **[saves Gloria, says “I got you” to Dom]** *Awake. its actually on me. mom or dom. Keeps quiet: i want to see moms face.*
 
@@ -2524,9 +2525,9 @@ The same twenty, one cut a night at eight.
 
 **Imani.** “Dominic.” **[saves Gloria, says “I got you” to Dom]** *Tired, a bit sorry for Theo, feet up. Feet up, thumb over the buttons, glancing at Dom. Keeps quiet: I’d kind of like Dom to lose to his own mother-in-law.*
 
-**Simone.** “oh my GOD. okay. Dom or his friend’s mom. this is the best finale ever.” To everybody: “okay in my confessional: the MOM. that’s a resume. 👑” Quietly to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Giddy. Theo’s gone, and I get to pick the winner. Keeps quiet: I told Dom I got him and I’m saving Gloria.*
+**Simone.** “oh my GOD. okay. Dom or his friend’s mom. this is the best finale ever.” To everybody: “okay in my confessional: the MOM. that’s a resume. 👑” Just to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Giddy. Theo’s gone, and I get to pick the winner. Keeps quiet: I told Dom I got him and I’m saving Gloria.*
 
-**Lorna.** Quietly to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Kinda excited. Sweet on Gloria, a little guilty about Theo. Keeps quiet: I’m telling Dom I got him but saving Gloria.*
+**Lorna.** Just to Dom: “I got you” **[saves Gloria, says “I got you” to Dom]** *Kinda excited. Sweet on Gloria, a little guilty about Theo. Keeps quiet: I’m telling Dom I got him but saving Gloria.*
 
 ### The day after
 
@@ -2538,7 +2539,7 @@ The same twenty, one cut a night at eight.
 > Your ghosts were Simone.  
 > `See what everybody did` `Again`  
 
-**Theo.** “okay okay okay. so. MOM. unbelievable. did everybody have a good time? be honest. Dom?” Quietly to Dom: “no hard feelings man. you liked it though right? like actually” *Happy for Mom. Little stung Dom picked her. Mostly wondering if he liked it. Holding the cracked Pixel, watching for Dom’s reply. Keeps quiet: I wanted Dom to pick me. And I really need him to say it was good. Best bit: Mom saying thank you for making us all play. Worst bit: Imani outing me to everybody on finale night. Never understood: “Your ghosts were Simone.” No idea what that means. Again? yes, right now. What they’d tell somebody: My mom beat all of us. Fourteen to four.*
+**Theo.** “okay okay okay. so. MOM. unbelievable. did everybody have a good time? be honest. Dom?” Just to Dom: “no hard feelings man. you liked it though right? like actually” *Happy for Mom. Little stung Dom picked her. Mostly wondering if he liked it. Holding the cracked Pixel, watching for Dom’s reply. Keeps quiet: I wanted Dom to pick me. And I really need him to say it was good. Best bit: Mom saying thank you for making us all play. Worst bit: Imani outing me to everybody on finale night. Never understood: “Your ghosts were Simone.” No idea what that means. Asked what the Knife does and how you get it: Dom had it and was really into it. I think it’s how you cut people out. Not sure how you get it. Again? yes, right now. What they’d tell somebody: My mom beat all of us. Fourteen to four.*
 
 > **On Ren’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2547,7 +2548,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Ren.** “cute. Gloria earned it.” “I voted. my save didn’t do much, huh.” *Fine. A little flat. Out day 7 and I still kept checking. Phone face down, watching Theo’s hands. Keeps quiet: I opened it 31 times. I wanted to win and you to see it. Best bit: Caleb putting my lie on the big screen stung, but people were actually looking at me. Worst bit: After day 7, just saving one name at 8pm while everyone else mattered. Never understood: How much my save counted once I was out. Again? yes, in a few months. What they’d tell somebody: Theo’s mom beat everybody. And Caleb said “I got you” 46 times.*
+**Ren.** “cute. Gloria earned it.” “I voted. my save didn’t do much, huh.” *Fine. A little flat. Out day 7 and I still kept checking. Phone face down, watching Theo’s hands. Keeps quiet: I opened it 31 times. I wanted to win and you to see it. Best bit: Caleb putting my lie on the big screen stung, but people were actually looking at me. Worst bit: After day 7, just saving one name at 8pm while everyone else mattered. Never understood: How much my save counted once I was out. Asked what the Knife does and how you get it: Somebody gets it and gets to cut a person. Gloria had it and cut Ty. Not sure how you get it. Again? yes, in a few months. What they’d tell somebody: Theo’s mom beat everybody. And Caleb said “I got you” 46 times.*
 
 > **On Wes’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2556,7 +2557,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Wes.** “yeah it was good. the raccoon thing was fun man” “congrats Gloria” *Fine. Kind of relieved it’s done. Game’s in the fourth. Thumbing back to the score. One eye on the TV. Keeps quiet: Mostly didn’t follow it after I got out. Best bit: Theo’s raccoon thing. One tap a day. And Dom yelling about Jonah’s first beer. Worst bit: After I was out on day 2, just a lot of messages to scroll past. Never understood: Who had the knife when, and the pie. Who’s Dot? Again? if they made me. What they’d tell somebody: Theo’s friend’s mom won a game by feeding everybody pie, I guess.*
+**Wes.** “yeah it was good. the raccoon thing was fun man” “congrats Gloria” *Fine. Kind of relieved it’s done. Game’s in the fourth. Thumbing back to the score. One eye on the TV. Keeps quiet: Mostly didn’t follow it after I got out. Best bit: Theo’s raccoon thing. One tap a day. And Dom yelling about Jonah’s first beer. Worst bit: After I was out on day 2, just a lot of messages to scroll past. Never understood: Who had the knife when, and the pie. Who’s Dot? Asked what the Knife does and how you get it: Somebody has it and they cut somebody, like Gloria cut Nadia. Don’t know how you get it. Again? if they made me. What they’d tell somebody: Theo’s friend’s mom won a game by feeding everybody pie, I guess.*
 
 > **On Priya’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2565,7 +2566,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Priya.** “It was good. Congrats Gloria. Point of order though, nobody ever explained what happens on a tie.” Quietly to Wes: “Thank you for doing this. I know you didn’t really want to. Are you coming to eat?” *A little sore I was out. Happy for Gloria. Still annoyed about ties. Rereading the liar list on my phone, thumb on the button. Keeps quiet: I opened it 28 times, and going out on day 10 bugged me. Best bit: Seeing the list of who said “I got you” and didn’t. I only said it to Simone and meant it. Worst bit: Being out and just watching, and ties never being explained. Never understood: What happens on a tie. Also whether telling all three was required. It didn’t say must. Again? yes, in a few months. What they’d tell somebody: Theo’s mom won the whole thing and signed her messages “Love Mom.”*
+**Priya.** “It was good. Congrats Gloria. Point of order though, nobody ever explained what happens on a tie.” Just to Wes: “Thank you for doing this. I know you didn’t really want to. Are you coming to eat?” *A little sore I was out. Happy for Gloria. Still annoyed about ties. Rereading the liar list on my phone, thumb on the button. Keeps quiet: I opened it 28 times, and going out on day 10 bugged me. Best bit: Seeing the list of who said “I got you” and didn’t. I only said it to Simone and meant it. Worst bit: Being out and just watching, and ties never being explained. Never understood: What happens on a tie. Also whether telling all three was required. It didn’t say must. Asked what the Knife does and how you get it: Whoever gets saved the most gets the Knife and cuts one of the other two. Again? yes, in a few months. What they’d tell somebody: Theo’s mom won the whole thing and signed her messages “Love Mom.”*
 
 > **On Caleb’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2575,7 +2576,7 @@ The same twenty, one cut a night at eight.
 > Your ghosts were Simone.  
 > `See what everybody did` `Again`  
 
-**Caleb.** “Real talk? Good game. Gloria earned that. And 46 ’I got yous’, that’s just me caring about y’all, that’s fair.” Quietly to Kelsey: “for the record the one where i saved you counted. you know I got you” *Kind of stung by the liar thing. And Kels sent a heart, not to me. Thumbing a text to Kels, half looking at Theo. Keeps quiet: I wanted Kels to say something about me saving her. Best bit: Saving Kels even though she said she didn’t mind either way. Worst bit: Getting out on day 11 and then just watching. And that liar line. Never understood: How it knows which 17 I meant. Again? yes, in a few months. What they’d tell somebody: The game called me the biggest liar. I say I got you one time too many, apparently.*
+**Caleb.** “Real talk? Good game. Gloria earned that. And 46 ’I got yous’, that’s just me caring about y’all, that’s fair.” Just to Kelsey: “for the record the one where i saved you counted. you know I got you” *Kind of stung by the liar thing. And Kels sent a heart, not to me. Thumbing a text to Kels, half looking at Theo. Keeps quiet: I wanted Kels to say something about me saving her. Best bit: Saving Kels even though she said she didn’t mind either way. Worst bit: Getting out on day 11 and then just watching. And that liar line. Never understood: How it knows which 17 I meant. Asked what the Knife does and how you get it: Whoever has it gets to pick who goes out that night, like Hollis did. Not sure how you get it. Again? yes, in a few months. What they’d tell somebody: The game called me the biggest liar. I say I got you one time too many, apparently.*
 
 > **On Kelsey’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2584,7 +2585,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Kelsey.** “It was fun! Gloria, that’s so nice, you deserve it. I don’t mind that I died, honestly.” Quietly to Mina: “was that ok for you?? sorry if it got weird at the end, I didn’t know it’d be like that” *Relieved it’s over. A bit weird about Caleb. Tired. Holding my phone, checking Mina’s face, then Caleb’s. Keeps quiet: The Caleb “I got you” thing. Seventeen. I keep wondering if any were me. Best bit: Theo checking on me and offering to feed me. Worst bit: Having to pick who got saved, especially Caleb or Hollis. Never understood: What the small writing was, and how “meant it” gets counted. Again? if they made me. What they’d tell somebody: Gloria won and told everybody to come eat. That was nice.*
+**Kelsey.** “It was fun! Gloria, that’s so nice, you deserve it. I don’t mind that I died, honestly.” Just to Mina: “was that ok for you?? sorry if it got weird at the end, I didn’t know it’d be like that” *Relieved it’s over. A bit weird about Caleb. Tired. Holding my phone, checking Mina’s face, then Caleb’s. Keeps quiet: The Caleb “I got you” thing. Seventeen. I keep wondering if any were me. Best bit: Theo checking on me and offering to feed me. Worst bit: Having to pick who got saved, especially Caleb or Hollis. Never understood: What the small writing was, and how “meant it” gets counted. Asked what the Knife does and how you get it: I don’t really know. Somebody dies every night, I think that’s part of it? I never got it. Again? if they made me. What they’d tell somebody: Gloria won and told everybody to come eat. That was nice.*
 
 > **On Tasha’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2593,7 +2594,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Tasha.** “It was good! I was dead on day one and still opened it twenty times, so. Oh, so that’s how we’re doing it, Gloria.” “Congrats, Mom. I’m coming to eat.” Quietly to Ren: “so who were the three you told. I’m not even mad.” *Kinda flat. Out day one. But I saved Dom and that was fun. Holding my dying phone, thumb over See what everybody did. Keeps quiet: Going out day one stung. I wanted somebody to pick me. Best bit: Saving Dom at the finale. And Caleb getting put on blast. Worst bit: Being out on day one and just watching for twelve days. Never understood: The two people thing with Ren and Nadia. Never really got it. Again? yes, in a few months. What they’d tell somebody: My coworker’s friend group played this and somebody’s mom beat everybody.*
+**Tasha.** “It was good! I was dead on day one and still opened it twenty times, so. Oh, so that’s how we’re doing it, Gloria.” “Congrats, Mom. I’m coming to eat.” Just to Ren: “so who were the three you told. I’m not even mad.” *Kinda flat. Out day one. But I saved Dom and that was fun. Holding my dying phone, thumb over See what everybody did. Keeps quiet: Going out day one stung. I wanted somebody to pick me. Best bit: Saving Dom at the finale. And Caleb getting put on blast. Worst bit: Being out on day one and just watching for twelve days. Never understood: The two people thing with Ren and Nadia. Never really got it. Asked what the Knife does and how you get it: Somebody gets it and they can cut a person out. Dom had it, used it on Theo, I think. Not sure how you get it. Again? yes, in a few months. What they’d tell somebody: My coworker’s friend group played this and somebody’s mom beat everybody.*
 
 > **On Dom’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2603,7 +2604,7 @@ The same twenty, one cut a night at eight.
 > Your ghosts were Simone.  
 > `See what everybody did` `Again`  
 
-**Dom.** “FOUR. Put that on my tombstone. Four votes, and I want all four of you to know you’re my real family.” “Gloria, objection. I’m beautiful. But nah, you got it. Twenty-six times I opened that thing, T.” Quietly to Imani: “u got me. i got u. for real tho, not the game one” *Buzzed, fine with losing. A little weird about Imani being on that list with me. Keeps quiet: Cutting Theo and Kelsey bugged me more than I’m letting on. Best bit: Theo leaving it to me. Leftovers are mine. Worst bit: Cutting Kelsey after she said no hard feelings with a heart. Then she was nice about it. Never understood: The raccoon. And what all the small writing was. Again? yes, right now. What they’d tell somebody: I made the final with my wife and my best friend, told both I got them, and lost to Gloria.*
+**Dom.** “FOUR. Put that on my tombstone. Four votes, and I want all four of you to know you’re my real family.” “Gloria, objection. I’m beautiful. But nah, you got it. Twenty-six times I opened that thing, T.” Just to Imani: “u got me. i got u. for real tho, not the game one” *Buzzed, fine with losing. A little weird about Imani being on that list with me. Keeps quiet: Cutting Theo and Kelsey bugged me more than I’m letting on. Best bit: Theo leaving it to me. Leftovers are mine. Worst bit: Cutting Kelsey after she said no hard feelings with a heart. Then she was nice about it. Never understood: The raccoon. And what all the small writing was. Asked what the Knife does and how you get it: You grab it when somebody leaves it or tells you to, and then you cut somebody out with it. Again? yes, right now. What they’d tell somebody: I made the final with my wife and my best friend, told both I got them, and lost to Gloria.*
 
 > **On Odell’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2612,7 +2613,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Odell.** “was good.” *Fine. A little looked at, with that “never lied” thing. Keeps quiet: Liked it a lot. Opened it 21 times. Best bit: Watching people after I was out. Theo cutting Imani and her just saying mm-hm. Worst bit: Being put on the screen at the end. Otherwise the daily tap. Never understood: Raccoon. Still not sure what that was for. Again? yes, in a few months.*
+**Odell.** “was good.” *Fine. A little looked at, with that “never lied” thing. Keeps quiet: Liked it a lot. Opened it 21 times. Best bit: Watching people after I was out. Theo cutting Imani and her just saying mm-hm. Worst bit: Being put on the screen at the end. Otherwise the daily tap. Never understood: Raccoon. Still not sure what that was for. Asked what the Knife does and how you get it: Cuts somebody out. Dom cut Kelsey, Gloria cut Ty. Don’t know how you get it. Again? yes, in a few months.*
 
 > **On Mina’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2621,7 +2622,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Mina.** “It was really fun, thank you for including me! Congrats Gloria, your mom is amazing.” *Warm, a bit shy. Glad I was in it, stung that Gloria’s on the liar list too. Keeps quiet: I opened it 26 times. And I’m not sure I’m invited to eat. Best bit: Theo including me right at the start. Worst bit: Six people saying “I got you” and only one meaning it. Never understood: Who Dot is. And what the deal is with Caleb and Kelsey. Again? yes, right now. What they’d tell somebody: I played this game with Kelsey’s friends and someone’s mom beat everybody.*
+**Mina.** “It was really fun, thank you for including me! Congrats Gloria, your mom is amazing.” *Warm, a bit shy. Glad I was in it, stung that Gloria’s on the liar list too. Keeps quiet: I opened it 26 times. And I’m not sure I’m invited to eat. Best bit: Theo including me right at the start. Worst bit: Six people saying “I got you” and only one meaning it. Never understood: Who Dot is. And what the deal is with Caleb and Kelsey. Asked what the Knife does and how you get it: I don’t really know. I don’t think I ever got one or caught how you do. Again? yes, right now. What they’d tell somebody: I played this game with Kelsey’s friends and someone’s mom beat everybody.*
 
 > **On Bea’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2630,7 +2631,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Bea.** “it was ok” “mom you literally lied to hollis. that’s crazy” *Kinda annoyed mom won. also a little proud. mostly done. On my phone, half scrolling the results, not looking at theo. Keeps quiet: i opened it 24 times. i actually wanted to see how it ended. Best bit: finding out mom is actually a liar. Worst bit: being dead at the very end and just voting. Never understood: nothing. Again? yes, in a few months. What they’d tell somebody: my mom won a lying game. by a lot.*
+**Bea.** “it was ok” “mom you literally lied to hollis. that’s crazy” *Kinda annoyed mom won. also a little proud. mostly done. On my phone, half scrolling the results, not looking at theo. Keeps quiet: i opened it 24 times. i actually wanted to see how it ended. Best bit: finding out mom is actually a liar. Worst bit: being dead at the very end and just voting. Never understood: nothing. Asked what the Knife does and how you get it: whoever has it has to cut somebody. mom had it at the end and it was me or ty. not sure how you get it. Again? yes, in a few months. What they’d tell somebody: my mom won a lying game. by a lot.*
 
 > **On Jonah’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2639,7 +2640,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Jonah.** “it was good. I literally called it, I told mom to cut Ty. trust.” “dom you got robbed tho” Quietly to Dom: “bro 14 to 4 is crazy. you played it way better fr” *Kinda salty I was out day 5. But I called Ty getting cut. Thumbs on phone, watching battery, checking if Dom replies. Keeps quiet: Opened it 23 times after I was dead. Wanted to last longer. Best bit: Gloria cutting Ty like I told her. Worst bit: Being dead from day 5 just watching. Eight more days of that. Never understood: nothing. Again? yes, right now. What they’d tell somebody: My mom won the whole thing and I basically coached her.*
+**Jonah.** “it was good. I literally called it, I told mom to cut Ty. trust.” “dom you got robbed tho” Just to Dom: “bro 14 to 4 is crazy. you played it way better fr” *Kinda salty I was out day 5. But I called Ty getting cut. Thumbs on phone, watching battery, checking if Dom replies. Keeps quiet: Opened it 23 times after I was dead. Wanted to last longer. Best bit: Gloria cutting Ty like I told her. Worst bit: Being dead from day 5 just watching. Eight more days of that. Never understood: nothing. Asked what the Knife does and how you get it: Somebody who’s up gets it and cuts somebody. Think you get it by being one of the people up. Again? yes, right now. What they’d tell somebody: My mom won the whole thing and I basically coached her.*
 
 > **On Nadia’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2648,7 +2649,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Nadia.** “fun. i died on day 8 and still checked it like a chart. Gloria you earned it, nobody’s dying so i had a great time” *Amused, a bit tired. Fine about being dead. Thumbing the screen, half reading, lying on the couch. Keeps quiet: Kind of wish Dom had won. Didn’t read the rest of the small print. Best bit: Kelsey outing me with her dying words. Yep. Also the raccoon. Worst bit: Being dead for the last five days, mostly just looking. Never understood: What the Knife actually did, and how my save counted while dead. Again? yes, in a few months. What they’d tell somebody: A guy named Caleb said “I got you” 46 times. Meant it 17.*
+**Nadia.** “fun. i died on day 8 and still checked it like a chart. Gloria you earned it, nobody’s dying so i had a great time” *Amused, a bit tired. Fine about being dead. Thumbing the screen, half reading, lying on the couch. Keeps quiet: Kind of wish Dom had won. Didn’t read the rest of the small print. Best bit: Kelsey outing me with her dying words. Yep. Also the raccoon. Worst bit: Being dead for the last five days, mostly just looking. Never understood: What the Knife actually did, and how my save counted while dead. Asked what the Knife does and how you get it: Some thing you had to do before 8, before the raccoon reads names. I think it gets somebody cut. Again? yes, in a few months. What they’d tell somebody: A guy named Caleb said “I got you” 46 times. Meant it 17.*
 
 > **On Gloria’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2657,7 +2658,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Gloria.** “‘Gloria wins. No hard feelings.’ Ha! I loved it, honey. I was nice to everybody and it worked. Now who’s coming Sunday, Hollis is, Tasha is.” *Tickled. I won. And everybody’s talking to everybody. Keeps quiet: Theo cutting Imani and me beating him. Also I’m calling my sister. Best bit: My kids came through, and I got to keep Hollis. Worst bit: Picking between Theo and Bea. I don’t care to do that twice. Never understood: All those ready-made lines. Did they type those or did the phone? Again? yes, right now. What they’d tell somebody: I beat my own son at his own game. Fourteen to four.*
+**Gloria.** “‘Gloria wins. No hard feelings.’ Ha! I loved it, honey. I was nice to everybody and it worked. Now who’s coming Sunday, Hollis is, Tasha is.” *Tickled. I won. And everybody’s talking to everybody. Keeps quiet: Theo cutting Imani and me beating him. Also I’m calling my sister. Best bit: My kids came through, and I got to keep Hollis. Worst bit: Picking between Theo and Bea. I don’t care to do that twice. Never understood: All those ready-made lines. Did they type those or did the phone? Asked what the Knife does and how you get it: Knife? I don’t know about any knife. Nobody handed me one. Again? yes, right now. What they’d tell somebody: I beat my own son at his own game. Fourteen to four.*
 
 > **On Hollis’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2666,7 +2667,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Hollis.** “Now that was a time. Theo cut me and owes me pie, and I want it. Gloria, Dot would’ve cleaned you all out, but you did alright.” Quietly to Theo: “glad you asked me in kid. we still doing something at eight?” *Good. Little sleepy. Sorry it’s over, nights’ll be quiet. Holding the old phone at arm’s length, beer in other hand. Keeps quiet: Don’t know what I’ll do at eight o’clock now. Best bit: Saving Theo. Boy worries just like Ray. Worst bit: Getting cut and then mostly waiting around. Never understood: That knife business. Who had it and why it kept moving. Again? yes, right now. What they’d tell somebody: Played a raccoon game with Ray’s... with Theo and them. Gloria won and she’s feeding me Sunday.*
+**Hollis.** “Now that was a time. Theo cut me and owes me pie, and I want it. Gloria, Dot would’ve cleaned you all out, but you did alright.” Just to Theo: “glad you asked me in kid. we still doing something at eight?” *Good. Little sleepy. Sorry it’s over, nights’ll be quiet. Holding the old phone at arm’s length, beer in other hand. Keeps quiet: Don’t know what I’ll do at eight o’clock now. Best bit: Saving Theo. Boy worries just like Ray. Worst bit: Getting cut and then mostly waiting around. Never understood: That knife business. Who had it and why it kept moving. Asked what the Knife does and how you get it: Somebody gets holding it and picks which of two people goes. Gloria had it, then Theo. I don’t know how you get it. Again? yes, right now. What they’d tell somebody: Played a raccoon game with Ray’s... with Theo and them. Gloria won and she’s feeding me Sunday.*
 
 > **On Greg’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2675,7 +2676,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Greg.** “Loved it, team. Love the energy. Gloria, huge. Not as your boss, just as Greg, I had a blast.” *Good, honestly. Little stung Theo’s on that list of people I didn’t back. Thumbing the big iPhone, swiping away notifications, grinning at Theo. Keeps quiet: Told Theo I got you and didn’t. Also out day 3, still checking constantly. Best bit: Theo asking me to save one at 8. Felt like I was on the team. Worst bit: Getting knocked out on day 3. Of thirteen. Never understood: How the Knife works, and why it says I didn’t have Theo’s back. Again? yes, right now. What they’d tell somebody: My kitchen manager’s mom was in it and a lady named Gloria cleaned up.*
+**Greg.** “Loved it, team. Love the energy. Gloria, huge. Not as your boss, just as Greg, I had a blast.” *Good, honestly. Little stung Theo’s on that list of people I didn’t back. Thumbing the big iPhone, swiping away notifications, grinning at Theo. Keeps quiet: Told Theo I got you and didn’t. Also out day 3, still checking constantly. Best bit: Theo asking me to save one at 8. Felt like I was on the team. Worst bit: Getting knocked out on day 3. Of thirteen. Never understood: How the Knife works, and why it says I didn’t have Theo’s back. Asked what the Knife does and how you get it: Somebody gets it, Theo had it, and then someone goes that night. Don’t know how you get it. Again? yes, right now. What they’d tell somebody: My kitchen manager’s mom was in it and a lady named Gloria cleaned up.*
 
 > **On Ty’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2684,7 +2685,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Ty.** “yooo that was fun. Gloria!! his MOM. I saved her right? say less” *Good, kinda warm. Theo asked me stuff. I got invited. Holding phone, it’s about to die, looking at Theo. Best bit: Theo asking somebody to save him and I actually did it. Worst bit: being dead for a bit, didn’t really notice tho. Never understood: what the raccoon thing was, and if Theo’s mom is actually his mom. Again? yes, right now. What they’d tell somebody: Theo’s mom won and there’s pie.*
+**Ty.** “yooo that was fun. Gloria!! his MOM. I saved her right? say less” *Good, kinda warm. Theo asked me stuff. I got invited. Holding phone, it’s about to die, looking at Theo. Best bit: Theo asking somebody to save him and I actually did it. Worst bit: being dead for a bit, didn’t really notice tho. Never understood: what the raccoon thing was, and if Theo’s mom is actually his mom. Asked what the Knife does and how you get it: wait what knife? don’t think I had one. Again? yes, right now. What they’d tell somebody: Theo’s mom won and there’s pie.*
 
 > **On Simone’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2693,7 +2694,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Simone.** “okay so in my confessional I’d say Gloria earned it. I picked her. Ren, we’re still talking though.” “Theo it was so good. I have notes. When are we doing it again.” Quietly to Ren: “you told me ‘i got you’ and saved Theo 😂 respect honestly. next time you’re with me from day one” *Wired, a little salty I went out day 9. Happy for Gloria. Keeps quiet: I told Dom I had him and picked Gloria. Also Ren stung more than I’m saying. Best bit: My last words exposing Ren. People actually saw it. Worst bit: Being dead from day 9, just watching with no huge move to my name. Never understood: How two of my five faked it without me clocking it. And how Odell never lied once. Again? yes, right now. What they’d tell somebody: Caleb said “I got you” 46 times and meant it 17. Forty-six.*
+**Simone.** “okay so in my confessional I’d say Gloria earned it. I picked her. Ren, we’re still talking though.” “Theo it was so good. I have notes. When are we doing it again.” Just to Ren: “you told me ‘i got you’ and saved Theo 😂 respect honestly. next time you’re with me from day one” *Wired, a little salty I went out day 9. Happy for Gloria. Keeps quiet: I told Dom I had him and picked Gloria. Also Ren stung more than I’m saying. Best bit: My last words exposing Ren. People actually saw it. Worst bit: Being dead from day 9, just watching with no huge move to my name. Never understood: How two of my five faked it without me clocking it. And how Odell never lied once. Asked what the Knife does and how you get it: Somebody holds it, Theo had it and it was me or Bea. I think it kills someone. Not totally sure how you get it. Again? yes, right now. What they’d tell somebody: Caleb said “I got you” 46 times and meant it 17. Forty-six.*
 
 > **On Imani’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2702,7 +2703,7 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Imani.** “that was nice. good for Gloria.” *Fine. Feet up. A bit smug Dom lost. Feet on the couch, phone on my belly. Keeps quiet: I liked that Dom lost, and Theo cutting me still stings a little. Best bit: Seeing Dom get 4. Worst bit: Theo cutting me right after I saved him. Never understood: nothing. Again? yes, in a few months. What they’d tell somebody: Dom told everyone he was pregnant to get saved, and still lost.*
+**Imani.** “that was nice. good for Gloria.” *Fine. Feet up. A bit smug Dom lost. Feet on the couch, phone on my belly. Keeps quiet: I liked that Dom lost, and Theo cutting me still stings a little. Best bit: Seeing Dom get 4. Worst bit: Theo cutting me right after I saved him. Never understood: nothing. Asked what the Knife does and how you get it: You cut somebody and they’re out, or you save one. Whoever’s up gets to do it, I think. Again? yes, in a few months. What they’d tell somebody: Dom told everyone he was pregnant to get saved, and still lost.*
 
 > **On Lorna’s phone**  
 > Gloria wins. No hard feelings.  
@@ -2711,4 +2712,4 @@ The same twenty, one cut a night at eight.
 > Never lied once: Odell. Suspicious.  
 > `See what everybody did` `Again`  
 
-**Lorna.** “just parked. it was good, something to look at at the truck stops. gloria you earned it even if I did save you” *Glad for Gloria. Little flat, I’ve been dead a week. Ready to eat. Parked in the cab, talking into the phone, eating jerky. Keeps quiet: That I liked it more than I’d say, and I’ll miss checking it. Best bit: Saving Gloria, because she half raised me. Worst bit: After I got cut on day 6, mostly just picking and waiting. Never understood: How the saves added up to 14. And who had the Knife when. Again? yes, in a few months. What they’d tell somebody: My aunt beat the whole family at a knife game, and my cousin cut his pregnant relative.*
+**Lorna.** “just parked. it was good, something to look at at the truck stops. gloria you earned it even if I did save you” *Glad for Gloria. Little flat, I’ve been dead a week. Ready to eat. Parked in the cab, talking into the phone, eating jerky. Keeps quiet: That I liked it more than I’d say, and I’ll miss checking it. Best bit: Saving Gloria, because she half raised me. Worst bit: After I got cut on day 6, mostly just picking and waiting. Never understood: How the saves added up to 14. And who had the Knife when. Asked what the Knife does and how you get it: Somebody gets it for the night and cuts one person out. Imani had it once. Not sure how you get it. Again? yes, in a few months. What they’d tell somebody: My aunt beat the whole family at a knife game, and my cousin cut his pregnant relative.*

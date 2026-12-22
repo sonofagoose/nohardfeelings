@@ -136,7 +136,7 @@ Dom, Imani and Odell.
 > Dom or Odell. You’re dead, so it’s up to you.  
 > `Tell Dom I got you` `Tell Odell I got you` `Save Dom` `Save Odell`  
 
-**Imani.** “Dominic. The raccoon.” Quietly to Dom: “mm-hm. I got you.” **[saves Odell, says “I got you” to Dom]** *Feet up, a bit smug. Dom’s begging. Keeps quiet: I’m saving Odell.*
+**Imani.** “Dominic. The raccoon.” Just to Dom: “mm-hm. I got you.” **[saves Odell, says “I got you” to Dom]** *Feet up, a bit smug. Dom’s begging. Keeps quiet: I’m saving Odell.*
 
 - 7:34 PM Dom 0, Odell 1. Told “I got you”: Dom 1, Odell 0. 
   - What really happened: Imani saved Odell, after telling Dom “I got you”.
@@ -152,7 +152,7 @@ Dom, Imani and Odell.
 > Never lied once: Odell. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Odell.** “hm.” *Good. Bit looked at. Keeps quiet: Liked winning. Liked it more than I’d say. Best bit: Imani going “Dominic. The raccoon.” Worst bit: Everybody’s phone saying my name. Never understood: The saves. And what the Knife was. Again? yes, some other night. What they’d tell somebody: Dom said he got me. He didn’t.*
+**Odell.** “hm.” *Good. Bit looked at. Keeps quiet: Liked winning. Liked it more than I’d say. Best bit: Imani going “Dominic. The raccoon.” Worst bit: Everybody’s phone saying my name. Never understood: The saves. And what the Knife was. Asked what the Knife does and how you get it: Don’t know. Didn’t catch it. Again? yes, some other night. What they’d tell somebody: Dom said he got me. He didn’t.*
 
 > **On Imani’s phone**  
 > Odell wins. No hard feelings.  
@@ -161,7 +161,7 @@ Dom, Imani and Odell.
 > Never lied once: Odell. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Imani.** “Dominic. You said you would never take the knife.” “Okay, hit see what everybody did. Then ice cream.” *Kind of annoyed I didn’t pick Dom. Mostly amused. Ankles hurt. Feet on the chair, scrolling, looking for Dom’s name. Best bit: Leaving Dom sitting there when he asked me to save him. Worst bit: All the small writing. Never understood: The knife, mostly. And why never lying is suspicious. Again? yes, some other night. What they’d tell somebody: Dom swore up and down about that knife, and Odell won.*
+**Imani.** “Dominic. You said you would never take the knife.” “Okay, hit see what everybody did. Then ice cream.” *Kind of annoyed I didn’t pick Dom. Mostly amused. Ankles hurt. Feet on the chair, scrolling, looking for Dom’s name. Best bit: Leaving Dom sitting there when he asked me to save him. Worst bit: All the small writing. Never understood: The knife, mostly. And why never lying is suspicious. Asked what the Knife does and how you get it: Something you take that’s bad news for somebody. Dom swore he wouldn’t. I don’t know how you get it. Again? yes, some other night. What they’d tell somebody: Dom swore up and down about that knife, and Odell won.*
 
 > **On Dom’s phone**  
 > Odell wins. No hard feelings.  
@@ -170,4 +170,4 @@ Dom, Imani and Odell.
 > Never lied once: Odell. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Dom.** “‘I got you. Emotionally.’ Put that on my tombstone. My own wife.” “Run it back. Odell, you don’t get to be quiet AND win.” Quietly to Imani: “emotionally?? you’re carrying my child” *Good. A little robbed. Mostly beers and happy. Best bit: Imani going “Dominic” in the full-name voice. Worst bit: Thought she picked me, then the phone says Odell. Never understood: How Odell won if Imani said my name. What the saves number is. Again? yes, right now. What they’d tell somebody: My wife had my back “emotionally” and Odell won. Theo’s gonna hear about it.*
+**Dom.** “‘I got you. Emotionally.’ Put that on my tombstone. My own wife.” “Run it back. Odell, you don’t get to be quiet AND win.” Just to Imani: “emotionally?? you’re carrying my child” *Good. A little robbed. Mostly beers and happy. Best bit: Imani going “Dominic” in the full-name voice. Worst bit: Thought she picked me, then the phone says Odell. Never understood: How Odell won if Imani said my name. What the saves number is. Asked what the Knife does and how you get it: I grabbed it even though Odell said he’d leave it. I think it gets you in trouble or kills people. Not sure. Again? yes, right now. What they’d tell somebody: My wife had my back “emotionally” and Odell won. Theo’s gonna hear about it.*

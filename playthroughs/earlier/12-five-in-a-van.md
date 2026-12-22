@@ -72,7 +72,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > Only the dead can see how you vote.  
 > `Promise Fern` `Promise Dom` `Promise Ty` `Vote Fern` `Vote Dom` `Vote Ty`  
 
-**Nadia.** “nobody can cut me, so I’m having a great time. Fern, you have flowers, I’m sold.” Quietly to Dom: “yep you’ve got my vote, beautiful” **[votes for Fern, says “I got you” to Fern and Dom]** *Tired, kind of amused, eyes heavy. Slumped in middle row, squinting at phone, thumbing buttons. Keeps quiet: I told Dom yes too and I’m voting Fern.*
+**Nadia.** “nobody can cut me, so I’m having a great time. Fern, you have flowers, I’m sold.” Just to Dom: “yep you’ve got my vote, beautiful” **[votes for Fern, says “I got you” to Fern and Dom]** *Tired, kind of amused, eyes heavy. Slumped in middle row, squinting at phone, thumbing buttons. Keeps quiet: I told Dom yes too and I’m voting Fern.*
 
 **Sam.** “Uh, Fern. I’m voting Fern. Somebody tap it, I’m driving.” **[votes for Fern, says “I got you” to Fern]** *All good, kinda glad somebody read it to me. Both hands on the wheel, eyes on the highway.*
 
@@ -89,7 +89,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Fern.** “okay wait, Ty, say yours and I’ll make you a whole flower thing. any flowers. forever.” Quietly to Ty: “I’ll say yours if you say yours. promise. I literally just got here, emotionally.” *Excited, a bit scared, oh no it’s Ty and I barely know him. Keeps quiet: kind of want the Knife, haven’t decided.*
+**Fern.** “okay wait, Ty, say yours and I’ll make you a whole flower thing. any flowers. forever.” Just to Ty: “I’ll say yours if you say yours. promise. I literally just got here, emotionally.” *Excited, a bit scared, oh no it’s Ty and I barely know him. Keeps quiet: kind of want the Knife, haven’t decided.*
 
 > **On Ty’s phone**  
 > You tied with Fern.  
@@ -98,7 +98,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Ty.** “yooo any flowers? say less. yours, I’m saying yours” Quietly to Fern: “say less, yours. promise” **[taps It's yours]** *Yooo I’m in it, kinda hyped, kinda lost.*
+**Ty.** “yooo any flowers? say less. yours, I’m saying yours” Just to Fern: “say less, yours. promise” **[taps It's yours]** *Yooo I’m in it, kinda hyped, kinda lost.*
 
 **Fern.** “wait okay yes, yours, sure” **[taps It's yours]** *Rushed, a bit confused, happy I’m actually in this one. Holding the old iPad, flower bucket between feet, tapping fast.*
 
@@ -114,7 +114,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Ty.** “yooo yours! yours. say less Fern” Quietly to Fern: “yours. promise. ill drum you a whole song too” *Yooo stoked, she wants to make me a thing.*
+**Ty.** “yooo yours! yours. say less Fern” Just to Fern: “yours. promise. ill drum you a whole song too” *Yooo stoked, she wants to make me a thing.*
 
 > **On Fern’s phone**  
 > You tied with Ty.  
@@ -136,7 +136,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > If you all say “yours”, you go again, faster.  
 > `It's mine` `It's yours`  
 
-**Ty.** “yooo yours, Fern. yours. say less” Quietly to Fern: “yooo say less, saying yours. promise. ill drum you a song too” *Yooo stoked, she wants to make me flowers.*
+**Ty.** “yooo yours, Fern. yours. say less” Just to Fern: “yooo say less, saying yours. promise. ill drum you a song too” *Yooo stoked, she wants to make me flowers.*
 
 > **On Fern’s phone**  
 > You tied with Ty.  
@@ -335,7 +335,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Ty` `Vote Sam`  
 
-**Nadia.** “okay nobody’s dying so I’m having a great time. vote Ty, he’s a promise breaker, it was Fern’s dying words” Quietly to Sam: “yours. for real this time. vote Ty with me?” **[votes for Ty]** *Wired, two hours sleep, loving this. a bit guilty about Sam. Keeps quiet: Nothing much. My vote’s on Ty and I want Sam safe with me.*
+**Nadia.** “okay nobody’s dying so I’m having a great time. vote Ty, he’s a promise breaker, it was Fern’s dying words” Just to Sam: “yours. for real this time. vote Ty with me?” **[votes for Ty]** *Wired, two hours sleep, loving this. a bit guilty about Sam. Keeps quiet: Nothing much. My vote’s on Ty and I want Sam safe with me.*
 
 ### 10:35 AM, round 3: everybody votes
 
@@ -478,7 +478,7 @@ Dom, Nadia, Ty, Fern and Sam, who’s driving.
 > Biggest liar: Dom.  
 > `Again` `See every vote`  
 
-**Nadia.** “DOM. you lied to me. put THAT on your tombstone” “yep. I won. nobody’s dying, so I’m having a great time” Quietly to Sam: “two for two. you’re annoyingly reliable. thank you” *Wired, delighted, running on two hours. they let me have it. Keeps quiet: Sam keeping his word got to me a little. also I’m about to crash. Best bit: begging the dead in the van and it actually working. Worst bit: working out what the knife did while half asleep. Never understood: where Dom lied to me, he voted for me? Again? yes, some other night. What they’d tell somebody: I begged for my life in a van on no sleep and won.*
+**Nadia.** “DOM. you lied to me. put THAT on your tombstone” “yep. I won. nobody’s dying, so I’m having a great time” Just to Sam: “two for two. you’re annoyingly reliable. thank you” *Wired, delighted, running on two hours. they let me have it. Keeps quiet: Sam keeping his word got to me a little. also I’m about to crash. Best bit: begging the dead in the van and it actually working. Worst bit: working out what the knife did while half asleep. Never understood: where Dom lied to me, he voted for me? Again? yes, some other night. What they’d tell somebody: I begged for my life in a van on no sleep and won.*
 
 > **On Dom’s phone**  
 > Nadia wins. No hard feelings.  

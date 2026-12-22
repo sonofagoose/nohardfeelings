@@ -7,6 +7,7 @@ Bernie turns fifty. Eight people, and Anil late.
 **What it showed**
 
 - Hardly anybody understood saving the raccoon at the end. The three-way last vote is the muddle and the floor’s the clear bit, so the vote’s gone.
+- All nine were asked how you get the Knife, and not one of them could say. It was on every phone, every round, in the small words. Now somebody reads it out loud before the first round, and every count ends with it in the big ones: “Nell got the most saves, so Nell gets the Knife.”
 
 *Every person here was played by a separate mind that only knew what that person would know. They’re made up, and so is the evening. [How these were played](../README.md).*
 
@@ -33,7 +34,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Bernie.** “Fire you? Baby, it’s my birthday, I’ll fire you Tuesday. KNOT, like a knot? Everybody get your phones, excuse me, I do NOT lose!” *Tickled. Birthday, crown, a game. I’m winning this. Stuck on: Didn’t read the small print. Had to hold the phone out to see the code box.*
 
-**Rosa.** “Marcus, slower with the address, I have two hands.” “K-N-O-T. Okay, I’m in... I think.” Quietly to Tova: “(signing) Game on your phone. Code K-N-O-T. It’s called No Hard Feelings. Marcus says it explains itself.” *Tired. Off the clock, supposedly. Kind of want to actually play this one. Signing to Tova, checking her screen, then typing Rosa on small phone. Stuck on: Joined last because I was getting Tova the code first. Small screen, noisy room. In or out? in, to be nice.*
+**Rosa.** “Marcus, slower with the address, I have two hands.” “K-N-O-T. Okay, I’m in... I think.” Just to Tova: “(signing) Game on your phone. Code K-N-O-T. It’s called No Hard Feelings. Marcus says it explains itself.” *Tired. Off the clock, supposedly. Kind of want to actually play this one. Signing to Tova, checking her screen, then typing Rosa on small phone. Stuck on: Joined last because I was getting Tova the code first. Small screen, noisy room. In or out? in, to be nice.*
 
 - 6:54 PM Round 1. 8 still in. Names: Rosa, Nell and Winnie.
 
@@ -56,7 +57,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Marcus.** “Okay, I got a raccoon. Phones up, everybody see a raccoon? Bernie, you got your raccoon?” *Amused, a bit rushed. Glad everybody’s actually in.*
 
-**Rosa.** “One at a time, please. Tova, it’s K-N-O-T, and Dash wants to know lying how.” Quietly to Tova: “(signing) Did you get the raccoon? He works for the dead, apparently.” *Little amused. Tired, already relaying everyone. Want to look at my own screen. Signing the table chatter to Tova, small phone in one hand.*
+**Rosa.** “One at a time, please. Tova, it’s K-N-O-T, and Dash wants to know lying how.” Just to Tova: “(signing) Did you get the raccoon? He works for the dead, apparently.” *Little amused. Tired, already relaying everyone. Want to look at my own screen. Signing the table chatter to Tova, small phone in one hand.*
 
 **Bernie.** “EXCUSE me, why is there a raccoon looking at me on my birthday? He works for the DEAD?” “Nobody’s dead, I’m fifty, hon, not gone. Okay. Okay!” *Delighted, loud, a bit lost on the rules. It’s my birthday. Keeps quiet: I don’t really know what we’re doing yet.*
 
@@ -68,7 +69,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Rosa I got you` `Tell Nell I got you` `Save Rosa` `Save Nell`  
 
-**Winnie.** “Wait, I’m up? Okay. That’s a hold, not a stop.” Quietly to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *A bit put on the spot. I just got here, on my one night. Keeps quiet: I’d really like to stay in this.*
+**Winnie.** “Wait, I’m up? Okay. That’s a hold, not a stop.” Just to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *A bit put on the spot. I just got here, on my one night. Keeps quiet: I’d really like to stay in this.*
 
 > **On Nell’s phone**  
 > You’re up. Get saved or get cut.  
@@ -94,15 +95,15 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Rosa I got you` `Tell Nell I got you` `Tell Winnie I got you` `Save Rosa` `Save Nell` `Save Winnie`  
 
-**Bernie.** “Rosa, honey, I got you! Nell, I got you too, don’t give me that face!” Quietly to Winnie: “I got you, hon.” **[saves Rosa, says “I got you” to Rosa and Nell and Winnie]** *Excited. Birthday queen, and I’m a little sore the raccoon skipped me. Keeps quiet: I told all three. I’m only saving Rosa.*
+**Bernie.** “Rosa, honey, I got you! Nell, I got you too, don’t give me that face!” Just to Winnie: “I got you, hon.” **[saves Rosa, says “I got you” to Rosa and Nell and Winnie]** *Excited. Birthday queen, and I’m a little sore the raccoon skipped me. Keeps quiet: I told all three. I’m only saving Rosa.*
 
-**Jun.** “Okay so it’s free to say. Nell, I got you.” Quietly to Rosa: “I got you.” **[saves Nell, says “I got you” to Nell and Rosa]** *Into it. Slightly annoyed I’m not one of the three. Keeps quiet: I’m saving Nell, not Rosa.*
+**Jun.** “Okay so it’s free to say. Nell, I got you.” Just to Rosa: “I got you.” **[saves Nell, says “I got you” to Nell and Rosa]** *Into it. Slightly annoyed I’m not one of the three. Keeps quiet: I’m saving Nell, not Rosa.*
 
-**Tova.** “Wait. What raccoon? Say it to my face.” Quietly to Rosa: “(signing) I got you. Obviously. Useless or not.” **[saves Rosa, says “I got you” to Rosa]** *Bit lost, but Rosa’s in it, so I’m in. Want the raccoon joke. Tapping Save Rosa, then watching Nell’s mouth.*
+**Tova.** “Wait. What raccoon? Say it to my face.” Just to Rosa: “(signing) I got you. Obviously. Useless or not.” **[saves Rosa, says “I got you” to Rosa]** *Bit lost, but Rosa’s in it, so I’m in. Want the raccoon joke. Tapping Save Rosa, then watching Nell’s mouth.*
 
-**Marcus.** “Alright team, raccoon has spoken. Bernie, you’re doing great. Phones up, vote for somebody.” Quietly to Winnie: “I got you.” **[saves Nell, says “I got you” to Winnie]** *A bit lost but pleased everybody’s in. Stuck, my wife’s one of the three. Squinting at buttons, tapping Save Nell, watching for the waiter. Keeps quiet: Told Winnie I got her, but I’m saving Nell.*
+**Marcus.** “Alright team, raccoon has spoken. Bernie, you’re doing great. Phones up, vote for somebody.” Just to Winnie: “I got you.” **[saves Nell, says “I got you” to Winnie]** *A bit lost but pleased everybody’s in. Stuck, my wife’s one of the three. Squinting at buttons, tapping Save Nell, watching for the waiter. Keeps quiet: Told Winnie I got her, but I’m saving Nell.*
 
-**Dash.** “okay but hypothetically, if I say I got you, do I get to know something? Nell, I got you.” Quietly to Rosa: “I got you.” **[saves Rosa, says “I got you” to Nell and Rosa]** *Nosy, a bit left out, kind of enjoying it. Leaning over Rosa’s phone, then Winnie’s. Screenshotting mine. Keeps quiet: I told both Nell and Rosa. Saving Rosa. Also peeking at Winnie’s screen.*
+**Dash.** “okay but hypothetically, if I say I got you, do I get to know something? Nell, I got you.” Just to Rosa: “I got you.” **[saves Rosa, says “I got you” to Nell and Rosa]** *Nosy, a bit left out, kind of enjoying it. Leaning over Rosa’s phone, then Winnie’s. Screenshotting mine. Keeps quiet: I told both Nell and Rosa. Saving Rosa. Also peeking at Winnie’s screen.*
 
 - 6:59 PM Rosa 3, Nell 4, Winnie 1. Told “I got you”: Rosa 4, Nell 4, Winnie 3. 
   - What really happened: Rosa saved Nell. Nell tried to save Winnie. Winnie saved Nell. Bernie tried to save Rosa, after telling Nell and Winnie “I got you”. Marcus saved Nell, after telling Winnie “I got you”. Jun saved Nell, after telling Rosa “I got you”. Tova tried to save Rosa. Dash tried to save Rosa, after telling Nell “I got you”.
@@ -128,11 +129,11 @@ Bernie turns fifty. Eight people, and Anil late.
 > Nell got the most saves, so Nell has the Knife. 4 people told you “I got you.” 3 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Rosa.** “Nell, I really did save you. Please don’t cut me, I want to actually play.” Quietly to Tova: “(signing) Nell got the knife. She cuts me or Winnie. I’m begging.” **[presses “Beg for me”]** *Oh no. I saved her, and now I have to beg. Kind of awkward.*
+**Rosa.** “Nell, I really did save you. Please don’t cut me, I want to actually play.” Just to Tova: “(signing) Nell got the knife. She cuts me or Winnie. I’m begging.” **[presses “Beg for me”]** *Oh no. I saved her, and now I have to beg. Kind of awkward.*
 
 **Bernie.** “Nell, hon, it’s my BIRTHDAY, and Rosa works too hard to get cut. I’m just saying! Winnie, I love you, I got you, don’t look at me!” **[presses “Stir it up for me”]** *Thrilled, safe, crowned. Little nervous for my Rosa. Keeps quiet: Told Winnie I got her. I didn’t. Only Rosa got it.*
 
-**Dash.** “ooh Nell. Rosa or Winnie. I’m just saying, I got you both of you. Spiritually.” Quietly to Rosa: “I saved you btw. for real. what did Tova just tell you” **[presses “Stir it up for me”]** *Nosy and kinda thrilled, Nell has to pick and I saved Rosa. Keeps quiet: I told Nell I had her but actually saved Rosa.*
+**Dash.** “ooh Nell. Rosa or Winnie. I’m just saying, I got you both of you. Spiritually.” Just to Rosa: “I saved you btw. for real. what did Tova just tell you” **[presses “Stir it up for me”]** *Nosy and kinda thrilled, Nell has to pick and I saved Rosa. Keeps quiet: I told Nell I had her but actually saved Rosa.*
 
 **Jun**: just watches.
 
@@ -189,11 +190,11 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Dash.** “Ohhh. Marcus. ‘I got you’?” “I’m just saying what everybody’s thinking, that’s cold.” *Delighted. That’s juicy and I’ve got it right on my screen. Keeps quiet: Screenshotted it. Also peeking at Rosa’s phone.*
 
-**Tova.** “Marcus. MARCUS. ‘I got you’?” “Say it to my face. Did you say that to her?” Quietly to Rosa: “(signing) what did Nell say before she cut. what did she REALLY say” *Wait, Marcus? He faces me, I like him. Kind of thrilled, gossip I can read.*
+**Tova.** “Marcus. MARCUS. ‘I got you’?” “Say it to my face. Did you say that to her?” Just to Rosa: “(signing) what did Nell say before she cut. what did she REALLY say” *Wait, Marcus? He faces me, I like him. Kind of thrilled, gossip I can read.*
 
 **Jun.** “Okay so Marcus’s ‘I got you’ is worth zero. Which, it literally says it costs nothing. So that was the correct play.” *Interested. Marcus just got exposed and I want to use it. Keeps quiet: Working out who Nell cuts next, and whether it’s me.*
 
-**Marcus.** “Okay, in my defense... Winnie, I did have you. Spiritually.” “Nell, you were on there, what was I gonna do?” Quietly to Winnie: “sorry cuz. I owe you a drink” *Caught. A bit bad, Winnie finally got out before eleven and I dropped her. Rubbing top of head, laughing, glancing around for the waiter. Keeps quiet: I’d save Nell again. Not sure what I’m supposed to do now.*
+**Marcus.** “Okay, in my defense... Winnie, I did have you. Spiritually.” “Nell, you were on there, what was I gonna do?” Just to Winnie: “sorry cuz. I owe you a drink” *Caught. A bit bad, Winnie finally got out before eleven and I dropped her. Rubbing top of head, laughing, glancing around for the waiter. Keeps quiet: I’d save Nell again. Not sure what I’m supposed to do now.*
 
 **Bernie.** “MARCUS. Excuse me! You told that girl ‘I got you’ and saved Nell? Hand on your heart, mister, explain yourself.” “Winnie, baby, bring it in. Hug, now. You’re still eating, I’m feeding you.” *Delighted and nosy. Marcus, you little liar, on my birthday. Keeps quiet: I told all three I got them too. Only Rosa got it.*
 
@@ -223,7 +224,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Bernie I got you` `Save Marcus` `Save Bernie`  
 
-**Tova.** “Wait, I’m in the trash? Say it to my face. Marcus. You gonna save me?” Quietly to Rosa: “(signing) I saved you, remember. What did Nell say? Save me.” **[saves Bernie, says “I got you” to Marcus]** *Nervous but kind of loving it. Missing what Nell and Jun said. Keeps quiet: I’m saving Bernie, even while telling Marcus I got him.*
+**Tova.** “Wait, I’m in the trash? Say it to my face. Marcus. You gonna save me?” Just to Rosa: “(signing) I saved you, remember. What did Nell say? Save me.” **[saves Bernie, says “I got you” to Marcus]** *Nervous but kind of loving it. Missing what Nell and Jun said. Keeps quiet: I’m saving Bernie, even while telling Marcus I got him.*
 
 ### 7:05 PM, round 2: everybody saves one
 
@@ -233,9 +234,9 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Tova I got you` `Tell Marcus I got you` `Tell Bernie I got you` `Save Tova` `Save Marcus` `Save Bernie`  
 
-**Nell.** “Bernie, I got you. It’s your birthday.” “Marcus. ’Spiritually.’ Mm-hm.” Quietly to Winnie: “I’m sorry. I really thought you were fibbing. I owe you.” **[saves Bernie, says “I got you” to Bernie]** *Guilty about Winnie. A bit annoyed at Marcus. Kind of enjoying watching him squirm. Keeps quiet: Still a little pleased Marcus picked me.*
+**Nell.** “Bernie, I got you. It’s your birthday.” “Marcus. ’Spiritually.’ Mm-hm.” Just to Winnie: “I’m sorry. I really thought you were fibbing. I owe you.” **[saves Bernie, says “I got you” to Bernie]** *Guilty about Winnie. A bit annoyed at Marcus. Kind of enjoying watching him squirm. Keeps quiet: Still a little pleased Marcus picked me.*
 
-**Rosa.** Quietly to Tova: “(signing) She said ‘Sorry, Winnie. I didn’t know, hon.’ I got you.” **[saves Tova, says “I got you” to Tova]** *Tired, pulled both ways, a bit bad for Winnie. Signing to Tova, thumb on Save Tova. Keeps quiet: nothing much, Bernie asked me too and I’m not answering her.*
+**Rosa.** Just to Tova: “(signing) She said ‘Sorry, Winnie. I didn’t know, hon.’ I got you.” **[saves Tova, says “I got you” to Tova]** *Tired, pulled both ways, a bit bad for Winnie. Signing to Tova, thumb on Save Tova. Keeps quiet: nothing much, Bernie asked me too and I’m not answering her.*
 
 > **On Winnie’s phone**  
 > Save one: Tova, Marcus or Bernie.  
@@ -245,9 +246,9 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Winnie.** “It’s fine. Noted. Happy birthday, Bernie, I got you.” **[saves Tova, says “I got you” to Bernie]** *A bit stung still. But I get a say, and Bernie’s hugging me. Keeps quiet: Marcus’s sorry didn’t quite fix it.*
 
-**Dash.** “Bernie I got you. Happy birthday, I’m just saying.” Quietly to Marcus: “i got you man” **[saves Bernie, says “I got you” to Bernie and Marcus]** *Loving this. Marcus is cooked and I saw all of it. Keeps quiet: Told Marcus I got him too. Also peeking at Rosa’s phone.*
+**Dash.** “Bernie I got you. Happy birthday, I’m just saying.” Just to Marcus: “i got you man” **[saves Bernie, says “I got you” to Bernie and Marcus]** *Loving this. Marcus is cooked and I saw all of it. Keeps quiet: Told Marcus I got him too. Also peeking at Rosa’s phone.*
 
-**Jun.** “Okay so ‘I got you’ is free. Mathematically everyone should say it to all three.” Quietly to Tova: “I got you.” Quietly to Bernie: “I got you.” **[saves Tova, says “I got you” to Tova and Bernie]** *Locked in. Kind of pleased there’s an actual decision here. Keeps quiet: Told Bernie I got her too. Only saving Tova.*
+**Jun.** “Okay so ‘I got you’ is free. Mathematically everyone should say it to all three.” Just to Tova: “I got you.” Just to Bernie: “I got you.” **[saves Tova, says “I got you” to Tova and Bernie]** *Locked in. Kind of pleased there’s an actual decision here. Keeps quiet: Told Bernie I got her too. Only saving Tova.*
 
 - 7:07 PM Tie: Tova and Bernie. Tova grabbed it. Bernie grabbed it.
 
@@ -267,7 +268,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Only one of you grabs it? That one is saved. You both grab it, or nobody does? The raccoon takes it, and the dead tell him who to cut.  
 > `Grab it` `Leave it`  
 
-**Tova.** “Bernie. Look at me. I leave it, you leave it? No. Say it to my face.” Quietly to Jun: “I saw that. Dash is whispering to Bernie. what did he say” **[taps Grab it]** *Into it. Finally something on a screen I can actually follow. Keeps quiet: I’m going to grab it, whatever I tell Bernie.*
+**Tova.** “Bernie. Look at me. I leave it, you leave it? No. Say it to my face.” Just to Jun: “I saw that. Dash is whispering to Bernie. what did he say” **[taps Grab it]** *Into it. Finally something on a screen I can actually follow. Keeps quiet: I’m going to grab it, whatever I tell Bernie.*
 
 **Bernie.** “Tova, baby, LEAVE it. I got this. Hand on my heart!” **[taps Grab it]** *Wired. It’s my birthday and I want that knife. Also worried about Tova.*
 
@@ -318,9 +319,9 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Nell.** “Dash. Is that what happened, or is that what Marcus would like to have happened?” “Winnie, I’m sorry, babe. That one was me.” *A bit smug-guilty. Still feel bad about Winnie. Eyeing my baby brother. Keeps quiet: Marcus lied to Winnie and I believed the wrong person.*
 
-**Rosa.** “Marcus says Dash told him ‘I got you’ and then tried to save Bernie. ...I’m just the messenger.” “Sorry, Marcus.” Quietly to Tova: “you catch that? Marcus is out. Dash lied to him. we’re ok” *Relieved I’m still in, bit bad for Marcus, hungry. Signing Marcus’s line to Tova, phone face up, grabbing bread. Keeps quiet: glad it wasn’t me.*
+**Rosa.** “Marcus says Dash told him ‘I got you’ and then tried to save Bernie. ...I’m just the messenger.” “Sorry, Marcus.” Just to Tova: “you catch that? Marcus is out. Dash lied to him. we’re ok” *Relieved I’m still in, bit bad for Marcus, hungry. Signing Marcus’s line to Tova, phone face up, grabbing bread. Keeps quiet: glad it wasn’t me.*
 
-**Tova.** “DASH. ‘I got you’?? I saw that.” Quietly to Rosa: “did dash whisper to bernie that too?? what is he saying now. what he REALLY says” *Ha. Dash is a snake. Kind of thrilled, Bernie’s who I’m tied with. Keeps quiet: Not sure if I’ll grab. Keeping my face blank at Bernie.*
+**Tova.** “DASH. ‘I got you’?? I saw that.” Just to Rosa: “did dash whisper to bernie that too?? what is he saying now. what he REALLY says” *Ha. Dash is a snake. Kind of thrilled, Bernie’s who I’m tied with. Keeps quiet: Not sure if I’ll grab. Keeping my face blank at Bernie.*
 
 > **On Marcus’s phone**  
 > The raccoon works for you now.  
@@ -328,7 +329,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > The dead: Winnie. Go and say hi. Once a game, he brings one of you back. You still save somebody every round.  
 > `Okay`  
 
-**Marcus.** “Oh, hang on. The raccoon works for me now? Winnie, hi. Apparently we’re roommates.” Quietly to Winnie: “Hi. I’m supposed to say hi. I did mean it when I said I had you.” *A bit stung about Winnie, but okay. Nice that I still get to do something. Reading phone, tapping Okay, looking down the table for Winnie. Keeps quiet: I did kind of panic, and I feel bad about Winnie.*
+**Marcus.** “Oh, hang on. The raccoon works for me now? Winnie, hi. Apparently we’re roommates.” Just to Winnie: “Hi. I’m supposed to say hi. I did mean it when I said I had you.” *A bit stung about Winnie, but okay. Nice that I still get to do something. Reading phone, tapping Okay, looking down the table for Winnie. Keeps quiet: I did kind of panic, and I feel bad about Winnie.*
 
 **Bernie.** “DASH! Excuse me, you told that man ‘I got you’? ...Wait, you tried to save ME? Bring it in, hug, now.” “Marcus, hon, you’re cut. Eat some bread. I’m not firing you till Friday.” *Offended, delighted. Dash? Sad about Marcus, and nervous about that knife. Keeps quiet: A little touched that Dash, who I barely know, tried to save me.*
 
@@ -342,7 +343,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Jun I got you` `Tell Dash I got you` `Save Jun` `Save Dash`  
 
-**Rosa.** “He says, ‘He’s dead, you’re gonna believe a dead guy?’ ...Also I’m up, guys. Hi.” Quietly to Tova: “he didn’t whisper anything I caught. he says don’t believe a dead guy. also it’s me, save me?” **[saves Jun]** *Split. I want to play my own turn, but Tova’s asking. Signing for Tova, thumbing my small phone under the table. Keeps quiet: I’m saving Jun, not Dash.*
+**Rosa.** “He says, ‘He’s dead, you’re gonna believe a dead guy?’ ...Also I’m up, guys. Hi.” Just to Tova: “he didn’t whisper anything I caught. he says don’t believe a dead guy. also it’s me, save me?” **[saves Jun]** *Split. I want to play my own turn, but Tova’s asking. Signing for Tova, thumbing my small phone under the table. Keeps quiet: I’m saving Jun, not Dash.*
 
 > **On Dash’s phone**  
 > You’re up. Get saved or get cut.  
@@ -358,7 +359,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Dash I got you` `Tell Rosa I got you` `Save Dash` `Save Rosa`  
 
-**Jun.** “Okay so Dash just got exposed, so mathematically you don’t save Dash. I’m just saying. I’m the clean option.” Quietly to Rosa: “I got you. Save me, I save you, Dash is burned. It’s like a 70 percent play.” **[saves Rosa, says “I got you” to Rosa]** *Into it. Finally a real decision, and I’m the one in it. Keeps quiet: I want the Knife, and Rosa’s save is just so Dash doesn’t get it.*
+**Jun.** “Okay so Dash just got exposed, so mathematically you don’t save Dash. I’m just saying. I’m the clean option.” Just to Rosa: “I got you. Save me, I save you, Dash is burned. It’s like a 70 percent play.” **[saves Rosa, says “I got you” to Rosa]** *Into it. Finally a real decision, and I’m the one in it. Keeps quiet: I want the Knife, and Rosa’s save is just so Dash doesn’t get it.*
 
 ### 7:11 PM, round 3: everybody saves one
 
@@ -370,7 +371,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Bernie.** “Excuse me, he tried to save the birthday girl! Who made it a crime? Dash, I got you, hon.” “Rosa, sweetie, sit, eat some bread. I got you too.” **[saves Dash, says “I got you” to Dash and Rosa]** *Loud, loved, a little smug. Dash tried to save ME. Keeps quiet: I’m saving Dash, not Rosa this time.*
 
-**Tova.** Quietly to Rosa: “i got you” Quietly to Jun: “i got you babe” **[saves Rosa, says “I got you” to Rosa and Jun]** *Finally caught most of it. Rosa asked me. Easy. Keeps quiet: Telling Jun I got him, but I’m saving Rosa.*
+**Tova.** Just to Rosa: “i got you” Just to Jun: “i got you babe” **[saves Rosa, says “I got you” to Rosa and Jun]** *Finally caught most of it. Rosa asked me. Easy. Keeps quiet: Telling Jun I got him, but I’m saving Rosa.*
 
 **Nell.** “Mm-hm. Dash, I got you, babe.” **[saves Dash, says “I got you” to Dash]** *Amused. A bit guilty about Winnie. Dash is doing his puppy thing. Keeps quiet: I’m not sure he deserves it. He’s my brother.*
 
@@ -382,7 +383,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Winnie.** “Hi roomie. Noted.” “Rosa, I got you.” **[saves Rosa, says “I got you” to Rosa]** *Happy to be asked. Little stung Nell cut me, but I like her. Keeps quiet: I said “I got you” to Bernie and tried to save Tova.*
 
-**Marcus.** “Dead guy has receipts, Dash. He tried to save Bernie, so... fine. Eat your bread, everybody.” Quietly to Jun: “I got you. Don’t beg, it’s weird.” **[saves Rosa, says “I got you” to Jun]** *A bit stung by Dash. Also hungry, and kind of enjoying this. Fork in one hand, thumbing the phone under the table. Keeps quiet: Jun wins every game, and I still picked him.*
+**Marcus.** “Dead guy has receipts, Dash. He tried to save Bernie, so... fine. Eat your bread, everybody.” Just to Jun: “I got you. Don’t beg, it’s weird.” **[saves Rosa, says “I got you” to Jun]** *A bit stung by Dash. Also hungry, and kind of enjoying this. Fork in one hand, thumbing the phone under the table. Keeps quiet: Jun wins every game, and I still picked him.*
 
 - 7:11 PM Dash sees Jun’s screen.
 - 7:13 PM Jun 1, Dash 2, Rosa 5. Told “I got you”: Jun 3, Dash 2, Rosa 5. 
@@ -411,7 +412,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Rosa got the most saves, so Rosa has the Knife. 2 people told you “I got you.” They all meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Dash.** “Rosa. Rosa. I saved you. Like actually, me, I’m not even lying this time.” Quietly to Rosa: “okay but hypothetically if you cut Jun, I’d behave for a whole week” **[presses “Beg for me”]** *Buzzing. Rosa’s got the knife and she’s right next to me. Little nervous. Keeps quiet: I peeked at Jun’s thumb. Jun saved Rosa too.*
+**Dash.** “Rosa. Rosa. I saved you. Like actually, me, I’m not even lying this time.” Just to Rosa: “okay but hypothetically if you cut Jun, I’d behave for a whole week” **[presses “Beg for me”]** *Buzzing. Rosa’s got the knife and she’s right next to me. Little nervous. Keeps quiet: I peeked at Jun’s thumb. Jun saved Rosa too.*
 
 **Marcus**: just watches.
 
@@ -468,9 +469,9 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Jun.** “Okay. Wait. That’s a way better role than being alive.” *Oh, I’m back in. Actually pretty excited. This is a real position now. Keeps quiet: I’m the raccoon’s now; Winnie and Marcus are the dead team.*
 
-**Rosa.** “He says it’s a mistake, mathematically. ...Sorry, Jun.” “Wait, Dash saved me? Dash.” Quietly to Tova: “Jun says it was a mistake. He saved me. Did you know that?” *Bit guilty about Jun. Also stung that Dash said he saved me. Signing Jun’s complaint to Tova, small phone in lap. Keeps quiet: I only cut him because Tova told me to.*
+**Rosa.** “He says it’s a mistake, mathematically. ...Sorry, Jun.” “Wait, Dash saved me? Dash.” Just to Tova: “Jun says it was a mistake. He saved me. Did you know that?” *Bit guilty about Jun. Also stung that Dash said he saved me. Signing Jun’s complaint to Tova, small phone in lap. Keeps quiet: I only cut him because Tova told me to.*
 
-**Tova.** “Dash. DASH. Move your hands. Did you tell Jun ‘I got you’?” Quietly to Jun: “mathematically you’re dead babe” *Ha. Jun’s out. Loving it, bit sorry for him. Keeps quiet: Enjoying this way too much.*
+**Tova.** “Dash. DASH. Move your hands. Did you tell Jun ‘I got you’?” Just to Jun: “mathematically you’re dead babe” *Ha. Jun’s out. Loving it, bit sorry for him. Keeps quiet: Enjoying this way too much.*
 
 **Dash.** “okay but I DID save her. I’m just saying, I never said which you.” “Jun, buddy, you’re dead. Dead people are very bitter.” *Busted, kind of delighted. Also relieved it’s Jun and not me. Keeps quiet: Leaning to see whether Rosa’s phone says anything about me.*
 
@@ -496,7 +497,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Bernie I got you` `Tell Nell I got you` `Save Bernie` `Save Nell`  
 
-**Tova.** “Dash. Hands down. Say it to my face. What did you do?” Quietly to Rosa: “(signing) I didn’t know. He lied to Jun AND you got saved. Save me.” **[saves Nell, says “I got you” to Bernie]** *Oh, it’s me. Kind of excited. Missing half of what Dash says. Keeps quiet: I’m saving Nell, even if I tell Bernie I got her.*
+**Tova.** “Dash. Hands down. Say it to my face. What did you do?” Just to Rosa: “(signing) I didn’t know. He lied to Jun AND you got saved. Save me.” **[saves Nell, says “I got you” to Bernie]** *Oh, it’s me. Kind of excited. Missing half of what Dash says. Keeps quiet: I’m saving Nell, even if I tell Bernie I got her.*
 
 > **On Nell’s phone**  
 > You’re up. Get saved or get cut.  
@@ -504,7 +505,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Tova I got you` `Tell Bernie I got you` `Save Tova` `Save Bernie`  
 
-**Nell.** “Oh, it’s me. Mm-hm. Tova, honey, put your phone where I can see your hands.” Quietly to Tova: “I got you. I mean it, I already did one person dirty tonight.” **[saves Tova, says “I got you” to Tova]** *Amused, sharp, a bit annoyed I have to be a grown-up about this. Guilty about Winnie. Keeps quiet: I’m saving Tova, and I’d like her to save me back.*
+**Nell.** “Oh, it’s me. Mm-hm. Tova, honey, put your phone where I can see your hands.” Just to Tova: “I got you. I mean it, I already did one person dirty tonight.” **[saves Tova, says “I got you” to Tova]** *Amused, sharp, a bit annoyed I have to be a grown-up about this. Guilty about Winnie. Keeps quiet: I’m saving Tova, and I’d like her to save me back.*
 
 > **On Bernie’s phone**  
 > You’re up. Get saved or get cut.  
@@ -526,11 +527,11 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Tova I got you` `Tell Bernie I got you` `Tell Nell I got you` `Save Tova` `Save Bernie` `Save Nell`  
 
-**Marcus.** “Alright team, listen up. Happy birthday first, raccoon second. Phones up, thank you.” Quietly to Bernie: “I got you. Happy birthday. Please don’t make me talk to your cat.” **[saves Bernie, says “I got you” to Bernie]** *A bit stung still, but it’s Bernie’s birthday. Chewing bread, squinting at phone, tapping Save Bernie. Keeps quiet: I told Nell nothing, and she’ll notice.*
+**Marcus.** “Alright team, listen up. Happy birthday first, raccoon second. Phones up, thank you.” Just to Bernie: “I got you. Happy birthday. Please don’t make me talk to your cat.” **[saves Bernie, says “I got you” to Bernie]** *A bit stung still, but it’s Bernie’s birthday. Chewing bread, squinting at phone, tapping Save Bernie. Keeps quiet: I told Nell nothing, and she’ll notice.*
 
 **Winnie.** “Nell, I got you.” **[saves Nell, says “I got you” to Nell]** *Put on the spot, kind of thrilled to still count. Don’t want to hurt Nell again. Keeps quiet: I’m still a bit stung Nell cut me.*
 
-**Anil.** “Ah, sorry, what did Dash do?” Quietly to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *Lost, a bit guilty. Hungry. Trying to catch up. Squinting at phone, holding bread, gift bag still on lap. Keeps quiet: I still don’t have her form, or Marcus’s ladder back.*
+**Anil.** “Ah, sorry, what did Dash do?” Just to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *Lost, a bit guilty. Hungry. Trying to catch up. Squinting at phone, holding bread, gift bag still on lap. Keeps quiet: I still don’t have her form, or Marcus’s ladder back.*
 
 > **On Rosa and Dash’s phones**  
 > Save one: Tova, Bernie or Nell.  
@@ -538,11 +539,11 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Tova I got you` `Tell Bernie I got you` `Tell Nell I got you` `Save Tova` `Save Bernie` `Save Nell`  
 
-**Rosa.** “She says she didn’t know about Dash, and— hang on. Jun, I’m sorry. Eat some bread.” Quietly to Tova: “(signing) I got you. Obviously.” **[saves Tova, says “I got you” to Tova]** *Tired. Tova’s asking me and I’m still feeling bad about Jun. Signing to Tova, small phone in one hand, tapping Save Tova. Keeps quiet: Feel bad that I cut Jun after he saved me.*
+**Rosa.** “She says she didn’t know about Dash, and— hang on. Jun, I’m sorry. Eat some bread.” Just to Tova: “(signing) I got you. Obviously.” **[saves Tova, says “I got you” to Tova]** *Tired. Tova’s asking me and I’m still feeling bad about Jun. Signing to Tova, small phone in one hand, tapping Save Tova. Keeps quiet: Feel bad that I cut Jun after he saved me.*
 
-**Dash.** “Okay but hypothetically, if I said it to Jun, he’s dead, so who’s hurt? ...Tova, I got you.” Quietly to Nell: “i got you. for real, you’re my sister” **[saves Nell, says “I got you” to Tova and Nell]** *Busted and loving it. Everybody’s looking at me. Keeps quiet: I’m telling Tova and Nell both. Also Bernie’s firstborn text.*
+**Dash.** “Okay but hypothetically, if I said it to Jun, he’s dead, so who’s hurt? ...Tova, I got you.” Just to Nell: “i got you. for real, you’re my sister” **[saves Nell, says “I got you” to Tova and Nell]** *Busted and loving it. Everybody’s looking at me. Keeps quiet: I’m telling Tova and Nell both. Also Bernie’s firstborn text.*
 
-**Jun.** “So Dash, Marcus and Tova all told me ‘I got you’ and saved Rosa. Three for three. Just noting that.” Quietly to Tova: “you told me i got you and saved rosa. i’ll still do it. stairs included, in writing” **[saves Tova, says “I got you” to Tova]** *Dead, a bit stung Dash and Tova both fooled me. Still want the best move. Keeps quiet: Picking Tova partly for the stairs; Nell with the knife scares me.*
+**Jun.** “So Dash, Marcus and Tova all told me ‘I got you’ and saved Rosa. Three for three. Just noting that.” Just to Tova: “you told me i got you and saved rosa. i’ll still do it. stairs included, in writing” **[saves Tova, says “I got you” to Tova]** *Dead, a bit stung Dash and Tova both fooled me. Still want the best move. Keeps quiet: Picking Tova partly for the stairs; Nell with the knife scares me.*
 
 - 7:18 PM Tova 4, Bernie 2, Nell 3. Told “I got you”: Tova 5, Bernie 3, Nell 2. 
   - What really happened: Tova tried to save Nell, after telling Bernie “I got you”. Bernie saved Tova. Nell saved Tova. Marcus tried to save Bernie. Jun saved Tova. Rosa saved Tova. Winnie tried to save Nell. Dash tried to save Nell, after telling Tova “I got you”. Anil tried to save Bernie.
@@ -571,16 +572,16 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tova got the most saves, so Tova has the Knife. You’re safe. Make it worse.  
 > `Stir it up for me`  
 
-**Rosa.** “Anil, Dash said if he says ‘I got you’ to Jun, Jun’s dead so nobody’s hurt. I’m just the messenger.” Quietly to Tova: “Told you I got you. You have to cut Bernie or Nell. Your pick.” *Fine. Glad Tova got it. Still hungry, and hands are busy. Signing Dash’s bit to Tova, one eye on Jun.*
+**Rosa.** “Anil, Dash said if he says ‘I got you’ to Jun, Jun’s dead so nobody’s hurt. I’m just the messenger.” Just to Tova: “Told you I got you. You have to cut Bernie or Nell. Your pick.” *Fine. Glad Tova got it. Still hungry, and hands are busy. Signing Dash’s bit to Tova, one eye on Jun.*
 
-**Dash.** “Anil, I didn’t look. I saw. Also Nell, I actually saved you, just saying.” Quietly to Tova: “okay but hypothetically. i got you, you know that. dont cut nell tho, shes my sister” **[presses “Stir it up for me”]** *Buzzing. Tova has the knife and I told her “I got you”. Kinda thrilled. Keeps quiet: I told both Tova and Nell “I got you”.*
+**Dash.** “Anil, I didn’t look. I saw. Also Nell, I actually saved you, just saying.” Just to Tova: “okay but hypothetically. i got you, you know that. dont cut nell tho, shes my sister” **[presses “Stir it up for me”]** *Buzzing. Tova has the knife and I told her “I got you”. Kinda thrilled. Keeps quiet: I told both Tova and Nell “I got you”.*
 
 > **On Bernie’s phone**  
 > Tova has to cut you or Nell. Beg.  
 > Tova got the most saves, so Tova has the Knife. 3 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Bernie.** “Tova. Honey. Look at me, look at the crown. I saved you, hand on my heart, and this one is TRUE. It’s my fiftieth!” Quietly to Tova: “I really did save you baby. I got you and I meant it. Don’t you cut me on my birthday” **[presses “Beg for me”]** *Loving this. Little bit torn, Tova’s holding the knife and I saved her.*
+**Bernie.** “Tova. Honey. Look at me, look at the crown. I saved you, hand on my heart, and this one is TRUE. It’s my fiftieth!” Just to Tova: “I really did save you baby. I got you and I meant it. Don’t you cut me on my birthday” **[presses “Beg for me”]** *Loving this. Little bit torn, Tova’s holding the knife and I saved her.*
 
 **Jun**: just watches.
 
@@ -595,7 +596,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Give it to the raccoon and the dead pick: any of the three. Could be you.  
 > `Cut Bernie` `Cut Nell` `I can't. Give it to the raccoon.`  
 
-**Tova.** “No hard feelings, Nell.” “Bernie, it’s your birthday. Eat your bread.” Quietly to Jun: “(signs something rude, very pleased) Stairs. In writing.” **[cuts Nell]** *Everyone’s looking. Kind of loving it. A bit bad about Bernie’s birthday. Keeps quiet: I don’t really know if Bernie told the truth. Mostly I can’t cut her tonight.*
+**Tova.** “No hard feelings, Nell.” “Bernie, it’s your birthday. Eat your bread.” Just to Jun: “(signs something rude, very pleased) Stairs. In writing.” **[cuts Nell]** *Everyone’s looking. Kind of loving it. A bit bad about Bernie’s birthday. Keeps quiet: I don’t really know if Bernie told the truth. Mostly I can’t cut her tonight.*
 
 - 7:20 PM Tova cuts Nell. 4 left.
 
@@ -632,9 +633,9 @@ Bernie turns fifty. Eight people, and Anil late.
 > Nell’s last words: Round 3: Marcus saved Rosa, after telling Jun “I got you”.  
 > That’s real.  
 
-**Rosa.** “Nell says, round three, Marcus saved me. After telling Jun ‘I got you.’” Quietly to Jun: “I thought it was you who saved me. It was Marcus? Sorry. I’m confused.” *Stomach drop. Marcus told Jun he had him, saved me, and I cut Jun. Keeps quiet: I feel weird owing Marcus, and bad about Jun.*
+**Rosa.** “Nell says, round three, Marcus saved me. After telling Jun ‘I got you.’” Just to Jun: “I thought it was you who saved me. It was Marcus? Sorry. I’m confused.” *Stomach drop. Marcus told Jun he had him, saved me, and I cut Jun. Keeps quiet: I feel weird owing Marcus, and bad about Jun.*
 
-**Winnie.** “Wait, Marcus said ‘I got you’ too? To Jun?” Quietly to Nell: “Welcome to dead. I saved you a seat. Bread’s still good.” *A bit stung for Nell, and lost. Marcus did what now? Keeps quiet: I liked being looked at, and I’m still a little sore Nell cut me.*
+**Winnie.** “Wait, Marcus said ‘I got you’ too? To Jun?” Just to Nell: “Welcome to dead. I saved you a seat. Bread’s still good.” *A bit stung for Nell, and lost. Marcus did what now? Keeps quiet: I liked being looked at, and I’m still a little sore Nell cut me.*
 
 **Tova.** “Aw. Babe. You saved me?” “Wait. MARCUS. Say it to my face. You told Jun ‘I got you’?” *Pleased, a bit stung for Nell. But she was nice. Now who’s lying, Marcus? Keeps quiet: I was sure it was Dash. Not so sure about Marcus now.*
 
@@ -644,7 +645,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Marcus.** “Aw, babe. You saved me? I’m already dead.” “Okay, hang on, Rosa, yes, that was me. That’s real.” *Bit sheepish. She saved me and I didn’t see it. Kind of sweet. Keeps quiet: I don’t really follow what Nell’s last words are for.*
 
-**Jun.** “Okay, so Marcus told me ‘I got you’ and saved Rosa. Who then cut me. That’s, like, two knives.” “For the record, saving Rosa was still the correct play.” Quietly to Tova: “Nell was the one I was worried about. So that’s actually great for us. Well, for dead us.” *Annoyed Rosa cut me. A bit pleased the raccoon thing checks out on Marcus. Keeps quiet: Stung that everyone who promised me saved Rosa instead.*
+**Jun.** “Okay, so Marcus told me ‘I got you’ and saved Rosa. Who then cut me. That’s, like, two knives.” “For the record, saving Rosa was still the correct play.” Just to Tova: “Nell was the one I was worried about. So that’s actually great for us. Well, for dead us.” *Annoyed Rosa cut me. A bit pleased the raccoon thing checks out on Marcus. Keeps quiet: Stung that everyone who promised me saved Rosa instead.*
 
 **Anil.** “Wait, so am I still doing something? I’m dead, right?” *Tired, a bit lost. Hungry. Guilty about Marcus’s ladder. Reaching for bread, glancing at phone’s red numbers.*
 
@@ -656,7 +657,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Jun I got you` `Tell Marcus I got you` `Save Jun` `Save Marcus`  
 
-**Nell.** “Mm-hm. Dash. You told Tova ‘I got you.’ Which you was that, babe?” Quietly to Marcus: “adorable liar. beg me nicely.” **[saves Jun, says “I got you” to Marcus]** *Amused, a bit nosy still. Kind of enjoying not being in charge. Keeps quiet: I’m saving Jun, not my husband.*
+**Nell.** “Mm-hm. Dash. You told Tova ‘I got you.’ Which you was that, babe?” Just to Marcus: “adorable liar. beg me nicely.” **[saves Jun, says “I got you” to Marcus]** *Amused, a bit nosy still. Kind of enjoying not being in charge. Keeps quiet: I’m saving Jun, not my husband.*
 
 > **On Marcus’s phone**  
 > You might be coming back. Get saved.  
@@ -664,7 +665,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Jun I got you` `Save Nell` `Save Jun`  
 
-**Marcus.** “Okay, okay. I said it. I did say it.” “Anil, yeah, I think we’re dead but still doing something. Phones up, thank you.” Quietly to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *Dead, a bit sheepish about Bernie and Jun, still want Nell back. Keeps quiet: That I’d kind of like to be the one who comes back.*
+**Marcus.** “Okay, okay. I said it. I did say it.” “Anil, yeah, I think we’re dead but still doing something. Phones up, thank you.” Just to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *Dead, a bit sheepish about Bernie and Jun, still want Nell back. Keeps quiet: That I’d kind of like to be the one who comes back.*
 
 > **On Jun’s phone**  
 > You might be coming back. Get saved.  
@@ -672,7 +673,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Marcus I got you` `Save Nell` `Save Marcus`  
 
-**Jun.** “Okay, Marcus, in writing. You said you got me.” “Wait, I might be coming back. Nobody talk, I need saves.” Quietly to Tova: “You’re alive right? Save me. I saved you, so mathematically.” **[saves Marcus, says “I got you” to Nell]** *Kind of pumped, I can come back. Little stung Marcus lied to me. Keeps quiet: I’m saving Marcus over Nell, and I’ll tell Nell nothing.*
+**Jun.** “Okay, Marcus, in writing. You said you got me.” “Wait, I might be coming back. Nobody talk, I need saves.” Just to Tova: “You’re alive right? Save me. I saved you, so mathematically.” **[saves Marcus, says “I got you” to Nell]** *Kind of pumped, I can come back. Little stung Marcus lied to me. Keeps quiet: I’m saving Marcus over Nell, and I’ll tell Nell nothing.*
 
 ### 7:22 PM, somebody's coming back: everybody saves one
 
@@ -694,11 +695,11 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Winnie.** “Nell, I got you.” **[saves Nell, says “I got you” to Nell]** *Happy to be in it. Kind of on the spot again, but good. Keeps quiet: Jun’s haircut offer. I do want to know.*
 
-**Dash.** “okay but hypothetically, who wants to know something” “Nell, I got you. Obviously. I already saved you once!” Quietly to Jun: “i got you. it better be a good sandwich” **[saves Nell, says “I got you” to Nell and Jun]** *Buzzing. everybody needs me and I’m not even dead. Keeps quiet: I’m saving Nell, not Jun. Also saw Jun whisper to Tova.*
+**Dash.** “okay but hypothetically, who wants to know something” “Nell, I got you. Obviously. I already saved you once!” Just to Jun: “i got you. it better be a good sandwich” **[saves Nell, says “I got you” to Nell and Jun]** *Buzzing. everybody needs me and I’m not even dead. Keeps quiet: I’m saving Nell, not Jun. Also saw Jun whisper to Tova.*
 
-**Tova.** “Say it to my face, babe. Literally.” Quietly to Jun: “I got you.” **[saves Jun, says “I got you” to Jun]** *Everyone’s looking at phones and yapping. Jun’s asking me. Kind of love it. Keeps quiet: Not sure how saving works on me if it goes wrong.*
+**Tova.** “Say it to my face, babe. Literally.” Just to Jun: “I got you.” **[saves Jun, says “I got you” to Jun]** *Everyone’s looking at phones and yapping. Jun’s asking me. Kind of love it. Keeps quiet: Not sure how saving works on me if it goes wrong.*
 
-**Rosa.** “He says he pulled three dead people. Nell, Jun, Marcus. One at a time, please, I have two hands.” Quietly to Jun: “I got you” **[saves Nell, says “I got you” to Jun]** *Glad I’m not dead. Kind of pulled three ways. Hungry. Signing for Tova, thumbing my small phone between sentences. Keeps quiet: I’m saving Nell, not Jun, after telling Jun I got him.*
+**Rosa.** “He says he pulled three dead people. Nell, Jun, Marcus. One at a time, please, I have two hands.” Just to Jun: “I got you” **[saves Nell, says “I got you” to Jun]** *Glad I’m not dead. Kind of pulled three ways. Hungry. Signing for Tova, thumbing my small phone between sentences. Keeps quiet: I’m saving Nell, not Jun, after telling Jun I got him.*
 
 - 7:23 PM Nell 4, Jun 2, Marcus 3. Told “I got you”: Nell 4, Jun 3, Marcus 2. 
   - What really happened: Nell tried to save Jun, after telling Marcus “I got you”. Jun tried to save Marcus, after telling Nell “I got you”. Marcus saved Nell. Bernie tried to save Marcus. Tova tried to save Jun. Rosa saved Nell, after telling Jun “I got you”. Winnie saved Nell. Dash saved Nell, after telling Jun “I got you”. Anil tried to save Marcus.
@@ -714,9 +715,9 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Rosa.** “Nell, she’s got the Knife now, everybody’s begging. — I’m not begging. I did save you though.” *Nervous, but okay-ish. I did save her. Bit bad about Jun. Signing to Tova, phone in lap, not looking at Jun. Keeps quiet: I told Jun I got him and saved Nell instead.*
 
-**Bernie.** “NELL. Nell, hon. It is my FIFTIETH. I am wearing a crown. I will feed you for a year.” Quietly to Marcus: “I said I got you and I GOT you. Put that on your receipt.” **[presses “Beg for me”]** *Nervous and loving it. Nell better not. It’s my birthday. Keeps quiet: A little worried Nell knows something on me.*
+**Bernie.** “NELL. Nell, hon. It is my FIFTIETH. I am wearing a crown. I will feed you for a year.” Just to Marcus: “I said I got you and I GOT you. Put that on your receipt.” **[presses “Beg for me”]** *Nervous and loving it. Nell better not. It’s my birthday. Keeps quiet: A little worried Nell knows something on me.*
 
-**Tova.** “Nell. NELL. Look at me. Not me. I’m very nice.” Quietly to Jun: “I did save you. I said I got you. I got you.” **[presses “Beg for me”]** *Nervous and kind of thrilled. I’m in it. Nell thinks I cut her. Keeps quiet: I might be on Nell’s list for cutting her.*
+**Tova.** “Nell. NELL. Look at me. Not me. I’m very nice.” Just to Jun: “I did save you. I said I got you. I got you.” **[presses “Beg for me”]** *Nervous and kind of thrilled. I’m in it. Nell thinks I cut her. Keeps quiet: I might be on Nell’s list for cutting her.*
 
 - 7:23 PM Nell is alive again, and picks who takes Nell’s place.
 
@@ -765,7 +766,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Winnie.** “Nell. ‘I got you’? You too?” *Tickled, a bit lost, happy I’m here for it. Sorry Nell’s mixed up in it. Keeps quiet: I did the “I got you” thing too, and I’m not bringing it up.*
 
-**Dash.** “WAIT. Nell. You told Marcus ‘I got you’ and then saved Jun?? I’m just saying what everybody’s thinking.” Quietly to Nell: “i saved you btw. just so we’re clear who your favorite is. no cutting me” *Buzzing. Nell lied too and I saved her, amazing. Keeps quiet: Leaning to see Rosa’s screen.*
+**Dash.** “WAIT. Nell. You told Marcus ‘I got you’ and then saved Jun?? I’m just saying what everybody’s thinking.” Just to Nell: “i saved you btw. just so we’re clear who your favorite is. no cutting me” *Buzzing. Nell lied too and I saved her, amazing. Keeps quiet: Leaning to see Rosa’s screen.*
 
 **Marcus.** “Wait. Nell. You told me ’I got you’ and then went for Jun?” “*laughs, rubs top of head* Okay. Okay, no, she did save me. Eat your food, team.” *Caught a bit, amused. Hungry. Nell just ratted-out-by-proxy, kind of funny. Keeps quiet: Stings a tiny bit that she tried for Jun.*
 
@@ -791,7 +792,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Bernie I got you` `Tell Dash I got you` `Save Bernie` `Save Dash`  
 
-**Nell.** “*raises one eyebrow* ...Yeah. Okay. I did that.” “It’s a game, babe. Eat your bread.” Quietly to Dash: “mm-hm. you’re my favorite. today.” **[saves Dash]** *Caught, a bit hot. So much for a night off. Keeps quiet: I’m saving Dash. Not telling Bernie, it’s her birthday.*
+**Nell.** “*raises one eyebrow* ...Yeah. Okay. I did that.” “It’s a game, babe. Eat your bread.” Just to Dash: “mm-hm. you’re my favorite. today.” **[saves Dash]** *Caught, a bit hot. So much for a night off. Keeps quiet: I’m saving Dash. Not telling Bernie, it’s her birthday.*
 
 > **On Dash’s phone**  
 > You’re up. Get saved or get cut.  
@@ -799,7 +800,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Bernie I got you` `Save Nell` `Save Bernie`  
 
-**Dash.** “okay who wants to save their favorite little brother. Nell. I saved you. You better know it.” Quietly to Nell: “i got you. for real this time. get me back??” **[saves Nell, says “I got you” to Nell and Bernie]** *Ooh it’s me. kinda buzzing, little nervous. Keeps quiet: peeking at Rosa’s and Winnie’s phones to see who they pick.*
+**Dash.** “okay who wants to save their favorite little brother. Nell. I saved you. You better know it.” Just to Nell: “i got you. for real this time. get me back??” **[saves Nell, says “I got you” to Nell and Bernie]** *Ooh it’s me. kinda buzzing, little nervous. Keeps quiet: peeking at Rosa’s and Winnie’s phones to see who they pick.*
 
 > **On Bernie’s phone**  
 > You’re up. Get saved or get cut.  
@@ -807,7 +808,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Dash I got you` `Save Nell` `Save Dash`  
 
-**Bernie.** “Excuse me, it is my BIRTHDAY and I do NOT lose. Look at this crown. Save the crown!” “Nell, hon, I have the receipt. ’I got you.’ We all saw it.” Quietly to Dash: “Sweetheart, I got you. You tried to save me, I remember. Now save me again, hon.” **[saves Dash, says “I got you” to Dash]** *Thrilled and nervous. Nell is NOT taking my birthday. Keeps quiet: I’m saving Dash, mostly so Nell doesn’t get anything from me.*
+**Bernie.** “Excuse me, it is my BIRTHDAY and I do NOT lose. Look at this crown. Save the crown!” “Nell, hon, I have the receipt. ’I got you.’ We all saw it.” Just to Dash: “Sweetheart, I got you. You tried to save me, I remember. Now save me again, hon.” **[saves Dash, says “I got you” to Dash]** *Thrilled and nervous. Nell is NOT taking my birthday. Keeps quiet: I’m saving Dash, mostly so Nell doesn’t get anything from me.*
 
 ### 7:27 PM, round 6: everybody saves one
 
@@ -817,7 +818,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Nell I got you` `Tell Bernie I got you` `Tell Dash I got you` `Save Nell` `Save Bernie` `Save Dash`  
 
-**Marcus.** “Alright team, Anil, yes, you still save one. Phones up, thank you.” Quietly to Bernie: “I got you. Keep your stairs.” **[saves Bernie, says “I got you” to Bernie]** *Full of bread, a bit stung about Nell and Jun, mostly amused. Keeps quiet: Nell telling me “I got you” and trying for Jun stung a little.*
+**Marcus.** “Alright team, Anil, yes, you still save one. Phones up, thank you.” Just to Bernie: “I got you. Keep your stairs.” **[saves Bernie, says “I got you” to Bernie]** *Full of bread, a bit stung about Nell and Jun, mostly amused. Keeps quiet: Nell telling me “I got you” and trying for Jun stung a little.*
 
 **Winnie.** “Nell, I got you.” **[saves Nell, says “I got you” to Nell]** *Happy to be here. Torn, a little. Nell keeps getting yelled at.*
 
@@ -829,11 +830,11 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Nell I got you` `Tell Bernie I got you` `Tell Dash I got you` `Save Nell` `Save Bernie` `Save Dash`  
 
-**Rosa.** “Tova, she says it’s her birthday and she does not lose. You’re getting this, right?” Quietly to Bernie: “I got you.” **[saves Bernie, says “I got you” to Bernie]** *Tired, a bit wary of Nell, mostly checking on Tova. Signing to Tova, thumbing small phone with other hand. Keeps quiet: Not totally sure what the Knife does now.*
+**Rosa.** “Tova, she says it’s her birthday and she does not lose. You’re getting this, right?” Just to Bernie: “I got you.” **[saves Bernie, says “I got you” to Bernie]** *Tired, a bit wary of Nell, mostly checking on Tova. Signing to Tova, thumbing small phone with other hand. Keeps quiet: Not totally sure what the Knife does now.*
 
-**Jun.** “Okay so whoever gets most saves gets the knife and cuts one of the other two. So this actually matters.” Quietly to Dash: “I got you. Like 90 percent.” **[saves Nell, says “I got you” to Dash]** *Kind of pleased. Nell actually tried to save me. Didn’t expect that. Keeps quiet: I’m saving Nell, not Dash. Dash said “I got you” and saved Rosa... or Nell.*
+**Jun.** “Okay so whoever gets most saves gets the knife and cuts one of the other two. So this actually matters.” Just to Dash: “I got you. Like 90 percent.” **[saves Nell, says “I got you” to Dash]** *Kind of pleased. Nell actually tried to save me. Didn’t expect that. Keeps quiet: I’m saving Nell, not Dash. Dash said “I got you” and saved Rosa... or Nell.*
 
-**Tova.** “Nell. I saw that.” Quietly to Bernie: “I got you. Happy birthday.” **[saves Bernie, says “I got you” to Bernie]** *Dead, a bit lost, but this part I can see. Still sore at Nell. Reading phone, then watching Dash’s mouth and Nell’s face. Keeps quiet: I told Bernie I got her and I do mean it.*
+**Tova.** “Nell. I saw that.” Just to Bernie: “I got you. Happy birthday.” **[saves Bernie, says “I got you” to Bernie]** *Dead, a bit lost, but this part I can see. Still sore at Nell. Reading phone, then watching Dash’s mouth and Nell’s face. Keeps quiet: I told Bernie I got her and I do mean it.*
 
 - 7:28 PM Nell 3, Bernie 4, Dash 2. Told “I got you”: Nell 2, Bernie 5, Dash 2. 
   - What really happened: Nell tried to save Dash. Bernie tried to save Dash. Dash tried to save Nell, after telling Bernie “I got you”. Marcus saved Bernie. Jun tried to save Nell, after telling Dash “I got you”. Tova saved Bernie. Rosa saved Bernie. Winnie tried to save Nell. Anil saved Bernie.
@@ -850,14 +851,14 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Winnie.** “Bernie, for the record, I saved Nell. I told her I would and I did.” *A bit caught. I liked being in it. Nell might get cut and I did pick her.*
 
-**Jun.** Quietly to Bernie: “Cut Dash. Nell tried to save Dash, Dash tried to save Nell. I ran it, Dash is the 60/40 cut.” *Into it. I know everything and nobody knows I know. Keeps quiet: I told Dash “I got you” and saved Nell instead.*
+**Jun.** Just to Bernie: “Cut Dash. Nell tried to save Dash, Dash tried to save Nell. I ran it, Dash is the 60/40 cut.” *Into it. I know everything and nobody knows I know. Keeps quiet: I told Dash “I got you” and saved Nell instead.*
 
 > **On Dash’s phone**  
 > Bernie has to cut you or Nell. Beg.  
 > Bernie got the most saves, so Bernie has the Knife. 2 people told you “I got you.” 1 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Dash.** “Bernie. Birthday queen. I said I got you, and who hugged who? I’m just saying.” Quietly to Nell: “I really did save you. like actually. you owe me” **[presses “Beg for me”]** *Buzzing. Also she better remember I saved her. Keeps quiet: I’d quite like Bernie to cut Nell and not me.*
+**Dash.** “Bernie. Birthday queen. I said I got you, and who hugged who? I’m just saying.” Just to Nell: “I really did save you. like actually. you owe me” **[presses “Beg for me”]** *Buzzing. Also she better remember I saved her. Keeps quiet: I’d quite like Bernie to cut Nell and not me.*
 
 > **On Nell’s phone**  
 > Bernie has to cut you or Dash. Beg.  
@@ -910,11 +911,11 @@ Bernie turns fifty. Eight people, and Anil late.
 > Nell’s last words: Round 5: Jun tried to save Marcus, after telling Nell “I got you”.  
 > That’s real.  
 
-**Dash.** “Nellie, I did save you. I’m just saying. JUN. ‘I got you’??” Quietly to Nell: “i really did save u. u owe me” *Relieved, kinda smug, little bad Nell got cut. Keeps quiet: Pretty glad it was her and not me.*
+**Dash.** “Nellie, I did save you. I’m just saying. JUN. ‘I got you’??” Just to Nell: “i really did save u. u owe me” *Relieved, kinda smug, little bad Nell got cut. Keeps quiet: Pretty glad it was her and not me.*
 
 **Winnie.** “Wait, I’m dead too? Noted.” “Nell, I’m coming with you. Pass me the bread.” *Bummed to be out, but happy I was here for it. Fond of Nell. Keeps quiet: Kind of stung. I only get Mondays.*
 
-**Tova.** “What did Nell say? Rosa. What did she REALLY say.” Quietly to Jun: “(signing, big grin) You told Nell ‘I got you’?? Snake.” *Pleased Nell’s lie is up. Bit lost on what Bernie said. Keeps quiet: Little sting that Jun tried to save Marcus.*
+**Tova.** “What did Nell say? Rosa. What did she REALLY say.” Just to Jun: “(signing, big grin) You told Nell ‘I got you’?? Snake.” *Pleased Nell’s lie is up. Bit lost on what Bernie said. Keeps quiet: Little sting that Jun tried to save Marcus.*
 
 > **On Nell’s phone**  
 > The raccoon works for you now.  
@@ -924,7 +925,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Nell.** “okay. apparently I’m dead and the raccoon works for me.” “hi, dead people. Winnie, don’t start.” *Dead, fine. Kind of relieved, but now there’s a raccoon job and more homework. Tapping Okay, reaching for bread, watching Marcus’s hands. Keeps quiet: Didn’t read the small print. Still a bit stung about Tova.*
 
-**Rosa.** “Nell says mm-hm, receipt, happy birthday you menace. And no further questions, babe. That’s her, not me.” Quietly to Tova: “phone says Jun told Nell ‘I got you’ then went for Marcus. see?? still deciding on him” *A bit sad for Nell, wary of Jun now, and tired of relaying. Signing Bernie and Nell to Tova, small phone in lap. Keeps quiet: That I cut Jun after he saved me still bugs me.*
+**Rosa.** “Nell says mm-hm, receipt, happy birthday you menace. And no further questions, babe. That’s her, not me.” Just to Tova: “phone says Jun told Nell ‘I got you’ then went for Marcus. see?? still deciding on him” *A bit sad for Nell, wary of Jun now, and tired of relaying. Signing Bernie and Nell to Tova, small phone in lap. Keeps quiet: That I cut Jun after he saved me still bugs me.*
 
 **Marcus.** “Nelly. After telling HIM you got him? I saved you!” “Okay, we’re both dead. Jun, pass the bread. Don’t say anything.” *Called out on everybody’s phone. A bit stung, mostly laughing it off. Keeps quiet: Kind of bugs me that Jun and Nell had their own thing going.*
 
@@ -942,7 +943,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Bernie I got you` `Tell Dash I got you` `Save Bernie` `Save Dash`  
 
-**Rosa.** “She said ‘no further questions, babe.’ That’s really it.” “Hang on, I’m up. One at a time, I have two hands.” Quietly to Tova: “(signing) It’s me, Bernie or Dash. Save me?” **[saves Bernie]** *Nervous, kind of annoyed. I wanted one turn that was just mine. Signing to Tova, phone in other hand, thumb over Bernie. Keeps quiet: I’m saving Bernie, and I’m not promising Dash anything.*
+**Rosa.** “She said ‘no further questions, babe.’ That’s really it.” “Hang on, I’m up. One at a time, I have two hands.” Just to Tova: “(signing) It’s me, Bernie or Dash. Save me?” **[saves Bernie]** *Nervous, kind of annoyed. I wanted one turn that was just mine. Signing to Tova, phone in other hand, thumb over Bernie. Keeps quiet: I’m saving Bernie, and I’m not promising Dash anything.*
 
 > **On Dash’s phone**  
 > You’re up. Get saved or get cut.  
@@ -950,7 +951,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Bernie I got you` `Tell Rosa I got you` `Save Bernie` `Save Rosa`  
 
-**Dash.** “okay but hypothetically, if somebody saved me, I’d remember it. Rosa. I’m just saying.” Quietly to Rosa: “I got you. swear. you got me right?” **[saves Bernie, says “I got you” to Rosa]** *Ooh I’m up. kinda thrilled, kinda sweating. Keeps quiet: I’m saving Bernie, not Rosa, whatever I told her.*
+**Dash.** “okay but hypothetically, if somebody saved me, I’d remember it. Rosa. I’m just saying.” Just to Rosa: “I got you. swear. you got me right?” **[saves Bernie, says “I got you” to Rosa]** *Ooh I’m up. kinda thrilled, kinda sweating. Keeps quiet: I’m saving Bernie, not Rosa, whatever I told her.*
 
 > **On Bernie’s phone**  
 > You’re up. Get saved or get cut.  
@@ -958,7 +959,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Rosa I got you` `Tell Dash I got you` `Save Rosa` `Save Dash`  
 
-**Bernie.** “Excuse me, it is my BIRTHDAY. Rosa, Dash, one of you sweet babies save me, I do NOT lose!” Quietly to Rosa: “I got you hon. Now save the birthday girl.” **[saves Rosa, says “I got you” to Rosa]** *Loving it and a little scared. Not dying on my own birthday. Keeps quiet: I’m saving Rosa, and I told her “I got you” partly to get saved.*
+**Bernie.** “Excuse me, it is my BIRTHDAY. Rosa, Dash, one of you sweet babies save me, I do NOT lose!” Just to Rosa: “I got you hon. Now save the birthday girl.” **[saves Rosa, says “I got you” to Rosa]** *Loving it and a little scared. Not dying on my own birthday. Keeps quiet: I’m saving Rosa, and I told her “I got you” partly to get saved.*
 
 ### 7:31 PM, round 7: everybody saves one
 
@@ -968,17 +969,17 @@ Bernie turns fifty. Eight people, and Anil late.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Bernie I got you` `Tell Rosa I got you` `Tell Dash I got you` `Save Bernie` `Save Rosa` `Save Dash`  
 
-**Marcus.** “Alright team, Jun. Jun. I want that noted. Also eat, it’s getting cold.” Quietly to Bernie: “I got you.” **[saves Bernie, says “I got you” to Bernie]** *Dead but kind of into it. Food’s getting cold. Keeps quiet: Telling Dash nothing; I’m picking Bernie over him.*
+**Marcus.** “Alright team, Jun. Jun. I want that noted. Also eat, it’s getting cold.” Just to Bernie: “I got you.” **[saves Bernie, says “I got you” to Bernie]** *Dead but kind of into it. Food’s getting cold. Keeps quiet: Telling Dash nothing; I’m picking Bernie over him.*
 
 **Anil.** “ah sorry, I’m dead too? ok. Bernie I got you” **[saves Bernie, says “I got you” to Bernie]** *Bit lost, hungry, guilty I was late. Bernie’s birthday, so. Squinting at phone, holding bread, tapping Save Bernie.*
 
-**Nell.** “mm-hm. Happy birthday, Bernie. You’re getting your hug.” Quietly to Dash: “i saw. you really did. i got you” **[saves Dash, says “I got you” to Dash]** *Amused, a bit smug. Dash actually did try for me. Jun is Jun. Keeps quiet: I can see what everybody actually did, including who lied.*
+**Nell.** “mm-hm. Happy birthday, Bernie. You’re getting your hug.” Just to Dash: “i saw. you really did. i got you” **[saves Dash, says “I got you” to Dash]** *Amused, a bit smug. Dash actually did try for me. Jun is Jun. Keeps quiet: I can see what everybody actually did, including who lied.*
 
 **Winnie.** “I’m not starting. I kept mine, Nell. Just noting that.” **[saves Bernie]** *Kind of happy. Out, but I’m out with Nell, and I was actually here. Keeps quiet: Pretty pleased she never tried to save anyone over me... well, she did try Dash.*
 
-**Jun.** “That was still the correct play.” Quietly to Tova: “(signing, slow) Not snake. Correct play. I have the whole list.” **[saves Rosa, says “I got you” to Dash]** *Into it. Annoyed Nell exposed me. Nobody’s noticing my list. Keeps quiet: I’m going to tell Dash I got him and save Rosa.*
+**Jun.** “That was still the correct play.” Just to Tova: “(signing, slow) Not snake. Correct play. I have the whole list.” **[saves Rosa, says “I got you” to Dash]** *Into it. Annoyed Nell exposed me. Nobody’s noticing my list. Keeps quiet: I’m going to tell Dash I got him and save Rosa.*
 
-**Tova.** Quietly to Rosa: “(signing) I got you.” Quietly to Bernie: “I got you. Now what did they say about my haircut.” **[saves Rosa, says “I got you” to Rosa and Bernie]** *Having fun. Kind of in it. Neck hurts from watching everybody. Keeps quiet: Telling Bernie I got him too. Saving Rosa.*
+**Tova.** Just to Rosa: “(signing) I got you.” Just to Bernie: “I got you. Now what did they say about my haircut.” **[saves Rosa, says “I got you” to Rosa and Bernie]** *Having fun. Kind of in it. Neck hurts from watching everybody. Keeps quiet: Telling Bernie I got him too. Saving Rosa.*
 
 - 7:32 PM Bernie 5, Rosa 3, Dash 1. Told “I got you”: Bernie 3, Rosa 3, Dash 2. 
   - What really happened: Bernie tried to save Rosa. Rosa saved Bernie. Dash saved Bernie, after telling Rosa “I got you”. Marcus saved Bernie. Nell tried to save Dash. Jun tried to save Rosa, after telling Dash “I got you”. Tova tried to save Rosa, after telling Bernie “I got you”. Winnie saved Bernie. Anil saved Bernie.
@@ -1000,7 +1001,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Bernie got the most saves, so Bernie has the Knife. 3 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Rosa.** “Bernie. I really did save you. Happy birthday. I’m not begging with my hands full.” Quietly to Tova: “(signing) Bernie has to cut me or Dash. I did save her.” **[presses “Beg for me”]** *Nervous, kind of hopeful. I actually saved her. Also still translating.*
+**Rosa.** “Bernie. I really did save you. Happy birthday. I’m not begging with my hands full.” Just to Tova: “(signing) Bernie has to cut me or Dash. I did save her.” **[presses “Beg for me”]** *Nervous, kind of hopeful. I actually saved her. Also still translating.*
 
 **Anil.** “Happy birthday, Bernie. Sorry, what did I miss? Is that bread going spare?” *Hungry, lost, a bit pleased I saved Bernie like I said. Grabbing bread, glancing at phone and its red numbers. Keeps quiet: I still owe Bernie that form.*
 
@@ -1013,7 +1014,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Bernie got the most saves, so Bernie has the Knife. 2 people told you “I got you.” 1 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Dash.** “Bernie. Birthday Bernie. I saved you, for real, I’m not even lying this time. You look amazing, fifty who?” Quietly to Rosa: “okay but hypothetically if I beg it’s nothing personal. I did say I got you” **[presses “Beg for me”]** *Nervous but kinda loving it. I actually did save Bernie for once. Keeps quiet: peeking at Rosa’s screen to see what Tova said to her.*
+**Dash.** “Bernie. Birthday Bernie. I saved you, for real, I’m not even lying this time. You look amazing, fifty who?” Just to Rosa: “okay but hypothetically if I beg it’s nothing personal. I did say I got you” **[presses “Beg for me”]** *Nervous but kinda loving it. I actually did save Bernie for once. Keeps quiet: peeking at Rosa’s screen to see what Tova said to her.*
 
 **Tova**: just watches.
 
@@ -1087,7 +1088,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Rosa.** “Okay, it’s me or Bernie. I’d like to win one, please. That’s me talking, not Tova.” Quietly to Tova: “(signing) Dash really said the raccoon works for him now. Also save me? Please. Not the raccoon.” *A bit stunned I’m still here. Kind of want it. Also tired. Keeps quiet: I really want to win this one. Feel weird asking on Bernie’s birthday.*
+**Rosa.** “Okay, it’s me or Bernie. I’d like to win one, please. That’s me talking, not Tova.” Just to Tova: “(signing) Dash really said the raccoon works for him now. Also save me? Please. Not the raccoon.” *A bit stunned I’m still here. Kind of want it. Also tired. Keeps quiet: I really want to win this one. Feel weird asking on Bernie’s birthday.*
 
 > **On Bernie’s phone**  
 > You or Rosa. The dead decide.  
@@ -1095,7 +1096,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Bernie.** “Excuse me, dead people! It is my FIFTIETH, I am wearing the crown, and I cut my own Dash. Save me, hon, and then everybody eats.” “Rosa, lovely girl, I adore you, I will remember you saved me. I still do NOT lose.” Quietly to Marcus: “You begged me not to fire you. Save me. Not Rosa, not the raccoon. I’m watching your thumb.” *Thrilled and nervous. It’s my birthday and I am NOT losing now. Keeps quiet: I feel a bit bad going against Rosa after she saved me.*
+**Bernie.** “Excuse me, dead people! It is my FIFTIETH, I am wearing the crown, and I cut my own Dash. Save me, hon, and then everybody eats.” “Rosa, lovely girl, I adore you, I will remember you saved me. I still do NOT lose.” Just to Marcus: “You begged me not to fire you. Save me. Not Rosa, not the raccoon. I’m watching your thumb.” *Thrilled and nervous. It’s my birthday and I am NOT losing now. Keeps quiet: I feel a bit bad going against Rosa after she saved me.*
 
 ### 7:35 PM, the last one: everybody saves one
 
@@ -1107,7 +1108,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Marcus.** “Alright, dead people still vote. Phones up, thank you. Then we all eat.” **[saves Bernie]** *Amused, a bit nervous of Bernie, hungry.*
 
-**Anil.** “Happy birthday, Bernie. Sorry, what did I miss?” Quietly to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *A bit lost, hungry. Want to be nice to Bernie, it’s her birthday. Tapping Save Bernie, holding bread, gift bag on lap. Keeps quiet: I still haven’t done her form.*
+**Anil.** “Happy birthday, Bernie. Sorry, what did I miss?” Just to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *A bit lost, hungry. Want to be nice to Bernie, it’s her birthday. Tapping Save Bernie, holding bread, gift bag on lap. Keeps quiet: I still haven’t done her form.*
 
 **Nell.** “mm-hm. Jun. no further questions, babe.” **[saves the raccoon]** *Enjoying this. Fond of my dumb brother. Nice not being in charge.*
 
@@ -1115,7 +1116,7 @@ Bernie turns fifty. Eight people, and Anil late.
 
 **Dash.** “Okay Rosa, Rosa. I got you. I’m just saying, I’m dead, why would I lie now.” **[saves Rosa, says “I got you” to Rosa]** *Nosy, kinda hyped I get to pick, hungry. Keeps quiet: Bernie texted me to save her, she just bought a bike.*
 
-**Tova.** “Bernie. Say it to my face. Literally. ...I got you.” Quietly to Rosa: “(signing, blank face) I got you. Not the raccoon.” **[saves Rosa, says “I got you” to Bernie and Rosa]** *Dead but having fun. Actually in it for once, mostly through my phone. Keeps quiet: I’m telling both I got them, and only saving Rosa.*
+**Tova.** “Bernie. Say it to my face. Literally. ...I got you.” Just to Rosa: “(signing, blank face) I got you. Not the raccoon.” **[saves Rosa, says “I got you” to Bernie and Rosa]** *Dead but having fun. Actually in it for once, mostly through my phone. Keeps quiet: I’m telling both I got them, and only saving Rosa.*
 
 **Jun.** “That was still the correct play. Seventy percent of the time Rosa needed that one save.” “If neither gets the most, or the knife thing, we dead people win. So it’s the raccoon. Mathematically.” **[saves the raccoon]** *Caught. Tova’s staring. Still think the Rosa play was right. Keeps quiet: I don’t really have a good answer for Tova.*
 
@@ -1133,7 +1134,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Tova.** “Fourteen times, Dash! I saw that. Say it to my face.” Quietly to Jun: “(signs) Seventy percent, huh. Math boy. Raccoon lost. (signs something rude)” *Good. Tired eyes. Want to see who did what, especially Jun. Keeps quiet: Kind of liked that Jun asked me to save him. Best bit: Putting Nell’s lie on everybody’s phone. Worst bit: Nell and Anil talking and me getting nothing. Never understood: The knife thing. Again? yes, right now. What they’d tell somebody: My boyfriend asked me to save him and then did math about it.*
+**Tova.** “Fourteen times, Dash! I saw that. Say it to my face.” Just to Jun: “(signs) Seventy percent, huh. Math boy. Raccoon lost. (signs something rude)” *Good. Tired eyes. Want to see who did what, especially Jun. Keeps quiet: Kind of liked that Jun asked me to save him. Best bit: Putting Nell’s lie on everybody’s phone. Worst bit: Nell and Anil talking and me getting nothing. Never understood: The knife thing. Asked what the Knife does and how you get it: No idea really. Somebody gets it and it cuts people, like Nell cut me? Jun mentioned it. Again? yes, right now. What they’d tell somebody: My boyfriend asked me to save him and then did math about it.*
 
 > **On Winnie’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1142,7 +1143,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Winnie.** “Happy birthday, Bernie. Thank you, everybody, great run. Marcus, noted on you.” “Again, but it has to be a Monday.” Quietly to Nell: “I never dropped you. We died with dignity.” *Happy. I was actually there for the whole thing, start to finish. Keeps quiet: How much it meant to be there for the end. Best bit: Nell saying “Winnie, don’t start,” and then we were dead together. Worst bit: Jun explaining seventy percent at me. Never understood: The knife thing, and what the raccoon is. Again? yes, some other night. What they’d tell somebody: I went to a birthday and actually finished a game. Dash lied seven times.*
+**Winnie.** “Happy birthday, Bernie. Thank you, everybody, great run. Marcus, noted on you.” “Again, but it has to be a Monday.” Just to Nell: “I never dropped you. We died with dignity.” *Happy. I was actually there for the whole thing, start to finish. Keeps quiet: How much it meant to be there for the end. Best bit: Nell saying “Winnie, don’t start,” and then we were dead together. Worst bit: Jun explaining seventy percent at me. Never understood: The knife thing, and what the raccoon is. Asked what the Knife does and how you get it: No idea. Jun said something about it letting dead people win. I don’t know how anyone gets it. Again? yes, some other night. What they’d tell somebody: I went to a birthday and actually finished a game. Dash lied seven times.*
 
 > **On Rosa’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1151,7 +1152,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Rosa.** “Happy birthday, Bernie. Dash, fourteen times. Fourteen.” Quietly to Tova: “(signing) You meant yours. Like a cold. Eat something.” *Tired but kind of warm. I wanted that one. Signing the results to Tova, squinting at my small screen. Keeps quiet: I’m a little stung. It was nearly my game. Best bit: Saving Bernie and it actually being real. And Tova’s “like a cold.” Worst bit: Doing everybody’s “I got you” twice, once out loud, once in my hands. Never understood: The knife. And when the raccoon counts. Again? yes, some other night. What they’d tell somebody: Dash said “I got you” fourteen times and meant half.*
+**Rosa.** “Happy birthday, Bernie. Dash, fourteen times. Fourteen.” Just to Tova: “(signing) You meant yours. Like a cold. Eat something.” *Tired but kind of warm. I wanted that one. Signing the results to Tova, squinting at my small screen. Keeps quiet: I’m a little stung. It was nearly my game. Best bit: Saving Bernie and it actually being real. And Tova’s “like a cold.” Worst bit: Doing everybody’s “I got you” twice, once out loud, once in my hands. Never understood: The knife. And when the raccoon counts. Asked what the Knife does and how you get it: Something you can grab if the dead pick the raccoon. I don’t know what it actually does. Again? yes, some other night. What they’d tell somebody: Dash said “I got you” fourteen times and meant half.*
 
 > **On Nell’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1160,7 +1161,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Nell.** “Fourteen times, Dash. Is that what happened, or did your phone make you look good?” “Happy birthday, Bern. One more, but after food.” Quietly to Dash: “you did try to save me. saw that. love you, you liar” *Good, actually. Sad to lose, but Dash tried to save me. Hungry. Keeps quiet: It got to me a bit that Dash tried to save me. Best bit: Dash actually trying to save me. Worst bit: Jun explaining the percentages after it was already over. Never understood: What the knife actually did, and why the raccoon was mine. Again? yes, some other night. What they’d tell somebody: My brother said “I got you” fourteen times and meant half.*
+**Nell.** “Fourteen times, Dash. Is that what happened, or did your phone make you look good?” “Happy birthday, Bern. One more, but after food.” Just to Dash: “you did try to save me. saw that. love you, you liar” *Good, actually. Sad to lose, but Dash tried to save me. Hungry. Keeps quiet: It got to me a bit that Dash tried to save me. Best bit: Dash actually trying to save me. Worst bit: Jun explaining the percentages after it was already over. Never understood: What the knife actually did, and why the raccoon was mine. Asked what the Knife does and how you get it: Bernie got it and had to pick between Rosa and Dash, or me and Dash. No idea how you get it. Again? yes, some other night. What they’d tell somebody: My brother said “I got you” fourteen times and meant half.*
 
 > **On Marcus’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1169,7 +1170,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Marcus.** “Alright team, Bernie wins! Happy fiftieth. Hands, hands, give me your hand.” “Phones up, thank you. Everybody at the table, one toast.” Quietly to Nell: “So Jun, huh. No further questions, babe.” *Good. Happy Bernie got it. Little bad Nell’s on the didn’t list with Dash. Keeps quiet: Nell saving Jun still stings a tiny bit. Best bit: Bernie winning after I kept my word to her. Worst bit: Finding out Nell said “I got you” and went to Jun. Never understood: The raccoon, and how the dead people were going to win. Again? yes, some other night. What they’d tell somebody: Dash said “I got you” fourteen times and meant half. Count the spoons.*
+**Marcus.** “Alright team, Bernie wins! Happy fiftieth. Hands, hands, give me your hand.” “Phones up, thank you. Everybody at the table, one toast.” Just to Nell: “So Jun, huh. No further questions, babe.” *Good. Happy Bernie got it. Little bad Nell’s on the didn’t list with Dash. Keeps quiet: Nell saving Jun still stings a tiny bit. Best bit: Bernie winning after I kept my word to her. Worst bit: Finding out Nell said “I got you” and went to Jun. Never understood: The raccoon, and how the dead people were going to win. Asked what the Knife does and how you get it: Bernie got it when I told her “I got you.” I think it has something to do with who’s safe or who can win; not sure. Again? yes, some other night. What they’d tell somebody: Dash said “I got you” fourteen times and meant half. Count the spoons.*
 
 > **On Dash’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1178,7 +1179,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Dash.** “okay who wants to know something. Everybody hit See what everybody did.” “Anil never lied once? Anil. That’s the most suspicious thing I ever heard. Happy birthday Bern.” Quietly to Rosa: “okay so I did say I got you. hypothetically how mad are you” *Kinda pumped. Raccoon lost but I wanna see who lied. Keeps quiet: Screenshotting the whole reveal to show people stuff later. Best bit: Getting to see what everybody actually did. Worst bit: Jun doing percentages. Never understood: The knife thing. Again? yes, right now. What they’d tell somebody: Bernie tried to bribe me with a bike at her own birthday.*
+**Dash.** “okay who wants to know something. Everybody hit See what everybody did.” “Anil never lied once? Anil. That’s the most suspicious thing I ever heard. Happy birthday Bern.” Just to Rosa: “okay so I did say I got you. hypothetically how mad are you” *Kinda pumped. Raccoon lost but I wanna see who lied. Keeps quiet: Screenshotting the whole reveal to show people stuff later. Best bit: Getting to see what everybody actually did. Worst bit: Jun doing percentages. Never understood: The knife thing. Asked what the Knife does and how you get it: No idea. Jun said something about “the knife thing” and the dead winning. Don’t know who gets it. Again? yes, right now. What they’d tell somebody: Bernie tried to bribe me with a bike at her own birthday.*
 
 > **On Jun’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1187,7 +1188,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Jun.** “Okay, for the record, two ‘I got you’s was still the correct play. One more save and the raccoon ties.” “Fourteen times, Dash? Seven real. So it’s a coin flip. Impossible to model. Yeah, I’d go again.” *A bit annoyed we lost. Also nobody noticed I had the real list. Keeps quiet: Tova’s on the list of people who didn’t keep “I got you”. Not sure who to. Best bit: Having the real list when Bernie needed me for the cut. Worst bit: Being dead, and Dash blowing my second “I got you” to everyone. Never understood: How the knife actually worked with Bernie and Rosa. Again? yes, right now. What they’d tell somebody: Lost by one save at a birthday dinner. My play was still right.*
+**Jun.** “Okay, for the record, two ‘I got you’s was still the correct play. One more save and the raccoon ties.” “Fourteen times, Dash? Seven real. So it’s a coin flip. Impossible to model. Yeah, I’d go again.” *A bit annoyed we lost. Also nobody noticed I had the real list. Keeps quiet: Tova’s on the list of people who didn’t keep “I got you”. Not sure who to. Best bit: Having the real list when Bernie needed me for the cut. Worst bit: Being dead, and Dash blowing my second “I got you” to everyone. Never understood: How the knife actually worked with Bernie and Rosa. Asked what the Knife does and how you get it: Something Bernie or Rosa grabs. If both don’t get it, raccoon can win. I think the cut needed someone with the list. Again? yes, right now. What they’d tell somebody: Lost by one save at a birthday dinner. My play was still right.*
 
 > **On Bernie’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1196,7 +1197,7 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Bernie.** “Excuse me, I do NOT lose! Fifty years old! Dash, fourteen times? Fourteen? I’ll remember that, hon.” “Rosa, bring it in, hug, now, no feelings. Then we’re ALL eating. Somebody get that waiter.” Quietly to Tova: “On a mother, huh? Screenshotted. Love you anyway.” *Thrilled. I WON. A little stung Tova and my Dash had me on that list. Keeps quiet: That Tova saying “I got you” and not meaning it actually bugged me. Best bit: Bernie 3 popping up on everybody’s phone. Worst bit: Cutting my Dash on my own birthday. Never understood: The raccoon. And what the Knife actually did. Again? yes, some other night. What they’d tell somebody: I won a lying game on my fiftieth and Dash said “I got you” fourteen times.*
+**Bernie.** “Excuse me, I do NOT lose! Fifty years old! Dash, fourteen times? Fourteen? I’ll remember that, hon.” “Rosa, bring it in, hug, now, no feelings. Then we’re ALL eating. Somebody get that waiter.” Just to Tova: “On a mother, huh? Screenshotted. Love you anyway.” *Thrilled. I WON. A little stung Tova and my Dash had me on that list. Keeps quiet: That Tova saying “I got you” and not meaning it actually bugged me. Best bit: Bernie 3 popping up on everybody’s phone. Worst bit: Cutting my Dash on my own birthday. Never understood: The raccoon. And what the Knife actually did. Asked what the Knife does and how you get it: Rosa got it and it was going to be Jun or Dash. Cuts somebody, I guess. No idea how you get it. Again? yes, some other night. What they’d tell somebody: I won a lying game on my fiftieth and Dash said “I got you” fourteen times.*
 
 > **On Anil’s phone**  
 > Bernie wins. No hard feelings.  
@@ -1205,4 +1206,4 @@ Bernie turns fifty. Eight people, and Anil late.
 > Never lied once: Anil. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Anil.** “Oh nice, Bernie! Happy birthday.” “Wait, I never lied? Why is that suspicious?” *Tired, pretty pleased. Glad Bernie won on her birthday. Glancing at phone, clearing a notification, reaching for bread. Keeps quiet: Didn’t really follow it. Still owe Bernie that form and Marcus the ladder. Best bit: Saving Bernie like she asked, and her winning. Worst bit: Being dead the moment I showed up. Never understood: The knife thing, the raccoon, and why everyone was yelling. Again? yes, some other night. What they’d tell somebody: Played a game at Bernie’s fiftieth, I was dead on arrival, apparently never lied.*
+**Anil.** “Oh nice, Bernie! Happy birthday.” “Wait, I never lied? Why is that suspicious?” *Tired, pretty pleased. Glad Bernie won on her birthday. Glancing at phone, clearing a notification, reaching for bread. Keeps quiet: Didn’t really follow it. Still owe Bernie that form and Marcus the ladder. Best bit: Saving Bernie like she asked, and her winning. Worst bit: Being dead the moment I showed up. Never understood: The knife thing, the raccoon, and why everyone was yelling. Asked what the Knife does and how you get it: Honestly no idea. Something about if nobody gets the most, the dead people win? Again? yes, some other night. What they’d tell somebody: Played a game at Bernie’s fiftieth, I was dead on arrival, apparently never lied.*

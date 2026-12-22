@@ -76,7 +76,7 @@ Izzy, Pip and Mateo.
 > Izzy got the most saves, so Izzy has the Knife. 1 person told you “I got you.” And meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Pip.** Quietly to Izzy: “i got you” *Nervous. she might cry. Keeps quiet: I’m the one who saved her.*
+**Pip.** Just to Izzy: “i got you” *Nervous. she might cry. Keeps quiet: I’m the one who saved her.*
 
 > **On Mateo’s phone**  
 > Izzy has to cut you or Pip. Beg.  
@@ -139,7 +139,7 @@ Izzy, Pip and Mateo.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Pip.** Quietly to Mateo: “me.” *Nervous. she tried to save me. want to win, not take it from her. Keeps quiet: I want to win. Izzy might cry.*
+**Pip.** Just to Mateo: “me.” *Nervous. she tried to save me. want to win, not take it from her. Keeps quiet: I want to win. Izzy might cry.*
 
 > **On Izzy’s phone**  
 > You or Pip. The dead decide.  
@@ -147,7 +147,7 @@ Izzy, Pip and Mateo.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Izzy.** “Mateo. MATEO. I tried to save Pip in round one, it’s literally on your phone. And you’re not even mad at me, right?” Quietly to Mateo: “pls pick me. sorry i cut you. you can have the front seat next time i swear” *So close!! excited and a bit scared Mateo picks Pip. Keeps quiet: I really want to beat Pip, even though she’s my best friend.*
+**Izzy.** “Mateo. MATEO. I tried to save Pip in round one, it’s literally on your phone. And you’re not even mad at me, right?” Just to Mateo: “pls pick me. sorry i cut you. you can have the front seat next time i swear” *So close!! excited and a bit scared Mateo picks Pip. Keeps quiet: I really want to beat Pip, even though she’s my best friend.*
 
 ### 3:18 PM, the last one: everybody saves one
 
@@ -157,7 +157,7 @@ Izzy, Pip and Mateo.
 > The raccoon does? The Knife goes on the floor between them. If they both grab it, or nobody does, the raccoon wins, and so does everybody who’s dead.  
 > `Tell Izzy I got you` `Tell Pip I got you` `Save Izzy` `Save Pip` `Save the raccoon`  
 
-**Mateo.** “bro the raccoon is staring at me” “Pip I got you hahaha” Quietly to Izzy: “bet. front seat. i got you” **[saves Izzy, says “I got you” to Izzy and Pip]** *Bouncy, kinda powerful. izzy cut me but she said sorry. Keeps quiet: I told both of them basically. I’m picking Izzy.*
+**Mateo.** “bro the raccoon is staring at me” “Pip I got you hahaha” Just to Izzy: “bet. front seat. i got you” **[saves Izzy, says “I got you” to Izzy and Pip]** *Bouncy, kinda powerful. izzy cut me but she said sorry. Keeps quiet: I told both of them basically. I’m picking Izzy.*
 
 - 3:19 PM Izzy 1, Pip 0, the raccoon 0. Told “I got you”: Izzy 1, Pip 1. 
   - What really happened: Mateo saved Izzy, after telling Pip “I got you”.
@@ -173,7 +173,7 @@ Izzy, Pip and Mateo.
 > Never lied once: Izzy. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mateo.** “bro the raccoon got ZERO. he works for me and he got zero” “can we go again” *Kinda bummed I didnt win but izzy won so whatever. wanna go again. Bouncing on couch arm, thumb already on Again. Keeps quiet: I liked that Izzy won. kinda hurt she cut me after I saved her. Best bit: saving Izzy. and the raccoon staring at me from the trash can. Worst bit: getting cut by Izzy after I saved her. Never understood: what the raccoon actually was. and if he’s really mine. Again? yes, right now. What they’d tell somebody: I saved Izzy and she still cut me, bro thats crazy.*
+**Mateo.** “bro the raccoon got ZERO. he works for me and he got zero” “can we go again” *Kinda bummed I didnt win but izzy won so whatever. wanna go again. Bouncing on couch arm, thumb already on Again. Keeps quiet: I liked that Izzy won. kinda hurt she cut me after I saved her. Best bit: saving Izzy. and the raccoon staring at me from the trash can. Worst bit: getting cut by Izzy after I saved her. Never understood: what the raccoon actually was. and if he’s really mine. Asked what the Knife does and how you get it: uh the knife? I dont know. i think you cut people with it? idk how you get it. Again? yes, right now. What they’d tell somebody: I saved Izzy and she still cut me, bro thats crazy.*
 
 > **On Pip’s phone**  
 > Izzy wins. No hard feelings.  
@@ -182,6 +182,6 @@ Izzy, Pip and Mateo.
 > Never lied once: Izzy. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Pip.** “you said you would.” “again.” *Okay. lost. kind of fine because it’s Izzy. Keeps quiet: I wanted to win. Also Mateo’s “emotionally” thing was to me, not Izzy. Best bit: Izzy trying to save me. Worst bit: The zero next to my name. Never understood: How the raccoon gets saved. Again? yes, right now. What they’d tell somebody: Mateo said “I got you. Emotionally.”*
+**Pip.** “you said you would.” “again.” *Okay. lost. kind of fine because it’s Izzy. Keeps quiet: I wanted to win. Also Mateo’s “emotionally” thing was to me, not Izzy. Best bit: Izzy trying to save me. Worst bit: The zero next to my name. Never understood: How the raccoon gets saved. Asked what the Knife does and how you get it: Izzy had it. It was for me or Mateo. I don’t know how you get it. Again? yes, right now. What they’d tell somebody: Mateo said “I got you. Emotionally.”*
 
-**Izzy.** “I WON! I beat both of you, look, it says it. It says I never lied.” “Again. And Mateo you still said front seat, you literally promised.” Quietly to Pip: “i saved you remember. what did mateo whisper to you” *SO happy. I beat both of them and everybody saw. Keeps quiet: It was kind of nice that Mateo actually saved me. Best bit: When the saves came up and I had 1 and Pip had 0. Worst bit: Waiting for Mateo to decide after I cut him. Never understood: Why Mateo saved me when I cut him. And what the raccoon even does. Again? yes, right now. What they’d tell somebody: I beat Mateo and Pip and I didn’t even lie.*
+**Izzy.** “I WON! I beat both of you, look, it says it. It says I never lied.” “Again. And Mateo you still said front seat, you literally promised.” Just to Pip: “i saved you remember. what did mateo whisper to you” *SO happy. I beat both of them and everybody saw. Keeps quiet: It was kind of nice that Mateo actually saved me. Best bit: When the saves came up and I had 1 and Pip had 0. Worst bit: Waiting for Mateo to decide after I cut him. Never understood: Why Mateo saved me when I cut him. And what the raccoon even does. Asked what the Knife does and how you get it: You get it by fighting for it, and then you can cut somebody. I got it and cut Mateo. Again? yes, right now. What they’d tell somebody: I beat Mateo and Pip and I didn’t even lie.*

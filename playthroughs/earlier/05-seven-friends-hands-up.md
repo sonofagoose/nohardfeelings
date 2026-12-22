@@ -305,7 +305,7 @@ The same seven, the same living room, the first new version.
 
 **Theo.** “Aw, Kelsey. No, okay, you’re not out out, you’re still here. Who needs a drink? Kels?” *Bad for Kelsey, a bit relieved it wasn’t me, worried she’s hurt. Looking from phone to Kelsey’s face, half getting up for drinks. Keeps quiet: glad Wes didn’t pick me; still pretending I didn’t vote for him.*
 
-**Tasha.** “Wes! You cut KELSEY? She’s the nicest one here. No no no, look at me when you say that.” Quietly to Kelsey: “you ok? I’m mad for you since you won’t be” *Relieved it’s not me. Bad for Kelsey. Still a bit stung about Theo. Keeps quiet: I’m really glad it wasn’t me.*
+**Tasha.** “Wes! You cut KELSEY? She’s the nicest one here. No no no, look at me when you say that.” Just to Kelsey: “you ok? I’m mad for you since you won’t be” *Relieved it’s not me. Bad for Kelsey. Still a bit stung about Theo. Keeps quiet: I’m really glad it wasn’t me.*
 
 **Dom.** “KELSEY! No! She said it was fine, Wes. She said it was FINE. Put that on her tombstone.” “Wes voted for Kelsey?? Sir. She gave you permission and everything.” *Buzzed, delighted. Little bad for Kelsey. Glad it wasn’t me.*
 
@@ -352,7 +352,7 @@ The same seven, the same living room, the first new version.
 
 **Ren.** “Cute.” “Dom, a father. That’s your answer? Okay.” **[votes for Dom]** *Dead, still keyed up. A little pleased Theo’s not on the list to hide behind. Keeps quiet: I want Theo to notice I’m still playing this better than him.*
 
-**Kelsey.** “No, it’s fine, Wes, honestly. I did say. Sorry, I don’t want anyone to feel weird.” Quietly to Tasha: “i’m ok i promise. you’re sweet” **[votes for Dom]** *Bad. I don’t want to pick anyone, and it got weird because of me. Looking at faces, then tapping Dom quickly. Keeps quiet: It stung a little, and Ren’s “cute” comment.*
+**Kelsey.** “No, it’s fine, Wes, honestly. I did say. Sorry, I don’t want anyone to feel weird.” Just to Tasha: “i’m ok i promise. you’re sweet” **[votes for Dom]** *Bad. I don’t want to pick anyone, and it got weird because of me. Looking at faces, then tapping Dom quickly. Keeps quiet: It stung a little, and Ren’s “cute” comment.*
 
 ### 8:05 PM, round 3: "it was me"
 
@@ -510,7 +510,7 @@ The same seven, the same living room, the first new version.
 
 **Ren.** “cute. Priya, I’m not upset. I’m counting.” **[votes for Priya]** *Dead, but still keeping count. Theo’s enjoying his little reveal. Keeps quiet: I want Priya to get it, and I want Theo to see me do it.*
 
-**Kelsey.** “Sorry, Fern, I think you’re just dead with us. It’s nice over here, honestly.” Quietly to Ren: “you okay? you don’t have to be mad for me, I promise” **[votes for Priya]** *Tense. Ren’s getting piled on and part of it is about me. Watching Ren’s face, then Tasha’s, thumb over the buttons. Keeps quiet: It kind of got to me that Ren’s still this mad for me.*
+**Kelsey.** “Sorry, Fern, I think you’re just dead with us. It’s nice over here, honestly.” Just to Ren: “you okay? you don’t have to be mad for me, I promise” **[votes for Priya]** *Tense. Ren’s getting piled on and part of it is about me. Watching Ren’s face, then Tasha’s, thumb over the buttons. Keeps quiet: It kind of got to me that Ren’s still this mad for me.*
 
 ### 8:10 PM, round 4: "it was me"
 
@@ -532,7 +532,7 @@ The same seven, the same living room, the first new version.
 
 **Kelsey.** “Sorry, Priya. It was six though, so... I don’t know. Ooh, clementines, thank you.” *Bad for Priya, a bit guilty. Worried Ren is still annoyed because of me. Tapping “It was me”, then glancing at Priya’s and Ren’s faces. Keeps quiet: Wish Ren would drop the Theo thing on my behalf.*
 
-**Ren.** “Theo, you’re explaining again.” “Fern, he cut me. That’s why. Clementine, please.” Quietly to Kelsey: “i’m not mad. i’m counting. you’re sweet.” *Fine. Kind of enjoying this. Still counting Theo. Keeps quiet: I want Theo to notice how closely I’ve been tracking this.*
+**Ren.** “Theo, you’re explaining again.” “Fern, he cut me. That’s why. Clementine, please.” Just to Kelsey: “i’m not mad. i’m counting. you’re sweet.” *Fine. Kind of enjoying this. Still counting Theo. Keeps quiet: I want Theo to notice how closely I’ve been tracking this.*
 
 - 8:10 PM Priya 6, Tasha 1, Dom 1. Priya gets the Knife. 
   - What really happened: Priya voted Dom; Tasha voted Priya; Dom voted Priya; Theo voted Priya; Ren voted Priya; Wes voted Priya; Kelsey voted Priya; Fern voted Tasha.
@@ -558,7 +558,7 @@ The same seven, the same living room, the first new version.
 
 **Dom.** “Priya. Priya. I’m on my knees. I have a baby coming. I voted for you with LOVE.” “It says beg. I’m not even choosing this, the phone’s making me.” *Buzzed, loving it, a bit nervous since I did vote her.*
 
-**Ren.** “cute.” Quietly to Kelsey: “I’m fine. I’m not mad. I’m counting.” *Sharp, a little pleased. Theo’s dead with me and hasn’t noticed I’m good at this. Keeps quiet: I can see the real votes. Dom didn’t put his hand up for his Priya vote.*
+**Ren.** “cute.” Just to Kelsey: “I’m fine. I’m not mad. I’m counting.” *Sharp, a little pleased. Theo’s dead with me and hasn’t noticed I’m good at this. Keeps quiet: I can see the real votes. Dom didn’t put his hand up for his Priya vote.*
 
 **Kelsey**: just watches.
 
@@ -764,7 +764,7 @@ The same seven, the same living room, the first new version.
 
 **Dom.** “WES. She BEGGED you. Look at him. Look at this man.” “Tasha, come sit with me, it’s nice over here in heaven. We got sliders.” *Buzzed, loving it, a bit jealous Tasha got a big moment.*
 
-**Ren.** “She begged you, Wes. That’s cute.” Quietly to Tasha: “welcome to dead. don’t show the rest yet. we can mess with them” *Alert. A little pleased. Sorry for Tasha, but Wes did her dirty. Keeps quiet: What my phone shows, and that I might lie about it.*
+**Ren.** “She begged you, Wes. That’s cute.” Just to Tasha: “welcome to dead. don’t show the rest yet. we can mess with them” *Alert. A little pleased. Sorry for Tasha, but Wes did her dirty. Keeps quiet: What my phone shows, and that I might lie about it.*
 
 **Kelsey.** “Oh no... he did say sorry, though. He said it twice, kind of.” *Tense. Tasha’s upset and Wes looks awful. I want everyone to be okay. Keeps quiet: I can see other people lied about their votes.*
 
@@ -808,7 +808,7 @@ The same seven, the same living room, the first new version.
 
 **Ren.** “‘I just tapped a name.’ that’s your answer? okay.” “cute, Priya. vote for me please.” **[votes for Priya]** *Dead but enjoying being asked. A little annoyed Wes might win by shrugging. Keeps quiet: It kind of stings that Priya’s in the final and I’m not.*
 
-**Tasha.** “Oh so now you’re good either way? Wes. Look at me when you say that. I BEGGED you.” “Fern, pass me a clementine.” Quietly to Ren: “lol ok I’m not showing anything. what are we doing to him” **[votes for Wes]** *Tickled, a bit sore at Wes, mostly having fun being dead. Keeps quiet: Still stung that my name kept coming up.*
+**Tasha.** “Oh so now you’re good either way? Wes. Look at me when you say that. I BEGGED you.” “Fern, pass me a clementine.” Just to Ren: “lol ok I’m not showing anything. what are we doing to him” **[votes for Wes]** *Tickled, a bit sore at Wes, mostly having fun being dead. Keeps quiet: Still stung that my name kept coming up.*
 
 - 8:19 PM Priya 5, Wes 3. Priya gets the Knife. 
   - What really happened: Theo voted Priya; Ren voted Priya; Dom voted Wes; Kelsey voted Priya; Tasha voted Wes; Fern voted Priya; Priya voted Wes; Wes voted Priya.
@@ -828,7 +828,7 @@ The same seven, the same living room, the first new version.
 
 **Wes.** “There you go, babe. Nice.” “I’m good either way. Is it the fourth yet?” *Fine. Glad it’s done, Priya won. Want to check the score. Glancing at Priya, then thumbing over to the scores app. Keeps quiet: Relieved I lost. Mostly watching the game. Best bit: Watching Priya get the last knife and win. Worst bit: Everybody staring at me when I had to cut somebody. Never understood: How the dead people still got to vote. Again? if they made me. What they’d tell somebody: Priya won some knife game. Dom said I sounded like I backed into her car.*
 
-**Ren.** “cute. Priya. congrats.” “Theo. you voted her? okay.” Quietly to Tasha: “nothing. he looks sad enough. we get priya next time” *Fine. I’m dead and I didn’t win. A little flat. Keeps quiet: It bugs me that it’s Priya. And that I helped knife her and she still won. Best bit: Tasha making Wes look at her. Worst bit: Sitting dead while Priya got to win. Never understood: What all the small writing was, and how the Knife actually works out. Again? yes, right now. What they’d tell somebody: Priya got knifed with six votes and still won the whole thing.*
+**Ren.** “cute. Priya. congrats.” “Theo. you voted her? okay.” Just to Tasha: “nothing. he looks sad enough. we get priya next time” *Fine. I’m dead and I didn’t win. A little flat. Keeps quiet: It bugs me that it’s Priya. And that I helped knife her and she still won. Best bit: Tasha making Wes look at her. Worst bit: Sitting dead while Priya got to win. Never understood: What all the small writing was, and how the Knife actually works out. Again? yes, right now. What they’d tell somebody: Priya got knifed with six votes and still won the whole thing.*
 
 **Tasha.** “oh, so that’s how we’re doing it. Priya. PRIYA. Ren, I will bring this up at your birthday.” “One more if it’s quick, I got till 9:30. And Wes, I voted for you, you’re welcome.” *Little salty Priya won. But that was fun, I begged a whole man. Scrolling the votes fast, watching the battery, checking the time. Keeps quiet: It stung a little that my name kept coming up. Best bit: Dom swearing on his baby. I was crying. Worst bit: Begging Wes and finding out he just tapped a name. Never understood: What Ren wanted me holding back, and why my name kept coming up. Again? yes, right now. What they’d tell somebody: I begged a man I barely know and he still cut me.*
 
@@ -836,6 +836,6 @@ The same seven, the same living room, the first new version.
 
 **Theo.** “Priya! Okay okay okay. so. Sorry, Ren, don’t look at mine. Was that good? That was good, right?” “One more? After I check the oven. Who needs a drink.” *Happy it landed, Dom was loud. A bit nervous about everyone seeing every vote. Glancing at phone, watching Dom’s face, half standing for oven. Keeps quiet: I really want Dom to say he liked it. Best bit: Dom going nuts over Wes just tapping a name. Worst bit: Being dead and not totally sure what I was doing. Never understood: What the Knife actually does, a little. Again? yes, right now. What they’d tell somebody: Wes tapped a random name and Priya won off it. Dom loved it.*
 
-**Priya.** “Five three. And for the record, I truthfully did not vote for you, Wes. It says so right there.” “Wait, you voted for me? ...Babe.” Quietly to Wes: “thank you for staying. you can pick what we do next friday.” *Pleased. I won, five to three. A bit weird about Wes. Keeps quiet: I voted Wes knowing he voted me. Feel slightly bad. Best bit: Seeing “Priya wins” in big letters. Worst bit: Six people voting for me earlier, Wes included. Never understood: Why the finalists got a vote too, when I thought the dead decide. Again? yes, right now. What they’d tell somebody: I won the knife game, and my boyfriend voted for me over himself.*
+**Priya.** “Five three. And for the record, I truthfully did not vote for you, Wes. It says so right there.” “Wait, you voted for me? ...Babe.” Just to Wes: “thank you for staying. you can pick what we do next friday.” *Pleased. I won, five to three. A bit weird about Wes. Keeps quiet: I voted Wes knowing he voted me. Feel slightly bad. Best bit: Seeing “Priya wins” in big letters. Worst bit: Six people voting for me earlier, Wes included. Never understood: Why the finalists got a vote too, when I thought the dead decide. Again? yes, right now. What they’d tell somebody: I won the knife game, and my boyfriend voted for me over himself.*
 
 **Dom.** “PRIYA? The quiet one? Put it on my tombstone, I swore on that baby twice and I’d do it again.” “Run it back. Theo, you begged ME, now I’m begging you. Nobody tell Imani.” *Buzzed, loud, pretty happy. Loved it. Little bummed it wasn’t about me at the end. Keeps quiet: Swearing on the baby feels a little bad now. Best bit: Getting cut and blowing up Ren, then getting Theo and Ren from the grave. Worst bit: The end, waiting on Wes to explain one tap. Never understood: What all the small writing was. Didn’t read it. Again? yes, right now. What they’d tell somebody: Told Imani: I swore on our baby, lied, and took Ren down with me.*

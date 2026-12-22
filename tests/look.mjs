@@ -55,6 +55,7 @@ const scenes = {
   'saved, second round': () => until(7, at('save', (x, room) => x.n === 2 && not(room, x.up, (s) => s.alive && x.saves[s.id]))),
   'dead, saving': () => until(7, at('save', (x, room) => x.n === 3 && not(room, x.up, (s) => !s.alive))),
   'counting': () => ({ ...until(7, at('knife', (x, room) => x.n === 1 && not(room, x.up))), no: ['count'], ms: 1900 }),
+  'counting, and it’s a tie': () => ({ ...until(7, at('floor', (x, room) => x.kind === 'cut' && x.tie.who.length === 2 && x.tie.who[1])), no: ['count'], ms: 4600 }),
   'counting, dead': () => ({ ...until(7, at('knife', (x, room) => x.n === 3 && x.kind === 'cut' && !x.tie && not(room, x.up, (s) => !s.alive))), no: ['count'], ms: 4600 }),
   'the Knife, waiting': () => wait(until(7, at('knife', (x) => x.n === 2 && !x.tie && x.knife)), 8 * SEC),
   'the Knife, go': () => wait(until(7, at('knife', (x) => x.n === 2 && !x.tie && x.knife)), 20 * SEC),

@@ -30,7 +30,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Tasha.** “Oh, so that’s how we’re doing it. Okay, I’m in, but I’m leaving at nine thirty so pick me early.” *Fine. Happy to be out. Hoping it’s not a long rules thing.*
 
-**Priya.** “Okay, I’m in. Are there written rules? Can I see them?” Quietly to Wes: “You’re playing, right? One game.” *Interested. A new game. A bit aware Wes isn’t thrilled.*
+**Priya.** “Okay, I’m in. Are there written rules? Can I see them?” Just to Wes: “You’re playing, right? One game.” *Interested. A new game. A bit aware Wes isn’t thrilled.*
 
 ### 7:47 PM, joining by code
 
@@ -52,7 +52,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Ren.** “KNOT 47? Say that again, slower.” *Curious, a bit tired. Ready to win this. Keeps quiet: I already want to win, and want Theo watching when I do. Stuck on: Not sure if I hit Party code or Join, or if the code has a space.*
 
-**Wes.** “What was it, knot forty-seven?” Quietly to Priya: “yeah sure, one game” *Fine. Kind of watching the clock for tip-off. Thumbing KNOT47 into the phone, squinting, hitting Join. Keeps quiet: I’ve got the score open and plan to check it. Stuck on: Screen’s dim, and there’s a Party code button and a Join button.*
+**Wes.** “What was it, knot forty-seven?” Just to Priya: “yeah sure, one game” *Fine. Kind of watching the clock for tip-off. Thumbing KNOT47 into the phone, squinting, hitting Join. Keeps quiet: I’ve got the score open and plan to check it. Stuck on: Screen’s dim, and there’s a Party code button and a Join button.*
 
 **Tasha.** “Wait, KNOT like a knot? K-N-O-T? ...I’m at eight percent, so this better be quick.” *Good, ready to have fun. A little worried about my phone. Stuck on: Not sure what “cut” means yet. Phone at 8 percent.*
 
@@ -109,7 +109,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > You’re number 4. Waiting for the host to deal the Favors.  
 > `Menu`  
 
-**Priya.** “Point of order. If the Knife says ‘no hard feelings’ when they cut you, is that the same hard feeling that counts against you? Or only breaking a promise?” Quietly to Wes: “you’re doing great. one game. don’t swear to anything without telling me” *Keen. Already picking at the promise bit. Slightly worried Wes is checked out. Keeps quiet: I want to win this, and I’m already planning whose promises to get.*
+**Priya.** “Point of order. If the Knife says ‘no hard feelings’ when they cut you, is that the same hard feeling that counts against you? Or only breaking a promise?” Just to Wes: “you’re doing great. one game. don’t swear to anything without telling me” *Keen. Already picking at the promise bit. Slightly worried Wes is checked out. Keeps quiet: I want to win this, and I’m already planning whose promises to get.*
 
 ### 7:56 PM, questions
 
@@ -172,7 +172,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Screenshot: They read one round of the Receipts. Give it during Suck Up.  
 > `Tasha` `Dom` `Theo` `Leave it blank` `Drop it in` `Give it`  
 
-**Wes.** “is it my turn or” Quietly to Priya: “sure” **[votes for Dom]** *Fine. Game’s about to start, want this quick. Tapping Dom, then flipping to the scores app. Keeps quiet: Got the score open, watching tip-off.*
+**Wes.** “is it my turn or” Just to Priya: “sure” **[votes for Dom]** *Fine. Game’s about to start, want this quick. Tapping Dom, then flipping to the scores app. Keeps quiet: Got the score open, watching tip-off.*
 
 > **On Kelsey’s phone**  
 > Who gets the Knife?  
@@ -234,7 +234,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Fashionably Late: They vote last, after the count. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Ren.** “Dom. A baby and a knife. Look at you, you really are beautiful.” Quietly to Dom: “for the record I’d keep me. I’m very good company.” *Alert. Dom has the knife and I voted him. Careful. Keeps quiet: I voted for Dom. My phone says suck up to him.*
+**Ren.** “Dom. A baby and a knife. Look at you, you really are beautiful.” Just to Dom: “for the record I’d keep me. I’m very good company.” *Alert. Dom has the knife and I voted him. Careful. Keeps quiet: I voted for Dom. My phone says suck up to him.*
 
 > **On Kelsey’s phone**  
 > Suck up to Dom  
@@ -254,7 +254,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Crossed Fingers: They get their Pinky back. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Priya.** “Point of order, it says anyone but Theo can go. So, Dom, hi. You look great. Very fair-minded.” Quietly to Dom: “I didn’t vote for you. Keep me and Wes and Kelsey, and I’ll remember it at the end.” *Alert. Clock’s running. A bit bad that Wes clearly wants to leave. Keeps quiet: I voted for Theo, and I have a Pinky unused.*
+**Priya.** “Point of order, it says anyone but Theo can go. So, Dom, hi. You look great. Very fair-minded.” Just to Dom: “I didn’t vote for you. Keep me and Wes and Kelsey, and I’ll remember it at the end.” *Alert. Clock’s running. A bit bad that Wes clearly wants to leave. Keeps quiet: I voted for Theo, and I have a Pinky unused.*
 
 ### 8:00 PM, round 1: Dom has the Knife
 
@@ -265,7 +265,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Party Crasher: Their name goes up as an extra, next Vote. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Dom.** “Keep going. No, keep going. Kelsey said beautiful, Wes likes the shirt. I’m pregnant and glowing and I have a knife.” “Theo, I would NEVER. today. ...What am I pressing. Is it ‘Give it’? I’m not giving it, it’s mine.” Quietly to Ren: “you’re terrifying company. say I’m your favorite and we’ll talk” *Buzzed and loving it. Everybody sucking up to me. Keeps quiet: Not sure what Give it does. Kind of don’t want to cut anyone.*
+**Dom.** “Keep going. No, keep going. Kelsey said beautiful, Wes likes the shirt. I’m pregnant and glowing and I have a knife.” “Theo, I would NEVER. today. ...What am I pressing. Is it ‘Give it’? I’m not giving it, it’s mine.” Just to Ren: “you’re terrifying company. say I’m your favorite and we’ll talk” *Buzzed and loving it. Everybody sucking up to me. Keeps quiet: Not sure what Give it does. Kind of don’t want to cut anyone.*
 
 ### 8:00 PM, round 1: sucking up to Dom, second half
 
@@ -307,7 +307,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Crossed Fingers: They get their Pinky back. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Priya.** “Dom, you look great. Technically glowing. I’d like to stay, please.” Quietly to Dom: “Pinky promise: I won’t vote against you at the end if you don’t cut me.” *Alert. Clock’s short. Need Dom to keep me. Keeps quiet: I voted Theo, not Dom. Not bringing it up.*
+**Priya.** “Dom, you look great. Technically glowing. I’d like to stay, please.” Just to Dom: “Pinky promise: I won’t vote against you at the end if you don’t cut me.” *Alert. Clock’s short. Need Dom to keep me. Keeps quiet: I voted Theo, not Dom. Not bringing it up.*
 
 > **On Theo’s phone**  
 > You hold the Shield  
@@ -477,7 +477,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Fashionably Late: They vote last, after the count. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Ren.** “Theo. You have the knife and you can’t use it on me. Cute.” Quietly to Wes: “You press your pick, I think. Take your time, no rush. You okay over there?” *Pleased. Safe. A little smug that Theo can’t touch me. Keeps quiet: I voted Theo, and being nice to Wes is partly for winning.*
+**Ren.** “Theo. You have the knife and you can’t use it on me. Cute.” Just to Wes: “You press your pick, I think. Take your time, no rush. You okay over there?” *Pleased. Safe. A little smug that Theo can’t touch me. Keeps quiet: I voted Theo, and being nice to Wes is partly for winning.*
 
 > **On Priya’s phone**  
 > Suck up to Theo  
@@ -487,7 +487,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Crossed Fingers: They get their Pinky back. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Priya.** “Theo, point of order, I voted for you. That’s just true. Also your rules explanation was really clear.” Quietly to Theo: “I voted for you. Keep me. Also these sliders are great.” *Focused. Zero votes, fine. Theo’s about to cut somebody and I want to not be it. Keeps quiet: My phone told me to suck up. I have a Give it button for Crossed Fingers.*
+**Priya.** “Theo, point of order, I voted for you. That’s just true. Also your rules explanation was really clear.” Just to Theo: “I voted for you. Keep me. Also these sliders are great.” *Focused. Zero votes, fine. Theo’s about to cut somebody and I want to not be it. Keeps quiet: My phone told me to suck up. I have a Give it button for Crossed Fingers.*
 
 > **On Dom’s phone**  
 > Suck up to Theo  
@@ -673,7 +673,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Fern.** “okay so I missed everything. we hate Theo? he’s holding my clementines” “wait Priya you’re DEAD? what’s the knife. my iPad’s dead too, can I sit with you” *Happy to be here, totally lost, bummed I missed the start. Squeezing in by Priya, peeking at her phone, taking a slider.*
 
-**Priya.** “Yes to the drink. And technically, Theo, I did tell you I voted for you.” Quietly to Wes: “Come look at me, not my screen. You voted Dom, I can see it. You doing ok?” *Stung, a bit. Mostly interested now that I can see the votes. Theo voted nobody. Keeps quiet: Everyone’s votes. I voted Theo both rounds, and he knows at least some of it.*
+**Priya.** “Yes to the drink. And technically, Theo, I did tell you I voted for you.” Just to Wes: “Come look at me, not my screen. You voted Dom, I can see it. You doing ok?” *Stung, a bit. Mostly interested now that I can see the votes. Theo voted nobody. Keeps quiet: Everyone’s votes. I voted Theo both rounds, and he knows at least some of it.*
 
 - 8:16 Votes: Ren 2, Dom 3, Kelsey 0. Dom holds the Knife. Ren holds the Shield.
 
@@ -695,12 +695,12 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Ren 2, Dom 3, Kelsey 0  
 > `Read the Receipts` `Menu`  
 
-**Wes.** Quietly to Priya: “yeah I’m good. you look happy. we’re dead together” *Fine. Kind of relieved I’m out. Want to check the score. Looking at Priya, then thumbing over to the score. Keeps quiet: Peeking at the game.*
+**Wes.** Just to Priya: “yeah I’m good. you look happy. we’re dead together” *Fine. Kind of relieved I’m out. Want to check the score. Looking at Priya, then thumbing over to the score. Keeps quiet: Peeking at the game.*
 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Fern.** “okay I brought clementines. Priya scoot, I’m dead too I think? who do we hate” Quietly to Priya: “wait so Theo killed you? like how. I missed everything” *Lost but happy to be here, kind of bummed I missed it. Squeezing onto the couch by Priya, peeling a clementine.*
+**Fern.** “okay I brought clementines. Priya scoot, I’m dead too I think? who do we hate” Just to Priya: “wait so Theo killed you? like how. I missed everything” *Lost but happy to be here, kind of bummed I missed it. Squeezing onto the couch by Priya, peeling a clementine.*
 
 > **On Kelsey’s phone**  
 > Suck up to Dom  
@@ -720,9 +720,9 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Fashionably Late: They vote last, after the count. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Ren.** “Dom. That face? That’s your answer? okay.” “Fern, come sit. You vote last, you’re mine after.” Quietly to Theo: “see who’s got the shield. cute, right?” *Safe, a little pleased. Watching Dom’s hands. Keeps quiet: I voted for Dom. Still have my pinky.*
+**Ren.** “Dom. That face? That’s your answer? okay.” “Fern, come sit. You vote last, you’re mine after.” Just to Theo: “see who’s got the shield. cute, right?” *Safe, a little pleased. Watching Dom’s hands. Keeps quiet: I voted for Dom. Still have my pinky.*
 
-**Priya.** “Dom, point of order, I know how you voted and you don’t know how I know. Well. You do. I’m dead.” “Kelsey, you’re fine to mind. You’re allowed to mind.” Quietly to Dom: “Ren voted for you this round. So did Tasha last round’s... no, Tasha voted Ren. Ren voted you. Just saying.” *Out, but kind of thrilled. I can see everything. Little worried about Wes. Keeps quiet: Kelsey voted Dom this round. I’m steering him away from her.*
+**Priya.** “Dom, point of order, I know how you voted and you don’t know how I know. Well. You do. I’m dead.” “Kelsey, you’re fine to mind. You’re allowed to mind.” Just to Dom: “Ren voted for you this round. So did Tasha last round’s... no, Tasha voted Ren. Ren voted you. Just saying.” *Out, but kind of thrilled. I can see everything. Little worried about Wes. Keeps quiet: Kelsey voted Dom this round. I’m steering him away from her.*
 
 > **On Theo’s phone**  
 > Suck up to Dom  
@@ -732,7 +732,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Designated Driver: They can’t be cut this round. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Theo.** “Okay okay, Dom. Beautiful man. I made the sliders, I named no one after anyone, you look incredible with that knife.” “Fern, sit, sit, you’re fine. Does anyone need a drink? Priya, yes, coming.” Quietly to Dom: “its me. your oldest friend. you get first slider out of the next tray forever. love you” *Buzzing, a bit nervous. Dom’s having fun. Want him to keep me. Grinning at Dom, pouring Priya a drink, glancing at oven. Keeps quiet: I voted for Dom.*
+**Theo.** “Okay okay, Dom. Beautiful man. I made the sliders, I named no one after anyone, you look incredible with that knife.” “Fern, sit, sit, you’re fine. Does anyone need a drink? Priya, yes, coming.” Just to Dom: “its me. your oldest friend. you get first slider out of the next tray forever. love you” *Buzzing, a bit nervous. Dom’s having fun. Want him to keep me. Grinning at Dom, pouring Priya a drink, glancing at oven. Keeps quiet: I voted for Dom.*
 
 ### 8:18 PM, round 3: Dom has the Knife
 
@@ -775,7 +775,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Designated Driver: They can’t be cut this round. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Theo.** “Dom. Dom. I voted for you, man. I made those sliders for you specifically, the little pickle one, that was yours.” Quietly to Ren: “very cute. can you listen for the oven” *Happy, Dom’s loving it. a bit worried about the oven. Keeps quiet: the sliders weren’t really made specially for him.*
+**Theo.** “Dom. Dom. I voted for you, man. I made those sliders for you specifically, the little pickle one, that was yours.” Just to Ren: “very cute. can you listen for the oven” *Happy, Dom’s loving it. a bit worried about the oven. Keeps quiet: the sliders weren’t really made specially for him.*
 
 > **On Tasha’s phone**  
 > Suck up to Dom  
@@ -835,7 +835,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Tasha.** “THE PICKLE ONE. Dom, oh my god.” “Oh so I’m still in? Look at me. I’m still in. *little seated dance*” *Relieved and kind of thrilled. Theo’s gone and I’m still here.*
 
-**Priya.** “Point of order, it says ‘any beef, a broken promise.’ Theo, you’re dead now, so welcome. You cut me on a blank.” Quietly to Wes: “See, now all three of us are dead. You still get a vote, so don’t check out on me.” *A bit pleased Theo’s out. Itching to sort out the beef question properly. Wes is very quiet, I assume fine. Keeps quiet: I enjoyed that more than I should. I’m still sore he cut me.*
+**Priya.** “Point of order, it says ‘any beef, a broken promise.’ Theo, you’re dead now, so welcome. You cut me on a blank.” Just to Wes: “See, now all three of us are dead. You still get a vote, so don’t check out on me.” *A bit pleased Theo’s out. Itching to sort out the beef question properly. Wes is very quiet, I assume fine. Keeps quiet: I enjoyed that more than I should. I’m still sore he cut me.*
 
 ### 8:24 PM, every vote is read out loud
 
@@ -878,7 +878,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Theo.** “Okay okay okay. Kelsey, don’t be sorry, it’s the game, you’re doing great. Fern, yes, you’re dead, you vote.” “No wait, Tasha, ask her why after. Who needs a drink? I gotta check the oven.” **[votes for Ren]** *Dead but fine. People are into it. Bit worried Kelsey feels bad. Tapping Ren, half getting up toward the oven. Keeps quiet: Little stung Ren voted for me.*
 
-**Priya.** “Yes, Wes, dead people vote. You’re dead. So am I. Tap one, or blank, it says you can.” “Point of order, Fern, you should have the button if you’re dead. Do you have the button?” Quietly to Wes: “You’re doing fine. It reads your name out, FYI. Pick whoever you actually want.” **[votes for Kelsey]** *Focused, a bit smug seeing the votes. Slightly stung Theo cut me. Keeps quiet: I don’t want Ren to win; she’s the one I’d have to hear about.*
+**Priya.** “Yes, Wes, dead people vote. You’re dead. So am I. Tap one, or blank, it says you can.” “Point of order, Fern, you should have the button if you’re dead. Do you have the button?” Just to Wes: “You’re doing fine. It reads your name out, FYI. Pick whoever you actually want.” **[votes for Kelsey]** *Focused, a bit smug seeing the votes. Slightly stung Theo cut me. Keeps quiet: I don’t want Ren to win; she’s the one I’d have to hear about.*
 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
@@ -908,7 +908,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Ren 1, Kelsey 2, Tasha 0  
 > `Read the Receipts` `Menu`  
 
-**Wes.** Quietly to Priya: “it says go stir it up lol. you do it, you’re good at this” *Fine. Relieved I’m out. Want to check the score. Flipping to scores app, grabbing a slider. Keeps quiet: Mostly watching the game.*
+**Wes.** Just to Priya: “it says go stir it up lol. you do it, you’re good at this” *Fine. Relieved I’m out. Want to check the score. Flipping to scores app, grabbing a slider. Keeps quiet: Mostly watching the game.*
 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
@@ -943,9 +943,9 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > Fashionably Late: They vote last, after the count. Give it during Suck Up.  
 > `Menu` `Give it`  
 
-**Ren.** “Theo. Oven. Go, I’m fine here.” Quietly to Tasha: “you’re okay. go talk to Kelsey, I’d do it now.” *Good. Shielded, watching. A little pleased Theo’s dead and I’m not. Keeps quiet: I’m enjoying this a lot.*
+**Ren.** “Theo. Oven. Go, I’m fine here.” Just to Tasha: “you’re okay. go talk to Kelsey, I’d do it now.” *Good. Shielded, watching. A little pleased Theo’s dead and I’m not. Keeps quiet: I’m enjoying this a lot.*
 
-**Priya.** “Kelsey, point of order, I can see every vote now. Ask Ren who they voted for in round two.” Quietly to Kelsey: “Not telling you what to do. But Tasha voted Ren twice, and Ren voted Dom twice. Technically just facts.” *Wired. Finally something to do while dead. A bit aware Wes is annoyed. Keeps quiet: I voted Kelsey last round, and Theo too in two rounds.*
+**Priya.** “Kelsey, point of order, I can see every vote now. Ask Ren who they voted for in round two.” Just to Kelsey: “Not telling you what to do. But Tasha voted Ren twice, and Ren voted Dom twice. Technically just facts.” *Wired. Finally something to do while dead. A bit aware Wes is annoyed. Keeps quiet: I voted Kelsey last round, and Theo too in two rounds.*
 
 **Theo.** “Okay okay okay. Dom, objection overruled, dead people vote, I don’t make the rules. I mean I read them.” “No Kels, sit, you’ve got the knife! I’ll get the oven. Two minutes, don’t stab anyone interesting without me.” *Happy, it’s loud and Dom’s into it. Slightly worried about the oven. Glancing at phone, getting up toward the oven, grinning at Kelsey. Keeps quiet: I know how people voted for Kelsey and I’m itching to say.*
 
@@ -985,7 +985,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Ren.** “Cute. Kels, take your time. I’m not the one who has to worry.” *Good. Safe. Kind of pleased, and Theo’s off at the oven. Keeps quiet: I’m enjoying being untouchable more than I’m showing.*
 
-**Priya.** “Kels, point of order, you do have to pick someone. Want to know how people voted? Theo voted for you to have nothing to worry about... no. Ren voted Theo in round two. You voted Theo too.” “Dom voted Ren in round two and round three. Just saying. That’s true.” Quietly to Wes: “watch this. you can sit, you’re doing fine” *Focused, a bit thrilled. I’ve got information and a clock. Keeps quiet: Wes and I both voted Kelsey last round. Not bringing that up.*
+**Priya.** “Kels, point of order, you do have to pick someone. Want to know how people voted? Theo voted for you to have nothing to worry about... no. Ren voted Theo in round two. You voted Theo too.” “Dom voted Ren in round two and round three. Just saying. That’s true.” Just to Wes: “watch this. you can sit, you’re doing fine” *Focused, a bit thrilled. I’ve got information and a clock. Keeps quiet: Wes and I both voted Kelsey last round. Not bringing that up.*
 
 > **On Dom’s phone**  
 > Suck up to Kelsey  
@@ -1028,7 +1028,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Fern.** “wait Dom’s out too? Dom, we’re dead together. do you want a clementine” Quietly to Theo: “my phone died, can I look at yours? also do I still vote” *Bummed I missed it all, a bit confused, still holding clementines. Poking the black screen, leaning toward Theo, clementine bag in lap.*
+**Fern.** “wait Dom’s out too? Dom, we’re dead together. do you want a clementine” Just to Theo: “my phone died, can I look at yours? also do I still vote” *Bummed I missed it all, a bit confused, still holding clementines. Poking the black screen, leaning toward Theo, clementine bag in lap.*
 
 **Theo.** “Nooo, Dom! Okay okay, we’re dead buddies. No wait, it’s still good, dead people get stuff. Who needs a drink?” *Little worried Dom’s done now that he’s out. Mostly still fine. Oven. Watching Dom’s face, half getting up to check the oven. Keeps quiet: I really need Dom to still be into it.*
 
@@ -1062,7 +1062,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Dom.** “Tasha, I would NEVER. Today.” “Yes Fern, give me the clementine. Put it on my tombstone. What am I pressing, Ren? Oh it’s Ren.” **[votes for Tasha]** *Dead and loving the attention. Little stung Ren keeps coming for me. Keeps quiet: Kind of stung Ren voted for me that much.*
 
-**Theo.** “Okay okay, the dead get a say. Sorry, Tash. I’m so sorry.” Quietly to Fern: “Yeah here, take it after I tap. I think you vote? You’re alive, or, hang on.” **[votes for Tasha]** *Happy it’s going, a bit torn, Dom’s loud which is good. Tapping Tasha, tilting phone to Fern, half sniffing for the oven. Keeps quiet: I can’t vote against Ren, and names get read out.*
+**Theo.** “Okay okay, the dead get a say. Sorry, Tash. I’m so sorry.” Just to Fern: “Yeah here, take it after I tap. I think you vote? You’re alive, or, hang on.” **[votes for Tasha]** *Happy it’s going, a bit torn, Dom’s loud which is good. Tapping Tasha, tilting phone to Fern, half sniffing for the oven. Keeps quiet: I can’t vote against Ren, and names get read out.*
 
 > **On Kelsey, Ren and Tasha’s phones**  
 > The Afterparty is voting  
@@ -1076,7 +1076,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Fern.** “wait Theo, am I dead? I don’t think I’m dead. I just got here. I have clementines” Quietly to Theo: “okay I’m not pressing it till you tell me. also my phone’s dead, is that the dead thing” *Lost but happy to be here, a bit sorry I’m so late. Holding clementines, handing Dom one, leaning over Theo’s phone.*
+**Fern.** “wait Theo, am I dead? I don’t think I’m dead. I just got here. I have clementines” Just to Theo: “okay I’m not pressing it till you tell me. also my phone’s dead, is that the dead thing” *Lost but happy to be here, a bit sorry I’m so late. Holding clementines, handing Dom one, leaning over Theo’s phone.*
 
 **Tasha.** “Dom. Dom, look at me. You offered me nothing, I begged you. I got a babysitter at nine thirty, give me the knife.” “Ren, I love you, but I will bring this up at your birthday if you take it.” *Nervous, kind of thrilled. Please pick me. Watching the clock. Keeps quiet: I really want them to pick me.*
 
@@ -1109,7 +1109,7 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Fern.** “wait, am I dead or not? because I already feel dead” “Tasha who are you throwing out. can I see, my phone’s a black rectangle” Quietly to Theo: “is there a slider plate for me or did I miss that too” *Lost but happy to be here. Wish I’d seen the start. Peeling a clementine, leaning over Theo’s phone.*
+**Fern.** “wait, am I dead or not? because I already feel dead” “Tasha who are you throwing out. can I see, my phone’s a black rectangle” Just to Theo: “is there a slider plate for me or did I miss that too” *Lost but happy to be here. Wish I’d seen the start. Peeling a clementine, leaning over Theo’s phone.*
 
 > **On Kelsey’s phone**  
 > Suck up to Tasha  
@@ -1312,17 +1312,17 @@ Theo’s living room on a Friday. Theo, Ren, Dom, Priya, Wes, Kelsey and Tasha, 
 
 **Wes.** “That was fun, guys. Thanks for having us.” *Glad it’s done. Want to see the score. Standing up, thumbing back to the scores app. Keeps quiet: Been half watching the game the whole time. Best bit: Watching Priya get all lit up over it. Worst bit: Not really knowing what I was doing after I died. Again? if they made me.*
 
-**Ren.** “Cute. Congrats, Tash. Enjoy your one night.” Quietly to Theo: “You promised it was good. That’s who you picked? okay.” *Lost 5-0 and Theo voted for her. Stung. Counting. Keeps quiet: That Theo’s vote bothers me way more than losing. Best bit: Still being there at the end with Tasha, past Dom. Worst bit: Theo’s vote. Five to nothing. Again? yes, some other night. What they’d tell somebody: Tasha beat me five-nothing and my own boyfriend voted for her.*
+**Ren.** “Cute. Congrats, Tash. Enjoy your one night.” Just to Theo: “You promised it was good. That’s who you picked? okay.” *Lost 5-0 and Theo voted for her. Stung. Counting. Keeps quiet: That Theo’s vote bothers me way more than losing. Best bit: Still being there at the end with Tasha, past Dom. Worst bit: Theo’s vote. Five to nothing. Again? yes, some other night. What they’d tell somebody: Tasha beat me five-nothing and my own boyfriend voted for her.*
 
 > **On Fern’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Fern.** “Wait it’s over? Tasha won? Yay Tasha. I love it. What was it” “Also I brought clementines, somebody please take some.” Quietly to Ren: “okay so did I vote? my phone died. was I alive this whole time” *Sort of happy to be here, sort of bummed I missed the whole thing. Holding the clementine bag, poking my dead iPad. Keeps quiet: I kind of wish I’d just come on time. Best bit: Tasha apologizing to Kelsey like it was a real thing. Worst bit: Black screen, not knowing if I was even in it. Again? yes, some other night. What they’d tell somebody: I showed up late and there was a whole knife situation.*
+**Fern.** “Wait it’s over? Tasha won? Yay Tasha. I love it. What was it” “Also I brought clementines, somebody please take some.” Just to Ren: “okay so did I vote? my phone died. was I alive this whole time” *Sort of happy to be here, sort of bummed I missed the whole thing. Holding the clementine bag, poking my dead iPad. Keeps quiet: I kind of wish I’d just come on time. Best bit: Tasha apologizing to Kelsey like it was a real thing. Worst bit: Black screen, not knowing if I was even in it. Again? yes, some other night. What they’d tell somebody: I showed up late and there was a whole knife situation.*
 
 **Kelsey.** “Tasha, no, you’re good, I promise. That’s so nice, you won!” “Dom, I’m still sorry about the pinky thing. Okay. Drive safe, Tash.” *Relieved it’s over and nobody seems really mad. Little bad about Dom still. Keeps quiet: I was kind of glad to be out. Best bit: Tasha saying I saved her. That was actually really sweet. Worst bit: Breaking the pinky promise and Dom going on and on about it. Again? if they made me. What they’d tell somebody: I broke a pinky promise in front of everyone and felt awful, but Tasha won.*
 
-**Tasha.** “Five to zero! Ren, I will bring this up at your birthday. Okay, where’s my shoes, babysitter.” “Kels, I owe you. Like actually.” Quietly to Ren: “You good? You know that pinky was worth a lot, right.” *Happy. I got picked, five to nothing. Little bad about Kelsey. Little dance getting up, tapping Yes, hunting for my bag. Keeps quiet: I feel kind of crappy about cutting Kelsey after she saved me. Best bit: Seeing “Tasha wins” and it was five to zero. Worst bit: Having to cut Kelsey when she was being so nice. Again? yes, some other night. What they’d tell somebody: I won Theo’s murder game, five-oh, and still made it home for the sitter.*
+**Tasha.** “Five to zero! Ren, I will bring this up at your birthday. Okay, where’s my shoes, babysitter.” “Kels, I owe you. Like actually.” Just to Ren: “You good? You know that pinky was worth a lot, right.” *Happy. I got picked, five to nothing. Little bad about Kelsey. Little dance getting up, tapping Yes, hunting for my bag. Keeps quiet: I feel kind of crappy about cutting Kelsey after she saved me. Best bit: Seeing “Tasha wins” and it was five to zero. Worst bit: Having to cut Kelsey when she was being so nice. Again? yes, some other night. What they’d tell somebody: I won Theo’s murder game, five-oh, and still made it home for the sitter.*
 
-**Priya.** “Point of order, it says ‘no hard feelings.’ It doesn’t say may. So nobody’s allowed.” “Congrats, Tasha. Kels, you okay? You got an apology, for the record.” Quietly to Wes: “Thank you for staying. You voted, I saw. Was it awful?” *Satisfied. Unanimous. Still a bit annoyed I was dead by the end. Keeps quiet: I liked telling Tasha about Ren’s two votes. It probably mattered. Best bit: Telling Tasha Ren voted for her twice, with 45 seconds left. Worst bit: Getting cut and just sitting there dead. Again? yes, right now. What they’d tell somebody: Tasha cut the person who saved her and then asked Ren for a large coffee.*
+**Priya.** “Point of order, it says ‘no hard feelings.’ It doesn’t say may. So nobody’s allowed.” “Congrats, Tasha. Kels, you okay? You got an apology, for the record.” Just to Wes: “Thank you for staying. You voted, I saw. Was it awful?” *Satisfied. Unanimous. Still a bit annoyed I was dead by the end. Keeps quiet: I liked telling Tasha about Ren’s two votes. It probably mattered. Best bit: Telling Tasha Ren voted for her twice, with 45 seconds left. Worst bit: Getting cut and just sitting there dead. Again? yes, right now. What they’d tell somebody: Tasha cut the person who saved her and then asked Ren for a large coffee.*
 
-**Dom.** “Five nothing! Ren, I was your favorite and I did that to you. Put that on my tombstone.” “Tasha, go, it’s nine thirty somewhere. You’re welcome.” Quietly to Theo: “ok you were right, I liked that one. don’t let it go to your head” *Buzzed and happy. Dead, but I got to vote and Tasha finally got one. Keeps quiet: Little nervous Ren is actually counting. Best bit: Me on my knees pinky-swearing Kelsey while Tasha did the sweater thing. Worst bit: Being dead and just sitting there with a clementine. Again? yes, right now. What they’d tell somebody: Imani, I got down on my knees to pinky swear a woman and she still killed me.*
+**Dom.** “Five nothing! Ren, I was your favorite and I did that to you. Put that on my tombstone.” “Tasha, go, it’s nine thirty somewhere. You’re welcome.” Just to Theo: “ok you were right, I liked that one. don’t let it go to your head” *Buzzed and happy. Dead, but I got to vote and Tasha finally got one. Keeps quiet: Little nervous Ren is actually counting. Best bit: Me on my knees pinky-swearing Kelsey while Tasha did the sweater thing. Worst bit: Being dead and just sitting there with a clementine. Again? yes, right now. What they’d tell somebody: Imani, I got down on my knees to pinky swear a woman and she still killed me.*

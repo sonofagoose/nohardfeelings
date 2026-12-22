@@ -78,7 +78,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Tasha I got you` `Tell Caleb I got you` `Tell Kelsey I got you` `Save Tasha` `Save Caleb` `Save Kelsey`  
 
-**Mina.** “Oh, is the raccoon only doing you three? I think I’m okay with that.” Quietly to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Cold, a bit lost, relieved I’m not in the trash. Awkward about the ex stuff. Keeps quiet: I didn’t read the small print and don’t really know what saving does.*
+**Mina.** “Oh, is the raccoon only doing you three? I think I’m okay with that.” Just to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Cold, a bit lost, relieved I’m not in the trash. Awkward about the ex stuff. Keeps quiet: I didn’t read the small print and don’t really know what saving does.*
 
 - 6:46 PM Tasha 0, Caleb 1, Kelsey 3. Told “I got you”: Tasha 1, Caleb 1, Kelsey 1. 
   - What really happened: Tasha saved Kelsey, after telling Caleb “I got you”. Caleb saved Kelsey, after telling Tasha “I got you”. Kelsey tried to save Caleb. Mina saved Kelsey.
@@ -287,7 +287,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Caleb.** “Real talk? Mina, you’re good. I got you. Kels, Tash, you guys decide, that’s fair. That’s fair.” Quietly to Kelsey: “kels. come on. you know I wasn’t gonna cut you” *Put on the spot, kinda exposed, want Kels to look at me. Keeps quiet: I want Kelsey to pick me, more than I want to win.*
+**Caleb.** “Real talk? Mina, you’re good. I got you. Kels, Tash, you guys decide, that’s fair. That’s fair.” Just to Kelsey: “kels. come on. you know I wasn’t gonna cut you” *Put on the spot, kinda exposed, want Kels to look at me. Keeps quiet: I want Kelsey to pick me, more than I want to win.*
 
 > **On Mina’s phone**  
 > You or Caleb. The dead decide.  
@@ -305,7 +305,7 @@ Tasha, Mina, Kelsey and Caleb.
 > The raccoon does? The Knife goes on the floor between them. If they both grab it, or nobody does, the raccoon wins, and so does everybody who’s dead.  
 > `Tell Caleb I got you` `Tell Mina I got you` `Save Caleb` `Save Mina` `Save the raccoon`  
 
-**Kelsey.** “Sorry, no, I don’t mind either way, honestly. Mina, it’s not your fault, you’re fine.” Quietly to Caleb: “i know you weren’t. thank you for saving me” **[saves Mina]** *Sick about it. Everyone’s upset and Caleb’s doing the face. Keeps quiet: That “Kels, come on” still gets to me.*
+**Kelsey.** “Sorry, no, I don’t mind either way, honestly. Mina, it’s not your fault, you’re fine.” Just to Caleb: “i know you weren’t. thank you for saving me” **[saves Mina]** *Sick about it. Everyone’s upset and Caleb’s doing the face. Keeps quiet: That “Kels, come on” still gets to me.*
 
 **Tasha.** “Mina, no no no, you’re not giving him nothing. I saved you, keep it.” **[saves Mina, says “I got you” to Mina]** *Kinda stung. Hungry, cold. Mina’s sweet and Caleb’s doing his Caleb thing. Thumbing Save Mina, watching Caleb, checking battery. Keeps quiet: It bugs me nobody but Mina even tried to save me.*
 
@@ -323,7 +323,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Mina. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Tasha.** “Mina! Oh, so that’s how we’re doing it. Caleb, you told who you got them? Look at me.” “I’d do one more, but if that table’s ready I’m eating.” *Cold, starving, a bit salty Mina had to pick and I still got cut. Mostly fine. Squinting at my dying phone, checking the time and sitter texts. Keeps quiet: It stung a little that I got zero saves. Best bit: Saving Kelsey, and that raccoon staring right at me. Worst bit: Saving Mina and still getting cut. Never understood: Why I got cut when me and Caleb both saved Mina. Again? yes, some other night. What they’d tell somebody: A raccoon killed Kelsey and then I joined it.*
+**Tasha.** “Mina! Oh, so that’s how we’re doing it. Caleb, you told who you got them? Look at me.” “I’d do one more, but if that table’s ready I’m eating.” *Cold, starving, a bit salty Mina had to pick and I still got cut. Mostly fine. Squinting at my dying phone, checking the time and sitter texts. Keeps quiet: It stung a little that I got zero saves. Best bit: Saving Kelsey, and that raccoon staring right at me. Worst bit: Saving Mina and still getting cut. Never understood: Why I got cut when me and Caleb both saved Mina. Asked what the Knife does and how you get it: I don’t really know. Didn’t catch anything about a knife. Again? yes, some other night. What they’d tell somebody: A raccoon killed Kelsey and then I joined it.*
 
 > **On Mina and Kelsey’s phones**  
 > Mina wins. No hard feelings.  
@@ -332,9 +332,9 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Mina. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mina.** “Oh no, I won? Sorry. I think that was all you guys being nice to me.” “I’d play again. Somebody else has to win though.” Quietly to Tasha: “You really did save me, thank you. Lunch is on me :)” *Relieved, then nervous. I won and I’m the new one. Hope Kelsey and Tasha aren’t annoyed. Keeps quiet: I’m really happy to be included, and a bit worried Kelsey’s upset. Best bit: Tasha’s “Consider yourself saved. Consider lunch.” Worst bit: Holding the Knife with everyone watching. Never understood: Who actually saved me when, and what Caleb and Tasha were whispering about. Again? yes, right now. What they’d tell somebody: I played a game with Kelsey’s friends outside a noodle place and somehow won.*
+**Mina.** “Oh no, I won? Sorry. I think that was all you guys being nice to me.” “I’d play again. Somebody else has to win though.” Just to Tasha: “You really did save me, thank you. Lunch is on me :)” *Relieved, then nervous. I won and I’m the new one. Hope Kelsey and Tasha aren’t annoyed. Keeps quiet: I’m really happy to be included, and a bit worried Kelsey’s upset. Best bit: Tasha’s “Consider yourself saved. Consider lunch.” Worst bit: Holding the Knife with everyone watching. Never understood: Who actually saved me when, and what Caleb and Tasha were whispering about. Asked what the Knife does and how you get it: It lets you cut someone out. I had it somehow, couldn’t do it, and gave it away. Again? yes, right now. What they’d tell somebody: I played a game with Kelsey’s friends outside a noodle place and somehow won.*
 
-**Kelsey.** “Mina, yay! You won! That’s so good.” “I mean I’d play again, I don’t mind either way, honestly. Is our table close?” *Relieved it’s over and nobody seems mad. A little weird about Caleb getting zero. Smiling at Mina, then glancing at Caleb. Phone half lowered. Keeps quiet: I keep checking Caleb’s face. He saved me and ended with nothing. Best bit: Caleb saving me. Also Mina winning, so she had a good time. Worst bit: Everyone staring at me while I had to pick someone. Never understood: The knife, and why the raccoon worked for me. Again? yes, some other night. What they’d tell somebody: My new coworker beat all of us and I had a raccoon working for me.*
+**Kelsey.** “Mina, yay! You won! That’s so good.” “I mean I’d play again, I don’t mind either way, honestly. Is our table close?” *Relieved it’s over and nobody seems mad. A little weird about Caleb getting zero. Smiling at Mina, then glancing at Caleb. Phone half lowered. Keeps quiet: I keep checking Caleb’s face. He saved me and ended with nothing. Best bit: Caleb saving me. Also Mina winning, so she had a good time. Worst bit: Everyone staring at me while I had to pick someone. Never understood: The knife, and why the raccoon worked for me. Asked what the Knife does and how you get it: Somebody gets it and has to cut a person, like Mina had to pick Caleb or Tasha. Not sure how you get it. Again? yes, some other night. What they’d tell somebody: My new coworker beat all of us and I had a raccoon working for me.*
 
 > **On Caleb’s phone**  
 > Mina wins. No hard feelings.  
@@ -343,4 +343,4 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Mina. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Caleb.** “Mina! Mina never lied, look at that. Nah, you earned it, for real.” Quietly to Kelsey: “I got you. you know I got you.” *Kinda good she thanked me. Also a little stupid, I got zero. Looking at Kelsey, then my phone, thumb over her name. Keeps quiet: That her thank you is the only part I care about. Best bit: Kelsey saying she knew I wasn’t. And thanking me. Worst bit: Tasha telling everybody I saved Mina with Kelsey right there. Never understood: Why Kelsey’s phone didn’t show I saved her. And the raccoon. Again? yes, some other night. What they’d tell somebody: Played a game with Kels outside the noodle place and she thanked me.*
+**Caleb.** “Mina! Mina never lied, look at that. Nah, you earned it, for real.” Just to Kelsey: “I got you. you know I got you.” *Kinda good she thanked me. Also a little stupid, I got zero. Looking at Kelsey, then my phone, thumb over her name. Keeps quiet: That her thank you is the only part I care about. Best bit: Kelsey saying she knew I wasn’t. And thanking me. Worst bit: Tasha telling everybody I saved Mina with Kelsey right there. Never understood: Why Kelsey’s phone didn’t show I saved her. And the raccoon. Asked what the Knife does and how you get it: Something where you cut somebody out. Kelsey got to decide if she cut me. Don’t really know how you get it. Again? yes, some other night. What they’d tell somebody: Played a game with Kels outside the noodle place and she thanked me.*

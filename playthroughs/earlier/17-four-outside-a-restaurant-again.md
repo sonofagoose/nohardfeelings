@@ -23,7 +23,7 @@ Tasha, Mina, Kelsey and Caleb.
 
 **Mina.** “Oh, sure! Sorry, what was the address again? K-N-O-T?” *Nervous but glad to be included. Cold. Keeps quiet: I don’t know what Theo’s is, and Caleb thing feels awkward. Stuck on: Not sure if “I got you” is something I say now or later.*
 
-**Kelsey.** “I don’t mind either way, honestly. Um, sorry, it’s K-N-O-T? Like a knot?” Quietly to Mina: “You don’t have to if you don’t want to! I just don’t want you to feel weird.” *A bit tense. Caleb’s doing the tight smile at “I guess.” Typing KNOT and “Kelsey” with cold thumbs, glancing at faces. Keeps quiet: I’m watching Caleb to see if he wants me here. Stuck on: “Mean it once” makes me nervous, like I might have to say it to Caleb. In or out? in, to be nice.*
+**Kelsey.** “I don’t mind either way, honestly. Um, sorry, it’s K-N-O-T? Like a knot?” Just to Mina: “You don’t have to if you don’t want to! I just don’t want you to feel weird.” *A bit tense. Caleb’s doing the tight smile at “I guess.” Typing KNOT and “Kelsey” with cold thumbs, glancing at faces. Keeps quiet: I’m watching Caleb to see if he wants me here. Stuck on: “Mean it once” makes me nervous, like I might have to say it to Caleb. In or out? in, to be nice.*
 
 **Caleb.** “‘I guess.’ Wow. Nah, I got you, Tash. What was it, KNOT?” *Little stung by “I guess.” Kels is here. Okay. Be cool. Typing KNOT, “Caleb”, hitting I’m in, glancing at Kelsey. Keeps quiet: Keeps checking if Kelsey’s looking. The name of the game got to me. Stuck on: Didn’t read the small print, so no idea how it works. Joining was fine. In or out? in, to be nice.*
 
@@ -56,7 +56,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You give yours to one of them too. Not yourself.  
 > `Tell Caleb I got you` `Tell Kelsey I got you` `Give mine to Caleb` `Give mine to Kelsey`  
 
-**Mina.** “Oh, I’m one of them? Um, okay. What’s the Knife, is that a thing from Theo’s?” Quietly to Kelsey: “No it’s okay, I want to! I got you.” **[says “I got you” to Kelsey]** *Cold, a bit nervous. Glad to be counted in, unsure about asking people for things. Keeps quiet: I don’t really get it, and I don’t want to win over people.*
+**Mina.** “Oh, I’m one of them? Um, okay. What’s the Knife, is that a thing from Theo’s?” Just to Kelsey: “No it’s okay, I want to! I got you.” **[says “I got you” to Kelsey]** *Cold, a bit nervous. Glad to be counted in, unsure about asking people for things. Keeps quiet: I don’t really get it, and I don’t want to win over people.*
 
 ### 6:44 PM, round 1: everybody gives it to somebody
 
@@ -96,7 +96,7 @@ Tasha, Mina, Kelsey and Caleb.
 > 1 person told you “I got you.” They did.  
 > `Beg for me` `Say something nice for me`  
 
-**Mina.** “Wait, so do I beg now? Is that a thing here?” Quietly to Kelsey: “I did give it to you, promise. No pressure though, seriously.” *Nervous and a bit awkward. Tasha seems miffed and I don’t know why. Keeps quiet: I really don’t want to be the one cut in front of everyone.*
+**Mina.** “Wait, so do I beg now? Is that a thing here?” Just to Kelsey: “I did give it to you, promise. No pressure though, seriously.” *Nervous and a bit awkward. Tasha seems miffed and I don’t know why. Keeps quiet: I really don’t want to be the one cut in front of everyone.*
 
 ### 6:47 PM, round 1: Kelsey has to choose
 
@@ -179,7 +179,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Only the dead can see what you do.  
 > `Tell Kelsey I got you` `Tell Mina I got you` `Tell Tasha I got you` `Give it to Kelsey` `Give it to Mina` `Give it to Tasha`  
 
-**Caleb.** “Real talk? No, that’s fair. That’s fair. I’m dead, I’m chillin.” Quietly to Kelsey: “Kels. I got you. you know I got you.” **[says “I got you” to Kelsey]** *Stung. Tasha’s on me, and Kels said sorry to me though. Keeps quiet: I want her to notice it’s me helping her.*
+**Caleb.** “Real talk? No, that’s fair. That’s fair. I’m dead, I’m chillin.” Just to Kelsey: “Kels. I got you. you know I got you.” **[says “I got you” to Kelsey]** *Stung. Tasha’s on me, and Kels said sorry to me though. Keeps quiet: I want her to notice it’s me helping her.*
 
 - 6:50 PM Kelsey 3, Mina 1, Tasha 0. Told “I got you”: Kelsey 2, Mina 2, Tasha 0. 
   - What really happened: Kelsey gave the Knife to Mina. Mina gave the Knife to Kelsey. Tasha gave the Knife to Kelsey, after telling Mina “I got you”. Caleb gave the Knife to Kelsey.
@@ -292,9 +292,9 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Caleb.** “Kels wins. No, that’s fair. That’s fair.” “I said I got you. You know I got you.” *Kinda stung. Picked her anyway and she cut me. That “meant it” line got me. Looking at Kelsey to see if she’s looking at me. Keeps quiet: I wanted her sorry to mean more than a game thing. Best bit: Kelsey saying sorry to me, by name. Worst bit: Getting cut and then just sitting there on a cold bench. Never understood: What the “I got you meant it, weird” thing was getting at. Again? yes, some other night. What they’d tell somebody: Played a game where my ex knifed me, said sorry, and I voted for her anyway.*
+**Caleb.** “Kels wins. No, that’s fair. That’s fair.” “I said I got you. You know I got you.” *Kinda stung. Picked her anyway and she cut me. That “meant it” line got me. Looking at Kelsey to see if she’s looking at me. Keeps quiet: I wanted her sorry to mean more than a game thing. Best bit: Kelsey saying sorry to me, by name. Worst bit: Getting cut and then just sitting there on a cold bench. Never understood: What the “I got you meant it, weird” thing was getting at. Asked what the Knife does and how you get it: Whoever has it cuts somebody out of the game. Kelsey had it and got me and Tasha. Again? yes, some other night. What they’d tell somebody: Played a game where my ex knifed me, said sorry, and I voted for her anyway.*
 
-**Tasha.** “Oh, so that’s how we’re doing it. Kelsey. You cut ME and you win.” “I will bring this up at your birthday. Is our table ready or what?” *Hungry, cold, kinda salty she cut me. But she won off my pick so fine. Scrolling what everybody did, checking 8 percent, watching the door. Keeps quiet: Still stings a little that Kelsey cut me after I said I had her. Best bit: Kelsey winning after everybody ganged up on her. Worst bit: Getting cut by the one I said I had. Never understood: How the Knife actually got passed around, kind of. Again? yes, some other night. What they’d tell somebody: Tell Ren that Kelsey stabbed me, said sorry a hundred times, and still won.*
+**Tasha.** “Oh, so that’s how we’re doing it. Kelsey. You cut ME and you win.” “I will bring this up at your birthday. Is our table ready or what?” *Hungry, cold, kinda salty she cut me. But she won off my pick so fine. Scrolling what everybody did, checking 8 percent, watching the door. Keeps quiet: Still stings a little that Kelsey cut me after I said I had her. Best bit: Kelsey winning after everybody ganged up on her. Worst bit: Getting cut by the one I said I had. Never understood: How the Knife actually got passed around, kind of. Asked what the Knife does and how you get it: Whoever has it gets to cut somebody out. Again? yes, some other night. What they’d tell somebody: Tell Ren that Kelsey stabbed me, said sorry a hundred times, and still won.*
 
 > **On Kelsey’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -303,7 +303,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Kelsey.** “Oh no, sorry. Mina, you should’ve had it, honestly. Tasha, I’m sorry I cut you.” *Embarrassed I won. Worried Caleb’s hurt, and that Mina got zero. Keeps quiet: Caleb’s “consider lunch” text. I don’t know what to do with it. Best bit: Tasha saying she wasn’t even mad. Worst bit: Winning with Mina at zero, when I brought her. Never understood: What the Knife was exactly, and why it says Tasha meant it zero times. Again? if they made me. What they’d tell somebody: I played a game with Caleb there and somehow won. It was fine.*
+**Kelsey.** “Oh no, sorry. Mina, you should’ve had it, honestly. Tasha, I’m sorry I cut you.” *Embarrassed I won. Worried Caleb’s hurt, and that Mina got zero. Keeps quiet: Caleb’s “consider lunch” text. I don’t know what to do with it. Best bit: Tasha saying she wasn’t even mad. Worst bit: Winning with Mina at zero, when I brought her. Never understood: What the Knife was exactly, and why it says Tasha meant it zero times. Asked what the Knife does and how you get it: I cut Tasha with it, I think. It gets somebody out? Again? if they made me. What they’d tell somebody: I played a game with Caleb there and somehow won. It was fine.*
 
 > **On Mina’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -312,4 +312,4 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mina.** “Yay, Kelsey! Honestly that’s fair, you brought me.” “I think I was just lied to. That was very smooth.” *A bit stung Caleb and Tasha didn’t mean it, but kind of relieved I didn’t win. Keeps quiet: I believed them. Also Caleb’s seatbelt text, I don’t know what to do with that. Best bit: Making the final two. I felt like I was actually in the group. Worst bit: Seeing “Mina 0” and that they didn’t mean it. Never understood: What the Caleb and Kelsey thing is, and why the raccoon. Again? yes, some other night. What they’d tell somebody: I played a game with Kelsey’s friends and got to the final two.*
+**Mina.** “Yay, Kelsey! Honestly that’s fair, you brought me.” “I think I was just lied to. That was very smooth.” *A bit stung Caleb and Tasha didn’t mean it, but kind of relieved I didn’t win. Keeps quiet: I believed them. Also Caleb’s seatbelt text, I don’t know what to do with that. Best bit: Making the final two. I felt like I was actually in the group. Worst bit: Seeing “Mina 0” and that they didn’t mean it. Never understood: What the Caleb and Kelsey thing is, and why the raccoon. Asked what the Knife does and how you get it: Whoever gets it has to pick between people and cut one out. Again? yes, some other night. What they’d tell somebody: I played a game with Kelsey’s friends and got to the final two.*

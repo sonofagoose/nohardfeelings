@@ -149,7 +149,7 @@ Dom and Imani on the couch. Somebody has to get up.
 > Dom 0, Imani 3, the raccoon 1.  
 > `Next Knife`  
 
-**Imani.** Quietly to Dom: “Dominic. Explain to me what just happened.” *Pleased. I beat him. Comfy. Keeps quiet: How much I’m enjoying this.*
+**Imani.** Just to Dom: “Dominic. Explain to me what just happened.” *Pleased. I beat him. Comfy. Keeps quiet: How much I’m enjoying this.*
 
 > **On Dom’s phone**  
 > Imani took it.  
@@ -167,7 +167,7 @@ Dom and Imani on the couch. Somebody has to get up.
 > So far tonight: Dom 0, Imani 1, the raccoon 0.  
 > `Again` `Enough`  
 
-**Dom.** Quietly to Imani: “What happened is I was a man of my word and got mugged by my own wife. Again. I’m getting spoons.” *Good. Cozy, a bit robbed, mostly want my ice cream. Keeps quiet: I have no idea what the knives do. Best bit: Her taking the knife with the baby card. Ruthless. Worst bit: Not knowing what I was pressing or what knives are for. Again? Again. What they’d tell somebody: My pregnant wife stabbed me for ice cream. Put that on my tombstone.*
+**Dom.** Just to Imani: “What happened is I was a man of my word and got mugged by my own wife. Again. I’m getting spoons.” *Good. Cozy, a bit robbed, mostly want my ice cream. Keeps quiet: I have no idea what the knives do. Best bit: Her taking the knife with the baby card. Ruthless. Worst bit: Not knowing what I was pressing or what knives are for. Again? Again. What they’d tell somebody: My pregnant wife stabbed me for ice cream. Put that on my tombstone.*
 
 **Imani.** “Dom. It says Imani wins.” “Go call your raccoon from the kitchen. I want my ice cream.” *Pleased. Comfy. I beat him. Feet up, showing Dom my screen, one eye on the kitchen. Best bit: Seeing “Imani wins” with Dom on zero. Worst bit: The raccoon taking a knife when we both grabbed. Again? Enough. What they’d tell somebody: I beat Dom and he tried to blame a raccoon.*
 

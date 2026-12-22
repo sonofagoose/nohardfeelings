@@ -87,7 +87,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Get it wrong and the raccoon gets it, and he cuts whoever he feels like.  
 > `It's mine` `It's yours`  
 
-**Gloria.** “‘You and Ray tied. You both want this Knife.’ Ray. Where are my glasses.” Quietly to Ray: “Honey say yours. I say mine. I’ll make the pot roast all week and I won’t cut you. Love Mom” *Tickled, a bit rushed. I want that Knife. Keeps quiet: I’d promise him anything. I might cut him anyway.*
+**Gloria.** “‘You and Ray tied. You both want this Knife.’ Ray. Where are my glasses.” Just to Ray: “Honey say yours. I say mine. I’ll make the pot roast all week and I won’t cut you. Love Mom” *Tickled, a bit rushed. I want that Knife. Keeps quiet: I’d promise him anything. I might cut him anyway.*
 
 > **On Ray’s phone**  
 > You and Gloria tied. You both want this Knife.  
@@ -124,7 +124,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 
 **Ray.** “Who, me? Hang on, I don’t have my glasses. Gloria, I got you, hon. I said I did.” **[presses “Say something nice for me”]** *A little lost. Gloria’s hollering at me to hurry. Kids are sweet. Holding phone at arm’s length, squinting, glancing at the game.*
 
-**Jonah.** “Mom that’s so obvious, just cut Ray. Trust.” Quietly to Hollis: “i got you. trust” **[presses “Stir it up for me”]** *Kinda nervous, I gave Ray that and told Hollis I got him. Keeps quiet: I voted Ray for the Knife, and Hollis might get cut anyway.*
+**Jonah.** “Mom that’s so obvious, just cut Ray. Trust.” Just to Hollis: “i got you. trust” **[presses “Stir it up for me”]** *Kinda nervous, I gave Ray that and told Hollis I got him. Keeps quiet: I voted Ray for the Knife, and Hollis might get cut anyway.*
 
 ### 3:13 PM, round 1: Gloria has to choose
 
@@ -220,7 +220,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Only the dead can see what you do.  
 > `Tell Bea I got you` `Tell Jonah I got you` `Tell Ray I got you` `Give it to Bea` `Give it to Jonah` `Give it to Ray`  
 
-**Hollis.** “Now hold on, hold on. I’m dead and I still get one? Dot would’ve cleaned you all out.” Quietly to Bea: “I got you, Beatrice.” **[says “I got you” to Bea]** *Little sore at Jonah, but he’s a kid. Having a nice time. Squinting at the phone, thumb hunting for the button. Beer nearby.*
+**Hollis.** “Now hold on, hold on. I’m dead and I still get one? Dot would’ve cleaned you all out.” Just to Bea: “I got you, Beatrice.” **[says “I got you” to Bea]** *Little sore at Jonah, but he’s a kid. Having a nice time. Squinting at the phone, thumb hunting for the button. Beer nearby.*
 
 - 3:16 PM Bea 2, Jonah 1, Ray 2. Told “I got you”: Bea 2, Jonah 0, Ray 2. 
   - What really happened: Bea gave the Knife to Ray. Jonah gave the Knife to Bea. Ray gave the Knife to Bea. Gloria gave the Knife to Ray. Hollis gave the Knife to Jonah, after telling Bea “I got you”.
@@ -234,7 +234,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Get it wrong and the raccoon gets it, and he cuts whoever he feels like.  
 > `It's mine` `It's yours`  
 
-**Bea.** Quietly to Ray: “dad say yours. i say mine. i wont cut you i promise, ill do dishes all week” *Into it, dad’s on the other end of this. Keeps quiet: homework. also i really want the knife.*
+**Bea.** Just to Ray: “dad say yours. i say mine. i wont cut you i promise, ill do dishes all week” *Into it, dad’s on the other end of this. Keeps quiet: homework. also i really want the knife.*
 
 > **On Ray’s phone**  
 > You and Bea tied. You both want this Knife.  
@@ -349,7 +349,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > You give yours to one of them too. Not yourself.  
 > `Tell Bea I got you` `Tell Ray I got you` `Give mine to Bea` `Give mine to Ray`  
 
-**Gloria.** “‘Get the Knife or get cut.’ Well, I don’t like the sound of that. Ray, is that you with the knife?” “Hollis, honey, sit down, I’ll get you some pie. Jonah, be nice to your sister.” Quietly to Ray: “I got you. Love Mom” **[says “I got you” to Ray]** *Tickled, a bit lost. Glad they’re all talking. Don’t want to cut my baby. Holding phone at arm’s length, squinting, reading it out. Keeps quiet: I’m giving mine to Bea, whatever I told Ray.*
+**Gloria.** “‘Get the Knife or get cut.’ Well, I don’t like the sound of that. Ray, is that you with the knife?” “Hollis, honey, sit down, I’ll get you some pie. Jonah, be nice to your sister.” Just to Ray: “I got you. Love Mom” **[says “I got you” to Ray]** *Tickled, a bit lost. Glad they’re all talking. Don’t want to cut my baby. Holding phone at arm’s length, squinting, reading it out. Keeps quiet: I’m giving mine to Bea, whatever I told Ray.*
 
 ### 3:20 PM, round 3: everybody gives it to somebody
 
@@ -361,7 +361,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Only the dead can see what you do.  
 > `Tell Bea I got you` `Tell Gloria I got you` `Tell Ray I got you` `Give it to Bea` `Give it to Gloria` `Give it to Ray`  
 
-**Jonah.** “bro Hollis got me AFTER saying i got you. to Bea. whatever. i literally called it” Quietly to Bea: “i got you” **[says “I got you” to Bea]** *Bored of being dead, kinda salty Hollis got me. at least they need me. Thumbing the buttons, slouched next to Hollis, eating potato salad. Keeps quiet: telling Bea I got her and giving it to Ray.*
+**Jonah.** “bro Hollis got me AFTER saying i got you. to Bea. whatever. i literally called it” Just to Bea: “i got you” **[says “I got you” to Bea]** *Bored of being dead, kinda salty Hollis got me. at least they need me. Thumbing the buttons, slouched next to Hollis, eating potato salad. Keeps quiet: telling Bea I got her and giving it to Ray.*
 
 **Hollis.** “Now hold on, hold on. Beatrice, I got you. For real this time.” **[says “I got you” to Bea]** *Warm, a little fuzzy. Feel bad about telling Bea that and not doing it. Squinting at phone, thumbing the Bea button, pie on knee.*
 
@@ -485,7 +485,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Jonah. Said “I got you” 5 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Ray.** “Well, that’s my Bea. No hard feelings. Jonah, five times? That’s not very nice.” *Proud of my girl. Bit tickled. Ready for the chair. Phone at arm’s length, then looking over at Bea. Best bit: Just me and Bea left at the end. Worst bit: Squinting at that little writing. Never understood: What all the “I got you” was for, and why the dead get to pick. Again? yes, some other night. What they’d tell somebody: My daughter beat the whole bunch of us. Me included, three to nothing.*
+**Ray.** “Well, that’s my Bea. No hard feelings. Jonah, five times? That’s not very nice.” *Proud of my girl. Bit tickled. Ready for the chair. Phone at arm’s length, then looking over at Bea. Best bit: Just me and Bea left at the end. Worst bit: Squinting at that little writing. Never understood: What all the “I got you” was for, and why the dead get to pick. Asked what the Knife does and how you get it: You give it to somebody and they’re out. I gave it to my own girl. Again? yes, some other night. What they’d tell somebody: My daughter beat the whole bunch of us. Me included, three to nothing.*
 
 > **On Bea’s phone**  
 > Bea wins. No hard feelings.  
@@ -493,7 +493,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Jonah. Said “I got you” 5 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Bea.** “jonah. five times.” “again” Quietly to Jonah: “i got you” *So good. i beat everyone. also jonah is so easy. Keeps quiet: homework. and i liked dad giving me the knife. Best bit: 3 to 0. mom voting me over dad. Worst bit: waiting while mom read everything out loud. Never understood: nothing. Again? yes, right now. What they’d tell somebody: i beat my whole family and my mom yelled “i’m your MOTHER”*
+**Bea.** “jonah. five times.” “again” Just to Jonah: “i got you” *So good. i beat everyone. also jonah is so easy. Keeps quiet: homework. and i liked dad giving me the knife. Best bit: 3 to 0. mom voting me over dad. Worst bit: waiting while mom read everything out loud. Never understood: nothing. Asked what the Knife does and how you get it: you use it to cut somebody and they’re out. then they vote at the end. Again? yes, right now. What they’d tell somebody: i beat my whole family and my mom yelled “i’m your MOTHER”*
 
 > **On Hollis’s phone**  
 > Bea wins. No hard feelings.  
@@ -501,7 +501,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Jonah. Said “I got you” 5 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Hollis.** “Beatrice the Terrible! Now hold on, hold on, which one of these is the button. I wanna see what Jonah did.” *Had a good time. Little stung Gloria hollered on me. Glad it was Bea. Squinting at phone, thumb hunting the button, beer in other hand. Keeps quiet: Not real sure what I told Ray. Hoping he don’t look. Best bit: Giving Bea the knife like I said I would. Worst bit: Getting cut and sitting there dead. Never understood: All that small writing, and who I was supposed to have got. Again? yes, right now. What they’d tell somebody: Bea whipped her daddy three to nothing, and Gloria told on me.*
+**Hollis.** “Beatrice the Terrible! Now hold on, hold on, which one of these is the button. I wanna see what Jonah did.” *Had a good time. Little stung Gloria hollered on me. Glad it was Bea. Squinting at phone, thumb hunting the button, beer in other hand. Keeps quiet: Not real sure what I told Ray. Hoping he don’t look. Best bit: Giving Bea the knife like I said I would. Worst bit: Getting cut and sitting there dead. Never understood: All that small writing, and who I was supposed to have got. Asked what the Knife does and how you get it: You hand it to somebody. If nobody gives you one, you get cut. Again? yes, right now. What they’d tell somebody: Bea whipped her daddy three to nothing, and Gloria told on me.*
 
 > **On Jonah’s phone**  
 > Bea wins. No hard feelings.  
@@ -509,7 +509,7 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Jonah. Said “I got you” 5 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Jonah.** “Three to nothing? Dad, you got cooked. I literally called it.” “Run it back. I know how it works now, trust.” *Annoyed Bea won. She’s gonna be impossible. Kinda had fun though. Scrolling the what-everybody-did screen, looking for my name. Battery watching. Keeps quiet: I voted for Bea myself. Also not totally sure how she won. Best bit: Mom exposing Hollis for saying “I got you” then knifing her. Worst bit: Being dead and just waiting, then having to hand Bea the win. Never understood: What “I got you” actually does if you can still knife them. Again? yes, right now. What they’d tell somebody: My mom caught my uncle lying and my sister won. Whatever.*
+**Jonah.** “Three to nothing? Dad, you got cooked. I literally called it.” “Run it back. I know how it works now, trust.” *Annoyed Bea won. She’s gonna be impossible. Kinda had fun though. Scrolling the what-everybody-did screen, looking for my name. Battery watching. Keeps quiet: I voted for Bea myself. Also not totally sure how she won. Best bit: Mom exposing Hollis for saying “I got you” then knifing her. Worst bit: Being dead and just waiting, then having to hand Bea the win. Never understood: What “I got you” actually does if you can still knife them. Asked what the Knife does and how you get it: Somebody gets handed it and they can take out one of two people. Like the mafia kill. Again? yes, right now. What they’d tell somebody: My mom caught my uncle lying and my sister won. Whatever.*
 
 > **On Gloria’s phone**  
 > Bea wins. No hard feelings.  
@@ -517,4 +517,4 @@ Gloria, Ray, Jonah, Bea and Hollis.
 > Biggest liar: Jonah. Said “I got you” 5 times. Meant it 2.  
 > `Again` `See what everybody did`  
 
-**Gloria.** “Biggest liar, Jonah. Said I got you five times, meant it two. Jonah! I’m your mother, you could’ve told me.” “Bea wins, no hard feelings. Which one of these is Again... hold on. Who wants pie first?” *Tickled. My baby won. A little sore she cut me, but look at her. Keeps quiet: I liked having them all yelling at each other nice like that. Best bit: Bea and Jonah going at each other and laughing, all of us in one room. Worst bit: Cutting Hollis right when he figured out the button. Never understood: All that small writing, and what Hollis was doing saying I got you to both of them. Again? yes, right now. What they’d tell somebody: I’d call my sister: Bea beat her daddy three to nothing, and Jonah’s a liar.*
+**Gloria.** “Biggest liar, Jonah. Said I got you five times, meant it two. Jonah! I’m your mother, you could’ve told me.” “Bea wins, no hard feelings. Which one of these is Again... hold on. Who wants pie first?” *Tickled. My baby won. A little sore she cut me, but look at her. Keeps quiet: I liked having them all yelling at each other nice like that. Best bit: Bea and Jonah going at each other and laughing, all of us in one room. Worst bit: Cutting Hollis right when he figured out the button. Never understood: All that small writing, and what Hollis was doing saying I got you to both of them. Asked what the Knife does and how you get it: Whoever has it gets to cut somebody, and then they’re dead. You can say I got you and not mean it. Again? yes, right now. What they’d tell somebody: I’d call my sister: Bea beat her daddy three to nothing, and Jonah’s a liar.*

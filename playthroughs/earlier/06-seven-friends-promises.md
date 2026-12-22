@@ -6,7 +6,7 @@ The same seven, the same night, the same luck. One rule different.
 
 **What it showed**
 
-- This is the game where it turned into itself. At 7:54 PM Theo, dead, shows everybody that Priya promised two people and voted for a third. Ren: “PRIYA. You promised two people?”
+- This is the game where it turned into itself. At 7:54 PM Theo, dead, shows everybody that Priya promised two people and voted for a third. Dom: “PRIYA. You promised two people? In this house?”
 - They’re still throwing it at her at 8:12 PM.
 - Six of the seven understood it after one round, and nobody had read them any rules.
 - At 8:14 PM Wes gets the Knife from two people who wanted to punish him. They thought a vote was a bad thing.
@@ -32,7 +32,7 @@ The same seven, the same night, the same luck. One rule different.
 
 **Tasha.** “No Hard Feelings? Oh, so that’s how we’re doing it. Theo, what was the code, knot like a rope?” “I’m at eight percent, so be nice to me fast.” *Happy to be out, up for it. Slightly worried about my phone. Stuck on: Phone at 8 percent and the charger’s in the car.*
 
-**Priya.** “Point of order, there’s always rules. K-N-O-T, with a K?” Quietly to Wes: “One round. You can be nice to me, it says so.” *Curious, a bit suspicious of “no rules to read”. Aware Wes is stiff next to me. Stuck on: No rules up front, so I don’t know what winning is.*
+**Priya.** “Point of order, there’s always rules. K-N-O-T, with a K?” Just to Wes: “One round. You can be nice to me, it says so.” *Curious, a bit suspicious of “no rules to read”. Aware Wes is stiff next to me. Stuck on: No rules up front, so I don’t know what winning is.*
 
 **Dom.** “No hard feelings? I have SO many feelings. Hard ones. Put that on my tombstone.” “What am I pressing. Theo. just tell me what I’m pressing. Knot like a rope knot?” *Loose, good, up for it. Slider first. Stuck on: Crack runs through the code box; typed it, probably, after a second go. Name is “Dom”.*
 
@@ -159,7 +159,7 @@ The same seven, the same night, the same luck. One rule different.
 
 **Wes.** “Aw, Theo’s dead. Sorry man.” *Fine. A bit distracted, game’s about to start. Glancing at Theo, thumbing over to the scores app.*
 
-**Ren.** “Priya. You promised them? ...Cute.” Quietly to Tasha: “thank you. i owe you” *Relieved Tasha kept me. A little bad for Theo. Now eyeing Priya. Keeps quiet: Kind of pleased I outlasted Theo.*
+**Ren.** “Priya. You promised them? ...Cute.” Just to Tasha: “thank you. i owe you” *Relieved Tasha kept me. A little bad for Theo. Now eyeing Priya. Keeps quiet: Kind of pleased I outlasted Theo.*
 
 **Tasha.** “Oh, so that’s how we’re doing it, Priya?” “No no no, look at me. You promised them and then voted for ME?” *Gasping a bit. Priya voted for me? After promising them? Oh. Keeps quiet: It actually stings. Also feel a bit bad about cutting Theo.*
 
@@ -198,7 +198,7 @@ The same seven, the same night, the same luck. One rule different.
 > Your own vote, secret:  
 > `Vote Dom` `Vote Kelsey`  
 
-**Priya.** “Point of order. I said promises aren’t binding, and the screen says that too. Technically I broke nothing.” “Tasha, I’ll explain. But right now it’s me, Dom or Kelsey, so. Dom. Vote Dom.” Quietly to Wes: “Vote Dom please. I know you’re over it, just this one.” **[votes for Dom]** *Caught, hot face. Annoyed at Theo. Kind of want to win now. Keeps quiet: That I feel bad Tasha looked at me like that.*
+**Priya.** “Point of order. I said promises aren’t binding, and the screen says that too. Technically I broke nothing.” “Tasha, I’ll explain. But right now it’s me, Dom or Kelsey, so. Dom. Vote Dom.” Just to Wes: “Vote Dom please. I know you’re over it, just this one.” **[votes for Dom]** *Caught, hot face. Annoyed at Theo. Kind of want to win now. Keeps quiet: That I feel bad Tasha looked at me like that.*
 
 ### 7:57 PM, round 2: everybody votes
 
@@ -210,11 +210,11 @@ The same seven, the same night, the same luck. One rule different.
 
 **Theo.** “Okay okay okay. I’m dead and everybody wants me now? Dom, buddy, you’ve got my vote. Priya, you too. Kelsey, you too, you’re fine.” **[votes for Priya, says “I got you” to Dom and Priya and Kelsey]** *Having fun. Dom’s into it, thank god. Slightly worried about the oven. Tapping all three promise buttons, grinning, glancing at the oven. Keeps quiet: I’m voting Priya. I don’t want Dom out.*
 
-**Wes.** “sure” Quietly to Priya: “yeah ok” **[votes for Dom, says “I got you” to Priya]** *Want the game on. Fine otherwise. Little stuck between Priya and whatever. Tapping Vote Dom, then flipping back to the score.*
+**Wes.** “sure” Just to Priya: “yeah ok” **[votes for Dom, says “I got you” to Priya]** *Want the game on. Fine otherwise. Little stuck between Priya and whatever. Tapping Vote Dom, then flipping back to the score.*
 
 **Tasha.** “Oh, so NOW everybody wants me. Priya, no no no, look at me. You’re gonna explain.” “Dom, baby, I got you.” **[votes for Dom, says “I got you” to Dom]** *Relaxed, kinda loved. Safe this round and everybody wants me. Keeps quiet: Still a little salty Priya corrected me that time.*
 
-**Ren.** “Cute. No, Priya, I’m listening. Say that again, slower.” Quietly to Priya: “You’ve got me.” **[votes for Kelsey, says “I got you” to Priya]** *Fine. Theo’s out. Priya got caught and I kind of enjoyed it. Keeps quiet: I told Priya yes and I’m not doing it.*
+**Ren.** “Cute. No, Priya, I’m listening. Say that again, slower.” Just to Priya: “You’ve got me.” **[votes for Kelsey, says “I got you” to Priya]** *Fine. Theo’s out. Priya got caught and I kind of enjoyed it. Keeps quiet: I told Priya yes and I’m not doing it.*
 
 - 7:59 PM Priya 2, Dom 4, Kelsey 1. Dom gets the Knife. Promised: Priya 3, Dom 2, Kelsey 1. 
   - What really happened: Priya voted Dom; Dom voted Priya; Kelsey voted Dom; Theo voted Priya (promised Dom and Priya and Kelsey); Ren voted Kelsey (promised Priya); Wes voted Dom (promised Priya); Tasha voted Dom (promised Dom).
@@ -254,7 +254,7 @@ The same seven, the same night, the same luck. One rule different.
 > 1:30 on the clock.  
 > `Say something nice for me`  
 
-**Priya.** “Dom. Point of order, it says beg, it doesn’t say I have to. But I’m asking nicely. Please cut Kelsey— no. Please don’t cut me.” “Kelsey, I’m not being mean. Dom, I never said anything bad about you.” Quietly to Dom: “Keep me and I’ll vote with you next round. I mean that.” *Nervous, competitive. Stung Theo told on me, and one promised vote didn’t show. Keeps quiet: I voted for Dom.*
+**Priya.** “Dom. Point of order, it says beg, it doesn’t say I have to. But I’m asking nicely. Please cut Kelsey— no. Please don’t cut me.” “Kelsey, I’m not being mean. Dom, I never said anything bad about you.” Just to Dom: “Keep me and I’ll vote with you next round. I mean that.” *Nervous, competitive. Stung Theo told on me, and one promised vote didn’t show. Keeps quiet: I voted for Dom.*
 
 **Ren**: just watches.
 
@@ -338,7 +338,7 @@ The same seven, the same night, the same luck. One rule different.
 > Your own vote, secret:  
 > `Vote Dom` `Vote Tasha`  
 
-**Priya.** “Point of order, I didn’t nominate myself, the raccoon did. And Tasha voted Dom last round, it’s on your phones.” “I’m not begging. I’m just saying Dom cuts people. He just cut Kelsey.” Quietly to Wes: “Vote Dom please. I know you’re over it. Just this one.” **[votes for Dom]** *Alert. A bit stung still. Someone lied to me and I’m up again. Keeps quiet: I voted Tasha before, and I still don’t know who lied to me.*
+**Priya.** “Point of order, I didn’t nominate myself, the raccoon did. And Tasha voted Dom last round, it’s on your phones.” “I’m not begging. I’m just saying Dom cuts people. He just cut Kelsey.” Just to Wes: “Vote Dom please. I know you’re over it. Just this one.” **[votes for Dom]** *Alert. A bit stung still. Someone lied to me and I’m up again. Keeps quiet: I voted Tasha before, and I still don’t know who lied to me.*
 
 ### 8:04 PM, round 3: everybody votes
 
@@ -350,11 +350,11 @@ The same seven, the same night, the same luck. One rule different.
 
 **Theo.** “Okay okay okay. Kels, you good? You’re still in it, dead people still vote!” “Dom, buddy, I got you. Probably. I’m checking the sliders.” **[votes for Dom, says “I got you” to Dom]** *Dead but fine. People are into it. Kelsey okay? Oven. Phone in one hand, glancing at the oven. Keeps quiet: I’m mostly just thrilled Dom is this into it.*
 
-**Wes.** “sure, yeah” Quietly to Priya: “yeah ok” **[votes for Dom, says “I got you” to Priya]** *Fine. Game’s close, half watching. Priya asked so sure. Thumb on Vote Dom, eyes flicking to the score. Keeps quiet: Checking the score more than listening.*
+**Wes.** “sure, yeah” Just to Priya: “yeah ok” **[votes for Dom, says “I got you” to Priya]** *Fine. Game’s close, half watching. Priya asked so sure. Thumb on Vote Dom, eyes flicking to the score. Keeps quiet: Checking the score more than listening.*
 
 **Kelsey.** “No, it’s okay, I’m happy to watch. Sorry Tasha, I didn’t mean to tell on you, it just showed up.” **[votes for Tasha]** *Relieved to be out, but awkward. Everyone’s looking at everyone and Tasha’s a bit exposed. Watching Tasha’s and Dom’s faces, then tapping the phone.*
 
-**Ren.** “cute. you all want me now.” Quietly to Tasha: “you’re good. I got you.” **[votes for Tasha, says “I got you” to Tasha]** *Comfortable. I’m safe and I get to watch. Keeps quiet: I’d cut Dom first, and Tasha with the Knife might pick me or Theo.*
+**Ren.** “cute. you all want me now.” Just to Tasha: “you’re good. I got you.” **[votes for Tasha, says “I got you” to Tasha]** *Comfortable. I’m safe and I get to watch. Keeps quiet: I’d cut Dom first, and Tasha with the Knife might pick me or Theo.*
 
 - 8:05 PM Priya 2, Dom 3, Tasha 2. Dom gets the Knife. Promised: Priya 1, Dom 1, Tasha 1. 
   - What really happened: Priya voted Dom; Dom voted Priya; Tasha voted Priya; Theo voted Dom (promised Dom); Ren voted Tasha (promised Tasha); Wes voted Dom (promised Priya); Kelsey voted Tasha.
@@ -383,7 +383,7 @@ The same seven, the same night, the same luck. One rule different.
 > This round, for real: Priya voted Dom; Dom voted Priya; Tasha voted Priya; Theo voted Dom (promised Dom); Ren voted Tasha (promised Tasha); Wes voted Dom (promised Priya); Kelsey voted Tasha.  
 > Tell them. Or tell them something else.  
 
-**Kelsey.** “Yeah, no, I’m good! Honestly happy to watch.” Quietly to Tasha: “hey I really didn’t mean to tell on you. I’m so sorry. are we ok?” *Sick about Tasha. She thinks I told, and I voted for her. Typing to Tasha, then watching her face and Priya’s. Keeps quiet: I really voted for Tasha.*
+**Kelsey.** “Yeah, no, I’m good! Honestly happy to watch.” Just to Tasha: “hey I really didn’t mean to tell on you. I’m so sorry. are we ok?” *Sick about Tasha. She thinks I told, and I voted for her. Typing to Tasha, then watching her face and Priya’s. Keeps quiet: I really voted for Tasha.*
 
 > **On Priya’s phone**  
 > Beg.  
@@ -392,7 +392,7 @@ The same seven, the same night, the same luck. One rule different.
 > 1:15 on the clock.  
 > `Say something nice for me`  
 
-**Priya.** “Dom, point of order, you only have to cut one of us. I’d just like it to not be me.” “It says beg. Dom. Please. I have never once said you weren’t fun to play with.” Quietly to Wes: “thank you. seriously. are you ok?” *Tense. It’s me or Tasha and Dom, who I voted against, decides. Keeps quiet: I voted for Dom.*
+**Priya.** “Dom, point of order, you only have to cut one of us. I’d just like it to not be me.” “It says beg. Dom. Please. I have never once said you weren’t fun to play with.” Just to Wes: “thank you. seriously. are you ok?” *Tense. It’s me or Tasha and Dom, who I voted against, decides. Keeps quiet: I voted for Dom.*
 
 **Theo**: just watches.
 
@@ -460,7 +460,7 @@ The same seven, the same night, the same luck. One rule different.
 > Your own vote, secret:  
 > `Vote Ren` `Vote Dom`  
 
-**Wes.** “My bad. Yeah, I did.” “Wait, is my name in the cup thing? Is it my turn or” Quietly to Priya: “my bad babe” **[votes for Ren]** *A bit caught out. Mostly want to see the fourth quarter. Thumbing Vote Ren, then flicking back to the score. Keeps quiet: Keeping one eye on the score.*
+**Wes.** “My bad. Yeah, I did.” “Wait, is my name in the cup thing? Is it my turn or” Just to Priya: “my bad babe” **[votes for Ren]** *A bit caught out. Mostly want to see the fourth quarter. Thumbing Vote Ren, then flicking back to the score. Keeps quiet: Keeping one eye on the score.*
 
 > **On Dom’s phone**  
 > Your name came up.  
@@ -478,7 +478,7 @@ The same seven, the same night, the same luck. One rule different.
 > Your own vote, secret:  
 > `Vote Dom` `Vote Wes`  
 
-**Ren.** “Cute. So it’s me, Dom and Wes. Wes just told Priya ‘my bad, babe.’ Just saying.” Quietly to Tasha: “vote wes. please. I’m not asking twice” **[votes for Wes]** *Okay, my name’s up. Alert. I want this, and I want Theo watching. Keeps quiet: How badly I want the Knife.*
+**Ren.** “Cute. So it’s me, Dom and Wes. Wes just told Priya ‘my bad, babe.’ Just saying.” Just to Tasha: “vote wes. please. I’m not asking twice” **[votes for Wes]** *Okay, my name’s up. Alert. I want this, and I want Theo watching. Keeps quiet: How badly I want the Knife.*
 
 ### 8:09 PM, round 4: everybody votes
 
@@ -490,11 +490,11 @@ The same seven, the same night, the same luck. One rule different.
 
 **Theo.** “Okay okay okay. You can’t knife a father, I’m just saying. Also I need to check the oven.” **[votes for Dom, says “I got you” to Dom and Ren]** *Happy, this is working. Dom’s into it. Slightly worried about the oven. Tapping Vote Dom, half standing toward the oven. Keeps quiet: I’m voting Dom so he gets to win it.*
 
-**Tasha.** “Wes, buddy, ‘my bad, babe’? Oh, so that’s how we’re doing it.” Quietly to Ren: “you don’t have to ask once. wes.” **[votes for Wes, says “I got you” to Ren]** *Having a good time. Glad it’s not me. Ren’s asking, so done. Keeps quiet: Ren asked me to vote Wes.*
+**Tasha.** “Wes, buddy, ‘my bad, babe’? Oh, so that’s how we’re doing it.” Just to Ren: “you don’t have to ask once. wes.” **[votes for Wes, says “I got you” to Ren]** *Having a good time. Glad it’s not me. Ren’s asking, so done. Keeps quiet: Ren asked me to vote Wes.*
 
 **Kelsey.** “Wes, no, it’s your name, you’re one of the three. Sorry. I don’t mind either way, honestly.” **[votes for Ren]** *Stomach tight. Everyone’s snapping, and Tasha’s still a bit mad at me. Watching Ren’s face, then Tasha’s, thumb hovering over the buttons. Keeps quiet: I don’t want to pick against anyone, especially with Ren looking like that.*
 
-**Priya.** “Point of order, it says I still vote. So dead people do get points of order.” “Wes, ’my bad’ is for spilling something.” Quietly to Wes: “You said you had me. Twice. Are you actually that over tonight?” **[votes for Ren, says “I got you” to Ren]** *Stung. Wes lied to me twice and “my bad babe” is not an apology. Keeps quiet: It actually hurt, not just the game.*
+**Priya.** “Point of order, it says I still vote. So dead people do get points of order.” “Wes, ’my bad’ is for spilling something.” Just to Wes: “You said you had me. Twice. Are you actually that over tonight?” **[votes for Ren, says “I got you” to Ren]** *Stung. Wes lied to me twice and “my bad babe” is not an apology. Keeps quiet: It actually hurt, not just the game.*
 
 - 8:10 PM Ren 3, Dom 1, Wes 3. Wes gets the Knife. It was a tie, so the raccoon picked Wes. Promised: Ren 3, Dom 1, Wes 0. 
   - What really happened: Ren voted Wes; Dom voted Wes; Wes voted Ren; Theo voted Dom (promised Dom and Ren); Priya voted Ren (promised Ren); Kelsey voted Ren; Tasha voted Wes (promised Ren).
@@ -532,7 +532,7 @@ The same seven, the same night, the same luck. One rule different.
 > This round, for real: Ren voted Wes; Dom voted Wes; Wes voted Ren; Theo voted Dom (promised Dom and Ren); Priya voted Ren (promised Ren); Kelsey voted Ren; Tasha voted Wes (promised Ren).  
 > Tell them. Or tell them something else.  
 
-**Kelsey.** Quietly to Tasha: “hey i really didnt mean to tell on you. im so sorry. are we ok?” *Stomach tight. Wes and Caleb stuff aside, people are getting upset and Tasha’s mad. Watching Ren’s and Tasha’s faces, typing to Tasha. Keeps quiet: I voted Ren, and I feel bad about it.*
+**Kelsey.** Just to Tasha: “hey i really didnt mean to tell on you. im so sorry. are we ok?” *Stomach tight. Wes and Caleb stuff aside, people are getting upset and Tasha’s mad. Watching Ren’s and Tasha’s faces, typing to Tasha. Keeps quiet: I voted Ren, and I feel bad about it.*
 
 **Theo**: just watches.
 
@@ -546,7 +546,7 @@ The same seven, the same night, the same luck. One rule different.
 > 0 people promised you their vote. You got 3.  
 > `Cut Ren` `Cut Dom`  
 
-**Wes.** “Uh. Sorry Ren. Cut Ren.” “He’s got a baby coming, I can’t.” Quietly to Priya: “my bad. I’m not over tonight, promise” **[cuts Ren]** *Put on the spot. Want this done so I can see the game. Thumb on Cut Ren, then flicking back to scores. Keeps quiet: Keep glancing at the score. Game’s close.*
+**Wes.** “Uh. Sorry Ren. Cut Ren.” “He’s got a baby coming, I can’t.” Just to Priya: “my bad. I’m not over tonight, promise” **[cuts Ren]** *Put on the spot. Want this done so I can see the game. Thumb on Cut Ren, then flicking back to scores. Keeps quiet: Keep glancing at the score. Game’s close.*
 
 - 8:11 PM Wes cuts Ren. 3 left.
 
@@ -588,7 +588,7 @@ The same seven, the same night, the same luck. One rule different.
 
 **Dom.** “REN IS DEAD! Put it on my tombstone. No, hers. Wes, my child thanks you, we’re naming it Wes. I would NEVER. today.” “Priya! You’re dead AND you’re in trouble. That’s so bad.” *Buzzing. I survived, kinda touched Wes spared me for the baby. Keeps quiet: A little scared Ren’s gonna make me pay for this.*
 
-**Priya.** “Point of order, I said I was with you. I don’t think I ever said the word promise.” “Also you’re dead. I’m dead. We both still vote on the Knife, right?” Quietly to Wes: “You cut Ren. Okay. You said you had me, though.” *Exposed and annoyed. And Wes’s “not over tonight” is something I’m holding onto. Keeps quiet: It stung more that Wes chose Ren’s baby over me than the screenshot did.*
+**Priya.** “Point of order, I said I was with you. I don’t think I ever said the word promise.” “Also you’re dead. I’m dead. We both still vote on the Knife, right?” Just to Wes: “You cut Ren. Okay. You said you had me, though.” *Exposed and annoyed. And Wes’s “not over tonight” is something I’m holding onto. Keeps quiet: It stung more that Wes chose Ren’s baby over me than the screenshot did.*
 
 - 8:14 PM Round 5. 3 still in. Names: Wes, Dom and Tasha.
 
@@ -601,7 +601,7 @@ The same seven, the same night, the same luck. One rule different.
 > Your own vote, secret:  
 > `Vote Dom` `Vote Tasha`  
 
-**Wes.** “wait, my name came up? for what” Quietly to Priya: “my bad. i got you on this one” **[votes for Dom]** *A bit guilty about Priya, mostly want to watch the game. Thumb on Vote Dom, one eye on the score. Keeps quiet: Checking the score between buttons.*
+**Wes.** “wait, my name came up? for what” Just to Priya: “my bad. i got you on this one” **[votes for Dom]** *A bit guilty about Priya, mostly want to watch the game. Thumb on Vote Dom, one eye on the score. Keeps quiet: Checking the score between buttons.*
 
 > **On Tasha’s phone**  
 > Your name came up.  
@@ -633,9 +633,9 @@ The same seven, the same night, the same luck. One rule different.
 
 **Ren.** “Tash, I got you.” **[votes for Tasha, says “I got you” to Tasha]** *Out, annoyed, but I still get a say. Tasha’s looking right at me. Keeps quiet: Wes cutting me over the baby still stings.*
 
-**Kelsey.** “Sorry, I don’t mind either way, honestly. I just don’t want anyone to feel weird.” Quietly to Tasha: “I didn’t mean to tell on you, I’m really sorry. I’m not voting you.” **[votes for Wes, says “I got you” to Tasha]** *Sick to my stomach. Everyone’s mad and two of them want me to pick. Looking at Tasha’s face, holding my phone, going red. Keeps quiet: I voted Tasha last round and feel awful about it.*
+**Kelsey.** “Sorry, I don’t mind either way, honestly. I just don’t want anyone to feel weird.” Just to Tasha: “I didn’t mean to tell on you, I’m really sorry. I’m not voting you.” **[votes for Wes, says “I got you” to Tasha]** *Sick to my stomach. Everyone’s mad and two of them want me to pick. Looking at Tasha’s face, holding my phone, going red. Keeps quiet: I voted Tasha last round and feel awful about it.*
 
-**Priya.** “Point of order, I never said the word promise meant binding.” “Wes, I’m voting. I’m not saying I promised anybody.” Quietly to Wes: “Do you actually got me this time? Because technically you owe me two.” **[votes for Wes, says “I got you” to Wes]** *Annoyed at being exposed, a bit stung Wes keeps saying “my bad.” Still want a say. Keeps quiet: I’m still voting for Wes even though he burned me.*
+**Priya.** “Point of order, I never said the word promise meant binding.” “Wes, I’m voting. I’m not saying I promised anybody.” Just to Wes: “Do you actually got me this time? Because technically you owe me two.” **[votes for Wes, says “I got you” to Wes]** *Annoyed at being exposed, a bit stung Wes keeps saying “my bad.” Still want a say. Keeps quiet: I’m still voting for Wes even though he burned me.*
 
 - 8:15 PM Wes 4, Dom 2, Tasha 1. Wes gets the Knife. Promised: Wes 1, Dom 1, Tasha 2. 
   - What really happened: Wes voted Dom; Dom voted Wes; Tasha voted Wes; Theo voted Dom (promised Dom); Ren voted Tasha (promised Tasha); Priya voted Wes (promised Wes); Kelsey voted Wes (promised Tasha).
@@ -656,7 +656,7 @@ The same seven, the same night, the same luck. One rule different.
 > This round, for real: Wes voted Dom; Dom voted Wes; Tasha voted Wes; Theo voted Dom (promised Dom); Ren voted Tasha (promised Tasha); Priya voted Wes (promised Wes); Kelsey voted Wes (promised Tasha).  
 > Tell them. Or tell them something else.  
 
-**Kelsey.** Quietly to Tasha: “tash I’m so sorry. I did vote Wes, I know I promised. I wasn’t trying to mess you up, I’m really sorry” *Stomach dropped. Tasha’s going to see I voted Wes after I promised her. Keeps quiet: That Priya, Theo and Ren’s promises show too. Not saying anything.*
+**Kelsey.** Just to Tasha: “tash I’m so sorry. I did vote Wes, I know I promised. I wasn’t trying to mess you up, I’m really sorry” *Stomach dropped. Tasha’s going to see I voted Wes after I promised her. Keeps quiet: That Priya, Theo and Ren’s promises show too. Not saying anything.*
 
 > **On Tasha’s phone**  
 > Beg.  
@@ -665,7 +665,7 @@ The same seven, the same night, the same luck. One rule different.
 > 0:45 on the clock.  
 > `Say something nice for me`  
 
-**Tasha.** “Wes. Wes, look at me. I have two kids and a babysitter till 9:30. Pick me.” “Theo already said Dom’s father of the year, he’s good! He’s had his!” Quietly to Ren: “love you. tell your man Wes to pick me” *Nervous but kind of hyped. Ren’s got me. Wes better pick right. Keeps quiet: I voted for Wes and I’m still begging him.*
+**Tasha.** “Wes. Wes, look at me. I have two kids and a babysitter till 9:30. Pick me.” “Theo already said Dom’s father of the year, he’s good! He’s had his!” Just to Ren: “love you. tell your man Wes to pick me” *Nervous but kind of hyped. Ren’s got me. Wes better pick right. Keeps quiet: I voted for Wes and I’m still begging him.*
 
 **Theo**: just watches.
 
@@ -759,7 +759,7 @@ The same seven, the same night, the same luck. One rule different.
 
 **Kelsey.** “Tash, I got you. I’m really sorry about before.” **[votes for Tasha, says “I got you” to Tasha]** *Anxious. Tasha thinks I snitched and everyone can see my broken promise. Want to fix it. Keeps quiet: I feel kind of bad for Wes too.*
 
-**Priya.** “Point of order. I voted for you, Wes. That’s a good thing. I said I would and I did.” Quietly to Wes: “I kept my promise. Just saying.” **[votes for Wes, says “I got you” to Wes]** *Caught again. Embarrassed, annoyed at Dom, and Wes keeps saying “my bad.” Keeps quiet: It stung that he broke his promise to me. Still voting for him, mostly.*
+**Priya.** “Point of order. I voted for you, Wes. That’s a good thing. I said I would and I did.” Just to Wes: “I kept my promise. Just saying.” **[votes for Wes, says “I got you” to Wes]** *Caught again. Embarrassed, annoyed at Dom, and Wes keeps saying “my bad.” Keeps quiet: It stung that he broke his promise to me. Still voting for him, mostly.*
 
 - 8:19 PM Wes 2, Tasha 5. Tasha gets the Knife. Promised: Wes 2, Tasha 3. 
   - What really happened: Theo voted Tasha (promised Tasha); Ren voted Tasha (promised Tasha); Dom voted Tasha (promised Wes); Priya voted Wes (promised Wes); Kelsey voted Tasha (promised Tasha); Wes voted Tasha; Tasha voted Wes.
@@ -778,14 +778,14 @@ The same seven, the same night, the same luck. One rule different.
 
 **Theo.** “Biggest liar?? Okay okay okay. Yes. Eight. I also said I didn’t eat any sliders and I ate four.” “Tash, you won! Dom. Dom. Again? After I get the thing out of the oven.” *Happy, buzzing. Little stung by “Biggest liar.” But Dom was yelling, so it worked. Laughing, looking at Dom, half getting up for the oven. Keeps quiet: How badly I want Dom to say he liked it. Best bit: Dom yelling he’s beautiful and you can’t knife a father. Worst bit: Start, when Dom had hard feelings and didn’t know what to press. Never understood: nothing. Again? yes, right now. What they’d tell somebody: Dom got into it. Like, on his knees into it.*
 
-**Wes.** “Oh, Tasha won? Nice. My bad, Dom.” Quietly to Priya: “my bad babe. you did keep it” *Fine. Relieved it’s over. Little bad about Priya. Want the game. Thumbing over to the scores app, half looking at Priya. Keeps quiet: Mostly checking the score. Didn’t really mind losing. Best bit: Dom on his knees. And Priya going point of order. Worst bit: Priya asking if I’m that over tonight. Never understood: Why dead people vote. And what the Knife is. Again? if they made me. What they’d tell somebody: Dom got on his knees for a phone game.*
+**Wes.** “Oh, Tasha won? Nice. My bad, Dom.” Just to Priya: “my bad babe. you did keep it” *Fine. Relieved it’s over. Little bad about Priya. Want the game. Thumbing over to the scores app, half looking at Priya. Keeps quiet: Mostly checking the score. Didn’t really mind losing. Best bit: Dom on his knees. And Priya going point of order. Worst bit: Priya asking if I’m that over tonight. Never understood: Why dead people vote. And what the Knife is. Again? if they made me. What they’d tell somebody: Dom got on his knees for a phone game.*
 
-**Kelsey.** “Yay, Tasha! Sorry, I did vote for you, I just... I don’t want anyone to feel weird about the other stuff.” Quietly to Tasha: “I really didn’t mean to tell on you. I’m so sorry. I’m glad you won.” *Relieved it’s over. A bit sick that everyone can see what I did to Tasha. Keeps quiet: I’m checking whether Priya or Wes looks hurt. I’d rather not see every vote. Best bit: Tasha winning, after she got a babysitter and everything. Worst bit: Breaking my promise and Tasha thinking I’m a snitch. Never understood: The promise counts, and how the Knife part worked exactly. Again? if they made me. What they’d tell somebody: Dom got on his knees and then everyone found out he kept zero promises.*
+**Kelsey.** “Yay, Tasha! Sorry, I did vote for you, I just... I don’t want anyone to feel weird about the other stuff.” Just to Tasha: “I really didn’t mean to tell on you. I’m so sorry. I’m glad you won.” *Relieved it’s over. A bit sick that everyone can see what I did to Tasha. Keeps quiet: I’m checking whether Priya or Wes looks hurt. I’d rather not see every vote. Best bit: Tasha winning, after she got a babysitter and everything. Worst bit: Breaking my promise and Tasha thinking I’m a snitch. Never understood: The promise counts, and how the Knife part worked exactly. Again? if they made me. What they’d tell somebody: Dom got on his knees and then everyone found out he kept zero promises.*
 
-**Ren.** “Cute. Theo. Biggest liar.” “Say that again, slower. Eight promises, you kept five?” Quietly to Tasha: “you won. don’t be weird about it at work” *Annoyed. Wes cut me and then won nothing, Tasha won. Fine. Happy for her, mostly. Keeps quiet: I wanted Theo to see me win. I’m not over Wes’s “my bad, babe.” Best bit: The screen saying Theo lied the most. Worst bit: Getting cut by Wes and then just sitting there. Never understood: nothing. Again? yes, right now. What they’d tell somebody: My boyfriend was officially the biggest liar, and Tasha won.*
+**Ren.** “Cute. Theo. Biggest liar.” “Say that again, slower. Eight promises, you kept five?” Just to Tasha: “you won. don’t be weird about it at work” *Annoyed. Wes cut me and then won nothing, Tasha won. Fine. Happy for her, mostly. Keeps quiet: I wanted Theo to see me win. I’m not over Wes’s “my bad, babe.” Best bit: The screen saying Theo lied the most. Worst bit: Getting cut by Wes and then just sitting there. Never understood: nothing. Again? yes, right now. What they’d tell somebody: My boyfriend was officially the biggest liar, and Tasha won.*
 
-**Tasha.** “I WON! Look at me, Dom, on your knees and you still voted me. Oh, I love you all.” “Priya. You voted Wes. I’m not even mad.” Quietly to Ren: “you really had me. love you” *Happy. They picked me. A little stung Priya still voted Wes. Keeps quiet: Priya voting Wes bugs me more than I’m letting on. Best bit: Ren saying “Tasha. I got you.” and then the big “Tasha wins.” Worst bit: Having to ask for it at the end, just me and Wes. Never understood: The promise numbers. Kept 5 of 8 what? And Dom promised Wes but voted me. Again? yes, some other night. What they’d tell somebody: I won the game on my one night out. Dom got on his knees.*
+**Tasha.** “I WON! Look at me, Dom, on your knees and you still voted me. Oh, I love you all.” “Priya. You voted Wes. I’m not even mad.” Just to Ren: “you really had me. love you” *Happy. They picked me. A little stung Priya still voted Wes. Keeps quiet: Priya voting Wes bugs me more than I’m letting on. Best bit: Ren saying “Tasha. I got you.” and then the big “Tasha wins.” Worst bit: Having to ask for it at the end, just me and Wes. Never understood: The promise numbers. Kept 5 of 8 what? And Dom promised Wes but voted me. Again? yes, some other night. What they’d tell somebody: I won the game on my one night out. Dom got on his knees.*
 
 **Dom.** “TASHA! I got on my KNEES for this and I didn’t even win. Put that on my tombstone.” “Oh no, it shows the lies. ...I would like to take a bow. Again, run it, what am I pressing.” *Buzzed and happy. Little bummed it wasn’t me deciding it louder. Best bit: Begging Wes on my knees while lying straight to his face. Worst bit: Being dead and just watching for a bit. Never understood: What exactly the Knife does after you’re out. And the small writing. Again? yes, right now. What they’d tell somebody: Tell Imani I was on my knees begging Wes, lied to him, still got cut.*
 
-**Priya.** “Point of order, Theo promised 8 and kept 5. I’m just saying who the biggest liar is. It’s on the screen.” “Yeah, I’d play again. Congrats, Tash.” Quietly to Wes: “I voted for you. I said I would and I did. Thank you for staying.” *A bit stung. I kept 4 of 6 and still lost my vote. Mostly want to see every vote. Keeps quiet: I broke two promises and I’d rather talk about Theo’s three. Best bit: Seeing it all come out, with Theo as the biggest liar. Worst bit: Everyone seeing my votes, over and over, before I could explain them. Never understood: When exactly votes get shown to everyone. It kept catching me. Again? yes, right now. What they’d tell somebody: My boyfriend lost the final 5 to 2, and I voted for him like I promised.*
+**Priya.** “Point of order, Theo promised 8 and kept 5. I’m just saying who the biggest liar is. It’s on the screen.” “Yeah, I’d play again. Congrats, Tash.” Just to Wes: “I voted for you. I said I would and I did. Thank you for staying.” *A bit stung. I kept 4 of 6 and still lost my vote. Mostly want to see every vote. Keeps quiet: I broke two promises and I’d rather talk about Theo’s three. Best bit: Seeing it all come out, with Theo as the biggest liar. Worst bit: Everyone seeing my votes, over and over, before I could explain them. Never understood: When exactly votes get shown to everyone. It kept catching me. Again? yes, right now. What they’d tell somebody: My boyfriend lost the final 5 to 2, and I voted for him like I promised.*

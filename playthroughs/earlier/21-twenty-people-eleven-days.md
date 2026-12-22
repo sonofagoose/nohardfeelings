@@ -21,45 +21,45 @@ The same twenty in a group chat.
 > No account, nothing to install.  
 > `Your name` `I'm in`  
 
-**Theo.** Quietly to Theo: “haha wait, this is my link? okay I’m in. obviously” *Keen. I want Dom in. A little nervous about the cutting people thing. Thumb on the name box, typing Theo, half watching the oven. Keeps quiet: Hoping Dom says yes and doesn’t think it’s dumb. Asked about notifications: yes, let it notify me.*
+**Theo.** Just to Theo: “haha wait, this is my link? okay I’m in. obviously” *Keen. I want Dom in. A little nervous about the cutting people thing. Thumb on the name box, typing Theo, half watching the oven. Keeps quiet: Hoping Dom says yes and doesn’t think it’s dumb. Asked about notifications: yes, let it notify me.*
 
-**Wes.** Quietly to Theo: “sure” *Fine. Kind of into the game on TV. Priya will like this. Thumbing in “Wes”, one eye on the score. In or out? in, to be nice. Asked about notifications: no.*
+**Wes.** Just to Theo: “sure” *Fine. Kind of into the game on TV. Priya will like this. Thumbing in “Wes”, one eye on the score. In or out? in, to be nice. Asked about notifications: no.*
 
 **Caleb.** “im in. I got you Theo” *Kind of glad I got asked. Wondering if Kelsey’s in. Thumb typing name, hitting I’m in, glancing at who’s replied. Keeps quiet: I want to know Kelsey’s in, and whether people will cut me first. Asked about notifications: yes, let it notify me.*
 
 **Kelsey.** “ha okay! I don’t mind either way honestly, I’m in if everyone is” *A little nervous. Caleb’s probably in it, and cutting people sounds awful. Reading Theo’s text twice, thumb over “I’m in”. Keeps quiet: I don’t want to have to vote about Caleb. In or out? in, to be nice. Asked about notifications: no.*
 
-**Ren.** “cute. say the cutting part again, slower.” Quietly to Tasha: “are you doing theo’s thing? i’m in if you are” *Tired, Sunday night, a bit interested. twenty people is a lot. Reading on the couch, watching Theo’s hands, tapping I’m in. Keeps quiet: I already want to win it. Asked about notifications: no.*
+**Ren.** “cute. say the cutting part again, slower.” Just to Tasha: “are you doing theo’s thing? i’m in if you are” *Tired, Sunday night, a bit interested. twenty people is a lot. Reading on the couch, watching Theo’s hands, tapping I’m in. Keeps quiet: I already want to win it. Asked about notifications: no.*
 
-**Dom.** “Babe, Theo wants me to cut people. For two weeks. I was born for this.” Quietly to Theo: “in. i would NEVER cut you. today.” *Couch, couple beers gone, kinda into it. Theo’s doing a thing. Thumbing my name in around the crack, talking at Imani. Asked about notifications: yes, let it notify me.*
+**Dom.** “Babe, Theo wants me to cut people. For two weeks. I was born for this.” Just to Theo: “in. i would NEVER cut you. today.” *Couch, couple beers gone, kinda into it. Theo’s doing a thing. Thumbing my name in around the crack, talking at Imani. Asked about notifications: yes, let it notify me.*
 
-**Tasha.** Quietly to Theo: “oh so that’s how we’re doing it. one tap? fine I’m in. is Ren in” *Tired, but kind of pleased somebody asked me. On the couch, typing my name, checking the battery. Asked about notifications: no.*
+**Tasha.** Just to Theo: “oh so that’s how we’re doing it. one tap? fine I’m in. is Ren in” *Tired, but kind of pleased somebody asked me. On the couch, typing my name, checking the battery. Asked about notifications: no.*
 
-**Priya.** Quietly to Theo: “in probably. point of order: ‘has to cut one of the other two’, what if it’s a tie for most votes? and what does cut actually mean” *Interested. Already have questions. Want to see if Wes will do it. Keeps quiet: I already want to win it. Asked about notifications: no.*
+**Priya.** Just to Theo: “in probably. point of order: ‘has to cut one of the other two’, what if it’s a tie for most votes? and what does cut actually mean” *Interested. Already have questions. Want to see if Wes will do it. Keeps quiet: I already want to win it. Asked about notifications: no.*
 
-**Odell.** Quietly to Theo: “in” *Hm. fine. don’t love being one of the names. Keeps quiet: I’d like watching this. Hoping nobody puts my name up. Asked about notifications: no.*
+**Odell.** Just to Theo: “in” *Hm. fine. don’t love being one of the names. Keeps quiet: I’d like watching this. Hoping nobody puts my name up. Asked about notifications: no.*
 
-**Bea.** Quietly to Theo: “ok” *Mildly interested, mostly because i could get jonah. On my phone, tapping i’m in. Keeps quiet: i already want to cut jonah. Asked about notifications: yes, let it notify me.*
+**Bea.** Just to Theo: “ok” *Mildly interested, mostly because i could get jonah. On my phone, tapping i’m in. Keeps quiet: i already want to cut jonah. Asked about notifications: yes, let it notify me.*
 
-**Mina.** Quietly to Theo: “oh fun, I’m in! sorry, is cutting someone like they’re out of the game? just so I don’t do it wrong” *Pleased to be included. A bit nervous about the cutting part. Keeps quiet: Worried I’ll be the first one cut because nobody knows me. Asked about notifications: yes, let it notify me.*
+**Mina.** Just to Theo: “oh fun, I’m in! sorry, is cutting someone like they’re out of the game? just so I don’t do it wrong” *Pleased to be included. A bit nervous about the cutting part. Keeps quiet: Worried I’ll be the first one cut because nobody knows me. Asked about notifications: yes, let it notify me.*
 
 **Jonah.** “bro this is just Town of Salem. trust, I’m winning this” “in. dead people voting is so obvious, I know how these work” *Kinda hyped, this is my thing. Thumbing in name, barely reading, hitting I’m in. Keeps quiet: want Dom to notice I’m good at it. Asked about notifications: yes, let it notify me.*
 
-**Gloria.** “‘No Hard Feelings.’ ‘You vote once a day, that’s all you have to do.’ Well I can do that. Ray, where are my glasses.” Quietly to Theo: “In. Are your brother and sister doing it? What do you mean cut. Love Mom” *Pleased Theo wants all of us. Tired. Don’t get the cutting part. Holding phone far off, squinting, TV on, tapping “I’m in”. Asked about notifications: yes, let it notify me.*
+**Gloria.** “‘No Hard Feelings.’ ‘You vote once a day, that’s all you have to do.’ Well I can do that. Ray, where are my glasses.” Just to Theo: “In. Are your brother and sister doing it? What do you mean cut. Love Mom” *Pleased Theo wants all of us. Tired. Don’t get the cutting part. Holding phone far off, squinting, TV on, tapping “I’m in”. Asked about notifications: yes, let it notify me.*
 
-**Nadia.** Quietly to Theo: “cut each other?? yep. in. nobody’s dying so I’m having a great time” *Amused, a bit lost, up for it. Thumbing a reply, typing my name in before shift. Asked about notifications: no.*
+**Nadia.** Just to Theo: “cut each other?? yep. in. nobody’s dying so I’m having a great time” *Amused, a bit lost, up for it. Thumbing a reply, typing my name in before shift. Asked about notifications: no.*
 
-**Hollis.** Quietly to Theo: “now hold on. is this the one where you push a button every night? count me in. did you eat” *Glad somebody’s asking. Don’t much follow it. Beer in one hand, squinting, thumbing for the I’m in button. Keeps quiet: I didn’t really follow the cutting part. Asked about notifications: yes, let it notify me.*
+**Hollis.** Just to Theo: “now hold on. is this the one where you push a button every night? count me in. did you eat” *Glad somebody’s asking. Don’t much follow it. Beer in one hand, squinting, thumbing for the I’m in button. Keeps quiet: I didn’t really follow the cutting part. Asked about notifications: yes, let it notify me.*
 
-**Greg.** Quietly to Theo: “IN. Love the energy!! Great team thing. And not as your boss, just as Greg, thanks for looping me in 🙌” *Pumped. Theo included me. Didn’t totally follow the cutting part. Thumbing a reply at the bar, swiping away other notifications. Keeps quiet: Kind of worried people will vote me off first because I’m the boss. Asked about notifications: yes, let it notify me.*
+**Greg.** Just to Theo: “IN. Love the energy!! Great team thing. And not as your boss, just as Greg, thanks for looping me in 🙌” *Pumped. Theo included me. Didn’t totally follow the cutting part. Thumbing a reply at the bar, swiping away other notifications. Keeps quiet: Kind of worried people will vote me off first because I’m the boss. Asked about notifications: yes, let it notify me.*
 
-**Ty.** Quietly to Theo: “yooo say less im in” *Yooo I’m invited. nice. Thumbing a reply, tapping I’m in. Asked about notifications: no.*
+**Ty.** Just to Theo: “yooo say less im in” *Yooo I’m invited. nice. Thumbing a reply, tapping I’m in. Asked about notifications: no.*
 
-**Simone.** Quietly to Theo: “IN. obviously in. okay so in my confessional I’d say I’ve been waiting my whole life for this. who else is playing??” *Oh my god yes. Basically Survivor. Already plotting. Keeps quiet: Already starting a notes page on everyone. Want Ren with me early. Asked about notifications: yes, let it notify me.*
+**Simone.** Just to Theo: “IN. obviously in. okay so in my confessional I’d say I’ve been waiting my whole life for this. who else is playing??” *Oh my god yes. Basically Survivor. Already plotting. Keeps quiet: Already starting a notes page on everyone. Want Ren with me early. Asked about notifications: yes, let it notify me.*
 
 **Lorna.** “just parked. ok im in. voice to text so forgive the spelling. what am i cutting” *Tired, a bit pleased Theo thought of me. Parked in the cab, thumbing in my name, talking to phone. Asked about notifications: yes, let it notify me.*
 
-**Imani.** “Dom. Are you doing Theo’s thing?” Quietly to Theo: “ok. one tap I can do. in” *Mildly curious. Feet up, not wanting homework. Feet up, thumbing my name into the box. Keeps quiet: I’d quite like to get Dom cut. Asked about notifications: no.*
+**Imani.** “Dom. Are you doing Theo’s thing?” Just to Theo: “ok. one tap I can do. in” *Mildly curious. Feet up, not wanting homework. Feet up, thumbing my name into the box. Keeps quiet: I’d quite like to get Dom cut. Asked about notifications: no.*
 
 - Day 0 (Sunday): 8 PM. Names: Imani, Gloria and Hollis. 20 in, 0 dead.
 
@@ -83,7 +83,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Gloria` `Vote Hollis` `Pass somebody a note` `Say it to everybody`  
 
-**Imani.** “Dom. I’m up. You’re voting for me.” To everybody: “I’m up. Vote me please, I’m pregnant and my feet hurt.” Quietly to Ren: “hey, I’m up today. vote for me? need it by noon” **[votes for Hollis]** *Oh. Me. Kind of want to win this and cut somebody. Feet on a chair, typing on phone beside the laptop.*
+**Imani.** “Dom. I’m up. You’re voting for me.” To everybody: “I’m up. Vote me please, I’m pregnant and my feet hurt.” Just to Ren: “hey, I’m up today. vote for me? need it by noon” **[votes for Hollis]** *Oh. Me. Kind of want to win this and cut somebody. Feet on a chair, typing on phone beside the laptop.*
 
 > **On Gloria’s phone**  
 > You’re up. Get votes.  
@@ -93,7 +93,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Imani` `Vote Hollis` `Pass somebody a note` `Say it to everybody`  
 
-**Gloria.** To everybody: “The raccoon picked me!! Vote for Gloria. I have a ham. Love Mom” Quietly to Theo: “Theo it says I’m up and to get votes. Vote for me honey. What is the Knife. Love Mom” **[votes for Imani]** *Surprised, a little tickled. Also tired, it’s been a long day. Readers on, squinting, poking Say it to everybody.*
+**Gloria.** To everybody: “The raccoon picked me!! Vote for Gloria. I have a ham. Love Mom” Just to Theo: “Theo it says I’m up and to get votes. Vote for me honey. What is the Knife. Love Mom” **[votes for Imani]** *Surprised, a little tickled. Also tired, it’s been a long day. Readers on, squinting, poking Say it to everybody.*
 
 ### Day 1: everybody votes by noon
 
@@ -105,7 +105,7 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Imani` `Promise Gloria` `Promise Hollis` `Vote Imani` `Vote Gloria` `Vote Hollis` `Pass somebody a note`  
 
-**Ren.** Quietly to Imani: “got you. feet up today” **[votes for Imani, says “I got you” to Imani]** *Half amused, hungry. Not my turn, so relaxed. Eating lunch at work, thumbing the phone.*
+**Ren.** Just to Imani: “got you. feet up today” **[votes for Imani, says “I got you” to Imani]** *Half amused, hungry. Not my turn, so relaxed. Eating lunch at work, thumbing the phone.*
 
 **Tasha.** **[votes for Imani, says “I got you” to Imani]** *Tired but kind of amused. Ham lady got me. Phone at 8 percent, thumbing the vote button.*
 
@@ -117,17 +117,17 @@ The same twenty in a group chat.
 
 **Caleb.** To everybody: “imani I got you. get off those feet” **[votes for Imani, says “I got you” to Imani]** *Kind of amused. Tired from doors. Wondering if Kels is on. Lying in bed, thumbing the screen, half scrolling texts. Keeps quiet: I looked to see if Kelsey had said anything.*
 
-**Priya.** Quietly to Wes: “Did you vote? It’s due by noon. It says ‘promise it to as many as you like’ so promises don’t count for anything.” **[votes for Imani, says “I got you” to Imani and Gloria and Hollis]** *Interested. A bit annoyed nothing says what happens if it’s a tie. Keeps quiet: Promising all three costs nothing. Only the dead can see my vote.*
+**Priya.** Just to Wes: “Did you vote? It’s due by noon. It says ‘promise it to as many as you like’ so promises don’t count for anything.” **[votes for Imani, says “I got you” to Imani and Gloria and Hollis]** *Interested. A bit annoyed nothing says what happens if it’s a tie. Keeps quiet: Promising all three costs nothing. Only the dead can see my vote.*
 
-**Jonah.** To everybody: “bro the knife is obviously the mafia role. i know how these work” Quietly to Dom: “who we voting. i think hollis gets it, trust” **[votes for Hollis, says “I got you” to Gloria and Hollis]** *Kinda pumped, mom’s up lol. phone’s at 19. Thumbing the buttons fast, skipped the small print. Keeps quiet: voting Hollis over mom because of the twenties, sort of.*
+**Jonah.** To everybody: “bro the knife is obviously the mafia role. i know how these work” Just to Dom: “who we voting. i think hollis gets it, trust” **[votes for Hollis, says “I got you” to Gloria and Hollis]** *Kinda pumped, mom’s up lol. phone’s at 19. Thumbing the buttons fast, skipped the small print. Keeps quiet: voting Hollis over mom because of the twenties, sort of.*
 
 **Greg.** **[votes for Imani, says “I got you” to Imani]** *Pumped. Love being in it. Pregnant lady, come on. Thumbing through notifications, tapping Imani’s button.*
 
 **Ty.** **[votes for Gloria, says “I got you” to Gloria]** *Lol a ham. kinda hyped to be in it. Lying in bed, thumbing the screen, phone at 34 percent.*
 
-**Lorna.** Quietly to Gloria: “got you aunt G. save me some of that ham” **[votes for Gloria, says “I got you” to Gloria]** *Parked, kinda tickled. Aunt Gloria signing it Love Mom.*
+**Lorna.** Just to Gloria: “got you aunt G. save me some of that ham” **[votes for Gloria, says “I got you” to Gloria]** *Parked, kinda tickled. Aunt Gloria signing it Love Mom.*
 
-**Simone.** Quietly to Ren: “okay who are you voting for? not asking you to commit, I just want us talking early” **[votes for Gloria, says “I got you” to Imani and Gloria and Hollis]** *So into this, it’s finally happening. Keeps quiet: Promising all three costs nothing and I want all three owing me.*
+**Simone.** Just to Ren: “okay who are you voting for? not asking you to commit, I just want us talking early” **[votes for Gloria, says “I got you” to Imani and Gloria and Hollis]** *So into this, it’s finally happening. Keeps quiet: Promising all three costs nothing and I want all three owing me.*
 
 **Theo**: life got in the way all day.
 
@@ -157,7 +157,7 @@ The same twenty in a group chat.
 > 7 people promised you their vote. You got 6. Somebody’s lying to you.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Gloria.** “Imani has the knife. I have to beg.” Quietly to Imani: “Honey its Gloria. Congratulations, put those feet up. Dont cut me, Ill bring you a ham. Love Mom” *Uh oh, she’s gonna cut me or Hollis. And somebody lied to me. Readers on, reading screen out loud, typing with one finger. Keeps quiet: Kind of hoping she cuts Hollis, poor thing.*
+**Gloria.** “Imani has the knife. I have to beg.” Just to Imani: “Honey its Gloria. Congratulations, put those feet up. Dont cut me, Ill bring you a ham. Love Mom” *Uh oh, she’s gonna cut me or Hollis. And somebody lied to me. Readers on, reading screen out loud, typing with one finger. Keeps quiet: Kind of hoping she cuts Hollis, poor thing.*
 
 **Kelsey.** To everybody: “❤️” *A little bad. Somebody gets cut either way. Caleb jumping in for Imani, noticed that. Reading the messages, thumb hovering, then putting phone down to draw. Keeps quiet: Read Caleb’s “I got you” twice.*
 
@@ -167,7 +167,7 @@ The same twenty in a group chat.
 
 **Priya.** To everybody: “point of order. it’s not a mafia role. most votes gets the Knife, and Imani has to cut Gloria or Hollis by 8.” *Pleased I’m safe. Bit curious, slightly annoyed Jonah is confidently wrong. Rereading the screen at my desk, then phone face down.*
 
-**Dom.** “Babe. Gloria or Hollis. Think carefully, Gloria has a HAM.” To everybody: “ALL HAIL MY WIFE. i taught her everything she knows” Quietly to Imani: “my beautiful wife. mother of my child. do not cut the ham lady” *Buzzing a bit. My wife has a knife. This is great.*
+**Dom.** “Babe. Gloria or Hollis. Think carefully, Gloria has a HAM.” To everybody: “ALL HAIL MY WIFE. i taught her everything she knows” Just to Imani: “my beautiful wife. mother of my child. do not cut the ham lady” *Buzzing a bit. My wife has a knife. This is great.*
 
 > **On Hollis’s phone**  
 > Imani has the Knife. Beg.  
@@ -175,9 +175,9 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 3. Somebody’s lying to you.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Hollis.** Quietly to Imani: “Imani its Hollis. Now hold on before you cut. I just like having something to do in the afternoons. Hows them feet” *Kinda nervous. Somebody fibbed to me. Sorry for the pregnant girl’s feet though. Squinting at phone, poking Write to Imani with one thumb. Keeps quiet: Don’t much care about winning, just don’t want to be out.*
+**Hollis.** Just to Imani: “Imani its Hollis. Now hold on before you cut. I just like having something to do in the afternoons. Hows them feet” *Kinda nervous. Somebody fibbed to me. Sorry for the pregnant girl’s feet though. Squinting at phone, poking Write to Imani with one thumb. Keeps quiet: Don’t much care about winning, just don’t want to be out.*
 
-**Simone.** Quietly to Imani: “okay so hear me out. cut Gloria or Hollis, who’s actually gonna come for you later? I’d cut Hollis. I voted Gloria so I’m not even protecting her lol” *Giddy. Imani has the Knife and I’m safe. I want in on this. Keeps quiet: I voted Gloria, though I just told Imani. Also that I promised all three.*
+**Simone.** Just to Imani: “okay so hear me out. cut Gloria or Hollis, who’s actually gonna come for you later? I’d cut Hollis. I voted Gloria so I’m not even protecting her lol” *Giddy. Imani has the Knife and I’m safe. I want in on this. Keeps quiet: I voted Gloria, though I just told Imani. Also that I promised all three.*
 
 ### Day 1: Imani chooses
 
@@ -222,7 +222,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Theo` `Vote Greg` `Pass somebody a note` `Say it to everybody`  
 
-**Mina.** To everybody: “oh no I’m up? I’ve never campaigned for anything. I promise to be very nice with the knife, if that’s a thing” Quietly to Kelsey: “um my name’s up?? do I actually ask people for votes or is that weird” **[votes for Theo]** *Nervous, a bit flattered. Don’t want to look like I’m campaigning. Keeps quiet: I kind of want to win, and also worry who I’d have to cut.*
+**Mina.** To everybody: “oh no I’m up? I’ve never campaigned for anything. I promise to be very nice with the knife, if that’s a thing” Just to Kelsey: “um my name’s up?? do I actually ask people for votes or is that weird” **[votes for Theo]** *Nervous, a bit flattered. Don’t want to look like I’m campaigning. Keeps quiet: I kind of want to win, and also worry who I’d have to cut.*
 
 > **On Greg’s phone**  
 > You’re up. Get votes.  
@@ -232,7 +232,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Mina` `Vote Theo` `Pass somebody a note` `Say it to everybody`  
 
-**Greg.** “Theo, buddy, we’re both on the thing.” To everybody: “Team!! Greg here. Love the energy. Vote Greg and I promise a fair knife. First round at Halloran’s on me 🍻” Quietly to Theo: “Not as your boss, just as Greg. You and me are good. I’m voting Mina. Love you man” **[votes for Mina]** *Oh, my name’s up. Kind of excited, a little weird it’s against Theo. Thumbing a big iPhone at the bar, notifications everywhere. Keeps quiet: I really want to get the knife and have everyone pick me.*
+**Greg.** “Theo, buddy, we’re both on the thing.” To everybody: “Team!! Greg here. Love the energy. Vote Greg and I promise a fair knife. First round at Halloran’s on me 🍻” Just to Theo: “Not as your boss, just as Greg. You and me are good. I’m voting Mina. Love you man” **[votes for Mina]** *Oh, my name’s up. Kind of excited, a little weird it’s against Theo. Thumbing a big iPhone at the bar, notifications everywhere. Keeps quiet: I really want to get the knife and have everyone pick me.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -242,7 +242,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Mina` `Vote Greg` `Pass somebody a note` `Say it to everybody`  
 
-**Theo.** “okay okay. so. I’m up. me, Mina and Greg.” To everybody: “okay okay. vote Theo. I will use the knife responsibly and I make a very good soup” Quietly to Dom: “dude I’m up. vote me? I promise it gets good” Quietly to Gloria: “Mom I’m up too! it’s me you and.. no, me Mina Greg. you’re ok. vote for me, love you” **[votes for Mina]** *Kind of excited, kind of nervous. It’s my name, and Greg’s in it. Mom too. On the couch, thumb typing, checking Dom answered. Keeps quiet: Don’t want to be the guy who cuts Greg.*
+**Theo.** “okay okay. so. I’m up. me, Mina and Greg.” To everybody: “okay okay. vote Theo. I will use the knife responsibly and I make a very good soup” Just to Dom: “dude I’m up. vote me? I promise it gets good” Just to Gloria: “Mom I’m up too! it’s me you and.. no, me Mina Greg. you’re ok. vote for me, love you” **[votes for Mina]** *Kind of excited, kind of nervous. It’s my name, and Greg’s in it. Mom too. On the couch, thumb typing, checking Dom answered. Keeps quiet: Don’t want to be the guy who cuts Greg.*
 
 ### Day 2: everybody votes by noon
 
@@ -262,19 +262,19 @@ The same twenty in a group chat.
 
 **Tasha.** To everybody: “Theo if there’s soup you have to actually bring the soup” **[votes for Theo, says “I got you” to Theo]** *Tired, glad it isn’t me up. kinda into it. Thumb on Vote Theo, phone plugged nowhere, 8 percent.*
 
-**Caleb.** Quietly to Theo: “got you bro. soup better be real” **[votes for Theo, says “I got you” to Theo]** *Tired, kinda entertained. Kels sent a heart, not at me. Thumbing the screen in bed, rereading the chat. Keeps quiet: keep looking at Kelsey’s heart, wondering who it was for.*
+**Caleb.** Just to Theo: “got you bro. soup better be real” **[votes for Theo, says “I got you” to Theo]** *Tired, kinda entertained. Kels sent a heart, not at me. Thumbing the screen in bed, rereading the chat. Keeps quiet: keep looking at Kelsey’s heart, wondering who it was for.*
 
-**Kelsey.** Quietly to Mina: “not weird!! everyone’s doing it. you can just say hi vote me if you want :) I’ve got you” **[votes for Mina, says “I got you” to Mina]** *Bad for Hollis. Nervous for Mina, I dragged her into this. Typing to Mina, then tapping her name. Keeps quiet: Feel a bit bad not picking Theo, he’s always checking on me.*
+**Kelsey.** Just to Mina: “not weird!! everyone’s doing it. you can just say hi vote me if you want :) I’ve got you” **[votes for Mina, says “I got you” to Mina]** *Bad for Hollis. Nervous for Mina, I dragged her into this. Typing to Mina, then tapping her name. Keeps quiet: Feel a bit bad not picking Theo, he’s always checking on me.*
 
-**Dom.** “babe. Theo wants my vote. what’s he gonna pay me” To everybody: “objection. Caleb I have never slept in a van. today. VOTE THEO, man makes soup” Quietly to Theo: “i would NEVER vote for you. today. jk I got you brother, make me soup” **[votes for Theo, says “I got you” to Theo]** *Buzzed on attention, Theo’s up, this is great.*
+**Dom.** “babe. Theo wants my vote. what’s he gonna pay me” To everybody: “objection. Caleb I have never slept in a van. today. VOTE THEO, man makes soup” Just to Theo: “i would NEVER vote for you. today. jk I got you brother, make me soup” **[votes for Theo, says “I got you” to Theo]** *Buzzed on attention, Theo’s up, this is great.*
 
-**Priya.** To everybody: “Point of order, what happens if it’s a tie?” Quietly to Wes: “You voting? Mina, Theo or Greg. Noon. It says you can promise all three, just vote once.” **[votes for Mina, says “I got you” to Mina and Theo and Greg]** *Engaged. A bit smug I’m safe. Want to know how ties work. Keeps quiet: My promise to Theo and Greg is just words. Only the dead will see.*
+**Priya.** To everybody: “Point of order, what happens if it’s a tie?” Just to Wes: “You voting? Mina, Theo or Greg. Noon. It says you can promise all three, just vote once.” **[votes for Mina, says “I got you” to Mina and Theo and Greg]** *Engaged. A bit smug I’m safe. Want to know how ties work. Keeps quiet: My promise to Theo and Greg is just words. Only the dead will see.*
 
 **Nadia.** To everybody: “A HAM. nobody’s dying so I’m having a great time” **[votes for Theo, says “I got you” to Theo and Mina]** *Awake, mildly amused, nobody to share it with. Thumbing through the messages in bed-adjacent daze, tapping vote.*
 
 **Bea.** To everybody: “jonah you’re so easy” **[votes for Mina, says “I got you” to Theo and Greg]** *Kinda into it. hollis and the ham thing is funny. Keeps quiet: promised theo and greg, voting mina.*
 
-**Jonah.** To everybody: “theo obviously. this is so easy” Quietly to Theo: “i got u. trust. i know how these work” **[votes for Theo, says “I got you” to Theo]** *Hyped, Theo’s up. kinda bored otherwise. Thumbing Promise Theo, then Vote Theo, phone on 19 percent.*
+**Jonah.** To everybody: “theo obviously. this is so easy” Just to Theo: “i got u. trust. i know how these work” **[votes for Theo, says “I got you” to Theo]** *Hyped, Theo’s up. kinda bored otherwise. Thumbing Promise Theo, then Vote Theo, phone on 19 percent.*
 
 > **On Hollis’s phone**  
 > Who gets the Knife?  
@@ -284,13 +284,13 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Mina` `Promise Theo` `Promise Greg` `Vote Mina` `Vote Theo` `Vote Greg` `Pass somebody a note`  
 
-**Hollis.** Quietly to Theo: “You got my vote. Make that soup and I’ll come eat it. Did I ever tell you about the dog on Pruett Street” **[votes for Theo, says “I got you” to Theo]** *Out of it already, a little sore. Nice to still be asked things. Squinting at the phone in my chair, poking buttons.*
+**Hollis.** Just to Theo: “You got my vote. Make that soup and I’ll come eat it. Did I ever tell you about the dog on Pruett Street” **[votes for Theo, says “I got you” to Theo]** *Out of it already, a little sore. Nice to still be asked things. Squinting at the phone in my chair, poking buttons.*
 
 **Ty.** To everybody: “yooo theo soup” **[votes for Theo, says “I got you” to Theo]** *Yooo Theo’s up. also lowkey hungry, thinking about ham. Lying in bed, thumbing Theo’s buttons before phone dies.*
 
 **Imani.** **[votes for Theo, says “I got you” to Theo]** *Pretty pleased about Hollis. A little curious, mostly working. Feet up, laptop open, thumbing the phone between spreadsheets.*
 
-**Simone.** To everybody: “Greg I heard first round on you. writing that down 📝” Quietly to Ren: “ok Mina Theo Greg. who are you on? I’m thinking Theo. never tell a man your plan before noon but I’m telling you” **[votes for Theo, says “I got you” to Mina and Theo and Greg]** *Hyped. This is the good part. Slightly worried about my boss having a knife. Keeps quiet: Telling all three I’ve got them. Actually voting Theo, not Greg.*
+**Simone.** To everybody: “Greg I heard first round on you. writing that down 📝” Just to Ren: “ok Mina Theo Greg. who are you on? I’m thinking Theo. never tell a man your plan before noon but I’m telling you” **[votes for Theo, says “I got you” to Mina and Theo and Greg]** *Hyped. This is the good part. Slightly worried about my boss having a knife. Keeps quiet: Telling all three I’ve got them. Actually voting Theo, not Greg.*
 
 **Gloria**: didn’t open it.
 
@@ -308,11 +308,11 @@ The same twenty in a group chat.
 
 **Wes.** *Fine. Game’s on, this is just a quick thing. Glancing at the big words, flipping back to the score.*
 
-**Ren.** To everybody: “cute. where’s the soup” Quietly to Theo: “so who’s it gonna be. don’t start explaining” *Fine, kind of amused. Theo got 13 and he’s loving it. Eating lunch, scrolling, thumbing a text to Theo. Keeps quiet: I’d kind of like to see him squirm over this.*
+**Ren.** To everybody: “cute. where’s the soup” Just to Theo: “so who’s it gonna be. don’t start explaining” *Fine, kind of amused. Theo got 13 and he’s loving it. Eating lunch, scrolling, thumbing a text to Theo. Keeps quiet: I’d kind of like to see him squirm over this.*
 
-**Caleb.** To everybody: “my bad Dom. couch then 😂” Quietly to Theo: “real talk? whoever you cut I got you. you know I got you. Greg tho lol” *Fine. I’m safe, so whatever. Dom’s van thing is funny. Thumbing the phone between doors, checking the chat. Keeps quiet: Hoping Kelsey sees me being easy and fun.*
+**Caleb.** To everybody: “my bad Dom. couch then 😂” Just to Theo: “real talk? whoever you cut I got you. you know I got you. Greg tho lol” *Fine. I’m safe, so whatever. Dom’s van thing is funny. Thumbing the phone between doors, checking the chat. Keeps quiet: Hoping Kelsey sees me being easy and fun.*
 
-**Gloria.** “Theo’s got the knife! Ha. Mina or Greg...” To everybody: “THATS MY SON. Make the soup. Love Mom” Quietly to Theo: “Proud of you honey. You’re the boss now. Be nice, and bring your brother and sister soup Sunday. Love Mom” *Relieved I’m safe. My Theo won. A little caught about the Imani thing. Readers on, reading it out loud, thumb-typing to Theo.*
+**Gloria.** “Theo’s got the knife! Ha. Mina or Greg...” To everybody: “THATS MY SON. Make the soup. Love Mom” Just to Theo: “Proud of you honey. You’re the boss now. Be nice, and bring your brother and sister soup Sunday. Love Mom” *Relieved I’m safe. My Theo won. A little caught about the Imani thing. Readers on, reading it out loud, thumb-typing to Theo.*
 
 > **On Mina’s phone**  
 > Theo has the Knife. Beg.  
@@ -320,9 +320,9 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 7.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Mina.** Quietly to Theo: “congrats on the knife! no hard feelings either way, honestly. I’m just happy you invited me :) (but I would like to stay)” *Nervous, a bit touched people voted for me. Don’t want to beg too hard. Keeps quiet: I really don’t want to be out on day two and lose the group.*
+**Mina.** Just to Theo: “congrats on the knife! no hard feelings either way, honestly. I’m just happy you invited me :) (but I would like to stay)” *Nervous, a bit touched people voted for me. Don’t want to beg too hard. Keeps quiet: I really don’t want to be out on day two and lose the group.*
 
-**Jonah.** To everybody: “I LITERALLY called it. theo soup” “bea ur just mad” Quietly to Theo: “cut greg. trust. mina had 7 and greg had 0, nobody even wants him” *Hyped, theo has the knife. bea is annoying. Thumbing a message to Theo, then posting at Bea. Keeps quiet: didn’t actually read the small writing.*
+**Jonah.** To everybody: “I LITERALLY called it. theo soup” “bea ur just mad” Just to Theo: “cut greg. trust. mina had 7 and greg had 0, nobody even wants him” *Hyped, theo has the knife. bea is annoying. Thumbing a message to Theo, then posting at Bea. Keeps quiet: didn’t actually read the small writing.*
 
 > **On Greg’s phone**  
 > Theo has the Knife. Beg.  
@@ -330,7 +330,7 @@ The same twenty in a group chat.
 > 3 people promised you their vote. You got 0. Somebody’s lying to you.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Greg.** To everybody: “Love the energy team!! Congrats Theo. Very well deserved 👏” Quietly to Theo: “Chef!! Not as your boss, just as Greg. Keep me in, team? Love the energy. I’d really like to stick around.” *Zero votes? Three people said they had me. Stings. And Theo’s got the knife. Thumb-typing to Theo at the end of the bar. Keeps quiet: That getting 0 votes actually hurt.*
+**Greg.** To everybody: “Love the energy team!! Congrats Theo. Very well deserved 👏” Just to Theo: “Chef!! Not as your boss, just as Greg. Keep me in, team? Love the energy. I’d really like to stick around.” *Zero votes? Three people said they had me. Stings. And Theo’s got the knife. Thumb-typing to Theo at the end of the bar. Keeps quiet: That getting 0 votes actually hurt.*
 
 ### Day 2: Theo chooses
 
@@ -341,7 +341,7 @@ The same twenty in a group chat.
 > Fall asleep and the raccoon does it. He might cut you.  
 > `Cut Mina` `Cut Greg`  
 
-**Theo.** “okay. so. I got the knife. don’t tell me who.” To everybody: “sorry Mina!! I owe you soup. I owe everybody soup apparently” Quietly to Ren: “its mina. i cant cut greg he writes my check. also theres soup now apparently” **[cuts Mina]** *Chuffed and a bit awful. Greg signs my checks. Thumb over the buttons, rereading Mina’s message, pressing Cut Mina. Keeps quiet: I’m keeping Greg because he’s my boss, not because of anything fair.*
+**Theo.** “okay. so. I got the knife. don’t tell me who.” To everybody: “sorry Mina!! I owe you soup. I owe everybody soup apparently” Just to Ren: “its mina. i cant cut greg he writes my check. also theres soup now apparently” **[cuts Mina]** *Chuffed and a bit awful. Greg signs my checks. Thumb over the buttons, rereading Mina’s message, pressing Cut Mina. Keeps quiet: I’m keeping Greg because he’s my boss, not because of anything fair.*
 
 ### Day 2, 8 PM: Mina finds out
 
@@ -375,7 +375,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Dom` `Vote Ren` `Pass somebody a note` `Say it to everybody`  
 
-**Nadia.** To everybody: “vote nadia. nobody’s dying so i have time to hold a knife” Quietly to Ren: “its us and dom. if i get the knife im not cutting you. vote me?” **[votes for Ren]** *Amused, a bit awake, me vs ren and dom lol. Thumbing a note to Ren, then posting. Keeps quiet: might tell Dom something nice too.*
+**Nadia.** To everybody: “vote nadia. nobody’s dying so i have time to hold a knife” Just to Ren: “its us and dom. if i get the knife im not cutting you. vote me?” **[votes for Ren]** *Amused, a bit awake, me vs ren and dom lol. Thumbing a note to Ren, then posting. Keeps quiet: might tell Dom something nice too.*
 
 > **On Ren’s phone**  
 > You’re up. Get votes.  
@@ -385,7 +385,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Dom` `Vote Nadia` `Pass somebody a note` `Say it to everybody`  
 
-**Ren.** To everybody: “vote for me. i have clean hands, professionally” Quietly to Tasha: “im up. vote me please. dom already gets enough attention” Quietly to Theo: “im up btw. you owe me more than soup” **[votes for Nadia]** *Oh, it’s me. Kind of want it. Want Theo to see. Keeps quiet: How badly I want to win this.*
+**Ren.** To everybody: “vote for me. i have clean hands, professionally” Just to Tasha: “im up. vote me please. dom already gets enough attention” Just to Theo: “im up btw. you owe me more than soup” **[votes for Nadia]** *Oh, it’s me. Kind of want it. Want Theo to see. Keeps quiet: How badly I want to win this.*
 
 > **On Dom’s phone**  
 > You’re up. Get votes.  
@@ -395,7 +395,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Nadia` `Vote Ren` `Pass somebody a note` `Say it to everybody`  
 
-**Dom.** “Babe. Babe I’m up. I need your vote and I’m not above begging.” To everybody: “vote Dom. I have a baby coming and he needs to know his father held a knife. dead people vote too, put that on my tombstone” Quietly to Theo: “theo im up. vote me or i tell your mom about the canoe. love you” **[votes for Ren]** *Buzzed on attention. My name’s up, love it.*
+**Dom.** “Babe. Babe I’m up. I need your vote and I’m not above begging.” To everybody: “vote Dom. I have a baby coming and he needs to know his father held a knife. dead people vote too, put that on my tombstone” Just to Theo: “theo im up. vote me or i tell your mom about the canoe. love you” **[votes for Ren]** *Buzzed on attention. My name’s up, love it.*
 
 ### Day 3: everybody votes by noon
 
@@ -423,21 +423,21 @@ The same twenty in a group chat.
 
 **Mina.** **[votes for Dom, says “I got you” to Dom]** *A bit nervous. Seeing my name blasted about Priya made it feel loud. Keeps quiet: I barely know Dom, Nadia or Ren. Nadia already promised me and didn’t.*
 
-**Priya.** “Point of order, it says promise as many as you like.” To everybody: “For the record, promises are unlimited. It says so.” Quietly to Ren: “Clean hands professionally. If you get it, who are you cutting?” **[votes for Nadia, says “I got you” to Ren and Nadia and Dom]** *Called out by Mina. Annoyed, a bit caught. Still technically fine. Keeps quiet: The Mina thing stung. Also I’ll promise all three.*
+**Priya.** “Point of order, it says promise as many as you like.” To everybody: “For the record, promises are unlimited. It says so.” Just to Ren: “Clean hands professionally. If you get it, who are you cutting?” **[votes for Nadia, says “I got you” to Ren and Nadia and Dom]** *Called out by Mina. Annoyed, a bit caught. Still technically fine. Keeps quiet: The Mina thing stung. Also I’ll promise all three.*
 
-**Tasha.** Quietly to Ren: “oh so that’s how we’re doing it 😂 you got me. don’t cut anybody I like” **[votes for Ren, says “I got you” to Ren]** *Tired, kind of amused. Ren asked, so easy. Thumbing the buttons under the front desk, phone nearly dead. Keeps quiet: Dom’s tombstone thing made me laugh and I almost picked him.*
+**Tasha.** Just to Ren: “oh so that’s how we’re doing it 😂 you got me. don’t cut anybody I like” **[votes for Ren, says “I got you” to Ren]** *Tired, kind of amused. Ren asked, so easy. Thumbing the buttons under the front desk, phone nearly dead. Keeps quiet: Dom’s tombstone thing made me laugh and I almost picked him.*
 
-**Kelsey.** Quietly to Mina: “hey are you okay?? I’m so sorry, I feel bad I dragged you into this and you got cut 💛” **[votes for Nadia]** *Bad for Mina. Nervous someone’ll be upset whoever I pick. Reading the three pleas, then tapping a vote. Keeps quiet: Feels guilty Mina got cut after she brought her.*
+**Kelsey.** Just to Mina: “hey are you okay?? I’m so sorry, I feel bad I dragged you into this and you got cut 💛” **[votes for Nadia]** *Bad for Mina. Nervous someone’ll be upset whoever I pick. Reading the three pleas, then tapping a vote. Keeps quiet: Feels guilty Mina got cut after she brought her.*
 
-**Jonah.** To everybody: “DOM. easiest vote ever. i called theo and im calling this” Quietly to Dom: “got you bro. voting you. trust” **[votes for Dom, says “I got you” to Dom]** *Kinda hyped, Dom’s up, my guy. Thumbing Vote Dom, typing Dom a note, phone dying. Keeps quiet: how much I want Dom to think I’m useful.*
+**Jonah.** To everybody: “DOM. easiest vote ever. i called theo and im calling this” Just to Dom: “got you bro. voting you. trust” **[votes for Dom, says “I got you” to Dom]** *Kinda hyped, Dom’s up, my guy. Thumbing Vote Dom, typing Dom a note, phone dying. Keeps quiet: how much I want Dom to think I’m useful.*
 
 **Imani.** **[votes for Ren, says “I got you” to Dom]** *Fine. A bit tired. Dom’s tombstone thing is very Dom. Feet up, laptop open, thumbing the phone between spreadsheets. Keeps quiet: I’m not voting for my husband.*
 
 **Lorna.** To everybody: “just parked. dom you got my vote, for the baby” **[votes for Dom, says “I got you” to Dom]** *Glad there’s something to look at. Parked, mildly amused.*
 
-**Simone.** Quietly to Ren: “okay you have my vote. clean hands, love that. just remember who gave you the knife 👀” **[votes for Ren, says “I got you” to Dom and Nadia and Ren]** *So into it. this is a jury threat decision, finally. Keeps quiet: promised all three again; I want Ren owing me.*
+**Simone.** Just to Ren: “okay you have my vote. clean hands, love that. just remember who gave you the knife 👀” **[votes for Ren, says “I got you” to Dom and Nadia and Ren]** *So into it. this is a jury threat decision, finally. Keeps quiet: promised all three again; I want Ren owing me.*
 
-**Greg.** To everybody: “Love the energy team!! Great candidates. Theo, proud of you 👏” Quietly to Dom: “Dom! Not as anyone’s boss, just Greg. You saved my walk-in. You’ve got my vote, brother. Congrats on the baby!!” **[votes for Dom, says “I got you” to Dom and Nadia]** *Relieved I’m not up. Still a little stung about zero votes. Want in. Thumbing phone at the bar, half watching a delivery. Keeps quiet: Bummed nobody asked me for much. Didn’t read the small print.*
+**Greg.** To everybody: “Love the energy team!! Great candidates. Theo, proud of you 👏” Just to Dom: “Dom! Not as anyone’s boss, just Greg. You saved my walk-in. You’ve got my vote, brother. Congrats on the baby!!” **[votes for Dom, says “I got you” to Dom and Nadia]** *Relieved I’m not up. Still a little stung about zero votes. Want in. Thumbing phone at the bar, half watching a delivery. Keeps quiet: Bummed nobody asked me for much. Didn’t read the small print.*
 
 **Theo**: life got in the way all day.
 
@@ -467,17 +467,17 @@ The same twenty in a group chat.
 > Ren decides at 8 tonight. You’re safe. Stir it up.  
 > `Write to Ren` `Stir it up for me`  
 
-**Tasha.** Quietly to Ren: “oh so you’re the boss tonight?? keep Dom, he makes me laugh. love you, I voted right lol” *Kind of pleased. Ren has the knife and I’m safe. Thumbing a quick text to Ren under the front desk.*
+**Tasha.** Just to Ren: “oh so you’re the boss tonight?? keep Dom, he makes me laugh. love you, I voted right lol” *Kind of pleased. Ren has the knife and I’m safe. Thumbing a quick text to Ren under the front desk.*
 
-**Priya.** Quietly to Ren: “Point of order, you have to cut one of them by 8. Dom breaks rules to see what happens. Just saying.” *Interested. I’m safe and Ren’s deciding. Slightly pleased. Phone under desk edge, rereading the screen, typing to Ren. Keeps quiet: I want Dom gone mostly because he annoys me.*
+**Priya.** Just to Ren: “Point of order, you have to cut one of them by 8. Dom breaks rules to see what happens. Just saying.” *Interested. I’m safe and Ren’s deciding. Slightly pleased. Phone under desk edge, rereading the screen, typing to Ren. Keeps quiet: I want Dom gone mostly because he annoys me.*
 
 **Caleb.** To everybody: “dom’s feet stay in the game. real talk” *Fine. Kinda hot between houses. Don’t really care who goes. Thumbing the phone on a porch, waiting on a doorbell. Keeps quiet: Want Ren to talk to me. Not gonna be the one asking.*
 
-**Gloria.** Quietly to Ren: “Ren honey its Gloria. Dom has a baby coming, be sweet. You coming for supper Sunday? Love Mom” *Tickled. Ren’s got it, and I want that boy happy with us. Readers on, reading it out, pecking a message to Ren.*
+**Gloria.** Just to Ren: “Ren honey its Gloria. Dom has a baby coming, be sweet. You coming for supper Sunday? Love Mom” *Tickled. Ren’s got it, and I want that boy happy with us. Readers on, reading it out, pecking a message to Ren.*
 
-**Mina.** Quietly to Kelsey: “omg don’t feel bad!! I’m totally okay, I still get to vote apparently? I’m really glad you invited me 💛” *A bit sad to be cut, touched Kelsey checked. Nervous about saying the wrong thing. Keeps quiet: It stung that Nadia and Simone promised and didn’t vote for me.*
+**Mina.** Just to Kelsey: “omg don’t feel bad!! I’m totally okay, I still get to vote apparently? I’m really glad you invited me 💛” *A bit sad to be cut, touched Kelsey checked. Nervous about saying the wrong thing. Keeps quiet: It stung that Nadia and Simone promised and didn’t vote for me.*
 
-**Greg.** Quietly to Ren: “Hey Ren, Greg here. Not as anybody’s boss, just Greg. Dom’s a good dude, fixed my cooler, baby on the way. Hope you keep him. No pressure team!” *Kind of pumped. Also a little nervous for Dom, I told him I had him. Thumb-typing to Ren behind the bar, half watching the taps.*
+**Greg.** Just to Ren: “Hey Ren, Greg here. Not as anybody’s boss, just Greg. Dom’s a good dude, fixed my cooler, baby on the way. Hope you keep him. No pressure team!” *Kind of pumped. Also a little nervous for Dom, I told him I had him. Thumb-typing to Ren behind the bar, half watching the taps.*
 
 > **On Dom’s phone**  
 > Ren has the Knife. Beg.  
@@ -485,13 +485,13 @@ The same twenty in a group chat.
 > 8 people promised you their vote. You got 6. Somebody’s lying to you.  
 > `Write to Ren` `Beg for me` `Say something nice for me`  
 
-**Dom.** “Babe. Ren has the Knife. Ren. I have to beg.” To everybody: “8 of you promised. i got 6. i can count. i can’t, the game counted. REN you look beautiful today” Quietly to Ren: “ren. i’m your favorite, you don’t have to say it. blink twice. also i’m having a baby. well imani is. don’t cut a dad” *Buzzing. I’m in it and Ren’s got the knife. A bit sore two people lied. Keeps quiet: Actually want to stay in. Kind of rattled it’s Ren.*
+**Dom.** “Babe. Ren has the Knife. Ren. I have to beg.” To everybody: “8 of you promised. i got 6. i can count. i can’t, the game counted. REN you look beautiful today” Just to Ren: “ren. i’m your favorite, you don’t have to say it. blink twice. also i’m having a baby. well imani is. don’t cut a dad” *Buzzing. I’m in it and Ren’s got the knife. A bit sore two people lied. Keeps quiet: Actually want to stay in. Kind of rattled it’s Ren.*
 
-**Ty.** Quietly to Ren: “yooo dont cut dom hes a legend” *Yooo a vote thing, Dom is a legend. Thumbing a quick message before my shift.*
+**Ty.** Just to Ren: “yooo dont cut dom hes a legend” *Yooo a vote thing, Dom is a legend. Thumbing a quick message before my shift.*
 
 **Lorna.** To everybody: “just parked. ren got the knife huh. no pressure hon” **[presses “Stir it up for me”]** *Mildly pleased there’s something to poke at. Tired from driving. Parked, reading the screen, thumbing the stir button.*
 
-**Simone.** Quietly to Ren: “ok Ren I did vote you and I told you, so no surprises. not gonna beg for either one. but cutting Dom is the move people talk about. he’s got Jonah AND Lorna hyped, that’s a lot of friends” *Buzzing. Ren has the Knife and I voted her and told her. Love this. Keeps quiet: I promised Dom and Nadia too. Also I mostly want a big moment.*
+**Simone.** Just to Ren: “ok Ren I did vote you and I told you, so no surprises. not gonna beg for either one. but cutting Dom is the move people talk about. he’s got Jonah AND Lorna hyped, that’s a lot of friends” *Buzzing. Ren has the Knife and I voted her and told her. Love this. Keeps quiet: I promised Dom and Nadia too. Also I mostly want a big moment.*
 
 ### Day 3: Ren chooses
 
@@ -537,7 +537,7 @@ The same twenty in a group chat.
 
 **Priya.** *A bit wound up. Annoyed Mina said I promised. I never technically did. Typing up a filing, flipping phone over to check it. Keeps quiet: I nudged Ren toward Dom. Would open it again for: Ren messaging, or anyone saying my name about that promise thing.*
 
-**Dom.** Quietly to Odell: “man this attic is trying to kill me. put that on my tombstone. oh wait im already dead” *Fine. Kinda enjoying being dead. Mostly hot and itchy. Up in an attic, sweating, talking a text into my phone. Would open it again for: A secret I can blow up on everybody, or Theo or Imani asking for my vote.*
+**Dom.** Just to Odell: “man this attic is trying to kill me. put that on my tombstone. oh wait im already dead” *Fine. Kinda enjoying being dead. Mostly hot and itchy. Up in an attic, sweating, talking a text into my phone. Would open it again for: A secret I can blow up on everybody, or Theo or Imani asking for my vote.*
 
 - Day 3 (Wednesday): Dom shows everybody: Day 3: Simone voted for Ren, after promising Dom and Nadia.
 - Day 3 (Wednesday): Gloria missed two votes in a row and wandered off. Dead, but can still vote.
@@ -553,7 +553,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Simone` `Vote Tasha` `Pass somebody a note` `Say it to everybody`  
 
-**Jonah.** To everybody: “IM UP. vote jonah. i literally know how these work. simone already lied to dom so thats bro so obvious” Quietly to Dom: “bro im up. vote me, i backed you. i get the knife i cut whoever you want trust” **[votes for Tasha]** *Hyped, finally my turn, little nervous Dom won’t pick me. Keeps quiet: I really want Dom to pick me.*
+**Jonah.** To everybody: “IM UP. vote jonah. i literally know how these work. simone already lied to dom so thats bro so obvious” Just to Dom: “bro im up. vote me, i backed you. i get the knife i cut whoever you want trust” **[votes for Tasha]** *Hyped, finally my turn, little nervous Dom won’t pick me. Keeps quiet: I really want Dom to pick me.*
 
 > **On Tasha’s phone**  
 > You’re up. Get votes.  
@@ -563,7 +563,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Simone` `Vote Jonah` `Pass somebody a note` `Say it to everybody`  
 
-**Tasha.** To everybody: “ok it’s me. I have one night out a month and a raccoon picked me. vote Tasha, I don’t break promises to Dom 💅” Quietly to Ren: “oh so that’s how we’re doing it 😩 I’m up. vote me?? and tell Theo” **[votes for Jonah]** *Oh great, it’s me. Kind of nervous, kind of want to be picked. Keeps quiet: I’m scared nobody picks me.*
+**Tasha.** To everybody: “ok it’s me. I have one night out a month and a raccoon picked me. vote Tasha, I don’t break promises to Dom 💅” Just to Ren: “oh so that’s how we’re doing it 😩 I’m up. vote me?? and tell Theo” **[votes for Jonah]** *Oh great, it’s me. Kind of nervous, kind of want to be picked. Keeps quiet: I’m scared nobody picks me.*
 
 > **On Simone’s phone**  
 > You’re up. Get votes.  
@@ -573,7 +573,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Tasha` `Vote Jonah` `Pass somebody a note` `Say it to everybody`  
 
-**Simone.** To everybody: “okay yes Dom, I voted Ren. you got me, love that for you. I’m sorry. now: Jonah talks big and i’d love to see him hold a knife to nobody. vote Jonah, or don’t, but if I get it I remember who helped” Quietly to Ren: “ren i need you. vote Jonah and bring anyone you can? I backed you, I’d really love you on my side here” Quietly to Theo: “boss (the good one) can I have your vote for Jonah? explaining the Dom thing at work, promise” **[votes for Jonah]** *Busted and kind of thrilled. This is my moment. Also a little bad about Dom. Keeps quiet: I want the Knife. If I get it, Tasha probably stays and Jonah goes.*
+**Simone.** To everybody: “okay yes Dom, I voted Ren. you got me, love that for you. I’m sorry. now: Jonah talks big and i’d love to see him hold a knife to nobody. vote Jonah, or don’t, but if I get it I remember who helped” Just to Ren: “ren i need you. vote Jonah and bring anyone you can? I backed you, I’d really love you on my side here” Just to Theo: “boss (the good one) can I have your vote for Jonah? explaining the Dom thing at work, promise” **[votes for Jonah]** *Busted and kind of thrilled. This is my moment. Also a little bad about Dom. Keeps quiet: I want the Knife. If I get it, Tasha probably stays and Jonah goes.*
 
 ### Day 4: everybody votes by noon
 
@@ -599,7 +599,7 @@ The same twenty in a group chat.
 
 **Odell.** **[votes for Tasha]** *Fine. quiet night, liked watching Dom go off. Keeps quiet: not promising anybody.*
 
-**Theo.** Quietly to Simone: “haha boss (the good one). I got you, Jonah it is. don’t tell him” **[votes for Tasha, says “I got you” to Simone]** *Relieved I’m not up. Still feel bad about Mina. Dom’s not even up today? Reading on the Pixel, thumb over the buttons, half watching the stove. Keeps quiet: Telling Simone Jonah, but I can’t actually put a knife to my brother or trust it.*
+**Theo.** Just to Simone: “haha boss (the good one). I got you, Jonah it is. don’t tell him” **[votes for Tasha, says “I got you” to Simone]** *Relieved I’m not up. Still feel bad about Mina. Dom’s not even up today? Reading on the Pixel, thumb over the buttons, half watching the stove. Keeps quiet: Telling Simone Jonah, but I can’t actually put a knife to my brother or trust it.*
 
 **Nadia.** To everybody: “a raccoon picked tasha on her one night out. nobody’s dying so i’m having a great time” **[votes for Tasha, says “I got you” to Simone and Tasha]** *Amused, wide awake, a bit bored. On phone, scrolling, tapping the buttons.*
 
@@ -607,7 +607,7 @@ The same twenty in a group chat.
 
 **Priya.** To everybody: “Point of order: Tasha, ‘I don’t break promises to Dom’ only covers Dom.” **[votes for Tasha, says “I got you” to Tasha and Jonah]** *Interested. Simone admitting it is at least on record. Dom still loud. Rereading the card at my desk, then tapping buttons. Keeps quiet: Promising two of them, voting one. It’s allowed.*
 
-**Dom.** “Babe, I’m dead and Jonah still wants my vote. Put that on my tombstone.” To everybody: “objection. Jonah with a knife is the funniest thing that could happen. I’m dead I can say that” Quietly to Jonah: “I gave you your first beer and now I give you this. you got my vote. dont be weird with it” **[votes for Jonah, says “I got you” to Jonah and Tasha]** *Buzzed, having fun being a ghost. Jonah’s begging, love it. On couch, thumbing cracked phone, talking at Imani.*
+**Dom.** “Babe, I’m dead and Jonah still wants my vote. Put that on my tombstone.” To everybody: “objection. Jonah with a knife is the funniest thing that could happen. I’m dead I can say that” Just to Jonah: “I gave you your first beer and now I give you this. you got my vote. dont be weird with it” **[votes for Jonah, says “I got you” to Jonah and Tasha]** *Buzzed, having fun being a ghost. Jonah’s begging, love it. On couch, thumbing cracked phone, talking at Imani.*
 
 **Hollis.** **[votes for Jonah, says “I got you” to Jonah]** *A little lost. Dead anyway, but it’s nice to be asked. Squinting at the phone in my chair, thumbing the button.*
 
@@ -615,7 +615,7 @@ The same twenty in a group chat.
 
 **Imani.** **[votes for Tasha]** *Comfy, a bit amused. Still enjoying that I knifed Hollis. Feet up, thumbing the phone beside my laptop.*
 
-**Greg.** To everybody: “Tough one Dom. Love the energy from everybody today, team 🙌” Quietly to Simone: “Hey, not as your boss, just as Greg. Takes guts to own it. I got you today 👊” **[votes for Tasha, says “I got you” to Simone]** *Bad for Dom. Kind of into being needed. A bit lost. Thumbing phone behind the bar, swiping away notifications. Keeps quiet: Voting Tasha, after telling Simone I’ve got her.*
+**Greg.** To everybody: “Tough one Dom. Love the energy from everybody today, team 🙌” Just to Simone: “Hey, not as your boss, just as Greg. Takes guts to own it. I got you today 👊” **[votes for Tasha, says “I got you” to Simone]** *Bad for Dom. Kind of into being needed. A bit lost. Thumbing phone behind the bar, swiping away notifications. Keeps quiet: Voting Tasha, after telling Simone I’ve got her.*
 
 **Ren**: didn’t open it.
 
@@ -641,7 +641,7 @@ The same twenty in a group chat.
 
 **Imani.** “Dominic. You’re dead.” To everybody: “Gloria you still owe me a ham” *Comfy enough, mildly amused. Feet up. Reading on the couch, feet up, thumbing past the buttons.*
 
-**Ren.** Quietly to Tasha: “cute. your one night out lol. jonah talks big. what are you thinking?” *Relieved I’m not up. Kind of enjoying this. Reading on the couch, thumb typing to Tasha. Keeps quiet: I’d kind of like to see who Tasha picks without owning any of it.*
+**Ren.** Just to Tasha: “cute. your one night out lol. jonah talks big. what are you thinking?” *Relieved I’m not up. Kind of enjoying this. Reading on the couch, thumb typing to Tasha. Keeps quiet: I’d kind of like to see who Tasha picks without owning any of it.*
 
 > **On Mina and Dom’s phones**  
 > Simone or Jonah?  
@@ -659,7 +659,7 @@ The same twenty in a group chat.
 > 6 people promised you their vote. You got 9.  
 > `Write to Tasha` `Beg for me` `Say something nice for me`  
 
-**Jonah.** To everybody: “i literally had 9. rigged by a raccoon” “bea ur so dead if i survive this” Quietly to Tasha: “yo dont cut me. cut simone. i got your back next round trust” *Nervous but hyped. 9 votes, Dom thinks I’d be funny. Bea can shut up. Keeps quiet: Actually scared of getting cut in front of Dom.*
+**Jonah.** To everybody: “i literally had 9. rigged by a raccoon” “bea ur so dead if i survive this” Just to Tasha: “yo dont cut me. cut simone. i got your back next round trust” *Nervous but hyped. 9 votes, Dom thinks I’d be funny. Bea can shut up. Keeps quiet: Actually scared of getting cut in front of Dom.*
 
 **Caleb.** To everybody: “not Jonah’s mom 😂 let the man live Tash” *Kind of tickled. Not my neck. Still working, half looking. Standing on a porch, thumbing the chat between doors. Keeps quiet: Wondering if Kelsey’s watching what I say.*
 
@@ -669,9 +669,9 @@ The same twenty in a group chat.
 > 3 people promised you their vote. You got 0. Somebody’s lying to you.  
 > `Write to Tasha` `Beg for me` `Say something nice for me`  
 
-**Simone.** To everybody: “okay so in my confessional I’d say I played too hard. Tasha, queen, enjoy your night out. Jonah literally asked for it, he said IM UP” Quietly to Tasha: “ok honest: I wanted votes, thought it was me cutting. I did out-fox myself. cut Jonah and I owe you one, and I keep receipts” *Caught out and kind of thrilled. Also nervous, Tasha promised Dom stuff. Keeps quiet: I was fishing for votes to get the Knife myself. Somebody who promised me lied.*
+**Simone.** To everybody: “okay so in my confessional I’d say I played too hard. Tasha, queen, enjoy your night out. Jonah literally asked for it, he said IM UP” Just to Tasha: “ok honest: I wanted votes, thought it was me cutting. I did out-fox myself. cut Jonah and I owe you one, and I keep receipts” *Caught out and kind of thrilled. Also nervous, Tasha promised Dom stuff. Keeps quiet: I was fishing for votes to get the Knife myself. Somebody who promised me lied.*
 
-**Lorna.** Quietly to Tasha: “just parked. dont cut jonah hes my baby cousin. cut the other one” *Kinda tickled. Tasha has the knife and it’s my cousin or some Simone. Parked, talking into the phone.*
+**Lorna.** Just to Tasha: “just parked. dont cut jonah hes my baby cousin. cut the other one” *Kinda tickled. Tasha has the knife and it’s my cousin or some Simone. Parked, talking into the phone.*
 
 ### Day 4: Tasha chooses
 
@@ -682,7 +682,7 @@ The same twenty in a group chat.
 > Fall asleep and the raccoon does it. He might cut you.  
 > `Cut Simone` `Cut Jonah`  
 
-**Tasha.** To everybody: “oh, so NOW everybody wants to talk to me 💃” Quietly to Ren: “oh I have the KNIFE. he does talk big lol. but his cousin’s in my messages. you want him gone?” **[cuts Simone]** *Kind of thrilled I got picked. Torn, Ren’s poking at Jonah and Lorna’s asking. Keeps quiet: Lorna asked me to save Jonah.*
+**Tasha.** To everybody: “oh, so NOW everybody wants to talk to me 💃” Just to Ren: “oh I have the KNIFE. he does talk big lol. but his cousin’s in my messages. you want him gone?” **[cuts Simone]** *Kind of thrilled I got picked. Torn, Ren’s poking at Jonah and Lorna’s asking. Keeps quiet: Lorna asked me to save Jonah.*
 
 ### Day 4, 8 PM: Simone finds out
 
@@ -728,7 +728,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Lorna` `Vote Odell` `Pass somebody a note` `Say it to everybody`  
 
-**Bea.** To everybody: “vote bea. jonah prove im dead” Quietly to Jonah: “ur so easy. vote me and i wont cut u” **[votes for Lorna]** *Ok wait i’m up. kinda into it. jonah wants me dead lol. Keeps quiet: Don’t actually know if Jonah can be cut. Didn’t read the small writing.*
+**Bea.** To everybody: “vote bea. jonah prove im dead” Just to Jonah: “ur so easy. vote me and i wont cut u” **[votes for Lorna]** *Ok wait i’m up. kinda into it. jonah wants me dead lol. Keeps quiet: Don’t actually know if Jonah can be cut. Didn’t read the small writing.*
 
 > **On Lorna’s phone**  
 > You’re up. Get votes.  
@@ -738,7 +738,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Bea` `Vote Odell` `Pass somebody a note` `Say it to everybody`  
 
-**Lorna.** To everybody: “just parked. apparently im up?? vote for me i drive all day and never get to stab anybody. voice to text so forgive the spelling” Quietly to Gloria: “Aunt Gloria its Lorna. Im up for the knife. Vote for me would you. Save me some of that ham” **[votes for Odell]** *Oh, it’s me. Kinda tickled, honestly. Something to do at this stop.*
+**Lorna.** To everybody: “just parked. apparently im up?? vote for me i drive all day and never get to stab anybody. voice to text so forgive the spelling” Just to Gloria: “Aunt Gloria its Lorna. Im up for the knife. Vote for me would you. Save me some of that ham” **[votes for Odell]** *Oh, it’s me. Kinda tickled, honestly. Something to do at this stop.*
 
 ### Day 5: everybody votes by noon
 
@@ -768,25 +768,25 @@ The same twenty in a group chat.
 
 **Caleb.** To everybody: “lorna i got you. driving all day, i feel that” **[votes for Lorna, says “I got you” to Lorna and Bea]** *Fine. Kinda bored, glad it’s not me up. Thumbing the screen in the truck between doors. Keeps quiet: Keep checking if Kelsey’s said anything.*
 
-**Priya.** Quietly to Wes: “point of order, it says you can still vote. if anybody sees them. so vote please?” **[votes for Lorna, says “I got you” to Bea and Lorna and Odell]** *A bit annoyed Wes is out. I made him come and now he’s just gone. Phone by keyboard at desk, rereading the rules twice. Keeps quiet: I’m telling all three yes.*
+**Priya.** Just to Wes: “point of order, it says you can still vote. if anybody sees them. so vote please?” **[votes for Lorna, says “I got you” to Bea and Lorna and Odell]** *A bit annoyed Wes is out. I made him come and now he’s just gone. Phone by keyboard at desk, rereading the rules twice. Keeps quiet: I’m telling all three yes.*
 
 **Dom.** “Babe. Lorna drives all day and never gets to stab anybody. That’s my candidate.” To everybody: “dead man endorses Odell. he has never once let me pick the radio. put that on my tombstone” **[votes for Odell, says “I got you” to Lorna and Bea]** *Few drinks in, happy. Dead and still getting courted. Love it. Squinting past the crack, thumbing buttons, talking at Imani.*
 
-**Ren.** Quietly to Tasha: “wait his cousin’s in your messages?? say that again slower. leave jonah, he’s theo’s brother” **[votes for Lorna, says “I got you” to Lorna]** *Half awake, mildly pleased I’m not up. Tasha thing is nagging. Thumb on phone, reading Tasha’s note twice. Keeps quiet: I don’t want Theo’s brother going and me having had a hand in it.*
+**Ren.** Just to Tasha: “wait his cousin’s in your messages?? say that again slower. leave jonah, he’s theo’s brother” **[votes for Lorna, says “I got you” to Lorna]** *Half awake, mildly pleased I’m not up. Tasha thing is nagging. Thumb on phone, reading Tasha’s note twice. Keeps quiet: I don’t want Theo’s brother going and me having had a hand in it.*
 
 **Mina.** **[votes for Odell, says “I got you” to Odell]** *A bit left out being dead, but glad I still get a vote. Keeps quiet: I don’t really know Bea, Lorna or Odell. Odell was nice to me.*
 
 **Nadia.** To everybody: “lorna this is the most relatable thing ive read all week” **[votes for Lorna, says “I got you” to Lorna]** *Amused, wide enough awake, Lorna’s message got me. Thumbing through messages in bed, tapping vote.*
 
-**Hollis.** Quietly to Bea: “Bea you got mine. did I ever tell you about the dog on Pruett Street” **[votes for Bea, says “I got you” to Bea]** *Pretty good. Folks want my vote, I like that. Squinting at the buttons, poking Bea, then typing slow.*
+**Hollis.** Just to Bea: “Bea you got mine. did I ever tell you about the dog on Pruett Street” **[votes for Bea, says “I got you” to Bea]** *Pretty good. Folks want my vote, I like that. Squinting at the buttons, poking Bea, then typing slow.*
 
 **Imani.** **[votes for Odell, says “I got you” to Odell]** *Mildly amused. Feet up, glad it’s not me today. Feet up, reading phone between spreadsheets.*
 
-**Jonah.** To everybody: “i literally called it. yall all need me now” Quietly to Bea: “bro u literally need me lol. ok i got u but u better not cut me” **[votes for Lorna, says “I got you” to Bea and Lorna]** *Kinda hyped I’m safe. Bea thinks she’s slick. Thumbing through phone, 19 percent, tapping promise buttons. Keeps quiet: not actually voting Bea, she’s my rival and gets unbearable.*
+**Jonah.** To everybody: “i literally called it. yall all need me now” Just to Bea: “bro u literally need me lol. ok i got u but u better not cut me” **[votes for Lorna, says “I got you” to Bea and Lorna]** *Kinda hyped I’m safe. Bea thinks she’s slick. Thumbing through phone, 19 percent, tapping promise buttons. Keeps quiet: not actually voting Bea, she’s my rival and gets unbearable.*
 
-**Gloria.** “Ray, Lorna wants the knife. Where are my glasses.” Quietly to Lorna: “Ok honey you got my vote. Ham is in the fridge dont tell Imani. Love Aunt Gloria” **[votes for Lorna, says “I got you” to Lorna]** *Pleased Lorna asked. Don’t like picking against my Bea. Squinting through readers, thumb on the Lorna buttons. Keeps quiet: I’d rather Lorna have it than make Bea think I picked her.*
+**Gloria.** “Ray, Lorna wants the knife. Where are my glasses.” Just to Lorna: “Ok honey you got my vote. Ham is in the fridge dont tell Imani. Love Aunt Gloria” **[votes for Lorna, says “I got you” to Lorna]** *Pleased Lorna asked. Don’t like picking against my Bea. Squinting through readers, thumb on the Lorna buttons. Keeps quiet: I’d rather Lorna have it than make Bea think I picked her.*
 
-**Simone.** Quietly to Lorna: “okay so you have my vote. dead but I can see every real vote, so I’ll know who actually voted you. if you get it, talk to me before you cut” **[votes for Lorna, says “I got you” to Bea and Lorna and Odell]** *Still salty about zero votes, but oh, Lorna. Kind of fun again. Keeps quiet: Telling Bea and Odell yes too. Plan B is trading vote receipts.*
+**Simone.** Just to Lorna: “okay so you have my vote. dead but I can see every real vote, so I’ll know who actually voted you. if you get it, talk to me before you cut” **[votes for Lorna, says “I got you” to Bea and Lorna and Odell]** *Still salty about zero votes, but oh, Lorna. Kind of fun again. Keeps quiet: Telling Bea and Odell yes too. Plan B is trading vote receipts.*
 
 **Greg**: life got in the way all day.
 
@@ -818,7 +818,7 @@ The same twenty in a group chat.
 > 7 people promised you their vote. You got 3. Somebody’s lying to you.  
 > `Write to Lorna` `Beg for me` `Say something nice for me`  
 
-**Bea.** To everybody: “7 of u promised. thats crazy” Quietly to Lorna: “hi lorna its bea. pls cut odell not me. i have school all day this is the only fun thing i get” *Lorna has the knife, annoyed. 7 promised and i got 3?? Keeps quiet: want to know which ones lied to me. kind of care more than i’ll say.*
+**Bea.** To everybody: “7 of u promised. thats crazy” Just to Lorna: “hi lorna its bea. pls cut odell not me. i have school all day this is the only fun thing i get” *Lorna has the knife, annoyed. 7 promised and i got 3?? Keeps quiet: want to know which ones lied to me. kind of care more than i’ll say.*
 
 > **On Simone’s phone**  
 > Bea or Odell?  
@@ -826,7 +826,7 @@ The same twenty in a group chat.
 > Tell them the truth. Or tell them something else.  
 > `Pass somebody a note` `Stir it up for me`  
 
-**Simone.** Quietly to Lorna: “ok full truth, I voted you. I also promised you. BUT Bea promised Theo and voted you, and Odell voted you too. I’d cut Bea. drive safe, I’m still your girl” *Electric, finally my moment. also nervous Lorna sees I’m in the reveal list. Keeps quiet: I want the cut to be my move, and Bea’s the bigger story.*
+**Simone.** Just to Lorna: “ok full truth, I voted you. I also promised you. BUT Bea promised Theo and voted you, and Odell voted you too. I’d cut Bea. drive safe, I’m still your girl” *Electric, finally my moment. also nervous Lorna sees I’m in the reveal list. Keeps quiet: I want the cut to be my move, and Bea’s the bigger story.*
 
 ### Day 5: Lorna chooses
 
@@ -837,7 +837,7 @@ The same twenty in a group chat.
 > Fall asleep and the raccoon does it. He might cut you.  
 > `Cut Bea` `Cut Odell`  
 
-**Lorna.** To everybody: “sorry odell hon I dont hardly know you and bea has school. voice to text so forgive the spelling” Quietly to Simone: “just parked got your note. is it really true bea voted me” **[cuts Odell]** *Pretty chuffed. Something good waiting at the stop. Bit bad about Bea.*
+**Lorna.** To everybody: “sorry odell hon I dont hardly know you and bea has school. voice to text so forgive the spelling” Just to Simone: “just parked got your note. is it really true bea voted me” **[cuts Odell]** *Pretty chuffed. Something good waiting at the stop. Bit bad about Bea.*
 
 ### Day 5, 8 PM: Odell finds out
 
@@ -871,7 +871,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Caleb` `Vote Priya` `Pass somebody a note` `Say it to everybody`  
 
-**Kelsey.** To everybody: “haha oh no. honestly I don’t mind either way, vote whoever! no hard feelings” Quietly to Mina: “omg I’m up lol. you don’t have to do anything, I just don’t want it to be weird” **[votes for Priya]** *Stomach dropped. Me and Caleb and Priya, great. Keeps quiet: I don’t want to win and have to cut Caleb.*
+**Kelsey.** To everybody: “haha oh no. honestly I don’t mind either way, vote whoever! no hard feelings” Just to Mina: “omg I’m up lol. you don’t have to do anything, I just don’t want it to be weird” **[votes for Priya]** *Stomach dropped. Me and Caleb and Priya, great. Keeps quiet: I don’t want to win and have to cut Caleb.*
 
 > **On Caleb’s phone**  
 > You’re up. Get votes.  
@@ -881,7 +881,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Kelsey` `Vote Priya` `Pass somebody a note` `Say it to everybody`  
 
-**Caleb.** To everybody: “real talk I dont even want the knife lol. but I wont do yall dirty. I got you” Quietly to Kelsey: “Kels. if I get it I’m not cutting you. you know I got you” **[votes for Priya]** *Put on the spot. Kels being up with me is weird. Thumbing a note to Kelsey, watching for her to answer. Keeps quiet: I want her to see that and soften. Voting Priya so it’s not Kelsey.*
+**Caleb.** To everybody: “real talk I dont even want the knife lol. but I wont do yall dirty. I got you” Just to Kelsey: “Kels. if I get it I’m not cutting you. you know I got you” **[votes for Priya]** *Put on the spot. Kels being up with me is weird. Thumbing a note to Kelsey, watching for her to answer. Keeps quiet: I want her to see that and soften. Voting Priya so it’s not Kelsey.*
 
 > **On Priya’s phone**  
 > You’re up. Get votes.  
@@ -891,7 +891,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Caleb` `Vote Kelsey` `Pass somebody a note` `Say it to everybody`  
 
-**Priya.** “Wes, you’re voting for me, right? Not Caleb, not Kelsey. Me.” To everybody: “Point of order: Odell’s post doesn’t say what I promised. Vote Priya. I’ll explain anything.” Quietly to Kelsey: “If I get the Knife I won’t cut you. Can you vote me? I’m saying won’t, not might.” Quietly to Ren: “Vote me? Point of fact, I can’t cut you, you’re not one of the three.” **[votes for Caleb]** *Nervous but into it. Annoyed Odell’s post makes me look like a liar. Keeps quiet: If Kelsey’s safe with me, that means Caleb gets cut.*
+**Priya.** “Wes, you’re voting for me, right? Not Caleb, not Kelsey. Me.” To everybody: “Point of order: Odell’s post doesn’t say what I promised. Vote Priya. I’ll explain anything.” Just to Kelsey: “If I get the Knife I won’t cut you. Can you vote me? I’m saying won’t, not might.” Just to Ren: “Vote me? Point of fact, I can’t cut you, you’re not one of the three.” **[votes for Caleb]** *Nervous but into it. Annoyed Odell’s post makes me look like a liar. Keeps quiet: If Kelsey’s safe with me, that means Caleb gets cut.*
 
 ### Day 6: everybody votes by noon
 
@@ -921,7 +921,7 @@ The same twenty in a group chat.
 
 **Ren.** **[votes for Kelsey]** *Fine. Mildly curious. Priya lying to Bea and Odell, noted. Reading in bed, thumb over the Kelsey button. Keeps quiet: I’m voting Kelsey’s side over Caleb, and Priya’s not getting it.*
 
-**Mina.** Quietly to Kelsey: “not weird at all! I’ve got you :) you ok?” **[votes for Kelsey, says “I got you” to Kelsey]** *A little nervous. Kelsey’s up and I don’t want to mess this up. Keeps quiet: I don’t really know what’s going on with her and Caleb.*
+**Mina.** Just to Kelsey: “not weird at all! I’ve got you :) you ok?” **[votes for Kelsey, says “I got you” to Kelsey]** *A little nervous. Kelsey’s up and I don’t want to mess this up. Keeps quiet: I don’t really know what’s going on with her and Caleb.*
 
 **Dom.** “Babe. Priya says she’ll explain anything. I’m gonna ask her about taxes.” To everybody: “objection. priya explain why my ac guy energy isnt on the ballot” **[votes for Kelsey, says “I got you” to Caleb and Kelsey and Priya]** *Buzzed on the couch, amused. Dead and loving the power. Thumbing the cracked phone, looking over at Imani.*
 
@@ -929,11 +929,11 @@ The same twenty in a group chat.
 
 **Bea.** To everybody: “prove it” **[votes for Kelsey, says “I got you” to Priya]** *Still in lol. priya lied to me, kinda annoyed. Reading phone in bed, thumb on the vote buttons. Keeps quiet: happy it was odell and not me.*
 
-**Greg.** To everybody: “Love the energy team!! Good luck to all three 🔪” Quietly to Caleb: “Caleb my man, you’ve got my vote. Love the energy. Panels are doing great btw” **[votes for Caleb, says “I got you” to Caleb]** *Kind of into it. Kelsey’s easy, Priya sounds like trouble. Thumbing the phone behind the bar, half watching the taps.*
+**Greg.** To everybody: “Love the energy team!! Good luck to all three 🔪” Just to Caleb: “Caleb my man, you’ve got my vote. Love the energy. Panels are doing great btw” **[votes for Caleb, says “I got you” to Caleb]** *Kind of into it. Kelsey’s easy, Priya sounds like trouble. Thumbing the phone behind the bar, half watching the taps.*
 
 **Lorna.** To everybody: “well I didnt hear any point of order. who’s this fella Caleb” **[votes for Kelsey]** *Kinda pleased to have something to check. Priya’s lawyering wears me out. Parked at the 10 stop, talking into my phone.*
 
-**Simone.** To everybody: “okay so in my confessional I’d say all three of you have my vote” Quietly to Lorna: “ok honest answer, yes. Bea voted you last round. I can see it now. and so did I, I’m sorry. drive safe” **[votes for Priya, says “I got you” to Caleb and Kelsey and Priya]** *Buzzing. Dead but everybody wants me. This is my jury moment. Keeps quiet: I’m promising all three and only voting one.*
+**Simone.** To everybody: “okay so in my confessional I’d say all three of you have my vote” Just to Lorna: “ok honest answer, yes. Bea voted you last round. I can see it now. and so did I, I’m sorry. drive safe” **[votes for Priya, says “I got you” to Caleb and Kelsey and Priya]** *Buzzing. Dead but everybody wants me. This is my jury moment. Keeps quiet: I’m promising all three and only voting one.*
 
 **Wes**: didn’t open it.
 
@@ -973,11 +973,11 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 3. Somebody’s lying to you.  
 > `Write to Kelsey` `Beg for me` `Say something nice for me`  
 
-**Caleb.** Quietly to Kelsey: “Kels. come on. real talk, I told you I got you. you know I got you.” *Stomach dropped a bit. Kelsey gets to decide. Also somebody lied to me. Keeps quiet: I want her to keep me without me having to say sorry for April.*
+**Caleb.** Just to Kelsey: “Kels. come on. real talk, I told you I got you. you know I got you.” *Stomach dropped a bit. Kelsey gets to decide. Also somebody lied to me. Keeps quiet: I want her to keep me without me having to say sorry for April.*
 
 **Jonah.** To everybody: “priya promised bea AND odell lmaooo i literally called it” **[presses “Stir it up for me”]** *Good, I’m safe. Kinda nosy who Kelsey cuts. Thumbing the chat, tapping Stir it up, checking battery.*
 
-**Mina.** Quietly to Kelsey: “hey, no pressure at all, whatever you pick is ok. I did vote you fyi :) hope it’s not too weird” *A bit nervous. I voted Kelsey like I promised, and I like that she has it. Keeps quiet: Curious what happened with her and Caleb, but not asking.*
+**Mina.** Just to Kelsey: “hey, no pressure at all, whatever you pick is ok. I did vote you fyi :) hope it’s not too weird” *A bit nervous. I voted Kelsey like I promised, and I like that she has it. Keeps quiet: Curious what happened with her and Caleb, but not asking.*
 
 > **On Priya’s phone**  
 > Kelsey has the Knife. Beg.  
@@ -985,7 +985,7 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 5.  
 > `Write to Kelsey` `Beg for me` `Say something nice for me`  
 
-**Priya.** “Point of order, Kelsey has the Knife. It’s me or Caleb.” Quietly to Kelsey: “Hi. It says you have to cut me or Caleb. I’d like it to be Caleb. He did say he doesn’t even want the knife.” *Nervous, a bit miffed. I had votes and Kelsey got twelve. Keeps quiet: Counting who promised me. Four promised, five voted, so someone’s quiet.*
+**Priya.** “Point of order, Kelsey has the Knife. It’s me or Caleb.” Just to Kelsey: “Hi. It says you have to cut me or Caleb. I’d like it to be Caleb. He did say he doesn’t even want the knife.” *Nervous, a bit miffed. I had votes and Kelsey got twelve. Keeps quiet: Counting who promised me. Four promised, five voted, so someone’s quiet.*
 
 ### Day 6: Kelsey chooses
 
@@ -1025,13 +1025,13 @@ The same twenty in a group chat.
 
 **Imani.** *Heavy, comfy enough. Sleepy, nap’s coming. Feet up on the couch, half scrolling, eyes closing. Would open it again for: A buzz saying something happened to me, or Dom acting shifty about the knife.*
 
-**Hollis.** Quietly to Bea: “Bea its Hollis. You still cooking that soup? Did I ever tell you about the dog on Pruett Street” *Fine. Little lonesome. Long afternoon. In my chair with a beer, poking at the phone. Would open it again for: Bea or Theo writing me, or it being about time to vote.*
+**Hollis.** Just to Bea: “Bea its Hollis. You still cooking that soup? Did I ever tell you about the dog on Pruett Street” *Fine. Little lonesome. Long afternoon. In my chair with a beer, poking at the phone. Would open it again for: Bea or Theo writing me, or it being about time to vote.*
 
 **Priya.** *Still sore about Dom. Kind of nothing otherwise, it’s Saturday. On the couch, sorting phone apps into folders, half checking messages. Keeps quiet: I’m more annoyed about being cut than I’d admit. Would open it again for: A notification that votes are in, so I can see who actually voted what.*
 
 **Simone.** *Dead but still nosy. A bit sore about those zero votes. Studying before my 4 shift, phone face up, glancing at it. Keeps quiet: Still keeping score on Theo, Nadia and Greg. Would open it again for: A buzz about who got cut, or someone wanting my vote before 8.*
 
-**Caleb.** Quietly to Kelsey: “Kels. you good? not trying to work you. just saying I meant it, I got you” *Kinda antsy. Don’t want Kels to cut me. Tired of knocking. Walking between doors, thumbing a text, checking if she’s read it. Keeps quiet: I want her to keep me more than I want to win. Would open it again for: Kelsey answering, or her name popping up.*
+**Caleb.** Just to Kelsey: “Kels. you good? not trying to work you. just saying I meant it, I got you” *Kinda antsy. Don’t want Kels to cut me. Tired of knocking. Walking between doors, thumbing a text, checking if she’s read it. Keeps quiet: I want her to keep me more than I want to win. Would open it again for: Kelsey answering, or her name popping up.*
 
 - Day 6 (Saturday): Priya shows everybody: Day 6: Dom voted for Kelsey, after promising Caleb and Priya.
 - Day 6 (Saturday): 8 PM. Names: Nadia, Lorna and Theo. 11 in, 9 dead.
@@ -1047,7 +1047,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Lorna` `Vote Theo` `Pass somebody a note` `Say it to everybody`  
 
-**Nadia.** To everybody: “vote nadia. nobody’s dying, so i’m having a great time and i’d like to keep having it” Quietly to Dom: “dom. im up. vote me and i’ll laugh at your ac guy thing” Quietly to Ren: “ren you’ve seen me cry in a shower caddy. vote nadia” **[votes for Theo]** *Amused, wide awake for a sec, kinda pleased my name’s up. Thumbing out messages on my phone.*
+**Nadia.** To everybody: “vote nadia. nobody’s dying, so i’m having a great time and i’d like to keep having it” Just to Dom: “dom. im up. vote me and i’ll laugh at your ac guy thing” Just to Ren: “ren you’ve seen me cry in a shower caddy. vote nadia” **[votes for Theo]** *Amused, wide awake for a sec, kinda pleased my name’s up. Thumbing out messages on my phone.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -1057,7 +1057,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Nadia` `Vote Lorna` `Pass somebody a note` `Say it to everybody`  
 
-**Theo.** “okay okay okay. so. I’m up. Ren, you’re voting for me, right?” To everybody: “okay so I’m up!! vote Theo, I make food. no hard feelings either way, love you all” Quietly to Dom: “dude I’m up. vote me? I’ll owe you. also are you having fun” **[votes for Nadia]** *Oh no, it’s me. kind of excited, kind of nervous about Greg and Dom. Thumbing the cracked Pixel, half watching the oven. Keeps quiet: I don’t really want to have to cut anybody.*
+**Theo.** “okay okay okay. so. I’m up. Ren, you’re voting for me, right?” To everybody: “okay so I’m up!! vote Theo, I make food. no hard feelings either way, love you all” Just to Dom: “dude I’m up. vote me? I’ll owe you. also are you having fun” **[votes for Nadia]** *Oh no, it’s me. kind of excited, kind of nervous about Greg and Dom. Thumbing the cracked Pixel, half watching the oven. Keeps quiet: I don’t really want to have to cut anybody.*
 
 **Lorna**: didn’t open it, and their name was up.
 
@@ -1081,7 +1081,7 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Nadia` `Promise Lorna` `Promise Theo` `Vote Nadia` `Vote Lorna` `Vote Theo` `Pass somebody a note`  
 
-**Ren.** “cute. ’I make food.’” Quietly to Nadia: “shower caddy. i got you” **[votes for Nadia, says “I got you” to Nadia and Theo]** *Entertained, a bit torn. Nadia asked first and Theo’s doing the soup thing again. Keeps quiet: I’m voting Nadia over Theo, and telling Theo otherwise.*
+**Ren.** “cute. ’I make food.’” Just to Nadia: “shower caddy. i got you” **[votes for Nadia, says “I got you” to Nadia and Theo]** *Entertained, a bit torn. Nadia asked first and Theo’s doing the soup thing again. Keeps quiet: I’m voting Nadia over Theo, and telling Theo otherwise.*
 
 **Odell.** **[votes for Nadia]** *Fine. like watching this one.*
 
@@ -1091,25 +1091,25 @@ The same twenty in a group chat.
 
 **Mina.** **[votes for Theo, says “I got you” to Theo]** *A bit nervous. Nadia voted Theo after promising me, but it’s fine. Theo invited me. Keeps quiet: Promising Theo and voting him, mostly because he invited me.*
 
-**Kelsey.** Quietly to Priya: “thank you for saying that. i really am sorry. i hope you’re not upset with me” **[votes for Lorna]** *Still a bit sick about Priya, though she’s being nice. Don’t want to upset anyone. Lying on the couch, reading the names, thumb hovering. Keeps quiet: The Dom thing, that he voted for me. Not sure what to think.*
+**Kelsey.** Just to Priya: “thank you for saying that. i really am sorry. i hope you’re not upset with me” **[votes for Lorna]** *Still a bit sick about Priya, though she’s being nice. Don’t want to upset anyone. Lying on the couch, reading the names, thumb hovering. Keeps quiet: The Dom thing, that he voted for me. Not sure what to think.*
 
-**Dom.** “Babe. Theo’s up. I’m a ghost with voting rights.” To everybody: “objection. priya I promised Kelsey nothing. put that on my tombstone” Quietly to Theo: “bro im dead and having the time of my life. you got my vote. you owe me a plate” **[votes for Theo, says “I got you” to Theo and Nadia]** *Buzzed on the couch, pretty tickled. My boy’s up. Thumbing the cracked phone on the couch.*
+**Dom.** “Babe. Theo’s up. I’m a ghost with voting rights.” To everybody: “objection. priya I promised Kelsey nothing. put that on my tombstone” Just to Theo: “bro im dead and having the time of my life. you got my vote. you owe me a plate” **[votes for Theo, says “I got you” to Theo and Nadia]** *Buzzed on the couch, pretty tickled. My boy’s up. Thumbing the cracked phone on the couch.*
 
 **Bea.** **[votes for Nadia, says “I got you” to Nadia and Lorna and Theo]** *Kind of into it. lorna doesnt even know who caleb is lol. Lying on bed, thumbing through the buttons. Keeps quiet: im telling all three theyve got me.*
 
 **Gloria.** “Theo’s up for the knife. He says he makes food.” To everybody: “Good luck Theo!! And Lorna and Nadia. Be nice. Love Mom” **[votes for Theo, says “I got you” to Theo]** *Oh, it’s my Theo. Kind of pleased. Readers on, squinting, pressing Theo’s button.*
 
-**Jonah.** To everybody: “theo obviously. i know how these work, trust” Quietly to Theo: “got you bro. if you win dont cut anybody i like lol” **[votes for Theo, says “I got you” to Theo]** *Kinda hyped, Theo’s up. also lol Dom got exposed. Thumbing Vote Theo, phone nearly dying, skipping small text. Keeps quiet: feels weird that Dom lied, not gonna say anything.*
+**Jonah.** To everybody: “theo obviously. i know how these work, trust” Just to Theo: “got you bro. if you win dont cut anybody i like lol” **[votes for Theo, says “I got you” to Theo]** *Kinda hyped, Theo’s up. also lol Dom got exposed. Thumbing Vote Theo, phone nearly dying, skipping small text. Keeps quiet: feels weird that Dom lied, not gonna say anything.*
 
-**Hollis.** Quietly to Theo: “you got my vote son. still want to know whats in that soup” **[votes for Theo, says “I got you” to Theo]** *Pretty good. Theo’s up and I like being asked things. Squinting at the phone, thumbing the Theo buttons.*
+**Hollis.** Just to Theo: “you got my vote son. still want to know whats in that soup” **[votes for Theo, says “I got you” to Theo]** *Pretty good. Theo’s up and I like being asked things. Squinting at the phone, thumbing the Theo buttons.*
 
 **Ty.** To everybody: “yooo theo say less” **[votes for Theo, says “I got you” to Theo]** *Yooo wait, I’m dead but I still get to vote. nice. Thumbing Theo’s buttons in bed, phone plugged in.*
 
 **Imani.** “Dominic. You promised Caleb and Priya?” **[votes for Theo, says “I got you” to Theo]** *Fine. Feet up. A bit sorry for Priya, mildly amused by Dom. Feet on the couch, thumbing the phone.*
 
-**Greg.** To everybody: “Love the energy team!! All three great people. But the man makes food 🍔” Quietly to Theo: “Got you brother. Not as your boss, just as Greg. 🔪” **[votes for Theo, says “I got you” to Theo]** *Fun! Glad Theo’s up. Love that he’s in there. Thumbing Vote Theo behind the bar between other notifications.*
+**Greg.** To everybody: “Love the energy team!! All three great people. But the man makes food 🍔” Just to Theo: “Got you brother. Not as your boss, just as Greg. 🔪” **[votes for Theo, says “I got you” to Theo]** *Fun! Glad Theo’s up. Love that he’s in there. Thumbing Vote Theo behind the bar between other notifications.*
 
-**Simone.** Quietly to Lorna: “okay I’ve got you again. if you get the Knife, hear me out before you cut. Caleb isn’t up btw, it’s you, Nadia, Theo” **[votes for Lorna, says “I got you” to Lorna and Nadia and Theo]** *Buzzing. Finally a jury seat. Still a little salty at Theo and Nadia. Keeps quiet: Promising all three. Want Lorna because she’ll actually stab and listens to me.*
+**Simone.** Just to Lorna: “okay I’ve got you again. if you get the Knife, hear me out before you cut. Caleb isn’t up btw, it’s you, Nadia, Theo” **[votes for Lorna, says “I got you” to Lorna and Nadia and Theo]** *Buzzing. Finally a jury seat. Still a little salty at Theo and Nadia. Keeps quiet: Promising all three. Want Lorna because she’ll actually stab and listens to me.*
 
 **Caleb**: life got in the way all day.
 
@@ -1131,13 +1131,13 @@ The same twenty in a group chat.
 > Theo decides at 8 tonight. You’re safe. Stir it up.  
 > `Write to Theo` `Stir it up for me`  
 
-**Jonah.** To everybody: “THEO W. i literally called it” Quietly to Theo: “bro cut nadia. trust. i literally called it you’d win” *Kinda hyped, Theo won. I wanna be in on who he cuts. Thumbing a text to Theo, watching battery. Keeps quiet: Didn’t really read the small stuff.*
+**Jonah.** To everybody: “THEO W. i literally called it” Just to Theo: “bro cut nadia. trust. i literally called it you’d win” *Kinda hyped, Theo won. I wanna be in on who he cuts. Thumbing a text to Theo, watching battery. Keeps quiet: Didn’t really read the small stuff.*
 
 **Priya.** To everybody: “point of order. Dom I never said you promised Kelsey. you promised ME and voted Kelsey.” *Vindicated about Dom disputing it, annoyed, curious. I have the whole vote list. Keeps quiet: I can see everyone’s real votes, including who broke promises.*
 
-**Greg.** To everybody: “THEO!!! Love to see it team 🔪👏” Quietly to Theo: “Theo!! 13 votes, love the energy. Not as your boss, just as Greg, go with your gut. Proud of you man” *Oh, Theo’s got the Knife. Love that for him. Kind of want in on it. Thumbing out a message to Theo between other notifications.*
+**Greg.** To everybody: “THEO!!! Love to see it team 🔪👏” Just to Theo: “Theo!! 13 votes, love the energy. Not as your boss, just as Greg, go with your gut. Proud of you man” *Oh, Theo’s got the Knife. Love that for him. Kind of want in on it. Thumbing out a message to Theo between other notifications.*
 
-**Kelsey.** Quietly to Theo: “no pressure!! either way is ok. just, Lorna drives all day and never gets to do anything. sorry, you pick” *Relieved I’m safe. Don’t want to push anybody onto Nadia or Lorna. Typing to Theo, deleting, retyping. Keeps quiet: I kind of want Lorna to stay.*
+**Kelsey.** Just to Theo: “no pressure!! either way is ok. just, Lorna drives all day and never gets to do anything. sorry, you pick” *Relieved I’m safe. Don’t want to push anybody onto Nadia or Lorna. Typing to Theo, deleting, retyping. Keeps quiet: I kind of want Lorna to stay.*
 
 > **On Nadia’s phone**  
 > Theo has the Knife. Beg.  
@@ -1145,7 +1145,7 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 5.  
 > `Write to Theo` `Beg for me` `Say something nice for me`  
 
-**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. theo you look so handsome with that knife” Quietly to Theo: “theo. i work nights keeping people alive. cut lorna, she never gets to stab anybody anyway so she won’t know the difference” *Amused, a bit screwed. theo got 13, lol. Thumb typing to Theo, grinning at phone.*
+**Nadia.** To everybody: “nobody’s dying, so I’m having a great time. theo you look so handsome with that knife” Just to Theo: “theo. i work nights keeping people alive. cut lorna, she never gets to stab anybody anyway so she won’t know the difference” *Amused, a bit screwed. theo got 13, lol. Thumb typing to Theo, grinning at phone.*
 
 ### Day 7: Theo chooses
 
@@ -1190,7 +1190,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Tasha` `Vote Caleb` `Pass somebody a note` `Say it to everybody`  
 
-**Jonah.** To everybody: “yall already know. vote jonah. i know how these work trust 🔪” Quietly to Dom: “bro im up. vote me, i backed you. i literally called it” Quietly to Theo: “vote me. i had your back” **[votes for Caleb]** *Hyped, my name’s up. kinda nervous Dom won’t vote me. Keeps quiet: really want Dom to pick me.*
+**Jonah.** To everybody: “yall already know. vote jonah. i know how these work trust 🔪” Just to Dom: “bro im up. vote me, i backed you. i literally called it” Just to Theo: “vote me. i had your back” **[votes for Caleb]** *Hyped, my name’s up. kinda nervous Dom won’t vote me. Keeps quiet: really want Dom to pick me.*
 
 > **On Tasha’s phone**  
 > You’re up. Get votes.  
@@ -1200,7 +1200,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Jonah` `Vote Caleb` `Pass somebody a note` `Say it to everybody`  
 
-**Tasha.** To everybody: “oh so that’s how we’re doing it 😂 ok vote Tasha. I have two kids and one night off, let me have this” Quietly to Ren: “REN. my name is up. vote me, I voted for you 👀” **[votes for Jonah]** *Oh no, me? Kind of excited. I want to be picked. Keeps quiet: I really want to win this one.*
+**Tasha.** To everybody: “oh so that’s how we’re doing it 😂 ok vote Tasha. I have two kids and one night off, let me have this” Just to Ren: “REN. my name is up. vote me, I voted for you 👀” **[votes for Jonah]** *Oh no, me? Kind of excited. I want to be picked. Keeps quiet: I really want to win this one.*
 
 > **On Caleb’s phone**  
 > You’re up. Get votes.  
@@ -1210,7 +1210,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Tasha` `Vote Jonah` `Pass somebody a note` `Say it to everybody`  
 
-**Caleb.** To everybody: “ok yall im up. vote caleb, I got you. no cap nobody gets hurt that doesnt have to 🙏” Quietly to Kelsey: “Kels. im up with tasha and jonah. real talk I had your back. you got me?” **[votes for Jonah]** *Kinda nervous, kinda hyped. Want people picking me. Thumb typing on phone, rereading Kelsey’s name. Keeps quiet: I want Kelsey’s vote more than the knife.*
+**Caleb.** To everybody: “ok yall im up. vote caleb, I got you. no cap nobody gets hurt that doesnt have to 🙏” Just to Kelsey: “Kels. im up with tasha and jonah. real talk I had your back. you got me?” **[votes for Jonah]** *Kinda nervous, kinda hyped. Want people picking me. Thumb typing on phone, rereading Kelsey’s name. Keeps quiet: I want Kelsey’s vote more than the knife.*
 
 ### Day 8: everybody votes by noon
 
@@ -1232,29 +1232,29 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Tasha` `Promise Jonah` `Promise Caleb` `Vote Tasha` `Vote Jonah` `Vote Caleb` `Pass somebody a note`  
 
-**Theo.** To everybody: “Lorna you’re getting the ham. honey glazed. I already feel bad” Quietly to Jonah: “okay okay. you got it. also Simone asked me for you so you’re welcome” **[votes for Jonah, says “I got you” to Jonah]** *A bit guilty about Lorna. Jonah’s my brother, that’s easy. On the couch, thumbing the Pixel, half watching the oven. Keeps quiet: Told Simone I’d vote Jonah already. Feel weird not picking Caleb.*
+**Theo.** To everybody: “Lorna you’re getting the ham. honey glazed. I already feel bad” Just to Jonah: “okay okay. you got it. also Simone asked me for you so you’re welcome” **[votes for Jonah, says “I got you” to Jonah]** *A bit guilty about Lorna. Jonah’s my brother, that’s easy. On the couch, thumbing the Pixel, half watching the oven. Keeps quiet: Told Simone I’d vote Jonah already. Feel weird not picking Caleb.*
 
 **Mina.** **[votes for Tasha, says “I got you” to Tasha]** *A bit guilty about Lorna. Tasha’s message got me. Keeps quiet: I don’t really know Jonah or what Caleb did to Kelsey.*
 
 **Priya.** **[votes for Tasha]** *Interested. Dead but still have a vote. Slightly smug Theo went how he did. Keeps quiet: Who I’m actually voting for.*
 
-**Gloria.** Quietly to Jonah: “I voted for you honey. Get a haircut. Love Mom” **[votes for Jonah, says “I got you” to Jonah and Tasha]** *Oh good, Jonah’s up. That’s my boy. Little tired. Readers on, reading the screen out loud, tapping Jonah.*
+**Gloria.** Just to Jonah: “I voted for you honey. Get a haircut. Love Mom” **[votes for Jonah, says “I got you” to Jonah and Tasha]** *Oh good, Jonah’s up. That’s my boy. Little tired. Readers on, reading the screen out loud, tapping Jonah.*
 
 **Nadia.** To everybody: “nobody’s dying (except lorna) so i’m having a great time” **[votes for Tasha, says “I got you” to Tasha and Caleb]** *Relieved I survived, a bit amused, tired. Bea snaked me lol. Thumbing buttons on my phone, half awake. Keeps quiet: the promises mean nothing, I’m only voting one.*
 
-**Kelsey.** Quietly to Caleb: “hey! yeah I don’t mind, you’re good. good luck :)” **[votes for Tasha]** *Oh no. Caleb wrote “Kels”. Kind of tight in my stomach, don’t want to hurt anyone. Rereading Caleb’s note, typing, deleting, typing again. Keeps quiet: Voting Tasha, not Caleb, even though I was nice to him.*
+**Kelsey.** Just to Caleb: “hey! yeah I don’t mind, you’re good. good luck :)” **[votes for Tasha]** *Oh no. Caleb wrote “Kels”. Kind of tight in my stomach, don’t want to hurt anyone. Rereading Caleb’s note, typing, deleting, typing again. Keeps quiet: Voting Tasha, not Caleb, even though I was nice to him.*
 
-**Dom.** “babe. I’m dead and they’re still begging me. put that on my tombstone.” To everybody: “dead man voting. form a line. I accept snacks” Quietly to Jonah: “you called it. you also called that first beer good. I got you lil man” **[votes for Tasha, says “I got you” to Tasha and Jonah and Caleb]** *Couch, couple drinks short of caring. Kinda enjoying being a ghost everybody wants. Thumbing cracked phone on couch, half talking to Imani. Keeps quiet: Voting Tasha, not Jonah, after telling him I got him.*
+**Dom.** “babe. I’m dead and they’re still begging me. put that on my tombstone.” To everybody: “dead man voting. form a line. I accept snacks” Just to Jonah: “you called it. you also called that first beer good. I got you lil man” **[votes for Tasha, says “I got you” to Tasha and Jonah and Caleb]** *Couch, couple drinks short of caring. Kinda enjoying being a ghost everybody wants. Thumbing cracked phone on couch, half talking to Imani. Keeps quiet: Voting Tasha, not Jonah, after telling him I got him.*
 
-**Bea.** Quietly to Jonah: “got you” **[votes for Tasha, says “I got you” to Jonah]** *Lorna put me on blast, kinda annoyed. also i want jonah to lose. On my phone, thumb on the buttons. Keeps quiet: i’m not voting jonah.*
+**Bea.** Just to Jonah: “got you” **[votes for Tasha, says “I got you” to Jonah]** *Lorna put me on blast, kinda annoyed. also i want jonah to lose. On my phone, thumb on the buttons. Keeps quiet: i’m not voting jonah.*
 
 **Imani.** **[votes for Tasha, says “I got you” to Tasha]** *Tired, feet up, mildly amused. sorry for Lorna. Feet on a chair, thumb on phone beside the laptop.*
 
 **Greg.** To everybody: “Love the energy team!! Great game Lorna, not as your boss just as Greg 👏” **[votes for Caleb, says “I got you” to Caleb]** *Pumped. Glad I’m safe and people want me. Thumbing the phone at the bar, half watching deliveries.*
 
-**Lorna.** Quietly to Jonah: “just parked. ok baby cousin you got mine. dont make me regret it” **[votes for Jonah, says “I got you” to Jonah]** *Kinda pleased to have something waiting. Still a little sore at Bea. Parked, reading the phone, talking a note into it.*
+**Lorna.** Just to Jonah: “just parked. ok baby cousin you got mine. dont make me regret it” **[votes for Jonah, says “I got you” to Jonah]** *Kinda pleased to have something waiting. Still a little sore at Bea. Parked, reading the phone, talking a note into it.*
 
-**Simone.** Quietly to Tasha: “okay so I’m voting you. when you cut, think about who talks big 👀 never tell a man your plan before noon” **[votes for Tasha, says “I got you” to Tasha and Jonah and Caleb]** *Robbed a bit, but I’m a juror now and I love it. Nosy, scheming. Keeps quiet: Promising all three so nobody knows; hoping Tasha cuts Jonah.*
+**Simone.** Just to Tasha: “okay so I’m voting you. when you cut, think about who talks big 👀 never tell a man your plan before noon” **[votes for Tasha, says “I got you” to Tasha and Jonah and Caleb]** *Robbed a bit, but I’m a juror now and I love it. Nosy, scheming. Keeps quiet: Promising all three so nobody knows; hoping Tasha cuts Jonah.*
 
 **Ren**: didn’t open it.
 
@@ -1282,7 +1282,7 @@ The same twenty in a group chat.
 > Tasha decides at 8 tonight. You’re safe. Stir it up.  
 > `Write to Tasha` `Stir it up for me`  
 
-**Ren.** Quietly to Tasha: “ok so who are you thinking” *Relieved I’m safe. Kind of enjoying this. On lunch, thumbing through, opening Write to Tasha.*
+**Ren.** Just to Tasha: “ok so who are you thinking” *Relieved I’m safe. Kind of enjoying this. On lunch, thumbing through, opening Write to Tasha.*
 
 **Hollis.** To everybody: “Tasha honey go easy on Jonah. Did I ever tell you about the dog on Pruett Street” *Pretty relaxed. Glad there’s something going on. Squinting at phone, thumb over the Stir it up button.*
 
@@ -1296,9 +1296,9 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 3. Somebody’s lying to you.  
 > `Write to Tasha` `Beg for me` `Say something nice for me`  
 
-**Caleb.** Quietly to Tasha: “real talk? I know I’m not your favorite. that’s fair. but keep me and I got you. you know I got you” *Stung. Somebody lied, and Tasha can’t stand me. Kind of want Kelsey to notice. Standing on a porch step, thumbing a message to Tasha. Keeps quiet: I’m rattled that I only got 3 and keep wondering who bailed.*
+**Caleb.** Just to Tasha: “real talk? I know I’m not your favorite. that’s fair. but keep me and I got you. you know I got you” *Stung. Somebody lied, and Tasha can’t stand me. Kind of want Kelsey to notice. Standing on a porch step, thumbing a message to Tasha. Keeps quiet: I’m rattled that I only got 3 and keep wondering who bailed.*
 
-**Gloria.** “Ray, where are my glasses... Jonah or Caleb. Well it’s not gonna be my son.” Quietly to Tasha: “Honey it’s Gloria. Everybody voted you but dont take it out on my Jonah. Pick Caleb. I will feed you. Love Mom” *Torn. Jonah’s my boy and Caleb I hardly know. Easy answer. Squinting through readers, typing to Tasha with one finger. Keeps quiet: I voted Jonah even though I thought I was voting for my boy.*
+**Gloria.** “Ray, where are my glasses... Jonah or Caleb. Well it’s not gonna be my son.” Just to Tasha: “Honey it’s Gloria. Everybody voted you but dont take it out on my Jonah. Pick Caleb. I will feed you. Love Mom” *Torn. Jonah’s my boy and Caleb I hardly know. Easy answer. Squinting through readers, typing to Tasha with one finger. Keeps quiet: I voted Jonah even though I thought I was voting for my boy.*
 
 > **On Jonah’s phone**  
 > Tasha has the Knife. Beg.  
@@ -1306,13 +1306,13 @@ The same twenty in a group chat.
 > 6 people promised you their vote. You got 6.  
 > `Write to Tasha` `Beg for me` `Say something nice for me`  
 
-**Jonah.** To everybody: “i literally called it. tasha you dont wanna do this trust” Quietly to Tasha: “tasha come on. 6 people voted me thats 6 people mad at you if i go. caleb only got 3 just saying 🙏” *Kinda nervous Tasha cuts me, but I got six votes, that’s something. Keeps quiet: I’m actually worried about getting cut first, in front of Dom.*
+**Jonah.** To everybody: “i literally called it. tasha you dont wanna do this trust” Just to Tasha: “tasha come on. 6 people voted me thats 6 people mad at you if i go. caleb only got 3 just saying 🙏” *Kinda nervous Tasha cuts me, but I got six votes, that’s something. Keeps quiet: I’m actually worried about getting cut first, in front of Dom.*
 
 **Ty.** To everybody: “yooo lorna gets a ham??” *Wait theo’s not up? confused, kinda fine. Scrolling the big text, thumb over the chat.*
 
 **Lorna.** To everybody: “theo you better feel bad. honey glazed or nothing” *Kinda tickled. I’m getting ham, I’m dead, and I get to see who lied. Parked for lunch, reading, talking into the phone.*
 
-**Greg.** To everybody: “love the energy team. tough one tonight Tasha, no hard feelings!!” Quietly to Tasha: “Tasha! Not as your boss, just as Greg. I told Caleb he had my vote so go easy on him ok? Love the energy” *Kind of pumped, kind of relieved it’s not me. Busy bar. Thumb-typing behind the bar between pours, swiping away notifications. Keeps quiet: I only half remember why I backed Caleb; he sold me the roof panels.*
+**Greg.** To everybody: “love the energy team. tough one tonight Tasha, no hard feelings!!” Just to Tasha: “Tasha! Not as your boss, just as Greg. I told Caleb he had my vote so go easy on him ok? Love the energy” *Kind of pumped, kind of relieved it’s not me. Busy bar. Thumb-typing behind the bar between pours, swiping away notifications. Keeps quiet: I only half remember why I backed Caleb; he sold me the roof panels.*
 
 ### Day 8: Tasha chooses
 
@@ -1323,7 +1323,7 @@ The same twenty in a group chat.
 > Fall asleep and the raccoon does it. He might cut you.  
 > `Cut Jonah` `Cut Caleb`  
 
-**Tasha.** To everybody: “oh so NOW you got me Caleb? no no no. bye 💅 sorry Greg” Quietly to Ren: “I got the KNIFE. it’s Caleb right? tell me it’s Caleb” **[cuts Caleb]** *Kind of thrilled they picked me. Also everybody’s in my ear. Keeps quiet: Six people promised me votes and I’m loving it a little.*
+**Tasha.** To everybody: “oh so NOW you got me Caleb? no no no. bye 💅 sorry Greg” Just to Ren: “I got the KNIFE. it’s Caleb right? tell me it’s Caleb” **[cuts Caleb]** *Kind of thrilled they picked me. Also everybody’s in my ear. Keeps quiet: Six people promised me votes and I’m loving it a little.*
 
 ### Day 8, 8 PM: Caleb finds out
 
@@ -1342,7 +1342,7 @@ The same twenty in a group chat.
 > You still vote every day. They’re all going to be very nice to you.  
 > `Show them this one`  
 
-**Caleb.** To everybody: “no thats fair. thats fair. good game tash” Quietly to Theo: “bro nadia promised me and voted tasha anyway lol” *Stung. Embarrassed. Nadia and Simone lied to me, which, wow. Keeps quiet: That the “now you got me” line got to me, with Kelsey reading it.*
+**Caleb.** To everybody: “no thats fair. thats fair. good game tash” Just to Theo: “bro nadia promised me and voted tasha anyway lol” *Stung. Embarrassed. Nadia and Simone lied to me, which, wow. Keeps quiet: That the “now you got me” line got to me, with Kelsey reading it.*
 
 - Day 8 (Monday): Caleb shows everybody: Day 8: Nadia voted for Tasha, after promising Caleb.
 - Day 8 (Monday): 8 PM. Names: Kelsey, Imani and Bea. 9 in, 11 dead.
@@ -1357,7 +1357,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Kelsey` `Vote Bea` `Pass somebody a note` `Say it to everybody`  
 
-**Imani.** “Dominic. I’m up. You’re voting for me.” To everybody: “vote for me. I’m pregnant.” Quietly to Ren: “I’m up with Kelsey and Bea. Vote me? I’d like to beat Dom at something once.” **[votes for Bea]** *Oh, it’s me. Mildly pleased, feet up, would like to beat Dom. Feet up, thumbing a note to Ren.*
+**Imani.** “Dominic. I’m up. You’re voting for me.” To everybody: “vote for me. I’m pregnant.” Just to Ren: “I’m up with Kelsey and Bea. Vote me? I’d like to beat Dom at something once.” **[votes for Bea]** *Oh, it’s me. Mildly pleased, feet up, would like to beat Dom. Feet up, thumbing a note to Ren.*
 
 > **On Kelsey’s phone**  
 > You’re up. Get votes.  
@@ -1367,7 +1367,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Imani` `Vote Bea` `Pass somebody a note` `Say it to everybody`  
 
-**Kelsey.** To everybody: “sorry I don’t mind either way honestly!! Imani and Bea are great, no hard feelings whatever happens 💛” Quietly to Mina: “ahh my name came up 😬 you doing ok? honestly no pressure on the vote” **[votes for Imani]** *Oh no, my name’s up. Stomach drop. Don’t want to cut anyone. Reading on phone before school, rereading Caleb’s “good game tash.” Keeps quiet: Kind of hoping Imani or Bea gets it instead.*
+**Kelsey.** To everybody: “sorry I don’t mind either way honestly!! Imani and Bea are great, no hard feelings whatever happens 💛” Just to Mina: “ahh my name came up 😬 you doing ok? honestly no pressure on the vote” **[votes for Imani]** *Oh no, my name’s up. Stomach drop. Don’t want to cut anyone. Reading on phone before school, rereading Caleb’s “good game tash.” Keeps quiet: Kind of hoping Imani or Bea gets it instead.*
 
 > **On Bea’s phone**  
 > You’re up. Get votes.  
@@ -1377,7 +1377,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Kelsey` `Vote Imani` `Pass somebody a note` `Say it to everybody`  
 
-**Bea.** To everybody: “not me. vote kelsey or imani” “ill remember who says yes and doesnt” Quietly to Jonah: “vote imani or kelsey not me. i didnt let you die” Quietly to Ren: “can u vote for me? i need most to get the knife” **[votes for Imani]** *Ugh, me. kind of into it. people keep lying about promising me. Keeps quiet: jonah thinks im on his side. i kind of like that.*
+**Bea.** To everybody: “not me. vote kelsey or imani” “ill remember who says yes and doesnt” Just to Jonah: “vote imani or kelsey not me. i didnt let you die” Just to Ren: “can u vote for me? i need most to get the knife” **[votes for Imani]** *Ugh, me. kind of into it. people keep lying about promising me. Keeps quiet: jonah thinks im on his side. i kind of like that.*
 
 ### Day 9: everybody votes by noon
 
@@ -1403,25 +1403,25 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Kelsey` `Promise Imani` `Promise Bea` `Vote Kelsey` `Vote Imani` `Vote Bea` `Pass somebody a note`  
 
-**Caleb.** Quietly to Kelsey: “Kels. I got you. you know I got you.” **[votes for Kelsey, says “I got you” to Kelsey]** *Kinda sore still. Kels being all sweet in the chat gets me. Thumbing phone on the couch, watching for Kelsey to answer. Keeps quiet: I want her to notice I’m still on her side.*
+**Caleb.** Just to Kelsey: “Kels. I got you. you know I got you.” **[votes for Kelsey, says “I got you” to Kelsey]** *Kinda sore still. Kels being all sweet in the chat gets me. Thumbing phone on the couch, watching for Kelsey to answer. Keeps quiet: I want her to notice I’m still on her side.*
 
 **Priya.** To everybody: “Point of order: it says promise as many as you like. So I am.” **[votes for Kelsey, says “I got you” to Kelsey and Imani and Bea]** *A bit sore still at Kelsey for cutting me, but I don’t want her cut. Rereading the card, tapping all three promise buttons, then voting. Keeps quiet: I’m promising all three, which technically is allowed.*
 
-**Ren.** Quietly to Imani: “ok you’ve got me. go beat dom at something” **[votes for Imani, says “I got you” to Imani]** *Lunch break, mildly amused. Caleb’s gone and that stings a little. Nadia too. Eating at my desk, thumb over the buttons. Keeps quiet: Bothered that Nadia broke a promise to Caleb.*
+**Ren.** Just to Imani: “ok you’ve got me. go beat dom at something” **[votes for Imani, says “I got you” to Imani]** *Lunch break, mildly amused. Caleb’s gone and that stings a little. Nadia too. Eating at my desk, thumb over the buttons. Keeps quiet: Bothered that Nadia broke a promise to Caleb.*
 
 **Dom.** “‘Vote for me, I’m pregnant.’ Babe. That’s my move, I did half of that.” To everybody: “objection. SHE’S pregnant?? with MY baby?? voting imani. put that on my tombstone, its right there” **[votes for Imani, says “I got you” to Imani and Bea and Kelsey]** *Tickled. my wife is playing the baby card.*
 
-**Mina.** Quietly to Kelsey: “I’m good! Sorry your name got pulled 😬 I’ve got you if you want it, or not, truly either way?” **[votes for Kelsey, says “I got you” to Kelsey]** *A bit nervous. Kelsey asked how I am, that’s nice. Don’t want anyone mad. Keeps quiet: Bea’s “I’ll remember” makes me nervous.*
+**Mina.** Just to Kelsey: “I’m good! Sorry your name got pulled 😬 I’ve got you if you want it, or not, truly either way?” **[votes for Kelsey, says “I got you” to Kelsey]** *A bit nervous. Kelsey asked how I am, that’s nice. Don’t want anyone mad. Keeps quiet: Bea’s “I’ll remember” makes me nervous.*
 
 **Ty.** To everybody: “yooo congrats imani” **[votes for Imani, says “I got you” to Imani]** *Yooo Imani’s pregnant?? happy for her. kinda sleepy. Thumbing phone in bed, tapping Imani.*
 
-**Jonah.** To everybody: “I literally called it” Quietly to Bea: “u didnt let me die?? trust i had it handled. fine ur good” **[votes for Kelsey, says “I got you” to Bea]** *Relieved Tasha cut Caleb not me. kinda bummed for Caleb. Bea is annoying. Thumbing through phone, 19 percent, skimming. Keeps quiet: Bea might’ve actually saved me.*
+**Jonah.** To everybody: “I literally called it” Just to Bea: “u didnt let me die?? trust i had it handled. fine ur good” **[votes for Kelsey, says “I got you” to Bea]** *Relieved Tasha cut Caleb not me. kinda bummed for Caleb. Bea is annoying. Thumbing through phone, 19 percent, skimming. Keeps quiet: Bea might’ve actually saved me.*
 
-**Greg.** To everybody: “Love the energy team!! Tough one today 🙌” Quietly to Imani: “Imani congrats!! Had no idea. You’ve got my vote, not as anybody’s boss, just as Greg 👊” **[votes for Imani, says “I got you” to Imani]** *Put on the spot. Pregnant? Well, team, that settles it. Thumbing Imani’s buttons at the bar, half watching the taps.*
+**Greg.** To everybody: “Love the energy team!! Tough one today 🙌” Just to Imani: “Imani congrats!! Had no idea. You’ve got my vote, not as anybody’s boss, just as Greg 👊” **[votes for Imani, says “I got you” to Imani]** *Put on the spot. Pregnant? Well, team, that settles it. Thumbing Imani’s buttons at the bar, half watching the taps.*
 
-**Simone.** Quietly to Bea: “okay you’re remembering who says yes so: yes. you’ve got me. who are you cutting if you get it?” **[votes for Bea, says “I got you” to Kelsey and Imani and Bea]** *Locked in. This is a jury moment and I still remember who stiffed me. Keeps quiet: I told Lorna to get Bea cut, and I’m still promising all three.*
+**Simone.** Just to Bea: “okay you’re remembering who says yes so: yes. you’ve got me. who are you cutting if you get it?” **[votes for Bea, says “I got you” to Kelsey and Imani and Bea]** *Locked in. This is a jury moment and I still remember who stiffed me. Keeps quiet: I told Lorna to get Bea cut, and I’m still promising all three.*
 
-**Lorna.** To everybody: “well imani if youre pregnant congrats. voice to text so forgive the spelling” Quietly to Bea: “just parked. you got my vote cuz. dont make me regret it” **[votes for Bea, says “I got you” to Bea]** *Parked, tired, mildly amused. Ty says I get a ham. Keeps quiet: Still a little sore Bea voted against me after promising.*
+**Lorna.** To everybody: “well imani if youre pregnant congrats. voice to text so forgive the spelling” Just to Bea: “just parked. you got my vote cuz. dont make me regret it” **[votes for Bea, says “I got you” to Bea]** *Parked, tired, mildly amused. Ty says I get a ham. Keeps quiet: Still a little sore Bea voted against me after promising.*
 
 **Wes**: didn’t open it.
 
@@ -1442,7 +1442,7 @@ The same twenty in a group chat.
 > 5 people promised you their vote. You got 6.  
 > `Write to Imani` `Beg for me` `Say something nice for me`  
 
-**Bea.** To everybody: “prove it” Quietly to Imani: “wait are you actually pregnant. also cut kelsey, she literally said she doesnt mind” *Ok imani pregnant?? that’s crazy. need her to cut kelsey not me. Keeps quiet: kind of want to know if the adults already knew about the baby.*
+**Bea.** To everybody: “prove it” Just to Imani: “wait are you actually pregnant. also cut kelsey, she literally said she doesnt mind” *Ok imani pregnant?? that’s crazy. need her to cut kelsey not me. Keeps quiet: kind of want to know if the adults already knew about the baby.*
 
 > **On Theo’s phone**  
 > Kelsey or Bea?  
@@ -1457,11 +1457,11 @@ The same twenty in a group chat.
 > Tell them the truth. Or tell them something else.  
 > `Pass somebody a note` `Stir it up for me`  
 
-**Hollis.** To everybody: “congradulations Imani” Quietly to Imani: “Imani its Hollis. Congratulations if thats a real baby. Go easy on Bea would you, she asks about my stories” *A little sorry for Bea. Wondering who voted for who. Beer’s kicking in. Squinting at phone, thumb-typing slow to Imani.*
+**Hollis.** To everybody: “congradulations Imani” Just to Imani: “Imani its Hollis. Congratulations if thats a real baby. Go easy on Bea would you, she asks about my stories” *A little sorry for Bea. Wondering who voted for who. Beer’s kicking in. Squinting at phone, thumb-typing slow to Imani.*
 
-**Lorna.** To everybody: “just parked. imani is PREGNANT?? congrats hon. voice to text so forgive the spelling” Quietly to Bea: “I voted you like I said. hope she keeps you kid” *Kind of tickled. Something to check on, and I know stuff. Keeps quiet: I can see how everybody really voted, and Jonah broke his promise to Bea.*
+**Lorna.** To everybody: “just parked. imani is PREGNANT?? congrats hon. voice to text so forgive the spelling” Just to Bea: “I voted you like I said. hope she keeps you kid” *Kind of tickled. Something to check on, and I know stuff. Keeps quiet: I can see how everybody really voted, and Jonah broke his promise to Bea.*
 
-**Priya.** To everybody: “congrats imani. is it a real one” Quietly to Imani: “Point of order, I did promise you and voted Kelsey. But Bea voted for you and Kelsey did too. Please don’t cut Kelsey.” *Focused, a bit smug I get a say. Still sore Kelsey cut me, but protective. Rereading the vote list twice, then typing a note to Imani. Keeps quiet: I broke my own promise to Imani and Bea, and she can probably see it matters.*
+**Priya.** To everybody: “congrats imani. is it a real one” Just to Imani: “Point of order, I did promise you and voted Kelsey. But Bea voted for you and Kelsey did too. Please don’t cut Kelsey.” *Focused, a bit smug I get a say. Still sore Kelsey cut me, but protective. Rereading the vote list twice, then typing a note to Imani. Keeps quiet: I broke my own promise to Imani and Bea, and she can probably see it matters.*
 
 ### Day 9: Imani chooses
 
@@ -1491,7 +1491,7 @@ The same twenty in a group chat.
 > You still vote every day. They’re all going to be very nice to you.  
 > `Show them this one`  
 
-**Kelsey.** To everybody: “omg congratulations Imani!! that’s so exciting ❤️” Quietly to Mina: “no don’t be sorry!! I’m totally fine, honestly. are you ok?” *Stomach dropped. Embarrassed. That “heard you didn’t mind” stings. Don’t want to know this. Rereading the list, thumb nowhere near the button, then closing it. Keeps quiet: It hurts that people lied to me. I don’t want to show anyone.*
+**Kelsey.** To everybody: “omg congratulations Imani!! that’s so exciting ❤️” Just to Mina: “no don’t be sorry!! I’m totally fine, honestly. are you ok?” *Stomach dropped. Embarrassed. That “heard you didn’t mind” stings. Don’t want to know this. Rereading the list, thumb nowhere near the button, then closing it. Keeps quiet: It hurts that people lied to me. I don’t want to show anyone.*
 
 ### Day 9, Tuesday, 2 PM
 
@@ -1522,7 +1522,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Ren` `Vote Greg` `Pass somebody a note` `Say it to everybody`  
 
-**Bea.** To everybody: “vote me. i wont forget it” Quietly to Jonah: “vote greg. i need it before noon” Quietly to Lorna: “thank u. can u vote me again” **[votes for Greg]** *Ok im actually in it. kind of nervous, kind of hyped. Keeps quiet: Jonah thinks I vote for him. I need his vote now.*
+**Bea.** To everybody: “vote me. i wont forget it” Just to Jonah: “vote greg. i need it before noon” Just to Lorna: “thank u. can u vote me again” **[votes for Greg]** *Ok im actually in it. kind of nervous, kind of hyped. Keeps quiet: Jonah thinks I vote for him. I need his vote now.*
 
 > **On Greg’s phone**  
 > You’re up. Get votes.  
@@ -1532,7 +1532,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Ren` `Vote Bea` `Pass somebody a note` `Say it to everybody`  
 
-**Greg.** “Team, I’m up! I need votes. Love the energy.” To everybody: “Team!! Greg here. I’m up. Not as anybody’s boss, just as Greg, I’d love your vote. No hard feelings either way! Congrats Imani!!” Quietly to Theo: “Theo, not as your boss, just as Greg. I’m up with Ren and Bea. Could use your vote bud. No pressure!” **[votes for Ren]** *Oh, I’m up. Kind of excited, kind of nervous. I want them to like me. Thumbing my giant phone behind the bar, notifications everywhere. Keeps quiet: I’m a little worried nobody will pick me again.*
+**Greg.** “Team, I’m up! I need votes. Love the energy.” To everybody: “Team!! Greg here. I’m up. Not as anybody’s boss, just as Greg, I’d love your vote. No hard feelings either way! Congrats Imani!!” Just to Theo: “Theo, not as your boss, just as Greg. I’m up with Ren and Bea. Could use your vote bud. No pressure!” **[votes for Ren]** *Oh, I’m up. Kind of excited, kind of nervous. I want them to like me. Thumbing my giant phone behind the bar, notifications everywhere. Keeps quiet: I’m a little worried nobody will pick me again.*
 
 > **On Ren’s phone**  
 > You’re up. Get votes.  
@@ -1542,7 +1542,7 @@ The same twenty in a group chat.
 > Your own vote is secret. You can’t vote for yourself.  
 > `Vote Greg` `Vote Bea` `Pass somebody a note` `Say it to everybody`  
 
-**Ren.** To everybody: “so it’s me. I’d like your vote. noon tomorrow. I’ll remember who was nice” Quietly to Tasha: “I’m up. me, Greg, Bea. vote me? closes noon” Quietly to Nadia: “your turn. I picked you. vote me by noon” **[votes for Greg]** *Alert. It’s my name up there. I want this one. Keeps quiet: How badly I want to win, and want Theo to see.*
+**Ren.** To everybody: “so it’s me. I’d like your vote. noon tomorrow. I’ll remember who was nice” Just to Tasha: “I’m up. me, Greg, Bea. vote me? closes noon” Just to Nadia: “your turn. I picked you. vote me by noon” **[votes for Greg]** *Alert. It’s my name up there. I want this one. Keeps quiet: How badly I want to win, and want Theo to see.*
 
 ### Day 10: everybody votes by noon
 
@@ -1566,27 +1566,27 @@ The same twenty in a group chat.
 > Only the dead can see how you vote.  
 > `Promise Ren` `Promise Greg` `Promise Bea` `Vote Ren` `Vote Greg` `Vote Bea` `Pass somebody a note`  
 
-**Theo.** “okay okay okay. so you want the knife, huh.” Quietly to Greg: “Hey Greg, saw this. Good luck bud! I gotta stick with home on this one, Ren would kill me lol” **[votes for Ren, says “I got you” to Ren]** *Little stuck. Greg signs my check. Ren’s Ren. Reading phone, thumbing a reply to Greg. Keeps quiet: Kind of nervous telling Greg no.*
+**Theo.** “okay okay okay. so you want the knife, huh.” Just to Greg: “Hey Greg, saw this. Good luck bud! I gotta stick with home on this one, Ren would kill me lol” **[votes for Ren, says “I got you” to Ren]** *Little stuck. Greg signs my check. Ren’s Ren. Reading phone, thumbing a reply to Greg. Keeps quiet: Kind of nervous telling Greg no.*
 
-**Tasha.** Quietly to Ren: “girl you already know. got you 💪” **[votes for Ren, says “I got you” to Ren]** *Torn-free. Ren’s my girl. Glad nobody’s after me today. Thumbing Ren’s note, tapping vote, watching battery.*
+**Tasha.** Just to Ren: “girl you already know. got you 💪” **[votes for Ren, says “I got you” to Ren]** *Torn-free. Ren’s my girl. Glad nobody’s after me today. Thumbing Ren’s note, tapping vote, watching battery.*
 
-**Mina.** To everybody: “congrats Imani!!” Quietly to Kelsey: “I’m ok! just sorry you’re out. see you at school?” **[votes for Greg, says “I got you” to Greg]** *A bit guilty about Kelsey. Also kind of pleased to still be asked. Keeps quiet: I don’t really know Ren, Greg or Bea. Just picking the nicest.*
+**Mina.** To everybody: “congrats Imani!!” Just to Kelsey: “I’m ok! just sorry you’re out. see you at school?” **[votes for Greg, says “I got you” to Greg]** *A bit guilty about Kelsey. Also kind of pleased to still be asked. Keeps quiet: I don’t really know Ren, Greg or Bea. Just picking the nicest.*
 
-**Nadia.** To everybody: “congrats imani. nobody’s dying so I’m having a great time” Quietly to Ren: “yep. you’ve got me. it’s four in the morning and I’m a loyal woman” **[votes for Ren, says “I got you” to Ren]** *Amused, a bit tired, Imani pregnant announcement is killing me. Lying in the break room, thumbing Promise Ren, then Vote Ren.*
+**Nadia.** To everybody: “congrats imani. nobody’s dying so I’m having a great time” Just to Ren: “yep. you’ve got me. it’s four in the morning and I’m a loyal woman” **[votes for Ren, says “I got you” to Ren]** *Amused, a bit tired, Imani pregnant announcement is killing me. Lying in the break room, thumbing Promise Ren, then Vote Ren.*
 
 **Dom.** “Babe. Kelsey put me on blast from the grave. I’m taking a bow.” To everybody: “Kelsey that is slander. I also promised Imani. get your facts right. *bows*” “Ren Greg Bea you ALL have my vote. I would NEVER. today.” **[votes for Ren, says “I got you” to Ren and Greg and Bea]** *Caught, kinda loving it. Kelsey outed me on her way out. On the couch, squinting past the crack, talking into phone. Keeps quiet: Little bit bad about lying to Kelsey.*
 
-**Priya.** To everybody: “Congratulations Imani!! Point of order, it says promise as many as you like.” Quietly to Kelsey: “Are you ok? I know you said you didn’t mind. I minded.” **[votes for Ren, says “I got you” to Ren and Greg and Bea]** *Annoyed at Dom still. Sorry for Kelsey. Thinking about it carefully. Keeps quiet: I’m promising all three. Only the dead see votes, and they’re not them.*
+**Priya.** To everybody: “Congratulations Imani!! Point of order, it says promise as many as you like.” Just to Kelsey: “Are you ok? I know you said you didn’t mind. I minded.” **[votes for Ren, says “I got you” to Ren and Greg and Bea]** *Annoyed at Dom still. Sorry for Kelsey. Thinking about it carefully. Keeps quiet: I’m promising all three. Only the dead see votes, and they’re not them.*
 
 **Gloria.** “Ray, Imani’s having a baby. Six months. Did you know that?” To everybody: “Congratulations Imani!! I will bring a ham. Love Mom” **[votes for Bea, says “I got you” to Bea and Ren]** *Tired, a bit confused, pleased about the baby. Readers on, reading the screen out loud, tapping Bea.*
 
 **Imani.** “Dominic.” **[votes for Ren, says “I got you” to Ren]** *Comfy, a bit pleased. Raised an eyebrow at Dom. Feet up, reading phone, looking over at Dom.*
 
-**Hollis.** To everybody: “congratulations Imani. Dot would of knit you something” Quietly to Bea: “you got my vote Bea. did I ever tell you about the dog on Pruett Street” **[votes for Bea, says “I got you” to Bea]** *Easy. Glad Bea’s up. Little tickled about the baby. Poking at the buttons, squinting, in my chair.*
+**Hollis.** To everybody: “congratulations Imani. Dot would of knit you something” Just to Bea: “you got my vote Bea. did I ever tell you about the dog on Pruett Street” **[votes for Bea, says “I got you” to Bea]** *Easy. Glad Bea’s up. Little tickled about the baby. Poking at the buttons, squinting, in my chair.*
 
-**Simone.** Quietly to Ren: “okay so you have me. I pushed for you last time. if you get it, don’t forget who was nice 👀” **[votes for Ren, says “I got you” to Ren and Greg and Bea]** *Buzzing. Three people need me and I get to see who lies. Keeps quiet: Promising all three. Only the dead will know, and the dead includes Kelsey now.*
+**Simone.** Just to Ren: “okay so you have me. I pushed for you last time. if you get it, don’t forget who was nice 👀” **[votes for Ren, says “I got you” to Ren and Greg and Bea]** *Buzzing. Three people need me and I get to see who lies. Keeps quiet: Promising all three. Only the dead will know, and the dead includes Kelsey now.*
 
-**Lorna.** To everybody: “just parked. congrats imani” Quietly to Bea: “yeah I got you. dont say I never did nothing” **[votes for Bea, says “I got you” to Bea]** *Kinda tickled. They want a dead woman’s vote. Bea’s asking nice. Parked, reading, talking into the phone. Keeps quiet: Bea ditched her promise on me before and I still remember.*
+**Lorna.** To everybody: “just parked. congrats imani” Just to Bea: “yeah I got you. dont say I never did nothing” **[votes for Bea, says “I got you” to Bea]** *Kinda tickled. They want a dead woman’s vote. Bea’s asking nice. Parked, reading, talking into the phone. Keeps quiet: Bea ditched her promise on me before and I still remember.*
 
 **Wes**: didn’t open it.
 
@@ -1616,7 +1616,7 @@ The same twenty in a group chat.
 
 **Imani.** To everybody: “thank you all. Gloria I’m holding you to the ham” *Fine. Feet up, safe, a bit tired. Feet up, thumbing a reply, ignoring the buttons.*
 
-**Tasha.** To everybody: “congrats Imani!! put those feet up” Quietly to Ren: “look at you with the knife 👀 who we cutting, greg or bea?” *Fine, kind of pleased. Ren’s got the knife, I’m safe. Thumbing a quick message under the front desk counter.*
+**Tasha.** To everybody: “congrats Imani!! put those feet up” Just to Ren: “look at you with the knife 👀 who we cutting, greg or bea?” *Fine, kind of pleased. Ren’s got the knife, I’m safe. Thumbing a quick message under the front desk counter.*
 
 > **On Bea’s phone**  
 > Ren has the Knife. Beg.  
@@ -1624,7 +1624,7 @@ The same twenty in a group chat.
 > 6 people promised you their vote. You got 5. Somebody’s lying to you.  
 > `Write to Ren` `Beg for me` `Say something nice for me`  
 
-**Bea.** Quietly to Ren: “ok so dont cut me” Quietly to Ren: “greg said team!! just saying” *Ugh. me or greg. and somebody lied to me. Keeps quiet: i really want ren to pick me over greg.*
+**Bea.** Just to Ren: “ok so dont cut me” Just to Ren: “greg said team!! just saying” *Ugh. me or greg. and somebody lied to me. Keeps quiet: i really want ren to pick me over greg.*
 
 **Lorna.** To everybody: “just parked. congrats Imani!! also Dom I can see your vote hon” *Just parked, a bit lost. Glad there’s news. Caught my own Bea vote sitting there. Parked, reading the phone, talking a message into it. Keeps quiet: Told Bea I’d vote for her and did. Nothing much.*
 
@@ -1636,9 +1636,9 @@ The same twenty in a group chat.
 > 4 people promised you their vote. You got 5.  
 > `Write to Ren` `Beg for me` `Say something nice for me`  
 
-**Greg.** To everybody: “Congrats Imani!!! Love the energy team” Quietly to Ren: “Ren!! Not as anybody’s boss, just as Greg. I’d love to stick around, I’m having a blast with this team. Keep me? 🙏” *Pumped people promised me votes, kinda stung by Theo. Nervous Ren cuts me. Thumb-typing to Ren at the bar, notifications dropping over it. Keeps quiet: Theo not voting for me actually bugged me.*
+**Greg.** To everybody: “Congrats Imani!!! Love the energy team” Just to Ren: “Ren!! Not as anybody’s boss, just as Greg. I’d love to stick around, I’m having a blast with this team. Keep me? 🙏” *Pumped people promised me votes, kinda stung by Theo. Nervous Ren cuts me. Thumb-typing to Ren at the bar, notifications dropping over it. Keeps quiet: Theo not voting for me actually bugged me.*
 
-**Kelsey.** To everybody: “congratulations Imani!! ❤️” Quietly to Priya: “sorry!! I’m ok, honestly. I don’t want you to feel bad about it” Quietly to Mina: “yes see you at school! I’m really ok, are you? ❤️” *Glad I’m out of it, but bad for Greg and Bea. Priya minding worries me. Reading notes, typing replies, hearting the congrats.*
+**Kelsey.** To everybody: “congratulations Imani!! ❤️” Just to Priya: “sorry!! I’m ok, honestly. I don’t want you to feel bad about it” Just to Mina: “yes see you at school! I’m really ok, are you? ❤️” *Glad I’m out of it, but bad for Greg and Bea. Priya minding worries me. Reading notes, typing replies, hearting the congrats.*
 
 ### Day 10: Ren chooses
 
@@ -1649,7 +1649,7 @@ The same twenty in a group chat.
 > Fall asleep and the raccoon does it. He might cut you.  
 > `Cut Greg` `Cut Bea`  
 
-**Ren.** To everybody: “sorry greg. cute message though” Quietly to Tasha: “greg. bea asked nicer lol” **[cuts Greg]** *Pleased. Ten votes. Wish Theo had said something. Keeps quiet: Checking whether Theo noticed I got ten.*
+**Ren.** To everybody: “sorry greg. cute message though” Just to Tasha: “greg. bea asked nicer lol” **[cuts Greg]** *Pleased. Ten votes. Wish Theo had said something. Keeps quiet: Checking whether Theo noticed I got ten.*
 
 ### Day 10, 8 PM: Greg finds out
 
@@ -1694,7 +1694,7 @@ The same twenty in a group chat.
 > Two minutes.  
 > `Vote Tasha` `Vote Imani`  
 
-**Jonah.** To everybody: “finale lets gooo. i literally called it. vote jonah” Quietly to Dom: “bro im in the final 7. im up. trust” **[votes for Tasha]** *Hyped, im in the finale and apparently im up. Keeps quiet: not totally sure what im up for. also 19 percent.*
+**Jonah.** To everybody: “finale lets gooo. i literally called it. vote jonah” Just to Dom: “bro im in the final 7. im up. trust” **[votes for Tasha]** *Hyped, im in the finale and apparently im up. Keeps quiet: not totally sure what im up for. also 19 percent.*
 
 > **On Theo, Kelsey, Ren, Caleb, Nadia, Dom, Mina, Priya, Gloria, Bea, Lorna, Greg and Simone’s phones**  
 > Who gets the Knife?  
@@ -1706,7 +1706,7 @@ The same twenty in a group chat.
 
 **Kelsey.** To everybody: “congrats Imani!! ❤️” **[votes for Tasha, says “I got you” to Tasha]** *A bit nervous. Don’t want to pick against anyone. Saw Caleb’s vote. Reading the names, thumb hovering, then tapping Tasha. Keeps quiet: Still a little stung that Imani cut me.*
 
-**Ren.** “finale. half an hour. don’t talk to me.” Quietly to Tasha: “you’re my vote. don’t make it weird” **[votes for Tasha, says “I got you” to Tasha]** *Awake, counting. a little wound up that I’m still in. Keeps quiet: I want Theo to see me get to the end.*
+**Ren.** “finale. half an hour. don’t talk to me.” Just to Tasha: “you’re my vote. don’t make it weird” **[votes for Tasha, says “I got you” to Tasha]** *Awake, counting. a little wound up that I’m still in. Keeps quiet: I want Theo to see me get to the end.*
 
 **Caleb.** To everybody: “jonah I got you 🔥” **[votes for Jonah, says “I got you” to Jonah and Imani]** *Kind of into it. Still sore nobody came through for me. Thumb over the buttons, on the couch after work. Keeps quiet: Wish Kelsey had cared whether I stayed in.*
 
@@ -1714,9 +1714,9 @@ The same twenty in a group chat.
 
 **Dom.** “objection. my own wife is running on MY baby” To everybody: “I am voting for my pregnant wife. and also Jonah. and Tasha. put that on my tombstone” **[votes for Imani, says “I got you” to Tasha and Imani and Jonah]** *Buzzed, loving it, proud of my wife.*
 
-**Mina.** To everybody: “congrats Imani!! 🎉” Quietly to Kelsey: “I’m good! wait is it weird if I vote for the pregnant one” **[votes for Imani, says “I got you” to Imani]** *Nervous, a bit left out of the jokes, glad Kelsey wrote back. Keeps quiet: I don’t really know what the Knife does.*
+**Mina.** To everybody: “congrats Imani!! 🎉” Just to Kelsey: “I’m good! wait is it weird if I vote for the pregnant one” **[votes for Imani, says “I got you” to Imani]** *Nervous, a bit left out of the jokes, glad Kelsey wrote back. Keeps quiet: I don’t really know what the Knife does.*
 
-**Priya.** “Point of order, I never said I wasn’t voting Ren.” To everybody: “For the record, it says ‘promise as many as you like.’” Quietly to Kelsey: “You don’t need to be sorry. It’s allowed. Are you actually ok?” **[votes for Imani, says “I got you” to Tasha and Imani and Jonah]** *A bit stung at being called out by Greg. Still focused. Keeps quiet: Greg’s post about me bothers more than I’d say.*
+**Priya.** “Point of order, I never said I wasn’t voting Ren.” To everybody: “For the record, it says ‘promise as many as you like.’” Just to Kelsey: “You don’t need to be sorry. It’s allowed. Are you actually ok?” **[votes for Imani, says “I got you” to Tasha and Imani and Jonah]** *A bit stung at being called out by Greg. Still focused. Keeps quiet: Greg’s post about me bothers more than I’d say.*
 
 **Gloria.** “Ray, where are my glasses. It’s the finals.” To everybody: “GO JONAH. Get a haircut. Love Mom” **[votes for Jonah, says “I got you” to Jonah and Imani]** *Excited, a little sleepy. My boy wants it. Squinting through readers, reading the buttons out loud.*
 
@@ -1751,7 +1751,7 @@ The same twenty in a group chat.
 > Two minutes.  
 > `Vote Theo` `Vote Ren`  
 
-**Nadia.** To everybody: “nobody’s dying so I’m having a great time. vote ren, she’s seen me at my worst and should be punished for it” Quietly to Ren: “I’m not mad, I’m prioritizing. love you. voting Theo” **[votes for Theo]** *Wired, delighted, a little oh no it’s me. Keeps quiet: my own vote is Theo, not Ren.*
+**Nadia.** To everybody: “nobody’s dying so I’m having a great time. vote ren, she’s seen me at my worst and should be punished for it” Just to Ren: “I’m not mad, I’m prioritizing. love you. voting Theo” **[votes for Theo]** *Wired, delighted, a little oh no it’s me. Keeps quiet: my own vote is Theo, not Ren.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -1771,7 +1771,7 @@ The same twenty in a group chat.
 
 **Dom.** “Theo says vote Ren or him. Babe. I’m a ghost with a knife.” To everybody: “THE RACCOON?? put that on my tombstone. theo i got you. ren i got you. nadia i dont know you” **[votes for Theo, says “I got you” to Theo and Ren and Nadia]** *Buzzed, hyped, dead and loving the power. Bit torn. Keeps quiet: I don’t really want Theo cut.*
 
-**Jonah.** To everybody: “THE RACCOON 💀 i literally called it” “theo got my vote trust” Quietly to Theo: “i got u bro. trust” **[votes for Theo, says “I got you” to Theo]** *Relieved im not up, hyped, kinda stuck between my brother and whoever. Keeps quiet: thought i was the one getting cut tonight, didnt read the screen.*
+**Jonah.** To everybody: “THE RACCOON 💀 i literally called it” “theo got my vote trust” Just to Theo: “i got u bro. trust” **[votes for Theo, says “I got you” to Theo]** *Relieved im not up, hyped, kinda stuck between my brother and whoever. Keeps quiet: thought i was the one getting cut tonight, didnt read the screen.*
 
 **Priya.** “Point of order, Theo just asked people to vote for someone else and also himself.” To everybody: “It says promise as many as you like. So I am.” **[votes for Ren, says “I got you” to Theo and Nadia and Ren]** *Amused, a bit keyed up. Dead but my vote still counts.*
 
@@ -1779,9 +1779,9 @@ The same twenty in a group chat.
 
 **Gloria.** “Ray, where are my glasses. Theo’s up for the knife.” To everybody: “THEO I voted for you honey. Be nice to your brother. Love Mom” **[votes for Theo, says “I got you” to Theo and Ren]** *Excited, a little mixed up. Wish my kids were all here in one room. Squinting at big letters, reading them out, poking buttons. Keeps quiet: Promising Ren too, because of the wedding.*
 
-**Caleb.** To everybody: “THEO my guy” Quietly to Theo: “I got you. you know I got you.” **[votes for Theo, says “I got you” to Theo]** *Kind of into it. Theo’s up, I owe him. Thumbing the buttons, then texting Theo. Keeps quiet: Wondering if Kelsey’s watching what I do.*
+**Caleb.** To everybody: “THEO my guy” Just to Theo: “I got you. you know I got you.” **[votes for Theo, says “I got you” to Theo]** *Kind of into it. Theo’s up, I owe him. Thumbing the buttons, then texting Theo. Keeps quiet: Wondering if Kelsey’s watching what I do.*
 
-**Kelsey.** To everybody: “good luck everyone 💛” Quietly to Priya: “im ok!! promise. sorry. thank you for asking” **[votes for Theo, says “I got you” to Theo]** *Torn and a bit sick. I don’t want to pick anyone. Keeps quiet: Ren froze Caleb out for me and I don’t want her hurt.*
+**Kelsey.** To everybody: “good luck everyone 💛” Just to Priya: “im ok!! promise. sorry. thank you for asking” **[votes for Theo, says “I got you” to Theo]** *Torn and a bit sick. I don’t want to pick anyone. Keeps quiet: Ren froze Caleb out for me and I don’t want her hurt.*
 
 **Bea.** To everybody: “that’s crazy” **[votes for Ren, says “I got you” to Theo]** *Kind of into it. jonah lost the knife lol. Keeps quiet: told theo nothing, voting him anyway if ren asks.*
 
@@ -1895,7 +1895,7 @@ The same twenty in a group chat.
 > Bea has to cut you or Imani. One minute.  
 > `Say something nice for me`  
 
-**Jonah.** “bro. BEA has the knife” To everybody: “BEA. mom said be nice. thats both ways 🙏” Quietly to Bea: “bea cmon. cut imani. im your brother. ill give you half my next tips” *Heart going, hyped, kinda scared Bea’s holding it. Keeps quiet: I’m actually nervous she cuts me just to beat me.*
+**Jonah.** “bro. BEA has the knife” To everybody: “BEA. mom said be nice. thats both ways 🙏” Just to Bea: “bea cmon. cut imani. im your brother. ill give you half my next tips” *Heart going, hyped, kinda scared Bea’s holding it. Keeps quiet: I’m actually nervous she cuts me just to beat me.*
 
 > **On Bea’s phone**  
 > You’ve got the Knife.  
@@ -1935,7 +1935,7 @@ The same twenty in a group chat.
 > Two minutes.  
 > `Vote Imani` `Vote Theo`  
 
-**Ren.** “Theo. Look at me. Who are you voting for?” To everybody: “six months pregnant and still cutting people. cute. i’d like the knife please, i’ve been very nice” Quietly to Theo: “vote imani with me. please” **[votes for Imani]** *Heart going. So close. I want this, and I want him to see it. Keeps quiet: How badly I want to beat him too.*
+**Ren.** “Theo. Look at me. Who are you voting for?” To everybody: “six months pregnant and still cutting people. cute. i’d like the knife please, i’ve been very nice” Just to Theo: “vote imani with me. please” **[votes for Imani]** *Heart going. So close. I want this, and I want him to see it. Keeps quiet: How badly I want to beat him too.*
 
 > **On Theo’s phone**  
 > You’re up. Get votes.  
@@ -2059,9 +2059,9 @@ The same twenty in a group chat.
 
 **Kelsey.** To everybody: “good luck you guys ❤️” **[votes for Theo, says “I got you” to Theo]** *Tense, bad for Imani and for whoever loses. Reading the messages twice, thumb hovering over Theo. Keeps quiet: I don’t really want to pick against anyone.*
 
-**Caleb.** To everybody: “THEO. all day 🔪” Quietly to Theo: “I got you bro. you know I got you.” **[votes for Theo, says “I got you” to Theo]** *A bit hyped. Want Theo to win, kind of wondering if Kels is watching. Thumb on Promise Theo, then Vote Theo.*
+**Caleb.** To everybody: “THEO. all day 🔪” Just to Theo: “I got you bro. you know I got you.” **[votes for Theo, says “I got you” to Theo]** *A bit hyped. Want Theo to win, kind of wondering if Kels is watching. Thumb on Promise Theo, then Vote Theo.*
 
-**Tasha.** To everybody: “REN. the knife please and thank you 💅” Quietly to Ren: “you know I got you. look at me. voted.” **[votes for Ren, says “I got you” to Ren]** *Into it. Ren better get this. Kind of loving being asked.*
+**Tasha.** To everybody: “REN. the knife please and thank you 💅” Just to Ren: “you know I got you. look at me. voted.” **[votes for Ren, says “I got you” to Ren]** *Into it. Ren better get this. Kind of loving being asked.*
 
 **Priya.** “Wes. It’s Theo, Ren or Bea. You get one vote, promises don’t count.” To everybody: “Point of order: it says promise as many as you like. So nobody get upset.” **[votes for Ren, says “I got you” to Theo and Ren and Bea]** *Focused. A bit smug that I can see every vote. Ren is good. Keeps quiet: I’m promising more people than I’m voting for, which is allowed.*
 
@@ -2149,7 +2149,7 @@ The same twenty in a group chat.
 
 **Kelsey.** To everybody: “you both did so good ❤️” **[votes for Ren, says “I got you” to Ren]** *Nervous. Ren’s watching and Greg’s being loud. I don’t want either one hurt. Keeps quiet: I’d rather not pick at all. Ren froze Caleb out for me.*
 
-**Tasha.** To everybody: “REN. that’s it that’s the post 🔪” Quietly to Ren: “got you. obviously. look at me, obviously” **[votes for Ren, says “I got you” to Ren]** *Buzzed, this is my moment. Ren’s my girl. Little annoyed at Theo’s whole charm thing.*
+**Tasha.** To everybody: “REN. that’s it that’s the post 🔪” Just to Ren: “got you. obviously. look at me, obviously” **[votes for Ren, says “I got you” to Ren]** *Buzzed, this is my moment. Ren’s my girl. Little annoyed at Theo’s whole charm thing.*
 
 **Mina.** To everybody: “good luck you two!! this was really fun, thanks for having me” **[votes for Theo, says “I got you” to Theo]** *Nervous and a bit touched. Don’t want anyone mad at me. Keeps quiet: I’m voting Theo mostly because he’s the one who invited me.*
 
@@ -2157,7 +2157,7 @@ The same twenty in a group chat.
 
 **Jonah.** “bro theo’s got this. trust.” To everybody: “I literally called it. theo 🔪” **[votes for Theo, says “I got you” to Theo]** *Hyped my brother’s in it, little sister snitching on mom is funny. Keeps quiet: Ren kind of scares me, don’t want her seeing I voted against her.*
 
-**Nadia.** To everybody: “nobody’s dying, so I’m having a great time” Quietly to Ren: “yep. i got you. also i can see everything and it’s a crime scene” **[votes for Ren, says “I got you” to Ren]** *Entertained, a bit wired, on shift. Ren’s “please, babe” got me. Thumbing the phone at the nurses’ station.*
+**Nadia.** To everybody: “nobody’s dying, so I’m having a great time” Just to Ren: “yep. i got you. also i can see everything and it’s a crime scene” **[votes for Ren, says “I got you” to Ren]** *Entertained, a bit wired, on shift. Ren’s “please, babe” got me. Thumbing the phone at the nurses’ station.*
 
 **Bea.** To everybody: “prove it” **[votes for Ren, says “I got you” to Theo and Ren]** *Kinda stung theo cut me. but i get to decide, which is good. Keeps quiet: it actually hurt that theo kept ren over me.*
 
@@ -2169,7 +2169,7 @@ The same twenty in a group chat.
 
 **Greg.** To everybody: “Love the energy team!! Ren, no hard feelings, truly. Proud of you both 👏 LETS GO THEO” **[votes for Theo, says “I got you” to Theo]** *Touched Ren mentioned me. But Theo’s my guy. Excited. Thumbing Vote Theo behind the bar, notifications piling up. Keeps quiet: Ren’s “greg that includes you” got to me a little.*
 
-**Simone.** To everybody: “okay this is the best finale I’ve ever been dead for. Theo that Bea cut is a RESUME MOVE” Quietly to Ren: “okay so in my confessional I’d say this was always you. you got my vote 🔪” **[votes for Ren, says “I got you” to Theo and Ren]** *Buzzing. This is my moment and I’m eating it up. Keeps quiet: I voted Ren last round after promising Theo too. Also promising Theo now.*
+**Simone.** To everybody: “okay this is the best finale I’ve ever been dead for. Theo that Bea cut is a RESUME MOVE” Just to Ren: “okay so in my confessional I’d say this was always you. you got my vote 🔪” **[votes for Ren, says “I got you” to Theo and Ren]** *Buzzing. This is my moment and I’m eating it up. Keeps quiet: I voted Ren last round after promising Theo too. Also promising Theo now.*
 
 **Lorna.** To everybody: “good luck yall just parked. sorry bea” **[votes for Theo, says “I got you” to Theo]** *Tickled to get a say, little sorry for Bea.*
 
@@ -2231,7 +2231,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Dom, Nadia, Bea.  
 > `See everything` `Again`  
 
-**Priya.** “It was good. Point of order though, Theo saying ‘yours’ isn’t a vote. But 9 and 9, what does a tie do? Where does it say Ren?” Quietly to Wes: “Thank you for doing this. I know you didn’t really want to. We can go whenever.” *A bit sore. I kept count and still got cut by Kelsey. Scrolling back up, rereading the tie line twice. Keeps quiet: That Dom and Kelsey actually stung, and I opened it 22 times. Best bit: Getting a vote at the end, even dead. Worst bit: Day 6, Dom voting Kelsey and then Kelsey cutting me. Then just watching. Never understood: How a tie gets settled, and whether Theo was allowed to just hand it over. Again? yes, in a few months. What they’d tell somebody: It ended in a tie and Theo just gave it to Ren.*
+**Priya.** “It was good. Point of order though, Theo saying ‘yours’ isn’t a vote. But 9 and 9, what does a tie do? Where does it say Ren?” Just to Wes: “Thank you for doing this. I know you didn’t really want to. We can go whenever.” *A bit sore. I kept count and still got cut by Kelsey. Scrolling back up, rereading the tie line twice. Keeps quiet: That Dom and Kelsey actually stung, and I opened it 22 times. Best bit: Getting a vote at the end, even dead. Worst bit: Day 6, Dom voting Kelsey and then Kelsey cutting me. Then just watching. Never understood: How a tie gets settled, and whether Theo was allowed to just hand it over. Again? yes, in a few months. What they’d tell somebody: It ended in a tie and Theo just gave it to Ren.*
 
 > **On Tasha’s phone**  
 > Ren wins. No hard feelings.  
@@ -2247,7 +2247,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Simone, Dom.  
 > `See everything` `Again`  
 
-**Kelsey.** “it was so good! congrats Ren. and Theo you did amazing, honestly, I was happy just watching” Quietly to Mina: “did you have an ok time?? sorry it got kind of intense, I just don’t want you to feel weird” *Relieved it’s over. A little sting about Simone and Dom, but I don’t want it to show. Thumbing my old phone, rereading the Simone and Dom line. Keeps quiet: That seeing Simone and Dom lied to me hurt more than I’d admit. Best bit: Everybody congratulating Imani. That was just nice. Worst bit: Getting cut by Imani and finding out people who promised me didn’t mean it. Never understood: How the tie worked, the “yours” and “mine” thing. Again? if they made me. What they’d tell somebody: We played this game and my friend Ren won on a tie. Imani’s pregnant!*
+**Kelsey.** “it was so good! congrats Ren. and Theo you did amazing, honestly, I was happy just watching” Just to Mina: “did you have an ok time?? sorry it got kind of intense, I just don’t want you to feel weird” *Relieved it’s over. A little sting about Simone and Dom, but I don’t want it to show. Thumbing my old phone, rereading the Simone and Dom line. Keeps quiet: That seeing Simone and Dom lied to me hurt more than I’d admit. Best bit: Everybody congratulating Imani. That was just nice. Worst bit: Getting cut by Imani and finding out people who promised me didn’t mean it. Never understood: How the tie worked, the “yours” and “mine” thing. Again? if they made me. What they’d tell somebody: We played this game and my friend Ren won on a tie. Imani’s pregnant!*
 
 > **On Caleb’s phone**  
 > Ren wins. No hard feelings.  
@@ -2255,7 +2255,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Dom, Nadia, Simone.  
 > `See everything` `Again`  
 
-**Caleb.** “Real talk? So good. Ren, yours. You earned that, for real. Theo, I had you, you know I had you.” Quietly to Theo: “9-9 bro. you got robbed. i got you sunday” *Kinda flat. My guy lost, on a tie. Wondering if Kelsey’s looking. Thumbing a text to Theo, checking if Kelsey said anything. Keeps quiet: It stung going out, and nobody’s really said anything to me. Wanted Kelsey to. Best bit: Backing Theo on the last night. Felt like I was in it with him. Worst bit: After day 8, just opening it and watching. And the Kelsey knife thing. Never understood: How a tie means Ren wins. Again? yes, in a few months. What they’d tell somebody: Final was a straight tie and somebody’s mom was in there telling people to be nice.*
+**Caleb.** “Real talk? So good. Ren, yours. You earned that, for real. Theo, I had you, you know I had you.” Just to Theo: “9-9 bro. you got robbed. i got you sunday” *Kinda flat. My guy lost, on a tie. Wondering if Kelsey’s looking. Thumbing a text to Theo, checking if Kelsey said anything. Keeps quiet: It stung going out, and nobody’s really said anything to me. Wanted Kelsey to. Best bit: Backing Theo on the last night. Felt like I was in it with him. Worst bit: After day 8, just opening it and watching. And the Kelsey knife thing. Never understood: How a tie means Ren wins. Again? yes, in a few months. What they’d tell somebody: Final was a straight tie and somebody’s mom was in there telling people to be nice.*
 
 > **On Odell’s phone**  
 > Ren wins. No hard feelings.  
@@ -2271,7 +2271,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Nadia, Simone.  
 > `See everything` `Again`  
 
-**Mina.** “that was so fun, thank you for inviting me! congrats Ren. I was nervous voting at the end, no pressure or anything” Quietly to Kelsey: “thanks for getting me in this. also did nadia and simone lie to me?? did I do something” *A bit stung that two people lied to me. Mostly glad I was in it. Keeps quiet: That Nadia and Simone lying bothers me, and I opened it 23 times after mostly being out. Best bit: Kelsey checking on me. Worst bit: Being out on day 2 and just watching, not knowing anybody’s jokes. Never understood: How a 9-9 tie means Ren wins, and what “yours” and “mine” were about. Again? yes, in a few months. What they’d tell somebody: I played this two-week voting game with the work friend’s group and got very smoothly lied to.*
+**Mina.** “that was so fun, thank you for inviting me! congrats Ren. I was nervous voting at the end, no pressure or anything” Just to Kelsey: “thanks for getting me in this. also did nadia and simone lie to me?? did I do something” *A bit stung that two people lied to me. Mostly glad I was in it. Keeps quiet: That Nadia and Simone lying bothers me, and I opened it 23 times after mostly being out. Best bit: Kelsey checking on me. Worst bit: Being out on day 2 and just watching, not knowing anybody’s jokes. Never understood: How a 9-9 tie means Ren wins, and what “yours” and “mine” were about. Again? yes, in a few months. What they’d tell somebody: I played this two-week voting game with the work friend’s group and got very smoothly lied to.*
 
 > **On Jonah’s phone**  
 > Ren wins. No hard feelings.  
@@ -2287,7 +2287,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Dom, Priya, Jonah.  
 > `See everything` `Again`  
 
-**Gloria.** “It was very nice. I liked seeing all three of you in one place, even with the knives. Theo you did so good honey. Congratulations Ren. Love Mom” Quietly to Theo: “You were my winner. Come eat Sunday, bring your brother and sister. Love Mom” *Proud of Theo, a little sore he lost. Glad they’re all talking. Readers on, reading it out loud, thumb-typing slow. Keeps quiet: I wanted Theo to win bad. Half of it I never understood. Best bit: Theo making it to the very end and saying he loved everybody. Worst bit: After I was out on day 3, mostly watching my kids cut each other. Never understood: How a tie means Ren wins. And the 21 votes thing. Again? yes, in a few months. What they’d tell somebody: My Theo tied for first and my baby told on me for voting for him.*
+**Gloria.** “It was very nice. I liked seeing all three of you in one place, even with the knives. Theo you did so good honey. Congratulations Ren. Love Mom” Just to Theo: “You were my winner. Come eat Sunday, bring your brother and sister. Love Mom” *Proud of Theo, a little sore he lost. Glad they’re all talking. Readers on, reading it out loud, thumb-typing slow. Keeps quiet: I wanted Theo to win bad. Half of it I never understood. Best bit: Theo making it to the very end and saying he loved everybody. Worst bit: After I was out on day 3, mostly watching my kids cut each other. Never understood: How a tie means Ren wins. And the 21 votes thing. Again? yes, in a few months. What they’d tell somebody: My Theo tied for first and my baby told on me for voting for him.*
 
 > **On Hollis’s phone**  
 > Ren wins. No hard feelings.  
@@ -2295,7 +2295,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Dom, Priya, Simone.  
 > `See everything` `Again`  
 
-**Hollis.** “Now hold on, a TIE? Dot would’ve cleaned you all out. Good one, Theo. Pie’s on me anyhow.” Quietly to Bea: “Sorry they got you kiddo. I still got that dog on Pruett Street for you.” *Good. A little sorry it’s over. Liked having something at eight. Thumbing the phone at arm’s length, beer in the other hand. Keeps quiet: Didn’t follow most of it. Don’t want the eight o’clocks to stop. Best bit: Bea asking folks to vote her or prove they’re not boring. That girl. Worst bit: Being out the first day. Just watching after that. Never understood: How a tie gets a winner. And what the knife business was. Again? yes, right now. What they’d tell somebody: Told Ray’s boy’s game ended in a dead tie and he still lost.*
+**Hollis.** “Now hold on, a TIE? Dot would’ve cleaned you all out. Good one, Theo. Pie’s on me anyhow.” Just to Bea: “Sorry they got you kiddo. I still got that dog on Pruett Street for you.” *Good. A little sorry it’s over. Liked having something at eight. Thumbing the phone at arm’s length, beer in the other hand. Keeps quiet: Didn’t follow most of it. Don’t want the eight o’clocks to stop. Best bit: Bea asking folks to vote her or prove they’re not boring. That girl. Worst bit: Being out the first day. Just watching after that. Never understood: How a tie gets a winner. And what the knife business was. Again? yes, right now. What they’d tell somebody: Told Ray’s boy’s game ended in a dead tie and he still lost.*
 
 > **On Greg’s phone**  
 > Ren wins. No hard feelings.  
@@ -2311,7 +2311,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Dom, Priya, Caleb, Jonah, Simone, Theo, Mina, Lorna, Gloria.  
 > `See everything` `Again`  
 
-**Bea.** “it was fine. ren won so” “theo you still owe me dinner” Quietly to Jonah: “you literally called it wrong. jonah you’re so easy” *Annoyed theo cut me, then lost anyway. and everyone lied, even mom. Lying on the couch, scrolling who lied to me. Keeps quiet: it actually got me that theo cut me. also i kind of loved it. Best bit: getting the knife and cutting jonah. Worst bit: being up against ren and greg at noon while i was stuck at school. Never understood: how the tie worked. like why ren gets it for saying mine. Again? yes, right now. What they’d tell somebody: my brother cut me on finale night and then lost.*
+**Bea.** “it was fine. ren won so” “theo you still owe me dinner” Just to Jonah: “you literally called it wrong. jonah you’re so easy” *Annoyed theo cut me, then lost anyway. and everyone lied, even mom. Lying on the couch, scrolling who lied to me. Keeps quiet: it actually got me that theo cut me. also i kind of loved it. Best bit: getting the knife and cutting jonah. Worst bit: being up against ren and greg at noon while i was stuck at school. Never understood: how the tie worked. like why ren gets it for saying mine. Again? yes, right now. What they’d tell somebody: my brother cut me on finale night and then lost.*
 
 > **On Nadia’s phone**  
 > Ren wins. No hard feelings.  
@@ -2319,7 +2319,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Greg, Simone, Dom, Priya, Mina.  
 > `See everything` `Again`  
 
-**Nadia.** “so good. I died and still had the best time. nobody’s dying, well, we all did” “Dom. it’s four in the morning and I’m going to think about your lie” Quietly to Ren: “you won!! you really said please babe on the big screen and I’m never letting it go” *Tickled. A tie, on my one vote and everybody else’s. Also Dom, you rat. Thumbing the chat on my phone, grinning. Keeps quiet: Losing the 7 promised votes stung a little, Dom’s especially. Best bit: Ren going “mine. everybody else say yours.” That’s so Ren. Worst bit: Being dead early-ish and just waiting for one vote at the end. Never understood: How a tie goes to whoever says mine. Also what exactly I kept 13 of. Again? yes, in a few months. What they’d tell somebody: My college roommate won a phone murder game because her opponent just said “yours.”*
+**Nadia.** “so good. I died and still had the best time. nobody’s dying, well, we all did” “Dom. it’s four in the morning and I’m going to think about your lie” Just to Ren: “you won!! you really said please babe on the big screen and I’m never letting it go” *Tickled. A tie, on my one vote and everybody else’s. Also Dom, you rat. Thumbing the chat on my phone, grinning. Keeps quiet: Losing the 7 promised votes stung a little, Dom’s especially. Best bit: Ren going “mine. everybody else say yours.” That’s so Ren. Worst bit: Being dead early-ish and just waiting for one vote at the end. Never understood: How a tie goes to whoever says mine. Also what exactly I kept 13 of. Again? yes, in a few months. What they’d tell somebody: My college roommate won a phone murder game because her opponent just said “yours.”*
 
 > **On Ty’s phone**  
 > Ren wins. No hard feelings.  
@@ -2335,7 +2335,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Theo, Nadia, Greg.  
 > `See everything` `Again`  
 
-**Simone.** “okay SO good. I broke that tie in my head like six times. Ren that was a resume move, mine 🔪” Quietly to Ren: “told you. I backed you. next time we’re working together from day one, I have a spreadsheet” *Buzzed, a little smug. Also day 4 still stings. Keeps quiet: Out on day 4 bugs me way more than I’m letting on. Best bit: The 9-9 tie. My vote for Ren actually mattered. Worst bit: Getting out day 4 and just watching and voting for a week. Never understood: How exactly a tie goes to Ren. Did Theo just hand it over? Again? yes, right now. What they’d tell somebody: My manager tied for the win and just went “yours.” Never would I ever.*
+**Simone.** “okay SO good. I broke that tie in my head like six times. Ren that was a resume move, mine 🔪” Just to Ren: “told you. I backed you. next time we’re working together from day one, I have a spreadsheet” *Buzzed, a little smug. Also day 4 still stings. Keeps quiet: Out on day 4 bugs me way more than I’m letting on. Best bit: The 9-9 tie. My vote for Ren actually mattered. Worst bit: Getting out day 4 and just watching and voting for a week. Never understood: How exactly a tie goes to Ren. Did Theo just hand it over? Again? yes, right now. What they’d tell somebody: My manager tied for the win and just went “yours.” Never would I ever.*
 
 > **On Imani’s phone**  
 > Ren wins. No hard feelings.  
@@ -2343,7 +2343,7 @@ The same twenty in a group chat.
 > People who promised you and lied: Nadia, Simone, Priya, Caleb, Gloria, Mina, Bea, Lorna.  
 > `See everything` `Again`  
 
-**Imani.** “mm-hm. it was good. congrats, Ren.” Quietly to Dom: “Dominic.” *Fine. Tired. Still a bit sore at Dom. Glad Ren got it. Feet up on the couch, thumb on the phone. Keeps quiet: I really wanted to beat Dom, and him voting me out still stings. Best bit: Winning the Knife with eight, with Priya and Hollis asking me to spare people. Worst bit: Getting cut right at the end and seeing Dom’s part in it. Never understood: How it was a tie and Ren still won. Again? yes, in a few months. What they’d tell somebody: My husband promised two people and then voted me out anyway.*
+**Imani.** “mm-hm. it was good. congrats, Ren.” Just to Dom: “Dominic.” *Fine. Tired. Still a bit sore at Dom. Glad Ren got it. Feet up on the couch, thumb on the phone. Keeps quiet: I really wanted to beat Dom, and him voting me out still stings. Best bit: Winning the Knife with eight, with Priya and Hollis asking me to spare people. Worst bit: Getting cut right at the end and seeing Dom’s part in it. Never understood: How it was a tie and Ren still won. Again? yes, in a few months. What they’d tell somebody: My husband promised two people and then voted me out anyway.*
 
 > **On Lorna’s phone**  
 > Ren wins. No hard feelings.  

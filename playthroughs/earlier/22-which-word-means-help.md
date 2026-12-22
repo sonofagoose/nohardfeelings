@@ -29,11 +29,11 @@ The sixteen people who read the least.
 
 **Hollis.** “Now hold on, hold on. A knife? Which one of these is the button?” **[picks Jamie]** *A bit lost, but glad to be here. Beer’s good. Squinting at phone, holding beer, thumbing the Jamie button.*
 
-**Ty.** “yooo I got a knife thing” Quietly to Jamie: “I got you” **[picks Jamie]** *Yooo fun, little lost.*
+**Ty.** “yooo I got a knife thing” Just to Jamie: “I got you” **[picks Jamie]** *Yooo fun, little lost.*
 
 **Gloria.** “‘Give one of them the Knife.’ The knife? Oh, Jamie says pick me, I’m nice.” **[picks Jamie]** *Confused, a little amused. Where are my glasses.*
 
-**Caleb.** “Jamie, I got you. you know I got you.” Quietly to Alex: “I got you” **[picks Jamie]** *Fine, kinda buzzed. Like that people need something from me. Grinning at Jamie, thumbing the buttons. Keeps quiet: Told more than one of them I got them.*
+**Caleb.** “Jamie, I got you. you know I got you.” Just to Alex: “I got you” **[picks Jamie]** *Fine, kinda buzzed. Like that people need something from me. Grinning at Jamie, thumbing the buttons. Keeps quiet: Told more than one of them I got them.*
 
 **Marisol.** “Knife? Okay. Nice, huh? I see you.” **[picks Jamie]** *A little lost, but okay. Jamie makes me smile.*
 
@@ -71,7 +71,7 @@ The sixteen people who read the least.
 
 **Fern.** “okay wait, save them from what? what did the raccoon do” **[picks Jamie]** *Lost, a bit cheerful, wish I’d heard the start. Squinting at the old iPad, thumb over Jamie.*
 
-**Caleb.** “I got you, Jamie. you know I got you.” Quietly to Alex: “I got you” Quietly to Morgan: “I got you” **[picks Jamie]** *Kinda amused. Don’t really get it yet. Tapping the buttons, glancing up at Jamie. Keeps quiet: Told all three I got them.*
+**Caleb.** “I got you, Jamie. you know I got you.” Just to Alex: “I got you” Just to Morgan: “I got you” **[picks Jamie]** *Kinda amused. Don’t really get it yet. Tapping the buttons, glancing up at Jamie. Keeps quiet: Told all three I got them.*
 
 **Marisol.** “Okay, Jamie. I see you.” **[picks Jamie]** *A bit lost. Jamie is funny. Okay, I play.*
 
@@ -87,7 +87,7 @@ The sixteen people who read the least.
 
 **Kelsey.** “Oh no, I only get one? Sorry, you’re all nice.” **[picks Jamie]** *A bit nervous. I don’t want two people thinking I didn’t pick them.*
 
-**Nadia.** “nobody’s dying, so I’m having a great time. I got you, Jamie.” Quietly to Jamie: “I got you” **[picks Jamie]** *Amused, slightly lost, nobody’s dying.*
+**Nadia.** “nobody’s dying, so I’m having a great time. I got you, Jamie.” Just to Jamie: “I got you” **[picks Jamie]** *Amused, slightly lost, nobody’s dying.*
 
 > **On Dom, Wes, Ray, Hollis, Fern, Gloria, Ty, Caleb, Marisol, Lorna, Odell, Kelsey, Greg, Mina, Theo and Nadia’s phones**  
 > Get the Knife or get cut.  

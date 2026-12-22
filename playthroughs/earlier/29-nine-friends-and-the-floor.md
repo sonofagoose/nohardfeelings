@@ -32,7 +32,7 @@ Theo’s living room, Fern late.
 
 **Tasha.** “Oh, so that’s how we’re doing it. My phone’s on eight percent, Theo.” “What was it, KNOT? Like a rope knot?” *Fine, I’ll play. Want a real night off. Phone at 8 percent, great. Stuck on: Battery is dying and the charger’s in the car. Didn’t read the small print. In or out? in, to be nice.*
 
-**Priya.** “Point of order, ‘it explains itself’ is not the same as there being no rules.” “Mean what once? ‘I got you’? It says mean it once.” Quietly to Wes: “One round. KNOT. Please? I got you.” *Curious. Slightly annoyed there are no rules to read. Aware Wes is stiff. Stuck on: No actual rules. Unclear who “everybody” is or when to say it.*
+**Priya.** “Point of order, ‘it explains itself’ is not the same as there being no rules.” “Mean what once? ‘I got you’? It says mean it once.” Just to Wes: “One round. KNOT. Please? I got you.” *Curious. Slightly annoyed there are no rules to read. Aware Wes is stiff. Stuck on: No actual rules. Unclear who “everybody” is or when to say it.*
 
 **Kelsey.** “I don’t mind either way, honestly. Mina, do you wanna? You don’t have to.” *A bit tense. Watching if Caleb’s annoyed. Want this to be easy for everyone. Typing KNOT and “Kelsey” slowly, glancing at Caleb and Mina. Keeps quiet: The name “No Hard Feelings” made my stomach drop a little with Caleb here. Stuck on: Didn’t read the small writing. A bit worried what it’ll ask about people. In or out? in, to be nice.*
 
@@ -56,7 +56,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Caleb I got you` `Tell Theo I got you` `Save Caleb` `Save Theo`  
 
-**Dom.** “OBJECTION. The raccoon is racist against beautiful people. Tasha. Tash. Save me, I have a baby coming.” Quietly to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Buzzed, loving it. I’m on the block, everybody look at me. Keeps quiet: Actually saving Theo. He begged me to play.*
+**Dom.** “OBJECTION. The raccoon is racist against beautiful people. Tasha. Tash. Save me, I have a baby coming.” Just to Theo: “I got you” **[saves Theo, says “I got you” to Theo]** *Buzzed, loving it. I’m on the block, everybody look at me. Keeps quiet: Actually saving Theo. He begged me to play.*
 
 > **On Theo’s phone**  
 > You’re up. Get saved or get cut.  
@@ -76,7 +76,7 @@ Theo’s living room, Fern late.
 
 **Wes.** **[saves Dom]** *Fine. Kinda watching the game. It’s close. Tapping Save Dom, then flipping back to the score. Keeps quiet: Checking the score.*
 
-**Ren.** “Theo. I got you.” Quietly to Dom: “cute. stairs and everything? okay. I got you.” **[saves Caleb, says “I got you” to Theo and Dom]** *Alert. A little left out they didn’t pull me. Watching Theo and Caleb. Keeps quiet: I’m saving Caleb, not Theo. Also saw Caleb whisper to Theo.*
+**Ren.** “Theo. I got you.” Just to Dom: “cute. stairs and everything? okay. I got you.” **[saves Caleb, says “I got you” to Theo and Dom]** *Alert. A little left out they didn’t pull me. Watching Theo and Caleb. Keeps quiet: I’m saving Caleb, not Theo. Also saw Caleb whisper to Theo.*
 
 **Kelsey.** “I got you, Theo. And Dom, I got you. Caleb, you too, obviously.” **[saves Dom, says “I got you” to Caleb and Theo and Dom]** *Weird. Caleb got picked and I can’t not look at him. Keeps quiet: I want to save Caleb and don’t want anyone reading into it.*
 
@@ -151,7 +151,7 @@ Theo’s living room, Fern late.
 
 **Mina.** “Wait, is the raccoon a person? ...Aw, Ren tried, though.” *A bit lost. Everyone’s into it and I don’t know the history. Keeps quiet: I don’t really get who the raccoon is or why “I got you” matters so much.*
 
-**Priya.** “Point of order, it says ‘after telling Theo and Dom.’ So the dead person’s words expose the round. Ren. Interesting.” Quietly to Wes: “You okay? You’re still in, right? Stay, it’s getting good.” *Alert. Ren said “I got you” to others too, so did I. Noted. Keeps quiet: I told all three “I got you” too, and only saved Theo.*
+**Priya.** “Point of order, it says ‘after telling Theo and Dom.’ So the dead person’s words expose the round. Ren. Interesting.” Just to Wes: “You okay? You’re still in, right? Stay, it’s getting good.” *Alert. Ren said “I got you” to others too, so did I. Noted. Keeps quiet: I told all three “I got you” too, and only saved Theo.*
 
 - 8:23 PM Round 2. 8 still in. Names: Priya, Mina and Wes.
 
@@ -163,7 +163,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Priya I got you` `Tell Mina I got you` `Save Priya` `Save Mina`  
 
-**Wes.** “Oh, is it my turn?” Quietly to Priya: “yeah I’m good. I got you” **[saves Priya, says “I got you” to Priya]** *Fine. Kinda want to check the score. Priya’s into it, that’s nice. Tapping Priya buttons, flicking back to the score. Keeps quiet: Mostly watching the game.*
+**Wes.** “Oh, is it my turn?” Just to Priya: “yeah I’m good. I got you” **[saves Priya, says “I got you” to Priya]** *Fine. Kinda want to check the score. Priya’s into it, that’s nice. Tapping Priya buttons, flicking back to the score. Keeps quiet: Mostly watching the game.*
 
 > **On Mina’s phone**  
 > You’re up. Get saved or get cut.  
@@ -179,7 +179,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Wes I got you` `Save Mina` `Save Wes`  
 
-**Priya.** “Okay, point of order, it says whoever gets saved the most. What happens if it’s a tie?” Quietly to Wes: “Save me and I’m saving you. I mean that one.” **[saves Wes, says “I got you” to Wes]** *Excited, a bit nervous. My name came out. I want the Knife. Keeps quiet: I’m counting who might save me. Ren just showed promises can get exposed.*
+**Priya.** “Okay, point of order, it says whoever gets saved the most. What happens if it’s a tie?” Just to Wes: “Save me and I’m saving you. I mean that one.” **[saves Wes, says “I got you” to Wes]** *Excited, a bit nervous. My name came out. I want the Knife. Keeps quiet: I’m counting who might save me. Ren just showed promises can get exposed.*
 
 ### 8:25 PM, round 2: everybody saves one
 
@@ -201,7 +201,7 @@ Theo’s living room, Fern late.
 
 **Caleb.** “Ren. real talk? that’s... thank you. for real.” “Priya, Mina, Wes. I got you. all of you, you know I got you.” **[saves Mina, says “I got you” to Priya and Mina and Wes]** *Bit stung Kels picked Dom. glad Ren tried. kinda on the spot. Keeps quiet: That I keep looking at Kels, and only one of them gets saved.*
 
-**Ren.** “Priya, I got you. Mina, you’re fine, I got you too.” Quietly to Wes: “i got you” **[saves Mina, says “I got you” to Priya and Mina and Wes]** *Alert. A little wound up. I’m counting. Keeps quiet: I’m saving Mina. Priya doesn’t get a knife from me.*
+**Ren.** “Priya, I got you. Mina, you’re fine, I got you too.” Just to Wes: “i got you” **[saves Mina, says “I got you” to Priya and Mina and Wes]** *Alert. A little wound up. I’m counting. Keeps quiet: I’m saving Mina. Priya doesn’t get a knife from me.*
 
 **Tasha.** “Mina, I got you, honey. Wes, I got you. Priya... oh, I got you TOO. Look at me, I got you.” **[saves Mina, says “I got you” to Mina and Wes and Priya]** *Little left out, not picked. Having fun though. Also still side-eyeing Priya. Keeps quiet: Not saving Priya. She corrected me in front of people.*
 
@@ -239,13 +239,13 @@ Theo’s living room, Fern late.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Caleb.** “Real talk? Wes, man, I don’t know what happened. I got you, you know I got you.” Quietly to Mina: “I saved you fyi. I got you. Priya or Wes, your call, no hard feelings” *Kind of caught. Kels is right there and Mina’s got the knife. Looking at whoever looks at me, thumbing a text to Mina. Keeps quiet: I saved Mina after telling Priya and Wes I had them.*
+**Caleb.** “Real talk? Wes, man, I don’t know what happened. I got you, you know I got you.” Just to Mina: “I saved you fyi. I got you. Priya or Wes, your call, no hard feelings” *Kind of caught. Kels is right there and Mina’s got the knife. Looking at whoever looks at me, thumbing a text to Mina. Keeps quiet: I saved Mina after telling Priya and Wes I had them.*
 
 **Tasha.** “Ooh, Mina. Priya or Wes. I mean, I’m not saying anything, but SOMEBODY corrects people.” **[presses “Stir it up for me”]** *Having fun. I saved Mina and I get to stir. Little smug. Keeps quiet: I want Mina to cut Priya. Still salty about that correction. And Ren saving Caleb.*
 
-**Dom.** “Mina! I made you. Put that on my tombstone.” “Wes, buddy, I got you. I said it. I would NEVER. today.” Quietly to Mina: “hey. i saved you. remember that. im too pretty to die” **[presses “Stir it up for me”]** *Buzzed, loving it, slightly sweating about Wes. Keeps quiet: Told Wes I had him, but I voted Mina.*
+**Dom.** “Mina! I made you. Put that on my tombstone.” “Wes, buddy, I got you. I said it. I would NEVER. today.” Just to Mina: “hey. i saved you. remember that. im too pretty to die” **[presses “Stir it up for me”]** *Buzzed, loving it, slightly sweating about Wes. Keeps quiet: Told Wes I had him, but I voted Mina.*
 
-**Kelsey.** “Mina, sorry, you’re okay! I don’t mind either way, honestly, whoever you pick. No one’s gonna be upset.” Quietly to Mina: “you ok? it’s just a game, nobody will be mad at you i promise” *Glad Mina’s safe, but now she has to cut Priya or Wes. Feel bad. Keeps quiet: Watching Caleb’s face when Ren was nice to him.*
+**Kelsey.** “Mina, sorry, you’re okay! I don’t mind either way, honestly, whoever you pick. No one’s gonna be upset.” Just to Mina: “you ok? it’s just a game, nobody will be mad at you i promise” *Glad Mina’s safe, but now she has to cut Priya or Wes. Feel bad. Keeps quiet: Watching Caleb’s face when Ren was nice to him.*
 
 **Ren**: just watches.
 
@@ -297,7 +297,7 @@ Theo’s living room, Fern late.
 
 **Tasha.** “A RACCOON, Priya. Point of order, you’re dead.” “Wait, Ren, you told them ’I got you’ too? Oh, so that’s how we’re doing it.” *Loving it. Priya got cut by a raccoon. Little bit side-eyeing Ren. Keeps quiet: Kind of wondering when Ren’s gonna pick me.*
 
-**Kelsey.** “Oh no, Priya, I’m sorry. Are you okay? I don’t even really get the button.” Quietly to Mina: “you didn’t do anything wrong ok? it’s just the game” *Sick in my stomach. Ren saving Mina made Priya go out and now everyone’s reading it. Keeps quiet: I’m watching Caleb’s face to see if he’s upset.*
+**Kelsey.** “Oh no, Priya, I’m sorry. Are you okay? I don’t even really get the button.” Just to Mina: “you didn’t do anything wrong ok? it’s just the game” *Sick in my stomach. Ren saving Mina made Priya go out and now everyone’s reading it. Keeps quiet: I’m watching Caleb’s face to see if he’s upset.*
 
 **Dom.** “REN. ‘I got you.’ You said that to ME. Is that just a thing you say? Is that your hold music?” “Priya got taken out by a raccoon. Put that on my tombstone. Not mine. Hers.” *Buzzed, delighted. Ren got exposed again and I’m still alive. Keeps quiet: Little stung that Ren’s “I got you” might’ve meant nothing.*
 
@@ -321,7 +321,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Tasha I got you` `Tell Kelsey I got you` `Save Tasha` `Save Kelsey`  
 
-**Ren.** “Cute. So it’s me, Tasha and Kelsey.” Quietly to Tasha: “I got you.” **[saves Tasha, says “I got you” to Tasha]** *Alert. A little keyed up. It’s me or Tasha or Kelsey, and I want this. Keeps quiet: I want the Knife. I’m actually saving Tasha, but Kelsey can’t know I didn’t pick her.*
+**Ren.** “Cute. So it’s me, Tasha and Kelsey.” Just to Tasha: “I got you.” **[saves Tasha, says “I got you” to Tasha]** *Alert. A little keyed up. It’s me or Tasha or Kelsey, and I want this. Keeps quiet: I want the Knife. I’m actually saving Tasha, but Kelsey can’t know I didn’t pick her.*
 
 > **On Kelsey’s phone**  
 > You’re up. Get saved or get cut.  
@@ -329,7 +329,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Tasha I got you` `Tell Ren I got you` `Save Tasha` `Save Ren`  
 
-**Kelsey.** “Oh, that’s me. That’s so funny. No, it’s fine, I don’t mind either way, honestly.” Quietly to Mina: “Hey, you didn’t do anything wrong, okay? It’s just the game.” **[saves Tasha]** *Stomach dropped. My name’s up there next to Tasha and Ren. Feel bad for Mina. Keeps quiet: I’m kind of hurt at the idea nobody picks me. Won’t beg.*
+**Kelsey.** “Oh, that’s me. That’s so funny. No, it’s fine, I don’t mind either way, honestly.” Just to Mina: “Hey, you didn’t do anything wrong, okay? It’s just the game.” **[saves Tasha]** *Stomach dropped. My name’s up there next to Tasha and Ren. Feel bad for Mina. Keeps quiet: I’m kind of hurt at the idea nobody picks me. Won’t beg.*
 
 ### 8:34 PM, round 3: everybody saves one
 
@@ -341,7 +341,7 @@ Theo’s living room, Fern late.
 
 **Wes.** “Ren, I got you.” **[saves Ren, says “I got you” to Ren]** *Fine. Kind of want to check the score. Tapping Save Ren, then flipping back to the score.*
 
-**Theo.** “Okay okay okay, so. Ren, babe, I love you, that was brutal. Who needs a drink?” Quietly to Ren: “i got you. obviously” **[saves Ren, says “I got you” to Ren]** *Nervous and a bit guilty, but it’s loud and people are into it, which is good. Thumbing phone with one hand, holding bottle, glancing at Dom. Keeps quiet: That saving Ren might hand her the knife.*
+**Theo.** “Okay okay okay, so. Ren, babe, I love you, that was brutal. Who needs a drink?” Just to Ren: “i got you. obviously” **[saves Ren, says “I got you” to Ren]** *Nervous and a bit guilty, but it’s loud and people are into it, which is good. Thumbing phone with one hand, holding bottle, glancing at Dom. Keeps quiet: That saving Ren might hand her the knife.*
 
 **Mina.** “Kelsey, I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Nervous, but relieved Kelsey checked on me. Don’t want anyone mad at me. Keeps quiet: I didn’t read the small print and I’m kind of lost.*
 
@@ -355,7 +355,7 @@ Theo’s living room, Fern late.
 
 **Dom.** “Tasha. Kelsey. Ren. I got you. I got all three of you. I would NEVER lie. today.” **[saves Ren, says “I got you” to Tasha and Kelsey and Ren]** *Buzzed, having a great time, kinda love that I’m the judge now. Keeps quiet: I’m only saving one, and it’s Ren.*
 
-**Caleb.** “Kels. I got you. you know I got you.” Quietly to Ren: “I got you.” **[saves Ren, says “I got you” to Kelsey and Ren]** *Ren asking me. Kind of a lot. Kels right there. Keeps quiet: Told Kels and Ren both. Saving Ren.*
+**Caleb.** “Kels. I got you. you know I got you.” Just to Ren: “I got you.” **[saves Ren, says “I got you” to Kelsey and Ren]** *Ren asking me. Kind of a lot. Kels right there. Keeps quiet: Told Kels and Ren both. Saving Ren.*
 
 - 8:36 PM Tasha 2, Kelsey 2, Ren 5. Told “I got you”: Tasha 3, Kelsey 4, Ren 6. 
   - What really happened: Tasha saved Ren. Kelsey tried to save Tasha. Ren tried to save Tasha. Theo saved Ren. Dom saved Ren, after telling Tasha and Kelsey “I got you”. Priya tried to save Kelsey, after telling Tasha and Ren “I got you”. Wes saved Ren. Caleb saved Ren, after telling Kelsey “I got you”. Mina tried to save Kelsey.
@@ -385,7 +385,7 @@ Theo’s living room, Fern late.
 > It’s you or Tasha. 4 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Kelsey.** “Ren, sorry, no pressure. I don’t mind either way, honestly. You okay?” Quietly to Mina: “you doing ok? it’s just a silly game, nobody’s mad at you i promise” **[presses “Say something nice for me”]** *Nervous for Mina. Weird about Caleb talking to Ren after telling me I’m saved. Keeps quiet: That Caleb saying “Kels” got to me a little.*
+**Kelsey.** “Ren, sorry, no pressure. I don’t mind either way, honestly. You okay?” Just to Mina: “you doing ok? it’s just a silly game, nobody’s mad at you i promise” **[presses “Say something nice for me”]** *Nervous for Mina. Weird about Caleb talking to Ren after telling me I’m saved. Keeps quiet: That Caleb saying “Kels” got to me a little.*
 
 > **On Caleb’s phone**  
 > Ren has the Knife. It’s Tasha or Kelsey.  
@@ -449,7 +449,7 @@ Theo’s living room, Fern late.
 
 **Theo.** “Aw, Kels. Okay okay, you were great. Who needs a drink? Kelsey, you definitely need a drink.” *Bad for Kelsey. A bit nervous, that last words thing stirs stuff up. Getting up, grabbing Kelsey’s cup, glancing at Dom. Keeps quiet: Worried she’s more hurt than she’s saying.*
 
-**Mina.** “Oh no, Kelsey... you were my whole guest list.” “Tasha, thank you, by the way. I didn’t know that was you.” Quietly to Kelsey: “are you ok?? i’m so sorry. do you want company over there” *Awful for Kelsey. Nervous, she was my one person here, and Tasha saved me? Keeps quiet: I kind of want to leave with her. Scared of being here without her.*
+**Mina.** “Oh no, Kelsey... you were my whole guest list.” “Tasha, thank you, by the way. I didn’t know that was you.” Just to Kelsey: “are you ok?? i’m so sorry. do you want company over there” *Awful for Kelsey. Nervous, she was my one person here, and Tasha saved me? Keeps quiet: I kind of want to leave with her. Scared of being here without her.*
 
 **Dom.** “TASHA. You said ‘I got you’?! To TWO people? Ren, that’s your ride or die. That’s a copycat.” “Kelsey, pour one out. She didn’t even mind! She minds now!” *Buzzed, loving it. Poor Kelsey. Ren is scary. Keeps quiet: I did the same “I got you” thing to all three.*
 
@@ -463,7 +463,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Priya I got you` `Save Kelsey` `Save Priya`  
 
-**Caleb.** “Kels. come on. You were great, real talk.” Quietly to Kelsey: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Kind of stung. Kels tried to save Tasha, not me. But I might get back. Keeps quiet: I told Kels I got her and saved Ren. She can see that now.*
+**Caleb.** “Kels. come on. You were great, real talk.” Just to Kelsey: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Kind of stung. Kels tried to save Tasha, not me. But I might get back. Keeps quiet: I told Kels I got her and saved Ren. She can see that now.*
 
 > **On Priya’s phone**  
 > You might be coming back. Get saved.  
@@ -471,7 +471,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Caleb I got you` `Save Kelsey` `Save Caleb`  
 
-**Priya.** “Point of order. It says whoever gets saved the most. What happens if it’s a tie?” Quietly to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Stung. Only Mina tried to save me. But I might come back, so focused. Keeps quiet: I’m begging people while telling Kelsey I got her.*
+**Priya.** “Point of order. It says whoever gets saved the most. What happens if it’s a tie?” Just to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Stung. Only Mina tried to save me. But I might come back, so focused. Keeps quiet: I’m begging people while telling Kelsey I got her.*
 
 > **On Kelsey’s phone**  
 > You might be coming back. Get saved.  
@@ -479,7 +479,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Priya I got you` `Tell Caleb I got you` `Save Priya` `Save Caleb`  
 
-**Kelsey.** “No, it’s fine, honestly, don’t be mad at anybody. Tasha, you’re good.” “Sorry, Ren, I didn’t mean... you did try. Or, you guys go.” Quietly to Mina: “i’m ok!! promise. don’t feel bad, you’re doing great. stay over there and have fun” **[saves Priya]** *Bad for Mina and Tasha. Caleb being sweet is weird. I don’t want to be fought over. Keeps quiet: Caleb said he had me, then saved Ren. It stung.*
+**Kelsey.** “No, it’s fine, honestly, don’t be mad at anybody. Tasha, you’re good.” “Sorry, Ren, I didn’t mean... you did try. Or, you guys go.” Just to Mina: “i’m ok!! promise. don’t feel bad, you’re doing great. stay over there and have fun” **[saves Priya]** *Bad for Mina and Tasha. Caleb being sweet is weird. I don’t want to be fought over. Keeps quiet: Caleb said he had me, then saved Ren. It stung.*
 
 ### 8:41 PM, somebody's coming back: everybody saves one
 
@@ -489,17 +489,17 @@ Theo’s living room, Fern late.
 > They know everything you did.  
 > `Tell Kelsey I got you` `Tell Priya I got you` `Tell Caleb I got you` `Save Kelsey` `Save Priya` `Save Caleb`  
 
-**Theo.** “Okay okay okay. Kels, you’re allowed to be mad. Who needs a drink?” Quietly to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Torn. Kelsey just got knifed and was being so nice about it. Bit guilty. Thumbing Kelsey’s button, grabbing empties with the other hand. Keeps quiet: Caleb and Priya asked me too. I’m not picking them.*
+**Theo.** “Okay okay okay. Kels, you’re allowed to be mad. Who needs a drink?” Just to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Torn. Kelsey just got knifed and was being so nice about it. Bit guilty. Thumbing Kelsey’s button, grabbing empties with the other hand. Keeps quiet: Caleb and Priya asked me too. I’m not picking them.*
 
 **Wes.** “I got you, Priya.” **[saves Priya, says “I got you” to Priya]** *Fine. Kinda want to check the score. Tapping Save Priya, then flipping back to the score. Keeps quiet: Half watching the game.*
 
-**Ren.** Quietly to Priya: “I got you” Quietly to Caleb: “cute. I want that sandwich.” **[saves Caleb, says “I got you” to Priya]** *Alert. Bit protective of Caleb and Kels. Not saying much. Keeps quiet: Telling Priya I got her, saving Caleb.*
+**Ren.** Just to Priya: “I got you” Just to Caleb: “cute. I want that sandwich.” **[saves Caleb, says “I got you” to Priya]** *Alert. Bit protective of Caleb and Kels. Not saying much. Keeps quiet: Telling Priya I got her, saving Caleb.*
 
 **Dom.** “THREE dead people. Kels, Priya, Caleb, I got you. All of you. I’m a generous man.” “Put that on my tombstone.” **[saves Kelsey, says “I got you” to Kelsey and Priya and Caleb]** *Buzzed, loving it, a bit bummed I’m not the one in the trash.*
 
 **Tasha.** “Okay, but ask me WHY I said it.” “Kels, no no no, look at me. I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Put on blast. Little guilty. Kelsey being sweet makes it worse. Keeps quiet: I don’t really have a good why.*
 
-**Mina.** “Wait, so we can bring someone back? Kelsey, I’m saving you, is that okay to say?” Quietly to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Bad for Kelsey, nervous. My only person here is out and everyone’s looking around. Keeps quiet: Priya asked me to save her and I’m not going to.*
+**Mina.** “Wait, so we can bring someone back? Kelsey, I’m saving you, is that okay to say?” Just to Kelsey: “I got you” **[saves Kelsey, says “I got you” to Kelsey]** *Bad for Kelsey, nervous. My only person here is out and everyone’s looking around. Keeps quiet: Priya asked me to save her and I’m not going to.*
 
 - 8:43 PM Kelsey 6, Priya 2, Caleb 1. Told “I got you”: Kelsey 6, Priya 3, Caleb 1. 
   - What really happened: Kelsey tried to save Priya. Priya saved Kelsey. Caleb saved Kelsey. Theo saved Kelsey. Ren tried to save Caleb, after telling Priya “I got you”. Dom saved Kelsey, after telling Priya and Caleb “I got you”. Wes tried to save Priya. Tasha saved Kelsey. Mina saved Kelsey.
@@ -596,7 +596,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Theo I got you` `Tell Tasha I got you` `Save Theo` `Save Tasha`  
 
-**Ren.** “cute. so it’s us three.” Quietly to Theo: “I got you.” **[saves Tasha, says “I got you” to Theo]** *Alert. Me or Theo or Tasha. I want this. Keeps quiet: I’m saving Tasha, not Theo.*
+**Ren.** “cute. so it’s us three.” Just to Theo: “I got you.” **[saves Tasha, says “I got you” to Theo]** *Alert. Me or Theo or Tasha. I want this. Keeps quiet: I’m saving Tasha, not Theo.*
 
 > **On Tasha’s phone**  
 > You’re up. Get saved or get cut.  
@@ -639,11 +639,11 @@ Theo’s living room, Fern late.
 
 **Mina.** “I got you, Theo. I got you, Tasha. ...Ren, I got you too? Is that how you do it?” **[saves Theo, says “I got you” to Theo and Tasha and Ren]** *Relieved it’s not me. Kind of nervous about picking in front of people. Keeps quiet: I can only save Theo, and I’m a little worried Tasha or Ren will find out.*
 
-**Caleb.** “Ren. I got you. you know I got you.” Quietly to Theo: “I got you bro” **[saves Ren, says “I got you” to Ren and Theo]** *Weirdly good that Ren’s talking to me. also everyone saved Kels. Keeps quiet: I told Theo I got him too, but I’m saving Ren.*
+**Caleb.** “Ren. I got you. you know I got you.” Just to Theo: “I got you bro” **[saves Ren, says “I got you” to Ren and Theo]** *Weirdly good that Ren’s talking to me. also everyone saved Kels. Keeps quiet: I told Theo I got him too, but I’m saving Ren.*
 
-**Fern.** “okay so I missed everything, what raccoon. also I brought clementines” Quietly to Ren: “I got you. also what parking” **[saves Ren, says “I got you” to Ren]** *Happy to be here, kinda bummed I missed all of it. Holding clementines, squinting at the old iPad.*
+**Fern.** “okay so I missed everything, what raccoon. also I brought clementines” Just to Ren: “I got you. also what parking” **[saves Ren, says “I got you” to Ren]** *Happy to be here, kinda bummed I missed all of it. Holding clementines, squinting at the old iPad.*
 
-**Priya.** “Point of order, it says tell all three ‘I got you.’ It doesn’t say you have to mean it.” Quietly to Wes: “You actually tried to save me. I saw. Thank you. Are you okay?” **[saves Theo, says “I got you” to Theo and Tasha and Ren]** *Dead but focused. A bit stung only Kelsey and Wes tried for me. Keeps quiet: I’m not saving Ren, after the Caleb thing.*
+**Priya.** “Point of order, it says tell all three ‘I got you.’ It doesn’t say you have to mean it.” Just to Wes: “You actually tried to save me. I saw. Thank you. Are you okay?” **[saves Theo, says “I got you” to Theo and Tasha and Ren]** *Dead but focused. A bit stung only Kelsey and Wes tried for me. Keeps quiet: I’m not saving Ren, after the Caleb thing.*
 
 - 8:49 PM Theo 5, Tasha 1, Ren 4. Told “I got you”: Theo 5, Tasha 3, Ren 5. 
   - What really happened: Theo tried to save Ren, after telling Tasha “I got you”. Tasha tried to save Ren. Ren tried to save Tasha, after telling Theo “I got you”. Dom saved Theo. Priya saved Theo, after telling Tasha and Ren “I got you”. Wes saved Theo. Kelsey saved Theo. Caleb tried to save Ren, after telling Theo “I got you”. Mina saved Theo, after telling Tasha and Ren “I got you”. Fern tried to save Ren.
@@ -670,7 +670,7 @@ Theo’s living room, Fern late.
 > You’re safe. Make it worse.  
 > `Stir it up for me`  
 
-**Wes.** Quietly to Priya: “yeah I’m good. you good?” *Fine. A bit pleased Priya noticed. Want to check the score. Smiling at Priya, then thumbing over to the score. Keeps quiet: Half watching the game.*
+**Wes.** Just to Priya: “yeah I’m good. you good?” *Fine. A bit pleased Priya noticed. Want to check the score. Smiling at Priya, then thumbing over to the score. Keeps quiet: Half watching the game.*
 
 **Kelsey.** “Wes, I think you just say ‘I got you’ to them? Sorry, I might be wrong.” *Nervous for Ren. Caleb’s whispering to people and I keep looking. Keeps quiet: That it stings how easily Caleb says “I got you.”*
 
@@ -679,9 +679,9 @@ Theo’s living room, Fern late.
 > It’s you or Ren. 3 people told you “I got you.” Nobody meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Tasha.** “Theo. Theo, look at me. You remembered my charger, you’re a good man, don’t do anything stupid.” Quietly to Ren: “I got you. I really did it. You better have me too” **[presses “Beg for me”]** *Nervous for Ren, kind of pleased I saved her. Theo better be nice. Keeps quiet: That I saved Ren, and I’m still a little salty about her trying to save Caleb.*
+**Tasha.** “Theo. Theo, look at me. You remembered my charger, you’re a good man, don’t do anything stupid.” Just to Ren: “I got you. I really did it. You better have me too” **[presses “Beg for me”]** *Nervous for Ren, kind of pleased I saved her. Theo better be nice. Keeps quiet: That I saved Ren, and I’m still a little salty about her trying to save Caleb.*
 
-**Caleb.** “Theo! My guy. See, I told you I got you. Real talk.” Quietly to Ren: “I got you. you know I got you.” *Kinda good I saved Ren. Nervous about Kels looking at me. Theo’s got me covered, probably. Keeps quiet: I liked that Ren asked me, more than I should. Not sure what Kels thinks.*
+**Caleb.** “Theo! My guy. See, I told you I got you. Real talk.” Just to Ren: “I got you. you know I got you.” *Kinda good I saved Ren. Nervous about Kels looking at me. Theo’s got me covered, probably. Keeps quiet: I liked that Ren asked me, more than I should. Not sure what Kels thinks.*
 
 **Dom**: just watches.
 
@@ -731,7 +731,7 @@ Theo’s living room, Fern late.
 
 **Kelsey.** “Oh no, Tasha, I’m sorry. I don’t want anyone to feel weird, it’s just a game, right?” *Bad for Tasha, and my name’s in it. Stomach tight. Keeps quiet: I keep checking Caleb’s face, and his “I got you” still stings.*
 
-**Priya.** “Point of order, Dom. You told Tasha AND Kelsey you had them, and then saved Ren?” Quietly to Wes: “You’re the only one who actually tried to save me. I noticed. You doing ok?” *Vindicated about people lying with “I got you.” A bit annoyed I’m dead.*
+**Priya.** “Point of order, Dom. You told Tasha AND Kelsey you had them, and then saved Ren?” Just to Wes: “You’re the only one who actually tried to save me. I noticed. You doing ok?” *Vindicated about people lying with “I got you.” A bit annoyed I’m dead.*
 
 **Theo.** “Okay okay, I’m sorry, I’m sorry! I did remember the charger. Who needs a drink? Tash, I’m getting you a drink.” *Guilty. Tasha’s actually mad, and now Dom’s getting it too. Keeps quiet: Kind of relieved she’s yelling at Dom now and not just me.*
 
@@ -755,7 +755,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Kelsey I got you` `Save Mina` `Save Kelsey`  
 
-**Wes.** “is it my turn or” Quietly to Priya: “yeah I’m good” **[saves Kelsey]** *Game’s close, kinda want to watch. Don’t wanna cut anybody. Tapping Save Kelsey, flipping back to the score. Keeps quiet: Checking the score.*
+**Wes.** “is it my turn or” Just to Priya: “yeah I’m good” **[saves Kelsey]** *Game’s close, kinda want to watch. Don’t wanna cut anybody. Tapping Save Kelsey, flipping back to the score. Keeps quiet: Checking the score.*
 
 > **On Mina’s phone**  
 > You’re up. Get saved or get cut.  
@@ -887,13 +887,13 @@ Theo’s living room, Fern late.
 
 **Kelsey.** “Wes, I’m so sorry. You literally just saved me, I feel so bad.” *Awful. He was so nice and I cut him. Also worried about Mina. Keeps quiet: Relieved I didn’t have to cut Mina.*
 
-**Priya.** “Point of order, Tasha. You told him ‘I got you’ too?” Quietly to Wes: “you tried to save me. I saved you back, for the record” *A bit sad Wes is out, and annoyed at Tasha for him.*
+**Priya.** “Point of order, Tasha. You told him ‘I got you’ too?” Just to Wes: “you tried to save me. I saved you back, for the record” *A bit sad Wes is out, and annoyed at Tasha for him.*
 
 **Tasha.** “Okay, but ask me WHY I lied.” “Wes, no no no, look at me. She’s new! Kelsey brought her!” *Caught. Embarrassed, a little defensive, kind of laughing. Keeps quiet: I didn’t really mean that “I got you” to Wes.*
 
 **Dom.** “TASHA. ‘I got you’?? Look at ME. Look at me, Tasha.” “Wes I saved your life and you still died. That’s on you, man.” *Buzzed, loving it. Tasha got exposed and I want in.*
 
-**Mina.** “Oh no, Wes, I’m sorry. I feel like that was my fault.” Quietly to Kelsey: “thank you for not cutting me. you didn’t have to do that, i hope nobody’s mad at you” *Relieved, then guilty. Wes took it for me. A bit stung about Tasha. Keeps quiet: Worried people think Kelsey only spared me because I’m new.*
+**Mina.** “Oh no, Wes, I’m sorry. I feel like that was my fault.” Just to Kelsey: “thank you for not cutting me. you didn’t have to do that, i hope nobody’s mad at you” *Relieved, then guilty. Wes took it for me. A bit stung about Tasha. Keeps quiet: Worried people think Kelsey only spared me because I’m new.*
 
 **Theo.** “OHH. Tasha! ‘I got you’?? Again with the I got you!” “Wes, buddy, I’m sorry, that’s brutal. You need a drink? Who needs a drink.” *Oof. Tasha’s caught, everyone’s loud, I kind of love it. Bit bad for Wes. Keeps quiet: Relieved it’s not me. Checking whether Dom’s laughing.*
 
@@ -919,7 +919,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Kelsey I got you` `Save Mina` `Save Kelsey`  
 
-**Ren.** “Oh, it’s me. Cute.” Quietly to Theo: “I got you earlier. Your turn.” **[saves Mina, says “I got you” to Kelsey]** *Alert. My name’s up and I want this. Quietly counting. Keeps quiet: How badly I want the Knife.*
+**Ren.** “Oh, it’s me. Cute.” Just to Theo: “I got you earlier. Your turn.” **[saves Mina, says “I got you” to Kelsey]** *Alert. My name’s up and I want this. Quietly counting. Keeps quiet: How badly I want the Knife.*
 
 > **On Kelsey’s phone**  
 > You’re up. Get saved or get cut.  
@@ -927,7 +927,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Mina I got you` `Tell Ren I got you` `Save Mina` `Save Ren`  
 
-**Kelsey.** “Oh no, it’s me? Sorry. I don’t mind either way, honestly.” “Tasha, it’s okay, really. I don’t want anyone to feel weird.” Quietly to Mina: “nobody’s mad, promise. you’re good, it’s not your fault” **[saves Mina, says “I got you” to Mina]** *Nervous, everyone’s looking at Tasha, I don’t want to be in the final thing. Keeps quiet: I don’t want to win and have to cut anyone.*
+**Kelsey.** “Oh no, it’s me? Sorry. I don’t mind either way, honestly.” “Tasha, it’s okay, really. I don’t want anyone to feel weird.” Just to Mina: “nobody’s mad, promise. you’re good, it’s not your fault” **[saves Mina, says “I got you” to Mina]** *Nervous, everyone’s looking at Tasha, I don’t want to be in the final thing. Keeps quiet: I don’t want to win and have to cut anyone.*
 
 ### 8:58 PM, round 7: everybody saves one
 
@@ -949,13 +949,13 @@ Theo’s living room, Fern late.
 
 **Fern.** “okay wait, I’m dead AND I have homework? Ren I brought clementines” **[saves Ren]** *Lost but glad I’m here, a bit sad I’m already dead. Holding clementines, squinting at the old iPad, tapping Save Ren.*
 
-**Priya.** “Point of order, Tasha, I also tried to save Wes. Just saying.” Quietly to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Wes died trying to save me. I feel bad he’s having a rotten time. Keeps quiet: I told Mina and Kelsey “I got you” last round and saved Wes.*
+**Priya.** “Point of order, Tasha, I also tried to save Wes. Just saying.” Just to Kelsey: “I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Wes died trying to save me. I feel bad he’s having a rotten time. Keeps quiet: I told Mina and Kelsey “I got you” last round and saved Wes.*
 
-**Wes.** “All good, you’re fine. Yeah, I’ll take a clementine.” Quietly to Priya: “thanks babe. you can still name the sandwich after me” **[saves Mina]** *Fine. Kinda glad I’m dead. Want to see the game. Thumbing Save Mina, then flipping back to the score. Keeps quiet: Checking the score.*
+**Wes.** “All good, you’re fine. Yeah, I’ll take a clementine.” Just to Priya: “thanks babe. you can still name the sandwich after me” **[saves Mina]** *Fine. Kinda glad I’m dead. Want to see the game. Thumbing Save Mina, then flipping back to the score. Keeps quiet: Checking the score.*
 
-**Caleb.** “Kels. I got you.” Quietly to Ren: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey and Ren]** *Kinda pumped. Kels is looking at this. Also dead and a little left out. Keeps quiet: Told Ren I got her too, but I’m saving Kels.*
+**Caleb.** “Kels. I got you.” Just to Ren: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey and Ren]** *Kinda pumped. Kels is looking at this. Also dead and a little left out. Keeps quiet: Told Ren I got her too, but I’m saving Kels.*
 
-**Tasha.** “Okay, but ask me WHY I lied. No no no, Dom, look at me. I’m dead, leave me alone!” Quietly to Ren: “I got you. Obviously. Keep the baby, I have two.” **[saves Ren, says “I got you” to Ren]** *Busted and laughing a bit. Still want Ren to know I picked her.*
+**Tasha.** “Okay, but ask me WHY I lied. No no no, Dom, look at me. I’m dead, leave me alone!” Just to Ren: “I got you. Obviously. Keep the baby, I have two.” **[saves Ren, says “I got you” to Ren]** *Busted and laughing a bit. Still want Ren to know I picked her.*
 
 - 8:59 PM Mina 3, Ren 4, Kelsey 3. Told “I got you”: Mina 1, Ren 4, Kelsey 4. 
   - What really happened: Mina tried to save Kelsey. Ren tried to save Mina, after telling Kelsey “I got you”. Kelsey tried to save Mina. Theo saved Ren. Dom saved Ren. Priya tried to save Kelsey. Wes tried to save Mina. Tasha saved Ren. Caleb tried to save Kelsey, after telling Ren “I got you”. Fern saved Ren.
@@ -982,14 +982,14 @@ Theo’s living room, Fern late.
 > It’s you or Mina. 4 people told you “I got you.” 3 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Kelsey.** “Ren, um, congrats. I don’t mind either way, honestly. Just, Mina’s new, so.” Quietly to Mina: “I did save you, promise. You okay?” **[presses “Say something nice for me”]** *Sick to my stomach. It’s me or Mina, and Caleb’s looking at me. Keeps quiet: Caleb’s “I got you” got to me.*
+**Kelsey.** “Ren, um, congrats. I don’t mind either way, honestly. Just, Mina’s new, so.” Just to Mina: “I did save you, promise. You okay?” **[presses “Say something nice for me”]** *Sick to my stomach. It’s me or Mina, and Caleb’s looking at me. Keeps quiet: Caleb’s “I got you” got to me.*
 
 > **On Mina’s phone**  
 > Ren has the Knife. Beg.  
 > It’s you or Kelsey. 1 person told you “I got you.” And meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Mina.** “Oh no, do I have to beg? Against Kelsey?” Quietly to Kelsey: “for what it’s worth I did save you, I meant it. no hard feelings whatever happens” **[presses “Say something nice for me”]** *Nervous. I want to stay in, but begging against Kelsey feels awful. Keeps quiet: I’d actually like to stay in.*
+**Mina.** “Oh no, do I have to beg? Against Kelsey?” Just to Kelsey: “for what it’s worth I did save you, I meant it. no hard feelings whatever happens” **[presses “Say something nice for me”]** *Nervous. I want to stay in, but begging against Kelsey feels awful. Keeps quiet: I’d actually like to stay in.*
 
 **Priya**: just watches.
 
@@ -1047,9 +1047,9 @@ Theo’s living room, Fern late.
 
 **Ren.** “Cute. Ren, say that again, slower. You told Kelsey what?” *Fine. A little itchy. Ren said “I got you” to Kelsey and saved Mina, noted. Keeps quiet: I cut Mina earlier, or I think I did. I’m counting who lied.*
 
-**Priya.** “Point of order, Ren told Kelsey ‘I got you’ and then tried to save Mina. It’s on the phone. That’s real.” Quietly to Wes: “You were the only one who actually tried to save me. I noticed.” *Vindicated-ish. Everybody said “I got you” and lied. Kind of stung by Ren. Keeps quiet: Still a bit hurt Ren said “I got you” to me and didn’t.*
+**Priya.** “Point of order, Ren told Kelsey ‘I got you’ and then tried to save Mina. It’s on the phone. That’s real.” Just to Wes: “You were the only one who actually tried to save me. I noticed.” *Vindicated-ish. Everybody said “I got you” and lied. Kind of stung by Ren. Keeps quiet: Still a bit hurt Ren said “I got you” to me and didn’t.*
 
-**Kelsey.** “Mina, no, I’m so sorry. I brought you and you’re dead.” “Wait, I didn’t know that was, like, a thing. Ren, it’s fine, I don’t mind.” Quietly to Mina: “it’s not your fault at all ok? are you alright? I feel so bad” *Awful. Mina’s out and now everyone thinks I was in on something. Keeps quiet: relieved I’m still in, and I feel gross about it.*
+**Kelsey.** “Mina, no, I’m so sorry. I brought you and you’re dead.” “Wait, I didn’t know that was, like, a thing. Ren, it’s fine, I don’t mind.” Just to Mina: “it’s not your fault at all ok? are you alright? I feel so bad” *Awful. Mina’s out and now everyone thinks I was in on something. Keeps quiet: relieved I’m still in, and I feel gross about it.*
 
 **Dom.** “MINA! Welcome to the dead. We got chips. You still owe me, by the way.” “Wait, Ren told Kels ‘I got you’ and then saved Mina? Ren. REN. That’s cold, I love it.” *Buzzed, having a great time, kinda glad to have dead company.*
 
@@ -1075,7 +1075,7 @@ Theo’s living room, Fern late.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Theo I got you` `Tell Ren I got you` `Save Theo` `Save Ren`  
 
-**Kelsey.** “Oh no, it’s me? Sorry. I don’t mind either way, honestly, please don’t be weird at Ren.” Quietly to Mina: “I’m so sorry. I didn’t ask them to pick me, I swear. Are you okay?” **[saves Theo]** *Sick about Mina. Everyone’s looking at Ren, and Theo and Ren are both mine to hurt. Keeps quiet: I feel like it’s my fault Mina’s out.*
+**Kelsey.** “Oh no, it’s me? Sorry. I don’t mind either way, honestly, please don’t be weird at Ren.” Just to Mina: “I’m so sorry. I didn’t ask them to pick me, I swear. Are you okay?” **[saves Theo]** *Sick about Mina. Everyone’s looking at Ren, and Theo and Ren are both mine to hurt. Keeps quiet: I feel like it’s my fault Mina’s out.*
 
 > **On Theo’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1095,17 +1095,17 @@ Theo’s living room, Fern late.
 
 **Dom.** “REN. I saved you last time. From the grave. You’re welcome. I got you. Objection to everyone else.” “Theo, I got you too, buddy. I would NEVER.” **[saves Ren, says “I got you” to Ren and Theo]** *Buzzed, loving this. Ren’s in trouble and I’m dead loyal anyway. Keeps quiet: Told Theo I got him, but I’m not really picking him.*
 
-**Wes.** Quietly to Priya: “yeah I did try” **[saves Kelsey]** *Fine. Kind of relieved I’m out. Game’s close. Tapping Save Kelsey, then flipping back to the score. Keeps quiet: Mostly watching the score.*
+**Wes.** Just to Priya: “yeah I did try” **[saves Kelsey]** *Fine. Kind of relieved I’m out. Game’s close. Tapping Save Kelsey, then flipping back to the score. Keeps quiet: Mostly watching the score.*
 
 **Fern.** “okay so I missed everything, Ren did WHAT to Kelsey? also I brought clementines” **[saves Theo, says “I got you” to Ren]** *Lost but kind of happy to be here. bummed I’m already dead. Holding clementines, squinting at the old iPad.*
 
-**Caleb.** “Kels. I got you. You know I got you.” Quietly to Theo: “I got you man” Quietly to Ren: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Theo and Ren]** *Dead, a bit stung Ren blew up over me. Watching Kels. Thumbing buttons, glancing up to see if Kels looks. Keeps quiet: Told Theo and Ren I got them too.*
+**Caleb.** “Kels. I got you. You know I got you.” Just to Theo: “I got you man” Just to Ren: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Theo and Ren]** *Dead, a bit stung Ren blew up over me. Watching Kels. Thumbing buttons, glancing up to see if Kels looks. Keeps quiet: Told Theo and Ren I got them too.*
 
 **Tasha.** “Ren, I got you. No no no, look at me. I got you.” **[saves Ren, says “I got you” to Ren]** *Dead but having fun. Kind of loyal to Ren, and Kelsey’s too sweet. Keeps quiet: Ren offered me haircut gossip to save her. I would’ve anyway.*
 
 **Priya.** “Point of order, it says tell all three. So. Theo, Ren, Kelsey, I got you.” **[saves Kelsey, says “I got you” to Theo and Ren and Kelsey]** *Dead but focused. Kelsey needs help. Slightly smug that I saw everything. Keeps quiet: I’m saving Kelsey. Saying it to all three doesn’t promise anything.*
 
-**Mina.** “Kelsey, you don’t have to be sorry, I’m fine. I have clementines now, apparently.” Quietly to Kelsey: “I’m okay, promise! Not your fault at all. I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Bad for Kelsey, a bit shy, but kind of glad Fern waved me over. Keeps quiet: Being cut first of us two stung a little.*
+**Mina.** “Kelsey, you don’t have to be sorry, I’m fine. I have clementines now, apparently.” Just to Kelsey: “I’m okay, promise! Not your fault at all. I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Bad for Kelsey, a bit shy, but kind of glad Fern waved me over. Keeps quiet: Being cut first of us two stung a little.*
 
 - 9:03 PM Theo 2, Ren 2, Kelsey 6. Told “I got you”: Theo 4, Ren 6, Kelsey 3. 
   - What really happened: Theo saved Kelsey, after telling Ren “I got you”. Ren saved Kelsey, after telling Theo “I got you”. Kelsey tried to save Theo. Dom tried to save Ren, after telling Theo “I got you”. Priya saved Kelsey, after telling Theo and Ren “I got you”. Wes saved Kelsey. Tasha tried to save Ren. Caleb saved Kelsey, after telling Theo and Ren “I got you”. Mina saved Kelsey. Fern tried to save Theo, after telling Ren “I got you”.
@@ -1136,7 +1136,7 @@ Theo’s living room, Fern late.
 > It’s you or Theo. 6 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Ren.** “Kels. I saved you. That’s all I’m saying.” Quietly to Theo: “don’t start explaining. just look cute at her.” **[presses “Say something nice for me”]** *Theo only got 2. Kelsey has the Knife and I did save her. Watching. Keeps quiet: I told Theo I got you and saved Kelsey instead.*
+**Ren.** “Kels. I saved you. That’s all I’m saying.” Just to Theo: “don’t start explaining. just look cute at her.” **[presses “Say something nice for me”]** *Theo only got 2. Kelsey has the Knife and I did save her. Watching. Keeps quiet: I told Theo I got you and saved Kelsey instead.*
 
 **Priya**: just watches.
 
@@ -1203,7 +1203,7 @@ Theo’s living room, Fern late.
 > **On Tasha’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Tasha.** “Priya. PRIYA. You said ‘I got you’ to my girl and then saved Kelsey? Oh, so that’s how we’re doing it.” “Ren, babe, come sit by me, we’re dead. My phone died too.” Quietly to Ren: “Can I look at yours? Mine’s dead. And what time is it, I gotta watch for the sitter.” *Gutted for Ren, and annoyed at Priya, of course it was her. Leaning over onto Ren’s phone, glaring at Priya. Keeps quiet: worried the sitter might be texting a dead phone.*
+**Tasha.** “Priya. PRIYA. You said ‘I got you’ to my girl and then saved Kelsey? Oh, so that’s how we’re doing it.” “Ren, babe, come sit by me, we’re dead. My phone died too.” Just to Ren: “Can I look at yours? Mine’s dead. And what time is it, I gotta watch for the sitter.” *Gutted for Ren, and annoyed at Priya, of course it was her. Leaning over onto Ren’s phone, glaring at Priya. Keeps quiet: worried the sitter might be texting a dead phone.*
 
 **Fern.** “wait Ren’s out? no, I was supposed to save you! ...was I? Priya, you said ‘I got you’??” *Lost but into it, kind of sad about Ren. Holding clementines, squinting at the old iPad.*
 
@@ -1232,7 +1232,7 @@ Theo’s living room, Fern late.
 
 **Wes.** “I’m good either way.” **[saves Theo]** *Fine. Sort of want this done, game’s close. Tapping Save Theo, then flipping back to the score. Keeps quiet: Mostly watching the score.*
 
-**Ren.** “Kelsey, that’s your answer? okay.” “Theo, you don’t get to give it away or take it. We pick.” Quietly to Tasha: “9:06. Here, use mine after I tap.” **[saves Theo, says “I got you” to Theo]** *Annoyed I got taken out by... no, I’m dead, and Theo’s handing it off. Still counting. Keeps quiet: I want Theo to know it was me who decided.*
+**Ren.** “Kelsey, that’s your answer? okay.” “Theo, you don’t get to give it away or take it. We pick.” Just to Tasha: “9:06. Here, use mine after I tap.” **[saves Theo, says “I got you” to Theo]** *Annoyed I got taken out by... no, I’m dead, and Theo’s handing it off. Still counting. Keeps quiet: I want Theo to know it was me who decided.*
 
 **Caleb.** “Kels. come on. you’re not getting nothing. I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Dead, a bit buzzed, watching Kels. Want her to see me pick her. Keeps quiet: I want her to look at me and not be weird about April.*
 
@@ -1245,9 +1245,9 @@ Theo’s living room, Fern late.
 > **On Tasha’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Tasha.** “Theo, I got you. No no no, look at me. I got you.” “Ren, lemme see your phone, mine’s dead. Obviously.” Quietly to Kelsey: “You’re not giving it away. Somebody’s gotta be mad for you, babe.” **[saves Kelsey, says “I got you” to Theo]** *Out, but having fun. A bit stung Theo and Ren were all over each other’s saves. Keeps quiet: I’m actually saving Kelsey, not Theo.*
+**Tasha.** “Theo, I got you. No no no, look at me. I got you.” “Ren, lemme see your phone, mine’s dead. Obviously.” Just to Kelsey: “You’re not giving it away. Somebody’s gotta be mad for you, babe.” **[saves Kelsey, says “I got you” to Theo]** *Out, but having fun. A bit stung Theo and Ren were all over each other’s saves. Keeps quiet: I’m actually saving Kelsey, not Theo.*
 
-**Priya.** “Point of order, I did save Kelsey. I said ‘I got you’ to people, it never said I had to mean all of them.” “Kelsey, you don’t get to decline. It says the dead pick.” Quietly to Wes: “I did mean one. You’re still the one I saved earlier, don’t look at me like that.” **[saves Kelsey, says “I got you” to Theo]** *Caught, a bit defensive. Also Wes is looking at me and I want this done. Keeps quiet: I like that my lie-to-two-people thing technically worked.*
+**Priya.** “Point of order, I did save Kelsey. I said ‘I got you’ to people, it never said I had to mean all of them.” “Kelsey, you don’t get to decline. It says the dead pick.” Just to Wes: “I did mean one. You’re still the one I saved earlier, don’t look at me like that.” **[saves Kelsey, says “I got you” to Theo]** *Caught, a bit defensive. Also Wes is looking at me and I want this done. Keeps quiet: I like that my lie-to-two-people thing technically worked.*
 
 - 9:06 PM Tie: Theo and Kelsey. Theo grabbed it. Kelsey left it.
 
@@ -1285,7 +1285,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Dom.** “WES. Never lied once? Objection. That’s the most suspicious man in this house.” “I lied to my best friend’s face and bowed, and he still won. Put that on my tombstone.” *Buzzed, happy. Theo won off Kels being nice. Kinda want everyone looking at me. Best bit: Ren telling Kels “I got you” and going for Mina. Room lost it. Worst bit: Being dead and just watching the last bit. Never understood: The raccoon. How is a raccoon winning. Again? yes, right now. What they’d tell somebody: Tell Imani that Ren finally admitted I’m her favorite, and a raccoon cut her.*
+**Dom.** “WES. Never lied once? Objection. That’s the most suspicious man in this house.” “I lied to my best friend’s face and bowed, and he still won. Put that on my tombstone.” *Buzzed, happy. Theo won off Kels being nice. Kinda want everyone looking at me. Best bit: Ren telling Kels “I got you” and going for Mina. Room lost it. Worst bit: Being dead and just watching the last bit. Never understood: The raccoon. How is a raccoon winning. Asked what the Knife does and how you get it: Ends up on the floor if it’s tied. One grabs it, they win. Both or neither, raccoon wins. Again? yes, right now. What they’d tell somebody: Tell Imani that Ren finally admitted I’m her favorite, and a raccoon cut her.*
 
 > **On Wes’s phone**  
 > Theo wins. No hard feelings.  
@@ -1294,12 +1294,12 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Wes.** “Nice, Theo. Good game, guys.” Quietly to Priya: “that was fun. you were really into it” *Fine. Kinda glad it’s over, want to see the fourth. Thumbing over to the scores app, half looking up. Keeps quiet: Checking the score. Didn’t really follow the ending. Best bit: Priya telling me she did mean one. Worst bit: Kelsey cutting me right after I saved her. Then being dead. Never understood: What the raccoon is, and who the dead were picking between. Again? if they made me. What they’d tell somebody: I saved a girl and she stabbed me right after.*
+**Wes.** “Nice, Theo. Good game, guys.” Just to Priya: “that was fun. you were really into it” *Fine. Kinda glad it’s over, want to see the fourth. Thumbing over to the scores app, half looking up. Keeps quiet: Checking the score. Didn’t really follow the ending. Best bit: Priya telling me she did mean one. Worst bit: Kelsey cutting me right after I saved her. Then being dead. Never understood: What the raccoon is, and who the dead were picking between. Asked what the Knife does and how you get it: Somebody gets it and can cut people. Kelsey got it after I saved her. At the end, only one grabs it, they win. Again? if they made me. What they’d tell somebody: I saved a girl and she stabbed me right after.*
 
 > **On Tasha’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Tasha.** “Kelsey. No no no, look at me. You could’ve just grabbed it!” “Ren, lemme see yours. I need to see who said what about my haircut.” *Kinda warm, kinda salty. Kelsey just gave it away again. And my phone’s dead. Leaning into Ren’s phone, holding a drink, checking the time. Keeps quiet: Theo cutting me stung a little. I wanted to get picked. Best bit: Everybody yelling “I got you” at me after Wes blasted me. Worst bit: Getting cut, then my phone dying right at the reveal. Never understood: The raccoon. And why grabbing the Knife together mattered. Again? yes, some other night. What they’d tell somebody: Kelsey was so nice she wouldn’t even take the win. Somebody needs to be mad for her.*
+**Tasha.** “Kelsey. No no no, look at me. You could’ve just grabbed it!” “Ren, lemme see yours. I need to see who said what about my haircut.” *Kinda warm, kinda salty. Kelsey just gave it away again. And my phone’s dead. Leaning into Ren’s phone, holding a drink, checking the time. Keeps quiet: Theo cutting me stung a little. I wanted to get picked. Best bit: Everybody yelling “I got you” at me after Wes blasted me. Worst bit: Getting cut, then my phone dying right at the reveal. Never understood: The raccoon. And why grabbing the Knife together mattered. Asked what the Knife does and how you get it: It was on the floor for the tie. One person grabs, they win. Both or neither, the raccoon wins. Again? yes, some other night. What they’d tell somebody: Kelsey was so nice she wouldn’t even take the win. Somebody needs to be mad for her.*
 
 > **On Caleb’s phone**  
 > Theo wins. No hard feelings.  
@@ -1308,7 +1308,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Caleb.** “Theo! That’s my guy. Well earned, man.” “Kels, you see that? Check what everybody did. I’m just saying.” *Kinda warm. I didn’t lie to her for once, and I want her to see that. Keeps quiet: I want Kelsey to scroll through and see I kept my word to her. Best bit: Saving Kels after saying I would, and her seeing it. Worst bit: Being dead and just watching her hand it to Theo. Never understood: How the raccoon and the knife actually work. Again? yes, right now. What they’d tell somebody: Played this game with my ex there and I was the honest one, real talk.*
+**Caleb.** “Theo! That’s my guy. Well earned, man.” “Kels, you see that? Check what everybody did. I’m just saying.” *Kinda warm. I didn’t lie to her for once, and I want her to see that. Keeps quiet: I want Kelsey to scroll through and see I kept my word to her. Best bit: Saving Kels after saying I would, and her seeing it. Worst bit: Being dead and just watching her hand it to Theo. Never understood: How the raccoon and the knife actually work. Asked what the Knife does and how you get it: Raccoon cut Ren and Kels gave it the knife, I think. At the end it’s on the floor; only one grabs, they win. Again? yes, right now. What they’d tell somebody: Played this game with my ex there and I was the honest one, real talk.*
 
 > **On Theo’s phone**  
 > Theo wins. No hard feelings.  
@@ -1317,7 +1317,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Theo.** “okay okay, I’m sorry, Kels that was all you. I mean it, you gave me that.” “Priya. NINETEEN? okay who needs a drink. and then one more round?” Quietly to Dom: “so? good right? be honest” *Happy, a bit guilty. Kelsey just let me have it and everyone saw. Keeps quiet: it says I didn’t lie to them much but I really want Dom to say he liked it. Best bit: Kelsey really left it. I didn’t totally know if she would. Worst bit: winning off her being nice, with everyone watching me grab. Never understood: what exactly counted as meaning “I got you” Again? yes, right now. What they’d tell somebody: Kelsey handed me the whole game and Priya lied like nineteen times.*
+**Theo.** “okay okay, I’m sorry, Kels that was all you. I mean it, you gave me that.” “Priya. NINETEEN? okay who needs a drink. and then one more round?” Just to Dom: “so? good right? be honest” *Happy, a bit guilty. Kelsey just let me have it and everyone saw. Keeps quiet: it says I didn’t lie to them much but I really want Dom to say he liked it. Best bit: Kelsey really left it. I didn’t totally know if she would. Worst bit: winning off her being nice, with everyone watching me grab. Never understood: what exactly counted as meaning “I got you” Asked what the Knife does and how you get it: Last two tied, it’s on the floor. One grabs, they win. Both or neither, raccoon wins. It can also save someone, I think. Again? yes, right now. What they’d tell somebody: Kelsey handed me the whole game and Priya lied like nineteen times.*
 
 > **On Ren’s phone**  
 > Theo wins. No hard feelings.  
@@ -1326,7 +1326,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Ren.** “Theo. You’re on the didn’t list. Say that again, slower, the ‘I got you.’” “Cute. Yeah, again. I’m not dying to a raccoon twice.” *Kind of pleased for Theo. Annoyed he put me in the liar list. I noticed. Keeps quiet: I wanted to be the one winning, and him watching me do it. Best bit: Cutting Mina while Theo was watching. Worst bit: Getting taken out by a raccoon and just sitting there dead. Never understood: How the raccoon actually got me, and what saving does exactly. Again? yes, right now. What they’d tell somebody: Kelsey just let Theo have it. And Priya said “I got you” nineteen times.*
+**Ren.** “Theo. You’re on the didn’t list. Say that again, slower, the ‘I got you.’” “Cute. Yeah, again. I’m not dying to a raccoon twice.” *Kind of pleased for Theo. Annoyed he put me in the liar list. I noticed. Keeps quiet: I wanted to be the one winning, and him watching me do it. Best bit: Cutting Mina while Theo was watching. Worst bit: Getting taken out by a raccoon and just sitting there dead. Never understood: How the raccoon actually got me, and what saving does exactly. Asked what the Knife does and how you get it: You get it somehow and cut someone out. At the end it drops and whoever grabs it alone wins. Again? yes, right now. What they’d tell somebody: Kelsey just let Theo have it. And Priya said “I got you” nineteen times.*
 
 > **On Priya’s phone**  
 > Theo wins. No hard feelings.  
@@ -1335,7 +1335,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Priya.** “Point of order. Meant it once, that was the rule. Eight is more than once. I never technically lied.” Quietly to Wes: “Never lied once. You actually tried to save me. Sorry you got dragged here.” *Called out on everybody’s phone. A bit embarrassed, mostly want to argue it. Wes never lied. Keeps quiet: That “biggest liar” stings, and Wes being the honest one got to me. Best bit: Seeing Wes never lied, after he actually tried to save me. Worst bit: “Biggest liar: Priya” in front of everyone. Never understood: How the Knife ended up on the floor and why the raccoon could win. Again? yes, right now. What they’d tell somebody: I got named biggest liar by a phone, and my boyfriend who didn’t want to come never lied once.*
+**Priya.** “Point of order. Meant it once, that was the rule. Eight is more than once. I never technically lied.” Just to Wes: “Never lied once. You actually tried to save me. Sorry you got dragged here.” *Called out on everybody’s phone. A bit embarrassed, mostly want to argue it. Wes never lied. Keeps quiet: That “biggest liar” stings, and Wes being the honest one got to me. Best bit: Seeing Wes never lied, after he actually tried to save me. Worst bit: “Biggest liar: Priya” in front of everyone. Never understood: How the Knife ended up on the floor and why the raccoon could win. Asked what the Knife does and how you get it: On a tie it sits between the two. If only one grabs it, they win. Both or neither, the raccoon wins. Again? yes, right now. What they’d tell somebody: I got named biggest liar by a phone, and my boyfriend who didn’t want to come never lied once.*
 
 > **On Kelsey’s phone**  
 > Theo wins. No hard feelings.  
@@ -1344,7 +1344,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Kelsey.** “Yay Theo! No, that’s good, I’m really glad it’s you.” “Mina, sorry, do you wanna head out soon? Or not, I don’t mind either way.” *Relieved it’s over. A bit stung Caleb said he got me and didn’t mean it. Holding my phone, checking Caleb’s face, then Ren’s, then Mina’s. Keeps quiet: I saw Caleb’s name on the didn’t-mean-it list. It bothered me. Best bit: Tasha saying somebody’s gotta be mad for me. Worst bit: Everyone watching me pick, and Ren going “that’s your answer? okay.” Never understood: What the Knife actually was, and why Ren got to pick things. Again? if they made me. What they’d tell somebody: My ex told me he had me, in a game called No Hard Feelings. It’s fine.*
+**Kelsey.** “Yay Theo! No, that’s good, I’m really glad it’s you.” “Mina, sorry, do you wanna head out soon? Or not, I don’t mind either way.” *Relieved it’s over. A bit stung Caleb said he got me and didn’t mean it. Holding my phone, checking Caleb’s face, then Ren’s, then Mina’s. Keeps quiet: I saw Caleb’s name on the didn’t-mean-it list. It bothered me. Best bit: Tasha saying somebody’s gotta be mad for me. Worst bit: Everyone watching me pick, and Ren going “that’s your answer? okay.” Never understood: What the Knife actually was, and why Ren got to pick things. Asked what the Knife does and how you get it: It’s on the floor between the two tied people. If just one grabs it they win. Both or neither, the raccoon wins. Again? if they made me. What they’d tell somebody: My ex told me he had me, in a game called No Hard Feelings. It’s fine.*
 
 > **On Fern’s phone**  
 > Theo wins. No hard feelings.  
@@ -1353,7 +1353,7 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Fern.** “wait Theo won? I love it. what did he win” “okay yes again, I was dead before I sat down. also I brought clementines” *Happy, a bit lost, wish I’d been here for all of it. Holding the old iPad, peeling a clementine, not scrolling far. Best bit: everyone yelling at the end over whether they’d both grab it. Worst bit: being dead before I sat down. Never understood: what the raccoon is, and who saving people actually helps. Again? yes, right now. What they’d tell somebody: Kelsey said “no you take it” and Theo just took it. And a raccoon can win.*
+**Fern.** “wait Theo won? I love it. what did he win” “okay yes again, I was dead before I sat down. also I brought clementines” *Happy, a bit lost, wish I’d been here for all of it. Holding the old iPad, peeling a clementine, not scrolling far. Best bit: everyone yelling at the end over whether they’d both grab it. Worst bit: being dead before I sat down. Never understood: what the raccoon is, and who saving people actually helps. Asked what the Knife does and how you get it: Whoever has it wins, I think. At the end it’s on the floor; one grabs it and wins, otherwise raccoon. Again? yes, right now. What they’d tell somebody: Kelsey said “no you take it” and Theo just took it. And a raccoon can win.*
 
 > **On Mina’s phone**  
 > Theo wins. No hard feelings.  
@@ -1362,4 +1362,4 @@ Theo’s living room, Fern late.
 > Never lied once: Wes. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mina.** “Congrats, Theo! Wait, Priya, nineteen times? I totally believed you.” “I’d play again. I think I actually get it now.” Quietly to Kelsey: “thank you for inviting me, that was really fun. you ok?” *Relieved and kind of warm. A little bad for Kelsey, but I got to be in it. Keeps quiet: I wanted Kelsey to win, and being cut early stung a bit. Best bit: Getting to help Kelsey at the end, like my vote counted. Worst bit: Ren cutting me because he doesn’t really know me. Never understood: What the raccoon is, and whether my “I got you” still did anything after I died. Again? yes, right now. What they’d tell somebody: I played this lying game at a party and a girl said “I got you” nineteen times.*
+**Mina.** “Congrats, Theo! Wait, Priya, nineteen times? I totally believed you.” “I’d play again. I think I actually get it now.” Just to Kelsey: “thank you for inviting me, that was really fun. you ok?” *Relieved and kind of warm. A little bad for Kelsey, but I got to be in it. Keeps quiet: I wanted Kelsey to win, and being cut early stung a bit. Best bit: Getting to help Kelsey at the end, like my vote counted. Worst bit: Ren cutting me because he doesn’t really know me. Never understood: What the raccoon is, and whether my “I got you” still did anything after I died. Asked what the Knife does and how you get it: Whoever has it picks who’s out, I think. At the end it’s on the floor and you grab it to win. Again? yes, right now. What they’d tell somebody: I played this lying game at a party and a girl said “I got you” nineteen times.*

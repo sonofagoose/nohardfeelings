@@ -72,7 +72,7 @@ Lupe, Hector, Manny, Amara and Stan.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Amara I got you` `Tell Manny I got you` `Save Amara` `Save Manny`  
 
-**Lupe.** “Ay, no, mira, the raccoon pulled me! Me, Amara and Manny. Somebody save your tía, I brought you pan.” “Stan, give me your phone, I’ll tap it. Eat something first.” Quietly to Amara: “Mija, I got you. You save me, okay? I’m not saying anything, I’m just saying.” **[saves Manny, says “I got you” to Amara]** *Tickled. Ay, my name came out of the trash. Little nervous. Keeps quiet: I told Amara I got her, and I’m saving Manny.*
+**Lupe.** “Ay, no, mira, the raccoon pulled me! Me, Amara and Manny. Somebody save your tía, I brought you pan.” “Stan, give me your phone, I’ll tap it. Eat something first.” Just to Amara: “Mija, I got you. You save me, okay? I’m not saying anything, I’m just saying.” **[saves Manny, says “I got you” to Amara]** *Tickled. Ay, my name came out of the trash. Little nervous. Keeps quiet: I told Amara I got her, and I’m saving Manny.*
 
 ### 4:10 AM, round 1: everybody saves one
 
@@ -82,7 +82,7 @@ Lupe, Hector, Manny, Amara and Stan.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Lupe I got you` `Tell Amara I got you` `Tell Manny I got you` `Save Lupe` `Save Amara` `Save Manny`  
 
-**Hector.** “No rush. I got you, Manny.” Quietly to Lupe: “I got you.” **[saves Lupe, says “I got you” to Lupe and Manny]** *Tired, a bit warm. Lupe’s asking me. Thumbing the phone, one ear on the oven timer. Keeps quiet: I’m saving Lupe, not Manny.*
+**Hector.** “No rush. I got you, Manny.” Just to Lupe: “I got you.” **[saves Lupe, says “I got you” to Lupe and Manny]** *Tired, a bit warm. Lupe’s asking me. Thumbing the phone, one ear on the oven timer. Keeps quiet: I’m saving Lupe, not Manny.*
 
 **Stan.** “Nobody asked me till now. Lupe. Tap Lupe. She brought pan.” “Amara, it’s a game. Don’t ask me, I got a phone that makes calls.” **[saves Lupe, says “I got you” to Lupe]** *Pleased somebody’s asking. Didn’t get pulled, fine by me. Picking at a broken concha, flip phone shut. Keeps quiet: Little sorry for Amara, she doesn’t get it.*
 
@@ -389,7 +389,7 @@ Lupe, Hector, Manny, Amara and Stan.
 
 **Stan.** “Now you’re askin’ me. Look, I cut the kid after he saved me, I know it. So? So sue me.” “Amara’s a nice girl, says good mornin’. But I wouldn’t say no to winnin’. Don’t go givin’ it to no raccoon.” *Pleased to be asked. Little bad about Manny. Keeps quiet: I really want to win this.*
 
-**Amara.** “Me and Stan? Sorry... I am supposed to ask you to save me? Is it okay?” “Manny, I am sorry. Désolée. We never even talked.” Quietly to Lupe: “Lupe, can you save me please? Only if you want. I don’t want to make a problem.” *Nervous. Happy to still be here, but bad for Manny. Stan is against me. Keeps quiet: I really want to win, so they see I am one of them.*
+**Amara.** “Me and Stan? Sorry... I am supposed to ask you to save me? Is it okay?” “Manny, I am sorry. Désolée. We never even talked.” Just to Lupe: “Lupe, can you save me please? Only if you want. I don’t want to make a problem.” *Nervous. Happy to still be here, but bad for Manny. Stan is against me. Keeps quiet: I really want to win, so they see I am one of them.*
 
 ### 4:23 AM, the last one: everybody saves one
 
@@ -399,9 +399,9 @@ Lupe, Hector, Manny, Amara and Stan.
 > The raccoon does? The Knife goes on the floor between them. If they both grab it, or nobody does, the raccoon wins, and so does everybody who’s dead.  
 > `Tell Stan I got you` `Tell Amara I got you` `Save Stan` `Save Amara` `Save the raccoon`  
 
-**Manny.** Quietly to Stan: “i got you” **[saves Stan, says “I got you” to Stan]** *Tired. kinda still salty about Hector. whatever. Thumb on phone, one headphone in, picking at a broken pastry.*
+**Manny.** Just to Stan: “i got you” **[saves Stan, says “I got you” to Stan]** *Tired. kinda still salty about Hector. whatever. Thumb on phone, one headphone in, picking at a broken pastry.*
 
-**Lupe.** “Ay, mira, Stan, you tried to save her, I saw! And she saved you, mija. Eat something first, both of you.” Quietly to Amara: “Mija, I got you. Don’t you worry about that raccoon.” **[saves Amara, says “I got you” to Amara]** *Bad for both my babies, and a little nosy who wins. Keeps quiet: I already told what Stan and Amara did last round. Oops.*
+**Lupe.** “Ay, mira, Stan, you tried to save her, I saw! And she saved you, mija. Eat something first, both of you.” Just to Amara: “Mija, I got you. Don’t you worry about that raccoon.” **[saves Amara, says “I got you” to Amara]** *Bad for both my babies, and a little nosy who wins. Keeps quiet: I already told what Stan and Amara did last round. Oops.*
 
 **Hector.** “Yeah. I did that. Sorry, Manny, eat something.” “It’s a promise, Amara. Mine wasn’t any good.” **[saves Amara]** *Tired. Little sheepish about Manny. That was cold, yeah. Picking at a broken croissant, thumbing floury phone, listening for timer.*
 
@@ -419,7 +419,7 @@ Lupe, Hector, Manny, Amara and Stan.
 > Never lied once: Stan. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Manny.** “wait Amara won? aight. good for you” *Tired. kinda fine. glad it’s done, want to eat. Eating a broken pastry, thumbing the phone, one headphone in. Best bit: the raccoon working for me. Worst bit: being dead and not really knowing what I was doing. Never understood: the raccoon. and why it got 0. Again? yes, some other night. What they’d tell somebody: Hector said he got me and didn’t, twice maybe.*
+**Manny.** “wait Amara won? aight. good for you” *Tired. kinda fine. glad it’s done, want to eat. Eating a broken pastry, thumbing the phone, one headphone in. Best bit: the raccoon working for me. Worst bit: being dead and not really knowing what I was doing. Never understood: the raccoon. and why it got 0. Asked what the Knife does and how you get it: uh. me and Stan had something with it. I told him leave it. dunno what it does. Again? yes, some other night. What they’d tell somebody: Hector said he got me and didn’t, twice maybe.*
 
 > **On Lupe and Hector’s phones**  
 > Amara wins. No hard feelings.  
@@ -428,7 +428,7 @@ Lupe, Hector, Manny, Amara and Stan.
 > Never lied once: Stan. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Lupe.** “¡Mija! Look at you, you won! Ay, and I saved you, no? Manny, sit, eat something, you’re too skinny.” “Again, but after the timer. Stan, mira, you never lied once? Who are you.” *Happy, my Amara won. A little bad for skinny Manny. Best bit: My Amara asking me so sweet, and then she won. Worst bit: Manny looking hurt. Never understood: The raccoon. He works for the dead but he got zero, so what was he doing for me? Again? yes, right now. What they’d tell somebody: Rosa, your game! Hector promised Manny and dumped him for Stan. Stan! And Amara won.*
+**Lupe.** “¡Mija! Look at you, you won! Ay, and I saved you, no? Manny, sit, eat something, you’re too skinny.” “Again, but after the timer. Stan, mira, you never lied once? Who are you.” *Happy, my Amara won. A little bad for skinny Manny. Best bit: My Amara asking me so sweet, and then she won. Worst bit: Manny looking hurt. Never understood: The raccoon. He works for the dead but he got zero, so what was he doing for me? Asked what the Knife does and how you get it: The Knife? Ay, I don’t know, mija. Nobody told me, or I was talking. Again? yes, right now. What they’d tell somebody: Rosa, your game! Hector promised Manny and dumped him for Stan. Stan! And Amara won.*
 
 > **On Amara’s phone**  
 > Amara wins. No hard feelings.  
@@ -437,8 +437,8 @@ Lupe, Hector, Manny, Amara and Stan.
 > Never lied once: Stan. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Amara.** “I win? Is it allowed? ...Thank you, Stan. Sorry, Manny.” Quietly to Lupe: “sorry, what is ‘I got you’? Is it a joke?” *Surprised. Happy, but a bit worried Manny is not happy with me. Keeps quiet: I did not understand most of how I won. Best bit: Stan saved me, and Lupe said eat something. Worst bit: Choosing against Manny when we never spoke before. Never understood: What “I got you” means, and why the raccoon can be saved. Again? yes, some other night. What they’d tell somebody: I won a game at work, and Stan is kind.*
+**Amara.** “I win? Is it allowed? ...Thank you, Stan. Sorry, Manny.” Just to Lupe: “sorry, what is ‘I got you’? Is it a joke?” *Surprised. Happy, but a bit worried Manny is not happy with me. Keeps quiet: I did not understand most of how I won. Best bit: Stan saved me, and Lupe said eat something. Worst bit: Choosing against Manny when we never spoke before. Never understood: What “I got you” means, and why the raccoon can be saved. Asked what the Knife does and how you get it: Someone has it, here Stan, and I had to ask him. It is for against somebody. I don’t know how you get it. Again? yes, some other night. What they’d tell somebody: I won a game at work, and Stan is kind.*
 
-**Hector.** “Look at that. Two weeks in and she takes it. You burned nothing, mija, you still eat.” “Manny, the raccoon got zero. I want my employee back. One more, some other night.” *Tired, pretty good. Amara won, that’s nice for her. Eating a broken concha, scrolling the list, one ear on the timer. Keeps quiet: I told Manny “I got you” and saved Stan. It’s on his phone now. Best bit: Manny with the raccoon. Whole table laughing at four in the morning. Worst bit: Getting up for six trays and coming back not sure where we were. Never understood: What the raccoon actually does. And the Knife, never caught that. Again? yes, some other night. What they’d tell somebody: The new girl beat all of us, and I’ve got a raccoon on payroll.*
+**Hector.** “Look at that. Two weeks in and she takes it. You burned nothing, mija, you still eat.” “Manny, the raccoon got zero. I want my employee back. One more, some other night.” *Tired, pretty good. Amara won, that’s nice for her. Eating a broken concha, scrolling the list, one ear on the timer. Keeps quiet: I told Manny “I got you” and saved Stan. It’s on his phone now. Best bit: Manny with the raccoon. Whole table laughing at four in the morning. Worst bit: Getting up for six trays and coming back not sure where we were. Never understood: What the raccoon actually does. And the Knife, never caught that. Asked what the Knife does and how you get it: Don’t know. Missed it. Again? yes, some other night. What they’d tell somebody: The new girl beat all of us, and I’ve got a raccoon on payroll.*
 
-**Stan.** “Two to one. Fine by me. She says good morning right, she can have it.” “Manny, sit. Eat that broken one. I cut you and you still... ah, what do you want from me.” *Tickled. Lost to Amara by one, and they asked me to talk. Don’t tell ’em. Keeps quiet: I liked being in the last two. I feel bad about cutting Manny. Best bit: Getting to the last two and them asking me to talk. Worst bit: Cutting Manny. And needing everything read to me. Never understood: The raccoon. And what’s on everybody’s phone, mine shows nothing. Again? yes, some other night. What they’d tell somebody: I had the most saves at one point. Three. Nobody asked me, but I did.*
+**Stan.** “Two to one. Fine by me. She says good morning right, she can have it.” “Manny, sit. Eat that broken one. I cut you and you still... ah, what do you want from me.” *Tickled. Lost to Amara by one, and they asked me to talk. Don’t tell ’em. Keeps quiet: I liked being in the last two. I feel bad about cutting Manny. Best bit: Getting to the last two and them asking me to talk. Worst bit: Cutting Manny. And needing everything read to me. Never understood: The raccoon. And what’s on everybody’s phone, mine shows nothing. Asked what the Knife does and how you get it: You get it somehow and cut people with it, even one who saved you. If the raccoon’s saved, we fight with it. Again? yes, some other night. What they’d tell somebody: I had the most saves at one point. Three. Nobody asked me, but I did.*

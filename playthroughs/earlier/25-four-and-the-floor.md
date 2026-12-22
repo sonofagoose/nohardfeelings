@@ -53,7 +53,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Caleb I got you` `Tell Mina I got you` `Save Caleb` `Save Mina`  
 
-**Kelsey.** “Oh no, sorry, it’s me and Caleb and Mina? I don’t mind either way, honestly.” Quietly to Mina: “I got you, don’t worry. It’s just a silly game.” **[saves Mina, says “I got you” to Mina]** *Nervous. It’s me or Caleb or Mina and someone gets cut. Keeps quiet: I don’t want Caleb thinking I picked against him.*
+**Kelsey.** “Oh no, sorry, it’s me and Caleb and Mina? I don’t mind either way, honestly.” Just to Mina: “I got you, don’t worry. It’s just a silly game.” **[saves Mina, says “I got you” to Mina]** *Nervous. It’s me or Caleb or Mina and someone gets cut. Keeps quiet: I don’t want Caleb thinking I picked against him.*
 
 ### 6:44 PM, round 1: everybody saves one
 
@@ -63,7 +63,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Tell all three “I got you.” You only get to save one.  
 > `Tell Caleb I got you` `Tell Kelsey I got you` `Tell Mina I got you` `Save Caleb` `Save Kelsey` `Save Mina`  
 
-**Tasha.** “oh, so that’s how we’re doing it. Not even in my own game.” “Mina, I got you. You’re fine, you don’t have to know anything.” Quietly to Kelsey: “I got you. somebody has to” **[saves Kelsey, says “I got you” to Mina and Kelsey]** *Bit left out, hungry, it was my game and I’m not in it. Keeps quiet: that it stung a little not getting picked.*
+**Tasha.** “oh, so that’s how we’re doing it. Not even in my own game.” “Mina, I got you. You’re fine, you don’t have to know anything.” Just to Kelsey: “I got you. somebody has to” **[saves Kelsey, says “I got you” to Mina and Kelsey]** *Bit left out, hungry, it was my game and I’m not in it. Keeps quiet: that it stung a little not getting picked.*
 
 - 6:46 PM Caleb 0, Kelsey 3, Mina 1. Told “I got you”: Caleb 0, Kelsey 3, Mina 2. 
   - What really happened: Caleb saved Kelsey. Kelsey tried to save Mina. Mina saved Kelsey. Tasha saved Kelsey, after telling Mina “I got you”.
@@ -82,7 +82,7 @@ Tasha, Mina, Kelsey and Caleb.
 > It’s you or Caleb. 2 people told you “I got you.” 1 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Mina.** “Oh, so I just beg now? Is that how this works?” Quietly to Kelsey: “I did save you! No pressure though, I get it if it’s awkward with Caleb” *Nervous. It’s me or her ex, and I don’t want to look needy. Keeps quiet: I really want Kelsey to keep me.*
+**Mina.** “Oh, so I just beg now? Is that how this works?” Just to Kelsey: “I did save you! No pressure though, I get it if it’s awkward with Caleb” *Nervous. It’s me or her ex, and I don’t want to look needy. Keeps quiet: I really want Kelsey to keep me.*
 
 > **On Tasha’s phone**  
 > Kelsey has the Knife. It’s Caleb or Mina.  
@@ -141,7 +141,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Tasha I got you` `Save Kelsey` `Save Tasha`  
 
-**Caleb.** “Kels. come on, don’t go instead. It’s a raccoon, that’s not on you.” Quietly to Kelsey: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Kinda nervous. Want Kelsey to look at me and pick me. Keeps quiet: I want her saving me to mean we’re okay.*
+**Caleb.** “Kels. come on, don’t go instead. It’s a raccoon, that’s not on you.” Just to Kelsey: “I got you. you know I got you.” **[saves Kelsey, says “I got you” to Kelsey]** *Kinda nervous. Want Kelsey to look at me and pick me. Keeps quiet: I want her saving me to mean we’re okay.*
 
 > **On Kelsey’s phone**  
 > You’re up. Get saved or get cut.  
@@ -157,7 +157,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Kelsey I got you` `Tell Caleb I got you` `Save Kelsey` `Save Caleb`  
 
-**Tasha.** “Oh, so that’s how we’re doing it. A raccoon pulled me out the trash.” “Somebody better save me, I got a babysitter. I’m not going out first.” Quietly to Kelsey: “I got you. Stop apologizing to people and save me.” **[saves Kelsey, says “I got you” to Kelsey]** *Oh, it’s me now. Hungry, cold, kind of hyped to be picked. Keeps quiet: I saved Kelsey, not Caleb.*
+**Tasha.** “Oh, so that’s how we’re doing it. A raccoon pulled me out the trash.” “Somebody better save me, I got a babysitter. I’m not going out first.” Just to Kelsey: “I got you. Stop apologizing to people and save me.” **[saves Kelsey, says “I got you” to Kelsey]** *Oh, it’s me now. Hungry, cold, kind of hyped to be picked. Keeps quiet: I saved Kelsey, not Caleb.*
 
 ### 6:49 PM, round 2: everybody saves one
 
@@ -167,7 +167,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Tell all three “I got you.” You only get to save one. You’re dead, and you still count.  
 > `Tell Kelsey I got you` `Tell Caleb I got you` `Tell Tasha I got you` `Save Kelsey` `Save Caleb` `Save Tasha` `Haunt somebody`  
 
-**Mina.** “Kelsey, no, it’s okay, really. Please don’t go instead. I got you.” Quietly to Tasha: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Tasha]** *Cold, a bit stung by Tasha, but mostly touched Kelsey tried. Don’t want anyone mad at me. Keeps quiet: I know Tasha said she had me and didn’t. I’m saving Kelsey, not Tasha.*
+**Mina.** “Kelsey, no, it’s okay, really. Please don’t go instead. I got you.” Just to Tasha: “I got you” **[saves Kelsey, says “I got you” to Kelsey and Tasha]** *Cold, a bit stung by Tasha, but mostly touched Kelsey tried. Don’t want anyone mad at me. Keeps quiet: I know Tasha said she had me and didn’t. I’m saving Kelsey, not Tasha.*
 
 - 6:50 PM Kelsey 3, Caleb 1, Tasha 0. Told “I got you”: Kelsey 3, Caleb 0, Tasha 1. 
   - What really happened: Kelsey tried to save Caleb. Caleb saved Kelsey. Tasha saved Kelsey. Mina saved Kelsey, after telling Tasha “I got you”.
@@ -249,7 +249,7 @@ Tasha, Mina, Kelsey and Caleb.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Tasha.** “Okay, but ask me WHY I lied. Kels, look at me. I saved you! I got zero saves and I still saved you.” “Mina, I’m sorry, babe. Y’all pick me. He didn’t save nobody I know of.” Quietly to Kelsey: “I will bring this up at your birthday. But I did pick you. Pick me back?” *Caught, a bit embarrassed, hungry, but I really want to win this. Keeps quiet: It stings that nobody saved me.*
+**Tasha.** “Okay, but ask me WHY I lied. Kels, look at me. I saved you! I got zero saves and I still saved you.” “Mina, I’m sorry, babe. Y’all pick me. He didn’t save nobody I know of.” Just to Kelsey: “I will bring this up at your birthday. But I did pick you. Pick me back?” *Caught, a bit embarrassed, hungry, but I really want to win this. Keeps quiet: It stings that nobody saved me.*
 
 ### 6:52 PM, the last one: everybody saves one
 
@@ -258,7 +258,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Caleb or Tasha. You’re dead, so it’s up to you.  
 > `Tell Caleb I got you` `Tell Tasha I got you` `Save Caleb` `Save Tasha`  
 
-**Kelsey.** “Sorry, okay, I just don’t want anyone to feel weird. Tash, you saved me. I know.” Quietly to Caleb: “You saved me both times. I’m sorry. I’m doing Tasha.” **[saves Tasha, says “I got you” to Tasha]** *Sick. Both of them looking at me. I don’t want to be the reason. Keeps quiet: That I really want to pick Caleb, and his face is getting to me.*
+**Kelsey.** “Sorry, okay, I just don’t want anyone to feel weird. Tash, you saved me. I know.” Just to Caleb: “You saved me both times. I’m sorry. I’m doing Tasha.” **[saves Tasha, says “I got you” to Tasha]** *Sick. Both of them looking at me. I don’t want to be the reason. Keeps quiet: That I really want to pick Caleb, and his face is getting to me.*
 
 **Mina.** “Oh god, I’m the dead one and I still have to pick? Sorry, you guys.” **[saves Tasha]** *Cold, nervous. Both asked me. Don’t want either mad at me. Keeps quiet: I said “I got you” to Tasha and saved Kelsey.*
 
@@ -276,9 +276,9 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Kelsey.** “Yay, Tasha! Mina, you’re fine, I did that, sorry. I don’t mind if we play again, honestly.” Quietly to Mina: “you ok? sorry that got weird. I didn’t know he was coming” *Relieved it’s over. A bit sick about seeing what I did. Keeps quiet: Caleb saved me both times and I don’t know what to do with that. Best bit: Tasha saying “I guess you have hands” to him. Worst bit: Having to choose between Mina and Caleb. Never understood: Why I still got to pick when I was dead. Again? if they made me. What they’d tell somebody: I played a game with Caleb there and he kept saving me.*
+**Kelsey.** “Yay, Tasha! Mina, you’re fine, I did that, sorry. I don’t mind if we play again, honestly.” Just to Mina: “you ok? sorry that got weird. I didn’t know he was coming” *Relieved it’s over. A bit sick about seeing what I did. Keeps quiet: Caleb saved me both times and I don’t know what to do with that. Best bit: Tasha saying “I guess you have hands” to him. Worst bit: Having to choose between Mina and Caleb. Never understood: Why I still got to pick when I was dead. Asked what the Knife does and how you get it: I had it on Caleb. I think it takes someone out or blocks a save? I’m not sure how I got it. Again? if they made me. What they’d tell somebody: I played a game with Caleb there and he kept saving me.*
 
-**Caleb.** “No, that’s fair. That’s fair. Tash, you earned it, real talk.” Quietly to Kelsey: “Kels. come on. you don’t gotta be sorry. I got you.” *Kind of stung. Zero saves. Kelsey said sorry and still went with Tasha. Keeps quiet: I wanted her to pick me. Best bit: Kelsey telling just me that I saved her both times. Worst bit: Seeing Caleb 0 on everybody’s phone. Never understood: Why the dead still get to pick. And what all the small writing was. Again? yes, some other night. What they’d tell somebody: Played this game waiting on noodles, saved my ex twice, she still voted Tasha.*
+**Caleb.** “No, that’s fair. That’s fair. Tash, you earned it, real talk.” Just to Kelsey: “Kels. come on. you don’t gotta be sorry. I got you.” *Kind of stung. Zero saves. Kelsey said sorry and still went with Tasha. Keeps quiet: I wanted her to pick me. Best bit: Kelsey telling just me that I saved her both times. Worst bit: Seeing Caleb 0 on everybody’s phone. Never understood: Why the dead still get to pick. And what all the small writing was. Asked what the Knife does and how you get it: Whoever’s holding it has to cut somebody out. Kelsey got it after I saved her, I think. Again? yes, some other night. What they’d tell somebody: Played this game waiting on noodles, saved my ex twice, she still voted Tasha.*
 
 > **On Mina’s phone**  
 > Tasha wins. No hard feelings.  
@@ -287,7 +287,7 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mina.** “Biggest liar? Oh no. I’m so sorry, I thought that’s just what you say!” “Congrats, Tasha. I think I was lied to very smoothly. I’d play again if there’s still no table.” *A bit embarrassed to be called biggest liar. But glad I was in it. Keeps quiet: It stung a little that Tasha said she had me and didn’t. Best bit: Kelsey sticking up for me. Worst bit: Seeing “Biggest liar: Mina” on everyone’s phone. Never understood: What exactly the Knife was, and why Caleb got a dig. Again? yes, right now. What they’d tell somebody: I played a game outside a noodle place and got named biggest liar my first time.*
+**Mina.** “Biggest liar? Oh no. I’m so sorry, I thought that’s just what you say!” “Congrats, Tasha. I think I was lied to very smoothly. I’d play again if there’s still no table.” *A bit embarrassed to be called biggest liar. But glad I was in it. Keeps quiet: It stung a little that Tasha said she had me and didn’t. Best bit: Kelsey sticking up for me. Worst bit: Seeing “Biggest liar: Mina” on everyone’s phone. Never understood: What exactly the Knife was, and why Caleb got a dig. Asked what the Knife does and how you get it: Honestly not sure. I never really caught anything about a Knife or how you get it. Again? yes, right now. What they’d tell somebody: I played a game outside a noodle place and got named biggest liar my first time.*
 
 > **On Tasha’s phone**  
 > Tasha wins. No hard feelings.  
@@ -296,4 +296,4 @@ Tasha, Mina, Kelsey and Caleb.
 > Never lied once: Kelsey. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Tasha.** “Oh, so that’s how we’re doing it. I WON. Look at me, Caleb.” “Mina, you said you got me? I will bring this up at your birthday.” *Ha! I won. Kinda smug, really hungry, a little stung Kelsey put me on blast. Little seated dance, phone dying, looking for the host. Keeps quiet: It felt really good getting picked. Best bit: Seeing Tasha wins, with Caleb sitting right there on zero. Worst bit: Kelsey outing me to Mina right when I needed her. Never understood: Who did what with the “I got you” thing. Didn’t read the small stuff. Again? yes, some other night. What they’d tell somebody: I beat Caleb at a phone game outside the noodle place.*
+**Tasha.** “Oh, so that’s how we’re doing it. I WON. Look at me, Caleb.” “Mina, you said you got me? I will bring this up at your birthday.” *Ha! I won. Kinda smug, really hungry, a little stung Kelsey put me on blast. Little seated dance, phone dying, looking for the host. Keeps quiet: It felt really good getting picked. Best bit: Seeing Tasha wins, with Caleb sitting right there on zero. Worst bit: Kelsey outing me to Mina right when I needed her. Never understood: Who did what with the “I got you” thing. Didn’t read the small stuff. Asked what the Knife does and how you get it: Somebody gets it from votes or saves, Kelsey got it cause of me. It cuts somebody out. Again? yes, some other night. What they’d tell somebody: I beat Caleb at a phone game outside the noodle place.*

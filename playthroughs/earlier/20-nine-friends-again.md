@@ -31,7 +31,7 @@ Theo’s living room, Fern late.
 
 **Dom.** “No hard feelings? Objection. I have SO many feelings.” “Okay what am I pressing. Just tell me what I’m pressing. What’s the code, KNOT? Like a knot?” *Good mood, buzzed. Sure, I’ll play. Want to be funny about it. Stuck on: Crack runs through the boxes. First typed it wrong, maybe. Didn’t read the small writing.*
 
-**Priya.** “Point of order, there’s always rules. It just hasn’t shown them to us yet.” Quietly to Wes: “One round. You can do one round, right?” *Mildly curious, a bit suspicious of “no rules to read.” Watching whether Wes is in. Stuck on: Unclear whether “Mean it once” means one person, one time, or right now.*
+**Priya.** “Point of order, there’s always rules. It just hasn’t shown them to us yet.” Just to Wes: “One round. You can do one round, right?” *Mildly curious, a bit suspicious of “no rules to read.” Watching whether Wes is in. Stuck on: Unclear whether “Mean it once” means one person, one time, or right now.*
 
 **Tasha.** “Oh, so that’s how we’re doing it. Theo, I’m at eight percent, if this kills my phone I will bring this up at your birthday.” “What was it, KNOT? Like tie a knot?” *Good mood, up for it. A bit worried my phone’s gonna die. Stuck on: Phone at 8 percent, charger’s in the car. Didn’t read the small writing.*
 
@@ -80,7 +80,7 @@ Theo’s living room, Fern late.
 
 **Ren.** “Cute. Theo, say that again, slower.” **[says “I got you” to Theo and Caleb]** *Alert. Theo started explaining. Also a little left out, which is fine. Keeps quiet: I’m giving it to Caleb, not Theo.*
 
-**Wes.** “Theo, I got you.” Quietly to Priya: “yeah one round, sure” **[says “I got you” to Theo]** *Fine. Kind of watching the game. Priya’s having fun. Thumbing the button, flipping back to the score. Keeps quiet: Checking the score.*
+**Wes.** “Theo, I got you.” Just to Priya: “yeah one round, sure” **[says “I got you” to Theo]** *Fine. Kind of watching the game. Priya’s having fun. Thumbing the button, flipping back to the score. Keeps quiet: Checking the score.*
 
 **Tasha.** “Dom, I got you. Look at me. I got you.” **[says “I got you” to Dom]** *Having fun. Kinda wish somebody had picked my name. Keeps quiet: My phone says give somebody the Knife.*
 
@@ -122,7 +122,7 @@ Theo’s living room, Fern late.
 > 7 people told you “I got you.” 3 did.  
 > `Beg for me` `Say something nice for me`  
 
-**Theo.** “Okay okay okay. So. Dom, I did give it to you, I swear. Who needs a drink?” Quietly to Caleb: “ok I’m begging. can I have the knife mercy. I’ll do your dishes, you know I will” *Bit guilty about Dom. Told him I got you and Caleb’s winning. Want him still having fun. Typing to Caleb, glancing at Dom, half up for drinks. Keeps quiet: Weird about having to beg Caleb of all people.*
+**Theo.** “Okay okay okay. So. Dom, I did give it to you, I swear. Who needs a drink?” Just to Caleb: “ok I’m begging. can I have the knife mercy. I’ll do your dishes, you know I will” *Bit guilty about Dom. Told him I got you and Caleb’s winning. Want him still having fun. Typing to Caleb, glancing at Dom, half up for drinks. Keeps quiet: Weird about having to beg Caleb of all people.*
 
 **Priya**: just watches.
 
@@ -204,7 +204,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Mina I got you` `Tell Kelsey I got you` `Give mine to Mina` `Give mine to Kelsey`  
 
-**Ren.** “Theo, you’re dead, sit down. It’s me, Mina or Kelsey, so. I’d like the Knife, please.” Quietly to Kelsey: “I got you. Give me yours?” **[says “I got you” to Kelsey]** *Alert. My name’s up. I want this, and Theo better be watching. Keeps quiet: I’m giving mine to Mina, not Kelsey.*
+**Ren.** “Theo, you’re dead, sit down. It’s me, Mina or Kelsey, so. I’d like the Knife, please.” Just to Kelsey: “I got you. Give me yours?” **[says “I got you” to Kelsey]** *Alert. My name’s up. I want this, and Theo better be watching. Keeps quiet: I’m giving mine to Mina, not Kelsey.*
 
 > **On Kelsey’s phone**  
 > Get the Knife or get cut.  
@@ -213,7 +213,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Mina I got you` `Tell Ren I got you` `Give mine to Mina` `Give mine to Ren`  
 
-**Kelsey.** “Oh no, that’s me. Um, I don’t mind either way, honestly.” Quietly to Mina: “I got you” **[says “I got you” to Mina]** *Put on the spot, kind of hot, don’t want anyone upset. Keeps quiet: I’m giving mine to Mina, and Caleb’s face is still on my mind.*
+**Kelsey.** “Oh no, that’s me. Um, I don’t mind either way, honestly.” Just to Mina: “I got you” **[says “I got you” to Mina]** *Put on the spot, kind of hot, don’t want anyone upset. Keeps quiet: I’m giving mine to Mina, and Caleb’s face is still on my mind.*
 
 ### 8:28 PM, round 2: everybody gives it to somebody
 
@@ -271,7 +271,7 @@ Theo’s living room, Fern late.
 > You’re safe. Stir it up.  
 > `Stir it up for me`  
 
-**Tasha.** “Ren, don’t look at me. I’m not even here.” “Theo, yes, I need a drink. Sit down after.” Quietly to Ren: “ok I did give it to you. ask me WHY. ...I don’t have a why yet. love you” *A bit guilty about Ren. I told her I got her and I did it anyway. Keeps quiet: I feel worse about Ren than I’m acting.*
+**Tasha.** “Ren, don’t look at me. I’m not even here.” “Theo, yes, I need a drink. Sit down after.” Just to Ren: “ok I did give it to you. ask me WHY. ...I don’t have a why yet. love you” *A bit guilty about Ren. I told her I got her and I did it anyway. Keeps quiet: I feel worse about Ren than I’m acting.*
 
 **Theo**: just watches.
 
@@ -332,9 +332,9 @@ Theo’s living room, Fern late.
 
 **Caleb.** “Ohhh, Theo. ‘I got you.’ See? It’s not just me, man.” *Weird. Kinda glad it’s Theo getting called out this time, not me. Keeps quiet: I want Kels to look over and think I’m not that bad.*
 
-**Priya.** “Point of order, is a dead person allowed to send stuff to everyone?” “Theo. You said ‘I got you’ to two people? You only get to mean it once.” Quietly to Wes: “You okay? Don’t give yours to anyone yet, ask me first.” *Pleased Ren’s gone, slightly thrown. Theo lied, technically. Keeps quiet: Relieved my only real competition is out.*
+**Priya.** “Point of order, is a dead person allowed to send stuff to everyone?” “Theo. You said ‘I got you’ to two people? You only get to mean it once.” Just to Wes: “You okay? Don’t give yours to anyone yet, ask me first.” *Pleased Ren’s gone, slightly thrown. Theo lied, technically. Keeps quiet: Relieved my only real competition is out.*
 
-**Tasha.** “No no no. Kelsey. Look at me. You cut REN?” “Wait, Theo, you told Ren you got her? Oh, so that’s how we’re doing it.” Quietly to Ren: “I’m not even mad. I’m so mad. You ok? I got you, still.” *Gutted for Ren, kinda mad at Kelsey, and confused about Theo. Keeps quiet: I gave Ren the Knife too, after telling her I got her.*
+**Tasha.** “No no no. Kelsey. Look at me. You cut REN?” “Wait, Theo, you told Ren you got her? Oh, so that’s how we’re doing it.” Just to Ren: “I’m not even mad. I’m so mad. You ok? I got you, still.” *Gutted for Ren, kinda mad at Kelsey, and confused about Theo. Keeps quiet: I gave Ren the Knife too, after telling her I got her.*
 
 **Dom.** “NOOO not Ren. Kelsey! Sorry-um-sorry and then STABBED her!” “Theo, she said especially you. You’re in trouble, man. From beyond the grave.” *Buzzed, loving it, a little bad for Ren. Glad it’s not me.*
 
@@ -359,7 +359,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Priya I got you` `Tell Tasha I got you` `Give mine to Priya` `Give mine to Tasha`  
 
-**Wes.** “wait, is it my turn or” Quietly to Priya: “yeah I’m good. I got you” **[says “I got you” to Priya]** *Fine. Kind of want to check the score. Thumbing between the game score and the buttons.*
+**Wes.** “wait, is it my turn or” Just to Priya: “yeah I’m good. I got you” **[says “I got you” to Priya]** *Fine. Kind of want to check the score. Thumbing between the game score and the buttons.*
 
 > **On Priya’s phone**  
 > Get the Knife or get cut.  
@@ -368,7 +368,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Tasha I got you` `Tell Wes I got you` `Give mine to Tasha` `Give mine to Wes`  
 
-**Priya.** “Point of order, it says get the Knife or get cut. So I’m asking. Can I have it, please?” Quietly to Wes: “Give me yours? I got you.” **[says “I got you” to Wes]** *Alert. Kind of excited. I have to get this right. Keeps quiet: I only mean “I got you” for Wes. Tasha doesn’t get one.*
+**Priya.** “Point of order, it says get the Knife or get cut. So I’m asking. Can I have it, please?” Just to Wes: “Give me yours? I got you.” **[says “I got you” to Wes]** *Alert. Kind of excited. I have to get this right. Keeps quiet: I only mean “I got you” for Wes. Tasha doesn’t get one.*
 
 > **On Tasha’s phone**  
 > Get the Knife or get cut.  
@@ -377,7 +377,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Priya I got you` `Tell Wes I got you` `Give mine to Priya` `Give mine to Wes`  
 
-**Tasha.** “Oh, so that’s how we’re doing it. Okay, it’s me, y’all. Somebody pick me, I got a sitter til ten!” Quietly to Wes: “I got you” **[says “I got you” to Wes]** *Oh, my name got pulled. Kind of excited. Pick me. Keeps quiet: I’m giving mine to Wes and hoping people give theirs to me.*
+**Tasha.** “Oh, so that’s how we’re doing it. Okay, it’s me, y’all. Somebody pick me, I got a sitter til ten!” Just to Wes: “I got you” **[says “I got you” to Wes]** *Oh, my name got pulled. Kind of excited. Pick me. Keeps quiet: I’m giving mine to Wes and hoping people give theirs to me.*
 
 - 8:35 PM Fern arrives.
 - 8:35 PM Round 3. 7 still in. Names: Priya, Tasha and Wes.
@@ -408,11 +408,11 @@ Theo’s living room, Fern late.
 
 **Dom.** “Tasha. Priya. Wes. I got you, I got you, and Wes... buddy. I got you.” “Put that on my tombstone.” **[says “I got you” to Priya and Tasha and Wes]** *Buzzed, loving it, finally I get to be the guy. Keeps quiet: Nothing really. Tasha’s getting it.*
 
-**Ren.** “cute.” Quietly to Tasha: “I got you.” **[says “I got you” to Tasha and Priya and Wes]** *Dead but it’s my call now. Kind of enjoying it. Tasha’s my girl. Keeps quiet: Telling Priya and Wes “I got you” too, and only meaning Tasha.*
+**Ren.** “cute.” Just to Tasha: “I got you.” **[says “I got you” to Tasha and Priya and Wes]** *Dead but it’s my call now. Kind of enjoying it. Tasha’s my girl. Keeps quiet: Telling Priya and Wes “I got you” too, and only meaning Tasha.*
 
 **Mina.** “I got you, Tasha. Is that okay to say? You have the sitter.” **[says “I got you” to Tasha]** *Relieved I’m not on the block, still bad about Kelsey. Don’t know these three much. Keeps quiet: Feeling guilty about giving Kelsey the Knife after telling her I got her.*
 
-**Caleb.** “Oh, now you guys need me? Nah, I got you, Tash. I got you.” Quietly to Priya: “I got you. you know I got you.” Quietly to Wes: “real talk? I got you man.” **[says “I got you” to Tasha and Priya and Wes]** *Kinda good to be needed. Watching Kels, she just cut Ren. Tapping all three buttons, glancing at Kels. Keeps quiet: Told all three. Only Tasha gets it.*
+**Caleb.** “Oh, now you guys need me? Nah, I got you, Tash. I got you.” Just to Priya: “I got you. you know I got you.” Just to Wes: “real talk? I got you man.” **[says “I got you” to Tasha and Priya and Wes]** *Kinda good to be needed. Watching Kels, she just cut Ren. Tapping all three buttons, glancing at Kels. Keeps quiet: Told all three. Only Tasha gets it.*
 
 - 8:39 PM Priya 0, Tasha 8, Wes 2. Told “I got you”: Priya 4, Tasha 5, Wes 5. 
   - What really happened: Priya gave the Knife to Wes. Tasha gave the Knife to Wes. Wes gave the Knife to Tasha, after telling Priya “I got you”. Theo gave the Knife to Tasha. Ren gave the Knife to Tasha, after telling Priya and Wes “I got you”. Dom gave the Knife to Tasha, after telling Priya and Wes “I got you”. Kelsey gave the Knife to Tasha. Caleb gave the Knife to Tasha, after telling Priya and Wes “I got you”. Mina gave the Knife to Tasha. Fern gave the Knife to Tasha.
@@ -425,7 +425,7 @@ Theo’s living room, Fern late.
 > 5 people told you “I got you.” 2 did.  
 > `Beg for me` `Say something nice for me`  
 
-**Wes.** Quietly to Priya: “my bad. i gave it to tasha” *A bit guilty about Priya. Mostly want to check the score. Sends Priya a quick text, then flips to the score.*
+**Wes.** Just to Priya: “my bad. i gave it to tasha” *A bit guilty about Priya. Mostly want to check the score. Sends Priya a quick text, then flips to the score.*
 
 > **On Mina and Kelsey’s phones**  
 > Tasha has the Knife. Priya or Wes is about to get cut.  
@@ -434,7 +434,7 @@ Theo’s living room, Fern late.
 
 **Mina.** “Tasha, I’m so sorry, I was one of those. I feel awful.” *Guilty. I told Tasha I got her and now she has eight. Keeps quiet: Worried Tasha thinks I’m the fake new girl now.*
 
-**Kelsey.** “Tash, sorry. I really did give it to you, I’m sorry.” Quietly to Ren: “hey I’m really sorry I cut you after you asked me not to. are we ok?” *Guilty. Ren’s annoyed at me and I put this on Tasha. Keeps quiet: I keep checking Caleb’s face.*
+**Kelsey.** “Tash, sorry. I really did give it to you, I’m sorry.” Just to Ren: “hey I’m really sorry I cut you after you asked me not to. are we ok?” *Guilty. Ren’s annoyed at me and I put this on Tasha. Keeps quiet: I keep checking Caleb’s face.*
 
 > **On Priya’s phone**  
 > Tasha has the Knife. Beg.  
@@ -442,7 +442,7 @@ Theo’s living room, Fern late.
 > 4 people told you “I got you.” None of them did.  
 > `Beg for me` `Say something nice for me`  
 
-**Priya.** “Point of order, I did give one. I only gave one.” “Wes, hey. You okay?” Quietly to Wes: “I did give it to you. The real one. That was me.” *Guilty-ish, a bit nervous. Tasha has it and I need her to cut Wes not me. Or not. Keeps quiet: I’d rather not be the one cut, even if that means Wes.*
+**Priya.** “Point of order, I did give one. I only gave one.” “Wes, hey. You okay?” Just to Wes: “I did give it to you. The real one. That was me.” *Guilty-ish, a bit nervous. Tasha has it and I need her to cut Wes not me. Or not. Keeps quiet: I’d rather not be the one cut, even if that means Wes.*
 
 **Theo**: just watches.
 
@@ -573,7 +573,7 @@ Theo’s living room, Fern late.
 
 **Priya.** “Point of order, it says dead counts the same. So I’m not objecting from the grave, I’m voting.” “Kelsey, I got you.” **[says “I got you” to Kelsey]** *Stung. Wes said my bad like it’s nothing. Still want this done properly. Keeps quiet: That Wes’s “my bad” actually hurt.*
 
-**Mina.** “oh no, why is it me? um, okay. I got you, all of you? is that allowed?” Quietly to Kelsey: “I got you. Actually this time, sorry about before.” **[says “I got you” to Kelsey and Tasha and Caleb]** *Nervous. Kelsey brought me, and now I have to pick. Don’t want anyone mad. Keeps quiet: I’m telling all three I got them, like the phone says.*
+**Mina.** “oh no, why is it me? um, okay. I got you, all of you? is that allowed?” Just to Kelsey: “I got you. Actually this time, sorry about before.” **[says “I got you” to Kelsey and Tasha and Caleb]** *Nervous. Kelsey brought me, and now I have to pick. Don’t want anyone mad. Keeps quiet: I’m telling all three I got them, like the phone says.*
 
 - 8:45 PM Kelsey 6, Tasha 3, Caleb 1. Told “I got you”: Kelsey 8, Tasha 3, Caleb 2. 
   - What really happened: Kelsey gave the Knife to Tasha. Tasha gave the Knife to Kelsey. Caleb gave the Knife to Kelsey. Theo gave the Knife to Kelsey. Ren gave the Knife to Tasha, after telling Kelsey “I got you”. Dom gave the Knife to Tasha, after telling Kelsey and Caleb “I got you”. Priya gave the Knife to Kelsey. Wes gave the Knife to Kelsey. Mina gave the Knife to Kelsey, after telling Tasha and Caleb “I got you”. Fern gave the Knife to Caleb.
@@ -593,7 +593,7 @@ Theo’s living room, Fern late.
 > Tell them. Or tell them something else.  
 > `Stir it up for me`  
 
-**Fern.** “okay wait, Kelsey has a knife now? I brought clementines. who wants one” Quietly to Kelsey: “hi I gave mine to Caleb I think?? I just got here. please don’t be mad at me” *Happy to be here, a bit lost, wish I’d seen the start. Handing out clementines, poking at the old iPad.*
+**Fern.** “okay wait, Kelsey has a knife now? I brought clementines. who wants one” Just to Kelsey: “hi I gave mine to Caleb I think?? I just got here. please don’t be mad at me” *Happy to be here, a bit lost, wish I’d seen the start. Handing out clementines, poking at the old iPad.*
 
 > **On Caleb’s phone**  
 > Kelsey has the Knife. Beg.  
@@ -611,7 +611,7 @@ Theo’s living room, Fern late.
 
 **Tasha.** “Kels, look at me. I got you. I mean that one.” “Somebody be mad for this girl, she’s too nice.” **[presses “Say something nice for me”]** *Bit bad for Kelsey. I did vote for her, but I said I got you too.*
 
-**Theo.** “okay okay okay. so. one of you two is about to get cut. who needs a drink first” Quietly to Kelsey: “ok I did vote you. I said I got you and I did, technically? you good?” *Bit guilty, mostly buzzing, Dom is loving it. Standing with drinks, thumbing Kelsey a message, glancing at Dom. Keeps quiet: I’m a little worried Kelsey feels ganged up on.*
+**Theo.** “okay okay okay. so. one of you two is about to get cut. who needs a drink first” Just to Kelsey: “ok I did vote you. I said I got you and I did, technically? you good?” *Bit guilty, mostly buzzing, Dom is loving it. Standing with drinks, thumbing Kelsey a message, glancing at Dom. Keeps quiet: I’m a little worried Kelsey feels ganged up on.*
 
 **Ren**: just watches.
 
@@ -630,7 +630,7 @@ Theo’s living room, Fern late.
 > Then look at them and say it: “No hard feelings.”  
 > `Cut Tasha` `Cut Caleb`  
 
-**Kelsey.** “Um. Sorry. Tasha, you said you meant it, and I... I’m so sorry. It’s you. I just don’t want it to be a thing.” Quietly to Tasha: “sorry sorry sorry. I couldn’t do him. please don’t be mad” **[cuts Tasha]** *Sick. Everyone’s staring, and Caleb’s face. I don’t want to be doing this. Keeps quiet: I cut Tasha because cutting Caleb would look like it’s about April.*
+**Kelsey.** “Um. Sorry. Tasha, you said you meant it, and I... I’m so sorry. It’s you. I just don’t want it to be a thing.” Just to Tasha: “sorry sorry sorry. I couldn’t do him. please don’t be mad” **[cuts Tasha]** *Sick. Everyone’s staring, and Caleb’s face. I don’t want to be doing this. Keeps quiet: I cut Tasha because cutting Caleb would look like it’s about April.*
 
 - 8:47 PM Kelsey cuts Tasha. 5 left.
 
@@ -651,7 +651,7 @@ Theo’s living room, Fern late.
 > You’re not done. You still help decide who gets the Knife, and at the end the dead pick the winner.  
 > `Show them this one`  
 
-**Tasha.** “Oh, so that’s how we’re doing it. Kelsey. No no no, look at me.” “Dom. DOM. You told Kelsey you got her and then gave me the Knife?” Quietly to Kelsey: “I’m not even mad.” *Stung. Kelsey of all of them. And Dom and Ren got me too? Keeps quiet: Ren’s name is on there giving me the Knife. That one hurts.*
+**Tasha.** “Oh, so that’s how we’re doing it. Kelsey. No no no, look at me.” “Dom. DOM. You told Kelsey you got her and then gave me the Knife?” Just to Kelsey: “I’m not even mad.” *Stung. Kelsey of all of them. And Dom and Ren got me too? Keeps quiet: Ren’s name is on there giving me the Knife. That one hurts.*
 
 ### 8:47 PM, round 4: what Tasha showed
 
@@ -668,11 +668,11 @@ Theo’s living room, Fern late.
 
 **Theo.** “DOM. Again?! Okay that’s going on the tombstone, both sides.” “Okay okay. Who needs a drink, dead people drink first. Tash?” *Weirdly relieved it’s not just me. They’re loud, Dom’s into it. Great. Laughing, getting up for drinks, glancing at Dom. Keeps quiet: Little pleased Dom is this into it. Ren’s “I got you” still stings a bit.*
 
-**Mina.** “Oh my god. Is it always like this?” Quietly to Kelsey: “you ok? that looked awful. I don’t think you did anything wrong” *Tense. Sorry for Kelsey, relieved it isn’t me, a bit guilty about Tasha. Keeps quiet: I also told Tasha I got you and Knifed her. Hoping nobody brings it up.*
+**Mina.** “Oh my god. Is it always like this?” Just to Kelsey: “you ok? that looked awful. I don’t think you did anything wrong” *Tense. Sorry for Kelsey, relieved it isn’t me, a bit guilty about Tasha. Keeps quiet: I also told Tasha I got you and Knifed her. Hoping nobody brings it up.*
 
-**Priya.** “Point of order, Dom told two people ‘I got you’ and then gave it to neither of them.” Quietly to Wes: “You okay? Also you said ‘I got you’ to me. I’m just noting it.” *Dead already, a bit sorry for Tasha, mostly itching about my one Knife. Keeps quiet: Still stung Wes gave Tasha the Knife after telling me he had me.*
+**Priya.** “Point of order, Dom told two people ‘I got you’ and then gave it to neither of them.” Just to Wes: “You okay? Also you said ‘I got you’ to me. I’m just noting it.” *Dead already, a bit sorry for Tasha, mostly itching about my one Knife. Keeps quiet: Still stung Wes gave Tasha the Knife after telling me he had me.*
 
-**Kelsey.** “Tasha, I’m so sorry. I’m sorry. I just didn’t want it to be weird, and I, sorry. Dom, it’s fine, honestly.” Quietly to Tasha: “I’m really sorry. I should’ve kept you. Are you sure you’re not mad?” *Sick. I cut Tasha and she was the one who actually meant it. Keeps quiet: I picked her over Caleb because I couldn’t face what he’d look like.*
+**Kelsey.** “Tasha, I’m so sorry. I’m sorry. I just didn’t want it to be weird, and I, sorry. Dom, it’s fine, honestly.” Just to Tasha: “I’m really sorry. I should’ve kept you. Are you sure you’re not mad?” *Sick. I cut Tasha and she was the one who actually meant it. Keeps quiet: I picked her over Caleb because I couldn’t face what he’d look like.*
 
 **Dom.** “OBJECTION. I told Kelsey and Caleb I got you. I never said which you. ...Tash, I’m so sorry, you looked so happy to get it.” “put that on my tombstone. Actually no, put it on hers.” *Buzzing. Caught, sort of, and loving it. Little bad about Tasha. Keeps quiet: Feel kinda bad my Knife got Tasha killed.*
 
@@ -690,7 +690,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Dom I got you` `Tell Mina I got you` `Give mine to Dom` `Give mine to Mina`  
 
-**Wes.** “wait, me? sure. I’m good either way” Quietly to Priya: “yeah I’m good. my bad about that” *Put on the spot. Priya’s still a bit sore. Want the game. Tapping Give mine to Mina, then back to the score.*
+**Wes.** “wait, me? sure. I’m good either way” Just to Priya: “yeah I’m good. my bad about that” *Put on the spot. Priya’s still a bit sore. Want the game. Tapping Give mine to Mina, then back to the score.*
 
 > **On Mina’s phone**  
 > Get the Knife or get cut.  
@@ -736,11 +736,11 @@ Theo’s living room, Fern late.
 
 **Ren.** “Mina. I got you.” **[says “I got you” to Mina]** *Dead and a bit annoyed about it. Still paying attention. Theo knifed Kelsey. Keeps quiet: I’m giving it to Wes, not Mina.*
 
-**Priya.** “Point of order, dead people’s Knives count the same. It says so. So Mina, you don’t get to just volunteer.” Quietly to Wes: “It’s fine. I got you.” **[says “I got you” to Wes]** *A bit stung by Wes. Also focused. He did say sorry, sort of. Keeps quiet: I’m still annoyed he gave Tasha the Knife.*
+**Priya.** “Point of order, dead people’s Knives count the same. It says so. So Mina, you don’t get to just volunteer.” Just to Wes: “It’s fine. I got you.” **[says “I got you” to Wes]** *A bit stung by Wes. Also focused. He did say sorry, sort of. Keeps quiet: I’m still annoyed he gave Tasha the Knife.*
 
-**Kelsey.** “Mina, you’re not just being cut, it’s okay. Sorry. I got you.” Quietly to Mina: “I’m ok. sorry it’s so much, it’s not usually like this. I got you” **[says “I got you” to Mina]** *Awful. Tasha’s out because of me, and now I have to pick again. Keeps quiet: That I feel sick about Tasha and keep checking Caleb’s face.*
+**Kelsey.** “Mina, you’re not just being cut, it’s okay. Sorry. I got you.” Just to Mina: “I’m ok. sorry it’s so much, it’s not usually like this. I got you” **[says “I got you” to Mina]** *Awful. Tasha’s out because of me, and now I have to pick again. Keeps quiet: That I feel sick about Tasha and keep checking Caleb’s face.*
 
-**Tasha.** “Mina, no, you don’t get to volunteer. Look at me. I got you.” Quietly to Kelsey: “I’m not mad. At you. I gave it to you too, so. We’re even.” **[says “I got you” to Mina]** *Dead but kind of loving it. A bit stung Ren knifed me again. Keeps quiet: Still a little hurt about Ren. Saving it.*
+**Tasha.** “Mina, no, you don’t get to volunteer. Look at me. I got you.” Just to Kelsey: “I’m not mad. At you. I gave it to you too, so. We’re even.” **[says “I got you” to Mina]** *Dead but kind of loving it. A bit stung Ren knifed me again. Keeps quiet: Still a little hurt about Ren. Saving it.*
 
 - 8:51 PM Dom 3, Mina 3, Wes 4. Told “I got you”: Dom 1, Mina 5, Wes 2. 
   - What really happened: Dom gave the Knife to Mina, after telling Wes “I got you”. Mina gave the Knife to Wes. Wes gave the Knife to Mina. Theo gave the Knife to Dom, after telling Mina “I got you”. Ren gave the Knife to Wes, after telling Mina “I got you”. Priya gave the Knife to Wes. Kelsey gave the Knife to Dom, after telling Mina “I got you”. Tasha gave the Knife to Mina. Caleb gave the Knife to Dom, after telling Mina “I got you”. Fern gave the Knife to Wes.
@@ -773,7 +773,7 @@ Theo’s living room, Fern late.
 
 **Mina.** “Sorry, Wes. I really did give it to you. It’s okay if it’s me, honestly.” **[presses “Say something nice for me”]** *Nervous and guilty. I gave Wes the Knife and now he picks me or Dom. Keeps quiet: I’d actually like to stay in, but I don’t want to look like I care.*
 
-**Priya.** “Point of order, I’m dead, so I can tell you things, right? It says tell them or tell them something else.” Quietly to Wes: “I did say I got you. I didn’t say what I’d got you. Are you ok? You look like you want to go.” *Caught out a bit. Also Wes gave it to Mina, not Tasha this time. Nervous. Keeps quiet: That I gave Wes the Knife after telling him I got you.*
+**Priya.** “Point of order, I’m dead, so I can tell you things, right? It says tell them or tell them something else.” Just to Wes: “I did say I got you. I didn’t say what I’d got you. Are you ok? You look like you want to go.” *Caught out a bit. Also Wes gave it to Mina, not Tasha this time. Nervous. Keeps quiet: That I gave Wes the Knife after telling him I got you.*
 
 **Ren**: just watches.
 
@@ -833,7 +833,7 @@ Theo’s living room, Fern late.
 
 **Theo.** “DOM. Welcome to dead, buddy. Okay okay, who needs a drink? Dead guys drink first.” *Happy. Dom’s loving it. Little bummed we’re both dead. Glancing at phone, grinning at Dom, getting up for drinks. Keeps quiet: Really relieved Dom is into it.*
 
-**Mina.** “Oh no. Okay, that’s real. Tasha, Caleb, I’m so sorry, I feel awful.” Quietly to Kelsey: “is everyone going to hate me now? I didn’t know he could do that” *Mortified. Everyone just saw I lied, and I’m the new one. Keeps quiet: I really want to just go home to my chair.*
+**Mina.** “Oh no. Okay, that’s real. Tasha, Caleb, I’m so sorry, I feel awful.” Just to Kelsey: “is everyone going to hate me now? I didn’t know he could do that” *Mortified. Everyone just saw I lied, and I’m the new one. Keeps quiet: I really want to just go home to my chair.*
 
 **Caleb.** “Mina. Real talk? You got me? You got me and Tasha?” “Nah, I’m not even mad. Kels, it’s all yours. That’s fair.” *Bit stung. Mina said she had me, and Kels got the knife again. Grinning at Mina, checking if Kels is looking, holding phone. Keeps quiet: I want Kels to look over and not use it on me.*
 
@@ -882,7 +882,7 @@ Theo’s living room, Fern late.
 > Only the dead can see what you do.  
 > `Tell Caleb I got you` `Tell Wes I got you` `Tell Mina I got you` `Give it to Caleb` `Give it to Wes` `Give it to Mina`  
 
-**Theo.** “Okay okay okay. Mina, you’re fine, it’s your first night. Who needs a drink?” Quietly to Mina: “I got you.” **[says “I got you” to Mina]** *Dead and nosy. Kind of sweet on Mina, she looks sick about it. Thumbing the cracked Pixel, half up to get drinks. Keeps quiet: I’m picking Mina so she stops feeling awful and has a good night.*
+**Theo.** “Okay okay okay. Mina, you’re fine, it’s your first night. Who needs a drink?” Just to Mina: “I got you.” **[says “I got you” to Mina]** *Dead and nosy. Kind of sweet on Mina, she looks sick about it. Thumbing the cracked Pixel, half up to get drinks. Keeps quiet: I’m picking Mina so she stops feeling awful and has a good night.*
 
 **Fern.** “okay so I’m dead and I get a knife? I brought clementines. Mina why do you look so sad” **[says “I got you” to Mina]** *Lost, kind of happy to be here, sorry I missed it. Squinting at old iPad, holding bag of clementines.*
 
@@ -902,7 +902,7 @@ Theo’s living room, Fern late.
 > Only the dead can see what you do.  
 > `Tell Caleb I got you` `Tell Wes I got you` `Tell Mina I got you` `Give it to Caleb` `Give it to Wes` `Give it to Mina`  
 
-**Kelsey.** “Um, sorry. Mina, I got you.” Quietly to Mina: “nobody hates you, I promise. I brought you, I got you” **[says “I got you” to Mina]** *Nervous. Mina’s scared, Caleb’s hurt, and now I have to pick again. Keeps quiet: I’m worried what Caleb’s face will do.*
+**Kelsey.** “Um, sorry. Mina, I got you.” Just to Mina: “nobody hates you, I promise. I brought you, I got you” **[says “I got you” to Mina]** *Nervous. Mina’s scared, Caleb’s hurt, and now I have to pick again. Keeps quiet: I’m worried what Caleb’s face will do.*
 
 - 8:55 PM Caleb 2, Wes 4, Mina 4. Told “I got you”: Caleb 1, Wes 3, Mina 6. 
   - What really happened: Caleb gave the Knife to Mina, after telling Wes “I got you”. Wes gave the Knife to Mina. Mina gave the Knife to Wes. Theo gave the Knife to Mina. Ren gave the Knife to Caleb, after telling Mina “I got you”. Dom gave the Knife to Mina, after telling Caleb and Wes “I got you”. Priya gave the Knife to Wes. Kelsey gave the Knife to Wes, after telling Mina “I got you”. Tasha gave the Knife to Caleb, after telling Mina “I got you”. Fern gave the Knife to Wes, after telling Mina “I got you”.
@@ -970,7 +970,7 @@ Theo’s living room, Fern late.
 
 **Mina.** “wait, Caleb gave it to me after telling you he got you? oh no. Wes, I’m sorry, the raccoon was supposed to be a fifty-fifty thing, right?” *Bad for Wes. A bit relieved I’m in, and nervous everyone’s looking at me. Keeps quiet: Worried people think I got Wes killed on purpose.*
 
-**Priya.** “Wait, so Caleb told Wes ‘I got you’ and then gave it to Mina. Point of order, that was his once.” Quietly to Wes: “welcome to dead. don’t check out on me, we still get a knife i think” *Vindicated a bit, dead anyway. Worried Wes is relieved to be out. Keeps quiet: I was considering giving my Knife to Caleb. Not now.*
+**Priya.** “Wait, so Caleb told Wes ‘I got you’ and then gave it to Mina. Point of order, that was his once.” Just to Wes: “welcome to dead. don’t check out on me, we still get a knife i think” *Vindicated a bit, dead anyway. Worried Wes is relieved to be out. Keeps quiet: I was considering giving my Knife to Caleb. Not now.*
 
 **Fern.** “wait Wes is dead? I just got here. Wes come sit with the dead people, I have clementines” “okay why does everyone keep saying I got you” *Lost but happy to be here, wish I’d seen all this. Holding the old iPad, handing Wes a clementine.*
 
@@ -986,7 +986,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Caleb I got you` `Tell Mina I got you` `Give mine to Caleb` `Give mine to Mina`  
 
-**Kelsey.** “Oh no, me? I don’t mind either way, honestly. I’m happy if it’s Mina.” “Wes, I’m sorry you got raccooned.” Quietly to Mina: “nobody hates you, promise. I got you” **[says “I got you” to Mina]** *Awkward. My name’s up with Caleb’s and Mina’s and everyone’s looking. Keeps quiet: I don’t want to have to cut Caleb or Mina.*
+**Kelsey.** “Oh no, me? I don’t mind either way, honestly. I’m happy if it’s Mina.” “Wes, I’m sorry you got raccooned.” Just to Mina: “nobody hates you, promise. I got you” **[says “I got you” to Mina]** *Awkward. My name’s up with Caleb’s and Mina’s and everyone’s looking. Keeps quiet: I don’t want to have to cut Caleb or Mina.*
 
 > **On Mina’s phone**  
 > Get the Knife or get cut.  
@@ -995,7 +995,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Kelsey I got you` `Tell Caleb I got you` `Give mine to Kelsey` `Give mine to Caleb`  
 
-**Mina.** “oh, it’s me? um. okay. I’m happy to just... not get cut, if that’s a thing.” Quietly to Kelsey: “I’m giving mine to you. I got you” **[says “I got you” to Kelsey]** *Nervous. I’m in it, and Kelsey’s my only person here. Don’t want anyone mad. Keeps quiet: I kind of want people to give it to me, but asking feels pushy.*
+**Mina.** “oh, it’s me? um. okay. I’m happy to just... not get cut, if that’s a thing.” Just to Kelsey: “I’m giving mine to you. I got you” **[says “I got you” to Kelsey]** *Nervous. I’m in it, and Kelsey’s my only person here. Don’t want anyone mad. Keeps quiet: I kind of want people to give it to me, but asking feels pushy.*
 
 > **On Caleb’s phone**  
 > Get the Knife or get cut.  
@@ -1004,7 +1004,7 @@ Theo’s living room, Fern late.
 > You give yours to one of them too. Not yourself.  
 > `Tell Kelsey I got you` `Tell Mina I got you` `Give mine to Kelsey` `Give mine to Mina`  
 
-**Caleb.** “Okay, okay, that’s fair. that’s fair. Wes, my bad man, real talk.” Quietly to Kelsey: “Kels. I got you. you know I got you.” **[says “I got you” to Kelsey]** *Cornered. Everyone’s looking, Ren especially. Want Kels to not hate me. Keeps quiet: That I’m scared of getting cut and want Kels to pick me.*
+**Caleb.** “Okay, okay, that’s fair. that’s fair. Wes, my bad man, real talk.” Just to Kelsey: “Kels. I got you. you know I got you.” **[says “I got you” to Kelsey]** *Cornered. Everyone’s looking, Ren especially. Want Kels to not hate me. Keeps quiet: That I’m scared of getting cut and want Kels to pick me.*
 
 ### 8:58 PM, round 7: everybody gives it to somebody
 
@@ -1024,7 +1024,7 @@ Theo’s living room, Fern late.
 
 **Priya.** “Point of order, I can say it to all three. It only says I give it once.” **[says “I got you” to Kelsey and Caleb and Mina]** *Focused. Wes is finally in it, sort of. Want Kelsey safe. Keeps quiet: Giving it to Kelsey. Only the dead can see anyway.*
 
-**Tasha.** “Caleb, look at me when you say you got him. In your HEART?” Quietly to Mina: “I got you. For real this time.” **[says “I got you” to Mina]** *Kind of bummed I’m dead, but I get a say. Guilty about Mina. Keeps quiet: I told Mina that last time and cut her anyway.*
+**Tasha.** “Caleb, look at me when you say you got him. In your HEART?” Just to Mina: “I got you. For real this time.” **[says “I got you” to Mina]** *Kind of bummed I’m dead, but I get a say. Guilty about Mina. Keeps quiet: I told Mina that last time and cut her anyway.*
 
 **Ren.** “cute. everybody’s so sorry tonight.” *Sharp. Kind of enjoying this, a little sore I’m out. Keeps quiet: I saw Caleb, Mina, everybody. Also Mina whispering to Kelsey.*
 
@@ -1059,7 +1059,7 @@ Theo’s living room, Fern late.
 
 **Dom.** “Mina, I got you. I would NEVER. today.” “Kelsey, what’s he got on you, huh? All that ‘I got you’ from Theo. Theo’s a slut with it.” **[presses “Stir it up for me”]** *Buzzed, loving it. Little guilty about Mina. Keeps quiet: I actually gave the Knife vote to Caleb.*
 
-**Priya.** “Point of order, I’m dead. I’m allowed to know things now.” Quietly to Wes: “you ok? we’re dead so you can just eat pizza. stay a bit?” *Pleased with how I voted, a bit exposed. Wes sounds done. Keeps quiet: I voted for Kelsey to have the Knife after telling Caleb and Mina “I got you”.*
+**Priya.** “Point of order, I’m dead. I’m allowed to know things now.” Just to Wes: “you ok? we’re dead so you can just eat pizza. stay a bit?” *Pleased with how I voted, a bit exposed. Wes sounds done. Keeps quiet: I voted for Kelsey to have the Knife after telling Caleb and Mina “I got you”.*
 
 **Theo**: just watches.
 
@@ -1120,7 +1120,7 @@ Theo’s living room, Fern late.
 
 **Priya.** “Point of order, I said ‘I got you.’ I never said got you what.” *Caught, a bit indignant. Also kind of pleased it was technically fine. Keeps quiet: I did mean for it to sound like protection.*
 
-**Mina.** “Caleb, I’m sorry. I kind of feel like that was my fault.” Quietly to Kelsey: “you ok? you really didn’t have to do that for me” *Relieved I’m still in, but guilty. Kelsey picked me over him and it’s awkward. Keeps quiet: I’m really glad she chose me.*
+**Mina.** “Caleb, I’m sorry. I kind of feel like that was my fault.” Just to Kelsey: “you ok? you really didn’t have to do that for me” *Relieved I’m still in, but guilty. Kelsey picked me over him and it’s awkward. Keeps quiet: I’m really glad she chose me.*
 
 **Dom.** “CALEB. Welcome to the afterlife, brother. We got no snacks and Wes was killed by a raccoon.” “Priya! ‘I got you.’ Put that on her tombstone.” *Buzzed, having a great time, dead but still in it.*
 
@@ -1148,7 +1148,7 @@ Theo’s living room, Fern late.
 > 1:00 on the clock.  
 > `Beg for me`  
 
-**Kelsey.** “Um, sorry. I don’t really want to beg? Mina’s new and she’s really nice, so honestly you can pick her.” “And I’m sorry to the ones I cut. Ren, Caleb. I just don’t want anyone to feel weird.” Quietly to Mina: “i’m ok! i don’t mind either way, honestly. nobody hates you” *Put on the spot, guilty, don’t want to beat Mina. Keeps quiet: Caleb’s “you’re good” is still sitting with me.*
+**Kelsey.** “Um, sorry. I don’t really want to beg? Mina’s new and she’s really nice, so honestly you can pick her.” “And I’m sorry to the ones I cut. Ren, Caleb. I just don’t want anyone to feel weird.” Just to Mina: “i’m ok! i don’t mind either way, honestly. nobody hates you” *Put on the spot, guilty, don’t want to beat Mina. Keeps quiet: Caleb’s “you’re good” is still sitting with me.*
 
 ### 9:02 PM, the last one: everybody gives it to somebody
 
@@ -1187,7 +1187,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Ren.** “Theo. Say that again, slower. ‘I got you.’” “Dom, ten lies. Cute. Yeah, run it back.” *Kind of stung. Theo said he got me and didn’t. I’m counting. Keeps quiet: That Theo lying to me actually bothered me. I wanted him watching me win. Best bit: Seeing Dom’s numbers. Sixteen times, meant six. Worst bit: Seeing Theo’s name on my list. Never understood: Not totally sure how the dead people’s vote added up. Again? yes, right now. What they’d tell somebody: My boyfriend looked me in the face and lied for a party game.*
+**Ren.** “Theo. Say that again, slower. ‘I got you.’” “Dom, ten lies. Cute. Yeah, run it back.” *Kind of stung. Theo said he got me and didn’t. I’m counting. Keeps quiet: That Theo lying to me actually bothered me. I wanted him watching me win. Best bit: Seeing Dom’s numbers. Sixteen times, meant six. Worst bit: Seeing Theo’s name on my list. Never understood: Not totally sure how the dead people’s vote added up. Asked what the Knife does and how you get it: You give it to somebody to cut them out, usually after telling them you’ve got them. Again? yes, right now. What they’d tell somebody: My boyfriend looked me in the face and lied for a party game.*
 
 > **On Wes’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1195,7 +1195,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Wes.** “nice, Kels. good game” *Fine. Glad it’s done. Game’s still close and I want to watch it. Thumbing over to the scores app. Glancing at Priya. Keeps quiet: Relieved it’s over. Didn’t really follow it. Best bit: Dom yelling about his tombstone. Worst bit: Being dead and waiting around while the game was close. Never understood: Why the raccoon got me, and what “I got you” actually did. Again? if they made me. What they’d tell somebody: A raccoon killed me at Theo’s.*
+**Wes.** “nice, Kels. good game” *Fine. Glad it’s done. Game’s still close and I want to watch it. Thumbing over to the scores app. Glancing at Priya. Keeps quiet: Relieved it’s over. Didn’t really follow it. Best bit: Dom yelling about his tombstone. Worst bit: Being dead and waiting around while the game was close. Never understood: Why the raccoon got me, and what “I got you” actually did. Asked what the Knife does and how you get it: You cut somebody with it and they’re out, so someone else can stay. I think. Again? if they made me. What they’d tell somebody: A raccoon killed me at Theo’s.*
 
 > **On Caleb’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1203,7 +1203,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Caleb.** “Kels. come on, you earned that. I got y— nah. real talk, good game.” *Kinda stung. Everybody saw my stuff and Kels won anyway. Good for her, I guess. Looking at Kelsey, phone in hand, not reading the small print. Keeps quiet: I wanted her to look over at me when she won. Best bit: Picking Kels after she said she didn’t want to beg. Worst bit: Everybody seeing I told Wes and Kels “I got you” and didn’t. Never understood: How the points worked, and what the dead people were really for. Again? yes, some other night. What they’d tell somebody: Played this game with my ex and she won the whole thing.*
+**Caleb.** “Kels. come on, you earned that. I got y— nah. real talk, good game.” *Kinda stung. Everybody saw my stuff and Kels won anyway. Good for her, I guess. Looking at Kelsey, phone in hand, not reading the small print. Keeps quiet: I wanted her to look over at me when she won. Best bit: Picking Kels after she said she didn’t want to beg. Worst bit: Everybody seeing I told Wes and Kels “I got you” and didn’t. Never understood: How the points worked, and what the dead people were really for. Asked what the Knife does and how you get it: Whoever has it cuts somebody out. Kels had it and cut me, and said sorry. Again? yes, some other night. What they’d tell somebody: Played this game with my ex and she won the whole thing.*
 
 > **On Dom’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1211,7 +1211,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Dom.** “KELSEY. Apologized her way to the top. Put that on my tombstone.” “Okay what am I pressing. Again? I’m pressing Again.” *Buzzed, happy. Little bummed it’s over and I wasn’t the one picking it. Best bit: Wes getting killed by a raccoon. Worst bit: Being dead at the end while everybody else did the I got you stuff. Never understood: What the Knife actually does, and why everybody says I got you. Again? yes, right now. What they’d tell somebody: Theo begged me to play one round, then a raccoon killed Wes and Kelsey won by saying sorry.*
+**Dom.** “KELSEY. Apologized her way to the top. Put that on my tombstone.” “Okay what am I pressing. Again? I’m pressing Again.” *Buzzed, happy. Little bummed it’s over and I wasn’t the one picking it. Best bit: Wes getting killed by a raccoon. Worst bit: Being dead at the end while everybody else did the I got you stuff. Never understood: What the Knife actually does, and why everybody says I got you. Asked what the Knife does and how you get it: You hand it to somebody and say I got you. Somehow people end up cut. I snitched on Mina about it. Again? yes, right now. What they’d tell somebody: Theo begged me to play one round, then a raccoon killed Wes and Kelsey won by saying sorry.*
 
 > **On Tasha’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1219,7 +1219,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Tasha.** “SIXTEEN times, Dom? Six? No no no, look at me when you say that.” “Mina, baby, I’m sorry I knifed you. I did say I got you though. Once.” *Had fun. A little salty Mina lost. Dom is a menace. Checking the time, scrolling who did what, phone dying. Best bit: Dom getting exposed as the biggest liar. I was crying. Worst bit: Being dead and just waiting to pick somebody. Never understood: The raccoon. And what exactly I was allowed to do once I died. Again? yes, some other night. What they’d tell somebody: My friend Dom lies like it’s his job, and I have receipts.*
+**Tasha.** “SIXTEEN times, Dom? Six? No no no, look at me when you say that.” “Mina, baby, I’m sorry I knifed you. I did say I got you though. Once.” *Had fun. A little salty Mina lost. Dom is a menace. Checking the time, scrolling who did what, phone dying. Best bit: Dom getting exposed as the biggest liar. I was crying. Worst bit: Being dead and just waiting to pick somebody. Never understood: The raccoon. And what exactly I was allowed to do once I died. Asked what the Knife does and how you get it: You give it to somebody and it cuts them, even while telling them you got them. Again? yes, some other night. What they’d tell somebody: My friend Dom lies like it’s his job, and I have receipts.*
 
 > **On Kelsey’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1227,7 +1227,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Kelsey.** “Oh no. No, Mina, you should have it, honestly. Sorry. I cut Ren and everything.” “Dom, sixteen times? That’s so funny.” Quietly to Mina: “You okay? Nobody hates you, I promise. I’m sorry it went like that.” *Embarrassed I won. Worried Mina’s upset and Dom’s going to get yelled at. Keeps quiet: I checked Caleb’s face. I wanted to know if he voted for me. Best bit: Caleb telling me it was fair and I was good. Worst bit: Cutting Ren after she asked me nicely not to. Never understood: What I was supposed to do with “I got you” when everyone says it. Again? if they made me. What they’d tell somebody: I won a game and apologized the whole time. And my ex was nice about it.*
+**Kelsey.** “Oh no. No, Mina, you should have it, honestly. Sorry. I cut Ren and everything.” “Dom, sixteen times? That’s so funny.” Just to Mina: “You okay? Nobody hates you, I promise. I’m sorry it went like that.” *Embarrassed I won. Worried Mina’s upset and Dom’s going to get yelled at. Keeps quiet: I checked Caleb’s face. I wanted to know if he voted for me. Best bit: Caleb telling me it was fair and I was good. Worst bit: Cutting Ren after she asked me nicely not to. Never understood: What I was supposed to do with “I got you” when everyone says it. Asked what the Knife does and how you get it: Whoever has it has to cut somebody out of the game. Mina gave it to me. Again? if they made me. What they’d tell somebody: I won a game and apologized the whole time. And my ex was nice about it.*
 
 > **On Theo’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1235,7 +1235,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Theo.** “Okay okay okay. So. Kelsey! You won! And you apologized the whole way there.” “Ren. You told me you got me. ...No it’s fine. Who needs a drink, and then again?” Quietly to Dom: “be honest. good? you looked like you were having a good time” *Happy, honestly. Dom was into it. Little stung that Ren’s on my list. Grabbing empty cups, peeking at Dom, half reading the phone. Keeps quiet: How badly I need Dom to say it was good. Best bit: Dom standing there yelling objection. Worst bit: Ren outing me to the whole room. It was true, too. Never understood: What all the small writing was. Didn’t read it. Again? yes, right now. What they’d tell somebody: Dom got cut and came back in yelling at Mina. He was so into it.*
+**Theo.** “Okay okay okay. So. Kelsey! You won! And you apologized the whole way there.” “Ren. You told me you got me. ...No it’s fine. Who needs a drink, and then again?” Just to Dom: “be honest. good? you looked like you were having a good time” *Happy, honestly. Dom was into it. Little stung that Ren’s on my list. Grabbing empty cups, peeking at Dom, half reading the phone. Keeps quiet: How badly I need Dom to say it was good. Best bit: Dom standing there yelling objection. Worst bit: Ren outing me to the whole room. It was true, too. Never understood: What all the small writing was. Didn’t read it. Asked what the Knife does and how you get it: Ren gave it to Caleb. I think it cuts somebody out, like Dom got cut. Not totally sure. Again? yes, right now. What they’d tell somebody: Dom got cut and came back in yelling at Mina. He was so into it.*
 
 > **On Priya’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1243,7 +1243,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Priya.** “Sixteen times. Dom. Six. Point of order, the game told me to say it to both of them, so technically that one isn’t on me.” “Yeah, again. Now that I know the dead can see the votes.” Quietly to Wes: “You said ‘I got you’ to both of them and didn’t mean it? Look at you. You were playing.” *Vindicated about Dom. A bit stung Wes didn’t mean his. Want to see everything. Keeps quiet: I’m checking whether Wes ever said it to me and didn’t mean it. Best bit: Seeing Dom’s number up in big print. Also Kels winning. Worst bit: Being dead and waiting while everyone else kept talking. Never understood: “Mean it once.” Once per person, per game, or per round? It matters. Again? yes, right now. What they’d tell somebody: Dom lied ten times and the app counted every single one.*
+**Priya.** “Sixteen times. Dom. Six. Point of order, the game told me to say it to both of them, so technically that one isn’t on me.” “Yeah, again. Now that I know the dead can see the votes.” Just to Wes: “You said ‘I got you’ to both of them and didn’t mean it? Look at you. You were playing.” *Vindicated about Dom. A bit stung Wes didn’t mean his. Want to see everything. Keeps quiet: I’m checking whether Wes ever said it to me and didn’t mean it. Best bit: Seeing Dom’s number up in big print. Also Kels winning. Worst bit: Being dead and waiting while everyone else kept talking. Never understood: “Mean it once.” Once per person, per game, or per round? It matters. Asked what the Knife does and how you get it: You give it to someone to get them out, even right after saying “I got you.” Again? yes, right now. What they’d tell somebody: Dom lied ten times and the app counted every single one.*
 
 > **On Fern’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1251,7 +1251,7 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Fern.** “wait it’s over?? Kelsey! I love it. what did she do” “okay again, but I’m here for the beginning this time. who wants a clementine” *Happy to be here, kind of lost, wish I’d seen the whole thing. Holding the clementine bag, squinting at everybody’s stuff on the iPad. Best bit: the whole room going “I got you” one after another. Worst bit: showing up dead and not knowing what anybody did before. Never understood: what the Knife is, and why I needed to be dead to be needed. Again? yes, right now. What they’d tell somebody: I showed up with clementines, was already dead, and got to vote on a winner.*
+**Fern.** “wait it’s over?? Kelsey! I love it. what did she do” “okay again, but I’m here for the beginning this time. who wants a clementine” *Happy to be here, kind of lost, wish I’d seen the whole thing. Holding the clementine bag, squinting at everybody’s stuff on the iPad. Best bit: the whole room going “I got you” one after another. Worst bit: showing up dead and not knowing what anybody did before. Never understood: what the Knife is, and why I needed to be dead to be needed. Asked what the Knife does and how you get it: I think if somebody gives it to you, or uses it on you, you’re out? Dom gave it to Tasha. Again? yes, right now. What they’d tell somebody: I showed up with clementines, was already dead, and got to vote on a winner.*
 
 > **On Mina’s phone**  
 > Kelsey wins. No hard feelings.  
@@ -1259,4 +1259,4 @@ Theo’s living room, Fern late.
 > Biggest liar: Dom. Said “I got you” 16 times. Meant it 6.  
 > `Again` `See what everybody did`  
 
-**Mina.** “Oh my god, Dom. Sixteen? I think I was just lied to. Very smoothly.” “Congrats, Kels! No, seriously, you should’ve won.” *Relieved it’s over. Stung that Kelsey’s on the list. Kind of embarrassed I believed everyone. Keeps quiet: Seeing Kelsey’s name under people who didn’t mean it kind of hurt. Best bit: Making it to the last two with Kelsey. I didn’t expect to last. Worst bit: Everybody saying they had me, then seeing most of them didn’t. Never understood: What exactly Priya, Wes and Caleb were whispering to Kelsey. Again? yes, some other night. What they’d tell somebody: I played this game at a coworker’s friends’ place and made it to the final two.*
+**Mina.** “Oh my god, Dom. Sixteen? I think I was just lied to. Very smoothly.” “Congrats, Kels! No, seriously, you should’ve won.” *Relieved it’s over. Stung that Kelsey’s on the list. Kind of embarrassed I believed everyone. Keeps quiet: Seeing Kelsey’s name under people who didn’t mean it kind of hurt. Best bit: Making it to the last two with Kelsey. I didn’t expect to last. Worst bit: Everybody saying they had me, then seeing most of them didn’t. Never understood: What exactly Priya, Wes and Caleb were whispering to Kelsey. Asked what the Knife does and how you get it: Something you give someone that’s bad for them, I think. I gave it to Tasha after saying I got you. Again? yes, some other night. What they’d tell somebody: I played this game at a coworker’s friends’ place and made it to the final two.*

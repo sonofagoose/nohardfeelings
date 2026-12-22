@@ -159,7 +159,7 @@ Dom, Imani and Odell.
 > Never lied once: Imani. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Dom.** “THAT’S MY WIFE. I did that. I died so she could live, put that on my tombstone.” “Run it back. Raccoon owes me.” *Good. Robbed a little. My wife won and I’m taking credit. Best bit: Odell folding the second she said pregnant. Worst bit: Getting cut at my own table and having to sit there. Never understood: What I was actually pressing at the end. The I got you thing. Again? yes, right now. What they’d tell somebody: My pregnant wife bullied a grown man out of a knife and won.*
+**Dom.** “THAT’S MY WIFE. I did that. I died so she could live, put that on my tombstone.” “Run it back. Raccoon owes me.” *Good. Robbed a little. My wife won and I’m taking credit. Best bit: Odell folding the second she said pregnant. Worst bit: Getting cut at my own table and having to sit there. Never understood: What I was actually pressing at the end. The I got you thing. Asked what the Knife does and how you get it: You use it to take somebody out, I think. Imani wanted it and Odell let her. Again? yes, right now. What they’d tell somebody: My pregnant wife bullied a grown man out of a knife and won.*
 
 > **On Odell’s phone**  
 > Imani wins. No hard feelings.  
@@ -168,6 +168,6 @@ Dom, Imani and Odell.
 > Never lied once: Imani. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Odell.** “hm. two times.” *Fine. Kind of funny. Dom’s a liar. Keeps quiet: Liked it more than I’d say. Best bit: Raccoon getting Dom in his own kitchen. Worst bit: When Dom told everybody I had the Knife. Everybody looking. Never understood: What the Knife was for, mostly. Again? yes, some other night. What they’d tell somebody: Dom got killed by a raccoon.*
+**Odell.** “hm. two times.” *Fine. Kind of funny. Dom’s a liar. Keeps quiet: Liked it more than I’d say. Best bit: Raccoon getting Dom in his own kitchen. Worst bit: When Dom told everybody I had the Knife. Everybody looking. Never understood: What the Knife was for, mostly. Asked what the Knife does and how you get it: Imani gave it to me. Some kind of weapon thing in the game. Not sure. Again? yes, some other night. What they’d tell somebody: Dom got killed by a raccoon.*
 
-**Imani.** “Dominic. Two times.” “Explain to Odell how I won, honey. Slowly. And get the ice cream.” *Pleased. I beat him. Feet are fine, a bit tired, want ice cream. Best bit: Winning, and the phone calling Dom the biggest liar. Worst bit: Dom getting to decide whether I won. Never understood: Not totally sure what the Knife was for. Again? yes, some other night. What they’d tell somebody: I beat my husband and the game called him a liar.*
+**Imani.** “Dominic. Two times.” “Explain to Odell how I won, honey. Slowly. And get the ice cream.” *Pleased. I beat him. Feet are fine, a bit tired, want ice cream. Best bit: Winning, and the phone calling Dom the biggest liar. Worst bit: Dom getting to decide whether I won. Never understood: Not totally sure what the Knife was for. Asked what the Knife does and how you get it: Something you hand someone. I asked for it. I think it kills people, or lets you. Again? yes, some other night. What they’d tell somebody: I beat my husband and the game called him a liar.*

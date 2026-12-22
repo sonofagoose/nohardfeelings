@@ -20,7 +20,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Code and name. That’s it.  
 > `Code` `Your name` `I'm in`  
 
-**Marcus.** “Alright team, listen up. Dinner’s basically done, it’s on the schedule, everybody to the big table. Phones up, thank you.” “I’ve got a game. No Hard Feelings. Explains itself, hour and a half, we’re four minutes behind and that’s fine.” Quietly to Izzy: “Iz, can you go round up the dock people? You’re in charge. Tell them now.” *Hopeful, a little frazzled. I want them all at one table. Keeps quiet: I haven’t really read how it works.*
+**Marcus.** “Alright team, listen up. Dinner’s basically done, it’s on the schedule, everybody to the big table. Phones up, thank you.” “I’ve got a game. No Hard Feelings. Explains itself, hour and a half, we’re four minutes behind and that’s fine.” Just to Izzy: “Iz, can you go round up the dock people? You’re in charge. Tell them now.” *Hopeful, a little frazzled. I want them all at one table. Keeps quiet: I haven’t really read how it works.*
 
 **Dash.** “okay but hypothetically, what if I’m already lying” *Mildly up for it. “Most of them are lying” is my kind of thing. Typing KNOT and Dash, peeking at Izzy’s screen. Keeps quiet: Colette crying in the car. Stuck on: Bad wifi, page is slow. Screenshotted the title screen while waiting.*
 
@@ -36,7 +36,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Grady.** “Yep. We’re good.” *Not up for it. “No Hard Feelings.” Great. Thumbing KNOT and “Grady” in, waiting on signal, glancing at Colette. Keeps quiet: Me and Colette split. Don’t want some game poking at it. Stuck on: Page is slow on this patchy signal. Hit “I’m in” and it just sits a bit. In or out? in, to be nice.*
 
-**Rosa.** “He says phones up. Dinner’s done, new game.” Quietly to Tova: “code is KNOT. K-N-O-T. it’s called No Hard Feelings” *Tired already. Another thing to relay. But maybe I get to actually play. Typing KNOT and Rosa on small phone, watching Tova’s screen. Keeps quiet: I kind of wanted to just eat and not translate anything. Stuck on: Bad wifi, page slow on I’m in. Also I’m a terrible liar. In or out? in, to be nice.*
+**Rosa.** “He says phones up. Dinner’s done, new game.” Just to Tova: “code is KNOT. K-N-O-T. it’s called No Hard Feelings” *Tired already. Another thing to relay. But maybe I get to actually play. Typing KNOT and Rosa on small phone, watching Tova’s screen. Keeps quiet: I kind of wanted to just eat and not translate anything. Stuck on: Bad wifi, page slow on I’m in. Also I’m a terrible liar. In or out? in, to be nice.*
 
 **Bernie.** “No Hard Feelings? Excuse me, I always have hard feelings. KNOT, K-N-O-T, got it. I’m in, and I do NOT lose, Marcus.” *Fired up. Nobody is beating me.*
 
@@ -101,7 +101,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Colette I got you` `Save Marcus` `Save Colette`  
 
-**Bernie.** “Excuse me, who put MY name in the trash? I do NOT lose. Somebody save me, I’m feeding all of you!” Quietly to Marcus: “I got you, hon. Now you get me. I run your whole life.” **[saves Marcus, says “I got you” to Marcus]** *Excuse me, me?? Fired up. A little nervous.*
+**Bernie.** “Excuse me, who put MY name in the trash? I do NOT lose. Somebody save me, I’m feeding all of you!” Just to Marcus: “I got you, hon. Now you get me. I run your whole life.” **[saves Marcus, says “I got you” to Marcus]** *Excuse me, me?? Fired up. A little nervous.*
 
 ### 6:41 PM, round 1: everybody saves one
 
@@ -111,19 +111,19 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Marcus I got you` `Tell Bernie I got you` `Tell Colette I got you` `Save Marcus` `Save Bernie` `Save Colette`  
 
-**Nell.** “Marcus, I got you, babe.” Quietly to Colette: “I got you. You okay?” **[saves Colette, says “I got you” to Marcus and Colette]** *Amused, a bit wary. Something’s up with Colette and it’s bugging me. Phone in lap, watching Colette’s hands and Marcus’s face. Keeps quiet: I’m saving Colette, not my husband.*
+**Nell.** “Marcus, I got you, babe.” Just to Colette: “I got you. You okay?” **[saves Colette, says “I got you” to Marcus and Colette]** *Amused, a bit wary. Something’s up with Colette and it’s bugging me. Phone in lap, watching Colette’s hands and Marcus’s face. Keeps quiet: I’m saving Colette, not my husband.*
 
 **Izzy.** “DAD. I got you. I swear.” **[saves Marcus, says “I got you” to Marcus]** *Excited but kinda stuck, dad’s in it and Bernie gave me a late slip.*
 
 **Devon.** “omg okay I got you Marcus” **[saves Marcus, says “I got you” to Marcus]** *Nervous, kind of glad it’s not me, don’t want anyone mad. Keeps quiet: worried Bernie and Colette think I don’t like them.*
 
-**Rosa.** Quietly to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *A bit tired of relaying everyone. But this one’s mine, kind of nice. Thumbing my small phone, glancing over to check Tova’s caught up. Keeps quiet: Nothing much. Marcus hired me and I’m not saving him.*
+**Rosa.** Just to Bernie: “I got you” **[saves Bernie, says “I got you” to Bernie]** *A bit tired of relaying everyone. But this one’s mine, kind of nice. Thumbing my small phone, glancing over to check Tova’s caught up. Keeps quiet: Nothing much. Marcus hired me and I’m not saving him.*
 
-**Tova.** “Marcus. I got you.” Quietly to Bernie: “i got you. your parking is terrible” **[saves Marcus, says “I got you” to Marcus and Bernie]** *Kind of into it. Catching most of it, for once. Keeps quiet: I’m saving Marcus, not Bernie.*
+**Tova.** “Marcus. I got you.” Just to Bernie: “i got you. your parking is terrible” **[saves Marcus, says “I got you” to Marcus and Bernie]** *Kind of into it. Catching most of it, for once. Keeps quiet: I’m saving Marcus, not Bernie.*
 
-**Grady.** “we’re good. whatever you all want to do” Quietly to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired of it. Glad it’s not my name. Can’t tell what Colette meant. Looking at Colette, then down at my phone. Keeps quiet: We split up. I still want to pick her.*
+**Grady.** “we’re good. whatever you all want to do” Just to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired of it. Glad it’s not my name. Can’t tell what Colette meant. Looking at Colette, then down at my phone. Keeps quiet: We split up. I still want to pick her.*
 
-**Dash.** “okay I got you, Bernie. you’re feeding us, I’m not stupid.” Quietly to Colette: “i got you. you ok?” **[saves Colette, says “I got you” to Bernie and Colette]** *Nosy, kinda pumped. not my name so it’s fun. little worried about Colette. Keeps quiet: I saw Colette crying in the car. Also I’m not saving Bernie.*
+**Dash.** “okay I got you, Bernie. you’re feeding us, I’m not stupid.” Just to Colette: “i got you. you ok?” **[saves Colette, says “I got you” to Bernie and Colette]** *Nosy, kinda pumped. not my name so it’s fun. little worried about Colette. Keeps quiet: I saw Colette crying in the car. Also I’m not saving Bernie.*
 
 **Jun.** “Okay so say ‘I got you’ to all three, it’s free. You only save one, so the dominant strategy is obvious.” **[saves Colette, says “I got you” to Marcus and Bernie and Colette]** *Locked in. Slightly annoyed I’m not one of the three. Keeps quiet: I’m saving Colette. Bernie with a Knife scares me, Marcus is unpredictable.*
 
@@ -157,11 +157,11 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > It’s you or Bernie. 4 people told you “I got you.” They all meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Colette.** “No, it’s fine. Congratulations, Marcus.” Quietly to Nell: “I’m fine. Just tired.” *Tight. Grady said he saved me and I keep wondering if he meant it. Smiling, phone face down, watching Grady’s hands. Keeps quiet: That I want to cry, and that I’m watching Grady.*
+**Colette.** “No, it’s fine. Congratulations, Marcus.” Just to Nell: “I’m fine. Just tired.” *Tight. Grady said he saved me and I keep wondering if he meant it. Smiling, phone face down, watching Grady’s hands. Keeps quiet: That I want to cry, and that I’m watching Grady.*
 
 **Jun.** “Marcus, mathematically, Bernie only got one save. Cutting Bernie costs you basically nothing.” **[presses “Stir it up for me”]** *Pleased. The Knife is down to two and my guy Colette is one of them. Keeps quiet: I saved Colette, not Marcus or Bernie, after promising all three.*
 
-**Dash.** “okay who wants to know something” “...nah. never mind. Marcus, no pressure, buddy.” Quietly to Marcus: “I didn’t look, I saw. like everybody’s been in your ear. just saying” **[presses “Stir it up for me”]** *Nosy and kind of thrilled, it’s not me on the block. Keeps quiet: I saved Colette, told Bernie I got them too. And the car thing.*
+**Dash.** “okay who wants to know something” “...nah. never mind. Marcus, no pressure, buddy.” Just to Marcus: “I didn’t look, I saw. like everybody’s been in your ear. just saying” **[presses “Stir it up for me”]** *Nosy and kind of thrilled, it’s not me on the block. Keeps quiet: I saved Colette, told Bernie I got them too. And the car thing.*
 
 **Nell**: just watches.
 
@@ -217,13 +217,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Izzy.** “DAD. You tried to save her and then you CUT her??” “Is it because of Bernie? She was whispering to you, I saw.” *Happy dad’s still in, kinda bad for Colette, suspicious of Bernie. Keeps quiet: I’m glad it wasn’t dad getting cut.*
 
-**Rosa.** “Aw, Colette. He did try, it says it’s real.” Quietly to Tova: “you got that? Marcus really did try to save her. then cut her. you ok?” *Bad for Colette. A bit relieved it wasn’t me or Tova. Reading small phone, then checking Tova caught it.*
+**Rosa.** “Aw, Colette. He did try, it says it’s real.” Just to Tova: “you got that? Marcus really did try to save her. then cut her. you ok?” *Bad for Colette. A bit relieved it wasn’t me or Tova. Reading small phone, then checking Tova caught it.*
 
-**Tova.** “Wait. He SAVE her? He just cut her. What did he really say?” Quietly to Rosa: “(signing) tried to save her?? did he mess up the button” *Surprised. Bit bad for Colette. Glad I’m still in and actually caught it. Keeps quiet: I told Bernie I’d save her. Blank face.*
+**Tova.** “Wait. He SAVE her? He just cut her. What did he really say?” Just to Rosa: “(signing) tried to save her?? did he mess up the button” *Surprised. Bit bad for Colette. Glad I’m still in and actually caught it. Keeps quiet: I told Bernie I’d save her. Blank face.*
 
-**Nell.** “Marcus. Purchase orders.” “Colette, honey, you okay? I’m not cross-examining you.” Quietly to Colette: “porch in a bit? you haven’t called me back. not mad. just asking” *A bit sorry for Colette, and nosy. That “isn’t that nice” wasn’t about the game. Watching Colette’s hands, then Grady. Phone in lap. Keeps quiet: Two weeks with no call back stings more than I’ve let on.*
+**Nell.** “Marcus. Purchase orders.” “Colette, honey, you okay? I’m not cross-examining you.” Just to Colette: “porch in a bit? you haven’t called me back. not mad. just asking” *A bit sorry for Colette, and nosy. That “isn’t that nice” wasn’t about the game. Watching Colette’s hands, then Grady. Phone in lap. Keeps quiet: Two weeks with no call back stings more than I’ve let on.*
 
-**Dash.** “‘That’s real’? Mine says that’s real. Marcus, you tried to SAVE her? Okay who else’s says that.” Quietly to Izzy: “okay watch and learn. mine says colettes thing is REAL. what does yours say under it” *Nosy and pretty entertained. A little bad for Colette. Keeps quiet: Saw Colette crying in the car yesterday.*
+**Dash.** “‘That’s real’? Mine says that’s real. Marcus, you tried to SAVE her? Okay who else’s says that.” Just to Izzy: “okay watch and learn. mine says colettes thing is REAL. what does yours say under it” *Nosy and pretty entertained. A little bad for Colette. Keeps quiet: Saw Colette crying in the car yesterday.*
 
 **Devon.** “wait Marcus tried to save her?? is that... are you okay” “sorry Colette” *Confused and guilty, scared Colette thinks something, worried about Marcus. Keeps quiet: Relieved it wasn’t me, and feels bad about that.*
 
@@ -241,7 +241,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Rosa I got you` `Tell Izzy I got you` `Save Rosa` `Save Izzy`  
 
-**Dash.** “okay but hypothetically, if somebody wanted to save me, who wants to know something” Quietly to Izzy: “I got you. you’re my best student, would I lie” **[saves Izzy, says “I got you” to Rosa and Izzy]** *Ooh I’m up. kinda thrilled, little nervous. Keeps quiet: Colette crying in the car. And who I actually save.*
+**Dash.** “okay but hypothetically, if somebody wanted to save me, who wants to know something” Just to Izzy: “I got you. you’re my best student, would I lie” **[saves Izzy, says “I got you” to Rosa and Izzy]** *Ooh I’m up. kinda thrilled, little nervous. Keeps quiet: Colette crying in the car. And who I actually save.*
 
 > **On Rosa’s phone**  
 > You’re up. Get saved or get cut.  
@@ -249,7 +249,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Dash I got you` `Tell Izzy I got you` `Save Dash` `Save Izzy`  
 
-**Rosa.** “Wait, it’s me? Okay. Hang on, one sec, I have to tell Tova.” Quietly to Tova: “(signing) he says he did try to save her. Now it’s me, Dash or Izzy. Save me?” **[saves Izzy, says “I got you” to Izzy]** *Oh no, it’s me. Tired. I wanted one turn that was just mine. Signing to Tova, squinting at small phone, tapping Save Izzy. Keeps quiet: I’m saving Izzy, not Dash.*
+**Rosa.** “Wait, it’s me? Okay. Hang on, one sec, I have to tell Tova.” Just to Tova: “(signing) he says he did try to save her. Now it’s me, Dash or Izzy. Save me?” **[saves Izzy, says “I got you” to Izzy]** *Oh no, it’s me. Tired. I wanted one turn that was just mine. Signing to Tova, squinting at small phone, tapping Save Izzy. Keeps quiet: I’m saving Izzy, not Dash.*
 
 > **On Izzy’s phone**  
 > You’re up. Get saved or get cut.  
@@ -257,7 +257,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Dash I got you` `Tell Rosa I got you` `Save Dash` `Save Rosa`  
 
-**Izzy.** “I’M UP. Okay nobody cut me, I’m a kid and that would NOT be fair.” Quietly to Dash: “mine says colettes is real too. i got you ok? save me. you literally have to” **[saves Dash, says “I got you” to Dash]** *OH my gosh it’s me. excited and kind of scared. I wanna win. Keeps quiet: I really want the Knife. Also my saves might show up, like dad’s did.*
+**Izzy.** “I’M UP. Okay nobody cut me, I’m a kid and that would NOT be fair.” Just to Dash: “mine says colettes is real too. i got you ok? save me. you literally have to” **[saves Dash, says “I got you” to Dash]** *OH my gosh it’s me. excited and kind of scared. I wanna win. Keeps quiet: I really want the Knife. Also my saves might show up, like dad’s did.*
 
 ### 7:05 PM, round 2: everybody saves one
 
@@ -271,9 +271,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Grady.** **[saves Izzy]** *Tired. Want this over. Colette got cut and everybody’s looking over here. Glancing at Colette, then tapping Save Izzy. Keeps quiet: The split. And that I’m watching Colette.*
 
-**Tova.** Quietly to Rosa: “(signing) I got you. Obviously. Leftovers.” **[saves Rosa, says “I got you” to Rosa]** *Put on the spot. Rosa’s my person, obviously.*
+**Tova.** Just to Rosa: “(signing) I got you. Obviously. Leftovers.” **[saves Rosa, says “I got you” to Rosa]** *Put on the spot. Rosa’s my person, obviously.*
 
-**Devon.** “omg wait is everybody okay” Quietly to Izzy: “i got you!! i promise. sorry that sounded intense” **[saves Izzy, says “I got you” to Izzy]** *Nervous, kind of happy Izzy asked me, scared Dash will be mad.*
+**Devon.** “omg wait is everybody okay” Just to Izzy: “i got you!! i promise. sorry that sounded intense” **[saves Izzy, says “I got you” to Izzy]** *Nervous, kind of happy Izzy asked me, scared Dash will be mad.*
 
 > **On Colette’s phone**  
 > Save one: Dash, Rosa or Izzy.  
@@ -281,13 +281,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Dash I got you` `Tell Rosa I got you` `Tell Izzy I got you` `Save Dash` `Save Rosa` `Save Izzy`  
 
-**Colette.** “No, I’m fine. Isn’t that nice. He did try.” Quietly to Nell: “In a bit. I’m sorry I haven’t called.” **[saves Izzy, says “I got you” to Dash and Izzy]** *Raw. Everyone looking. Grady tried to save me and I can’t bear it. Smiling, phone face down after tapping, watching Grady’s hands. Keeps quiet: Grady tried to save me. Dash saw me crying.*
+**Colette.** “No, I’m fine. Isn’t that nice. He did try.” Just to Nell: “In a bit. I’m sorry I haven’t called.” **[saves Izzy, says “I got you” to Dash and Izzy]** *Raw. Everyone looking. Grady tried to save me and I can’t bear it. Smiling, phone face down after tapping, watching Grady’s hands. Keeps quiet: Grady tried to save me. Dash saw me crying.*
 
 **Bernie.** “Rosa, honey, I got you! Izzy, I got you too, don’t you look at me like that!” **[saves Rosa, says “I got you” to Rosa and Izzy]** *Fired up, having a ball, glad it’s not me in the trash. Keeps quiet: I’m only saving Rosa. Izzy’s got her daddy.*
 
-**Nell.** “Mm-hm. Izzy, that’s a lot of whispering for one small person.” Quietly to Izzy: “I got you. You’d think about it, huh?” **[saves Dash, says “I got you” to Izzy]** *Amused, a bit wary. My kid is working the whole table. Colette still bugs me. Keeps quiet: I’m saving Dash, not my own kid.*
+**Nell.** “Mm-hm. Izzy, that’s a lot of whispering for one small person.” Just to Izzy: “I got you. You’d think about it, huh?” **[saves Dash, says “I got you” to Izzy]** *Amused, a bit wary. My kid is working the whole table. Colette still bugs me. Keeps quiet: I’m saving Dash, not my own kid.*
 
-**Jun.** “Rosa, I got you. Izzy, I got you too. It’s free, so mathematically everyone should be saying it.” Quietly to Izzy: “I got you. 100%. I’d put it at like 110.” **[saves Rosa, says “I got you” to Rosa and Izzy]** *Locked in. Slightly excited. Want someone to notice my read. Keeps quiet: I’m saving Rosa, not Izzy. Izzy with a Knife worries me.*
+**Jun.** “Rosa, I got you. Izzy, I got you too. It’s free, so mathematically everyone should be saying it.” Just to Izzy: “I got you. 100%. I’d put it at like 110.” **[saves Rosa, says “I got you” to Rosa and Izzy]** *Locked in. Slightly excited. Want someone to notice my read. Keeps quiet: I’m saving Rosa, not Izzy. Izzy with a Knife worries me.*
 
 **Yuki.** “Everything’s fine, folks. Izzy, I got you.” **[saves Izzy, says “I got you” to Izzy]** *Foggy, kind of pleased it’s not me. Is it breakfast? Holding coffee, smiling at Izzy, tapping Save Izzy.*
 
@@ -312,16 +312,16 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Devon.** “Izzy I really did save you! Like actually.” “sorry, that sounded like I want something, I don’t” *Relieved she has it but scared, it’s Dash or Rosa and that’s awful. Keeps quiet: wanting Izzy to say she likes me for it.*
 
-**Nell.** “mm-hm. congratulations, baby. no further questions.” Quietly to Colette: “it’s okay. porch later? just us.” *A bit caught. More bothered about Colette, and glad she said something. Watching Colette’s hands, phone face down, ignoring the stir button. Keeps quiet: I saved Dash, not Izzy, after telling her I had her.*
+**Nell.** “mm-hm. congratulations, baby. no further questions.” Just to Colette: “it’s okay. porch later? just us.” *A bit caught. More bothered about Colette, and glad she said something. Watching Colette’s hands, phone face down, ignoring the stir button. Keeps quiet: I saved Dash, not Izzy, after telling her I had her.*
 
 > **On Rosa’s phone**  
 > Izzy has the Knife. Beg.  
 > It’s you or Dash. 4 people told you “I got you.” 3 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Rosa.** “Izzy, I did save you. I’m not just saying it.” Quietly to Tova: “(signing) Izzy has the knife. It’s me or Dash. Everybody’s telling her they saved her.” **[presses “Say something nice for me”]** *Nervous, a bit tired. It’s me or Dash and I’d like to stay.*
+**Rosa.** “Izzy, I did save you. I’m not just saying it.” Just to Tova: “(signing) Izzy has the knife. It’s me or Dash. Everybody’s telling her they saved her.” **[presses “Say something nice for me”]** *Nervous, a bit tired. It’s me or Dash and I’d like to stay.*
 
-**Bernie.** “IZZY! Look at you with the Knife! I told you I got you, hon, hand on my heart. Bring it in!” Quietly to Rosa: “I really did save you, sweetie. Just so you know. That one was real.” **[presses “Stir it up for me”]** *Pumped. Little nosy about Colette whispering. Still in, baby. Keeps quiet: My “I got you” to Izzy was not a real save.*
+**Bernie.** “IZZY! Look at you with the Knife! I told you I got you, hon, hand on my heart. Bring it in!” Just to Rosa: “I really did save you, sweetie. Just so you know. That one was real.” **[presses “Stir it up for me”]** *Pumped. Little nosy about Colette whispering. Still in, baby. Keeps quiet: My “I got you” to Izzy was not a real save.*
 
 > **On Colette’s phone**  
 > Izzy has the Knife. It’s Dash or Rosa.  
@@ -331,7 +331,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Colette.** “Izzy, I did save you, sweetheart. Well done.” “Does anyone want coffee?” *Sick. Everyone saying “I got you”. Grady saved Izzy too, not me. Phone face down, smiling, watching Grady’s hands, getting up. Keeps quiet: That I told Dash “I got you” and didn’t. And Grady.*
 
-**Jun.** “Izzy, I got you. Seven is a lot, by the way. Like statistically.” Quietly to Izzy: “Cut Dash. 100%. Rosa got 3, Dash got 2, so fewer people are attached to him. It’s like 40% less blowback.” **[presses “Stir it up for me”]** *Pleased I’m not up. Kind of interested what Izzy does. Keeps quiet: I’m steering Izzy to cut Dash. I did save Rosa.*
+**Jun.** “Izzy, I got you. Seven is a lot, by the way. Like statistically.” Just to Izzy: “Cut Dash. 100%. Rosa got 3, Dash got 2, so fewer people are attached to him. It’s like 40% less blowback.” **[presses “Stir it up for me”]** *Pleased I’m not up. Kind of interested what Izzy does. Keeps quiet: I’m steering Izzy to cut Dash. I did save Rosa.*
 
 **Marcus**: just watches.
 
@@ -417,7 +417,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Grady I got you` `Tell Devon I got you` `Save Grady` `Save Devon`  
 
-**Nell.** “Mm-hm. Me. Of course it’s me.” Quietly to Devon: “I got you. You okay, hon?” **[saves Devon, says “I got you” to Devon]** *Oh, great, me. Wanted one night off. Also worried about Devon. Phone in hand, watching Grady’s hands, glancing at Colette. Keeps quiet: I’m watching Colette and Grady more than the game.*
+**Nell.** “Mm-hm. Me. Of course it’s me.” Just to Devon: “I got you. You okay, hon?” **[saves Devon, says “I got you” to Devon]** *Oh, great, me. Wanted one night off. Also worried about Devon. Phone in hand, watching Grady’s hands, glancing at Colette. Keeps quiet: I’m watching Colette and Grady more than the game.*
 
 > **On Devon’s phone**  
 > You’re up. Get saved or get cut.  
@@ -425,7 +425,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Grady I got you` `Save Nell` `Save Grady`  
 
-**Devon.** “wait me?? oh no. okay. um, it’s fine if nobody, like, it’s totally fine” Quietly to Nell: “I got you!! only if that’s okay. not trying to be weird, you’ve just done so much for me” **[saves Nell, says “I got you” to Nell]** *Scared, my stomach dropped, is everybody gonna pick the others. Keeps quiet: I really want someone to say they’re saving me.*
+**Devon.** “wait me?? oh no. okay. um, it’s fine if nobody, like, it’s totally fine” Just to Nell: “I got you!! only if that’s okay. not trying to be weird, you’ve just done so much for me” **[saves Nell, says “I got you” to Nell]** *Scared, my stomach dropped, is everybody gonna pick the others. Keeps quiet: I really want someone to say they’re saving me.*
 
 ### 7:23 PM, round 3: everybody saves one
 
@@ -451,11 +451,11 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Izzy.** “Devon I got you! I swear.” “Bernie you can’t got me in your heart, that’s NOT fair.” **[saves Devon, says “I got you” to Devon]** *Excited I’m still in. Kinda mad at Bernie, she lied to me. Keeps quiet: I liked cutting Dash a little. Also mom might be mad.*
 
-**Dash.** “okay who wants to know something. Nell. Devon. I got you.” Quietly to Devon: “I got you, bud. For real.” **[saves Devon, says “I got you” to Devon and Nell]** *Dead but nosy. Loving that I can see everything. Keeps quiet: Colette crying in the car. And that I’m actually saving Devon.*
+**Dash.** “okay who wants to know something. Nell. Devon. I got you.” Just to Devon: “I got you, bud. For real.” **[saves Devon, says “I got you” to Devon and Nell]** *Dead but nosy. Loving that I can see everything. Keeps quiet: Colette crying in the car. And that I’m actually saving Devon.*
 
-**Bernie.** “Well I HAD to! Rosa works too hard, Izzy, hon, I’m sorry, I’ll make you a plate.” “Nell, sweetie, I got you. Hand on my heart.” Quietly to Devon: “I got you, hon. Breathe. You’re fine.” **[saves Nell, says “I got you” to Nell and Devon]** *Caught. Embarrassed about Rosa and Izzy, loud about it anyway. Dash, I’ll remember that. Keeps quiet: I’m saving Nell. Devon’s sweet but I don’t want her stuck with a Knife.*
+**Bernie.** “Well I HAD to! Rosa works too hard, Izzy, hon, I’m sorry, I’ll make you a plate.” “Nell, sweetie, I got you. Hand on my heart.” Just to Devon: “I got you, hon. Breathe. You’re fine.” **[saves Nell, says “I got you” to Nell and Devon]** *Caught. Embarrassed about Rosa and Izzy, loud about it anyway. Dash, I’ll remember that. Keeps quiet: I’m saving Nell. Devon’s sweet but I don’t want her stuck with a Knife.*
 
-**Jun.** “Okay, whoever gets most saves gets the Knife and cuts one of the other two. So that’s actually the whole decision.” Quietly to Nell: “I got you. Like 90 percent of this table is going Devon, I’d put money on it.” **[saves Devon, says “I got you” to Nell]** *Engaged. There’s an edge here and I want someone to see me find it. Keeps quiet: I’m saving Devon, not Nell. Nell with a Knife worries me.*
+**Jun.** “Okay, whoever gets most saves gets the Knife and cuts one of the other two. So that’s actually the whole decision.” Just to Nell: “I got you. Like 90 percent of this table is going Devon, I’d put money on it.” **[saves Devon, says “I got you” to Nell]** *Engaged. There’s an edge here and I want someone to see me find it. Keeps quiet: I’m saving Devon, not Nell. Nell with a Knife worries me.*
 
 **Yuki.** “Everything’s fine, folks. Nell, I got you.” **[saves Nell, says “I got you” to Nell]** *Jet lagged but in it. Glad it’s not me. A bit floaty. Thumb on phone, smiling at Nell, coffee smell, half blinking.*
 
@@ -485,13 +485,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Marcus.** “Alright, Nell’s got it. Honey, I did get you, for the record. Phones up, you can check.” *Relieved Nell’s got it and not me. Little nervous for Grady. Keeps quiet: I’d like her to keep Grady. He’s been quiet and I’m worried about him.*
 
-**Rosa.** “Tova, Nell has the knife. It’s Grady or Devon now.” Quietly to Nell: “please don’t cut Devon. I really did save them” *A bit relieved I’m safe. Nervous for Devon. Tired of relaying. Signing to Tova, then leaning over to Nell. Phone face down. Keeps quiet: I don’t really want to stir anything up.*
+**Rosa.** “Tova, Nell has the knife. It’s Grady or Devon now.” Just to Nell: “please don’t cut Devon. I really did save them” *A bit relieved I’m safe. Nervous for Devon. Tired of relaying. Signing to Tova, then leaning over to Nell. Phone face down. Keeps quiet: I don’t really want to stir anything up.*
 
-**Tova.** Quietly to Nell: “told you. I got you 🙂 remember that” **[presses “Stir it up for me”]** *Pleased. Nell’s got it and she thinks I’m with her, which I am. Keeps quiet: Told Bernie and Rosa I’d save them, then saved Nell.*
+**Tova.** Just to Nell: “told you. I got you 🙂 remember that” **[presses “Stir it up for me”]** *Pleased. Nell’s got it and she thinks I’m with her, which I am. Keeps quiet: Told Bernie and Rosa I’d save them, then saved Nell.*
 
 **Jun.** “Nell, mathematically, Grady had zero saves. Zero. I’m just saying, that’s a data point.” **[presses “Stir it up for me”]** *Pleased. Slightly exposed, Nell is the one who worries me. Keeps quiet: I saved Devon, not Nell, after telling Nell “I got you”.*
 
-**Yuki.** “And how are WE doing, Grady? Devon? Everything’s fine, folks.” Quietly to Nell: “told you I got you. no pressure hon. ok a little pressure” **[presses “Stir it up for me”]** *Wide awake, pleased. I’m safe and Nell’s got it. Keeps quiet: Kind of enjoying watching Grady and Devon squirm.*
+**Yuki.** “And how are WE doing, Grady? Devon? Everything’s fine, folks.” Just to Nell: “told you I got you. no pressure hon. ok a little pressure” **[presses “Stir it up for me”]** *Wide awake, pleased. I’m safe and Nell’s got it. Keeps quiet: Kind of enjoying watching Grady and Devon squirm.*
 
 > **On Dash’s phone**  
 > Nell has the Knife. It’s Grady or Devon.  
@@ -499,7 +499,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Dash.** “okay but who wants to know something” Quietly to Nell: “okay I didn’t look, I saw. Jun told you ‘I got you’ and saved Devon. just saying” **[presses “Stir it up for me”]** *Nosy and pleased. I know who lied. Slightly guilty about Nell. Keeps quiet: I told Nell “I got you” too and saved Devon.*
+**Dash.** “okay but who wants to know something” Just to Nell: “okay I didn’t look, I saw. Jun told you ‘I got you’ and saved Devon. just saying” **[presses “Stir it up for me”]** *Nosy and pleased. I know who lied. Slightly guilty about Nell. Keeps quiet: I told Nell “I got you” too and saved Devon.*
 
 **Izzy**: just watches.
 
@@ -557,9 +557,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Jun.** “Okay so Bernie’s said ‘I got you’ to two people and saved somebody else both times. That’s Izzy, then Devon. That’s data.” *Pleased. Bernie’s caught twice now, that’s a pattern. Keeps quiet: I saved Devon, and it could leak if Devon gets cut.*
 
-**Dash.** “ohhh Bernie. Bernie! okay I’m just saying what everybody’s thinking, Devon got played.” Quietly to Devon: “you good? for the record I actually saved you. like for real this time” *Nosy, kinda pleased. dead but whatever, I get to watch. Keeps quiet: Colette crying in the car. Also that I said “I got you” and didn’t.*
+**Dash.** “ohhh Bernie. Bernie! okay I’m just saying what everybody’s thinking, Devon got played.” Just to Devon: “you good? for the record I actually saved you. like for real this time” *Nosy, kinda pleased. dead but whatever, I get to watch. Keeps quiet: Colette crying in the car. Also that I said “I got you” and didn’t.*
 
-**Tova.** “Bernie. AGAIN? Devon, she told you ‘I got you’?” Quietly to Rosa: “(signing) bernie does that every time. did you see devon’s face” *Surprised, kind of delighted. Bernie again with the “I got you.” Keeps quiet: I really did save Nell. And I’m not sorry.*
+**Tova.** “Bernie. AGAIN? Devon, she told you ‘I got you’?” Just to Rosa: “(signing) bernie does that every time. did you see devon’s face” *Surprised, kind of delighted. Bernie again with the “I got you.” Keeps quiet: I really did save Nell. And I’m not sorry.*
 
 **Devon.** “omg Grady I’m so sorry. sorry, Nell said stop. are we good??” *Relieved, then instantly bad about Grady. and wait, Bernie told me that? Keeps quiet: thinks Nell only kept me because I’m living with her.*
 
@@ -593,7 +593,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Tova I got you` `Tell Yuki I got you` `Save Tova` `Save Yuki`  
 
-**Jun.** “Okay so I save one of you and whoever gets most gets the Knife. What’s the tiebreak?” Quietly to Tova: “I got you.” **[saves Tova, says “I got you” to Tova]** *Locked in. Nervous. It’s me or my girlfriend. Keeps quiet: I’m actually saving Yuki. If Tova gets the Knife, she might not cut me.*
+**Jun.** “Okay so I save one of you and whoever gets most gets the Knife. What’s the tiebreak?” Just to Tova: “I got you.” **[saves Tova, says “I got you” to Tova]** *Locked in. Nervous. It’s me or my girlfriend. Keeps quiet: I’m actually saving Yuki. If Tova gets the Knife, she might not cut me.*
 
 ### 7:37 PM, round 4: everybody saves one
 
@@ -603,7 +603,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Jun I got you` `Tell Tova I got you` `Tell Yuki I got you` `Save Jun` `Save Tova` `Save Yuki`  
 
-**Marcus.** “Okay, Jun, Tova, Yuki. Nobody move, we’re all still at the table.” Quietly to Jun: “I got you. Stairs AND the couch.” **[saves Yuki, says “I got you” to Jun]** *Put on the spot. kind of like that I’m not up there. bad about Grady. Squinting at phone, glancing over at Grady. Keeps quiet: I told Jun yes but I’m saving Yuki. He’d win the whole thing.*
+**Marcus.** “Okay, Jun, Tova, Yuki. Nobody move, we’re all still at the table.” Just to Jun: “I got you. Stairs AND the couch.” **[saves Yuki, says “I got you” to Jun]** *Put on the spot. kind of like that I’m not up there. bad about Grady. Squinting at phone, glancing over at Grady. Keeps quiet: I told Jun yes but I’m saving Yuki. He’d win the whole thing.*
 
 > **On Grady, Colette and Dash’s phones**  
 > Save one: Jun, Tova or Yuki.  
@@ -613,17 +613,17 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Grady.** “we’re good, Devon. we’re fine.” **[saves Yuki]** *Tired. Don’t want anybody looking at me again. Thumbing Save Yuki, glancing over at Colette. Keeps quiet: Me and Colette. And that “out too, isn’t that nice” got to me.*
 
-**Rosa.** Quietly to Tova: “(signing) I got you. obviously.” **[saves Tova, says “I got you” to Tova]** *Ugh, Tova or not, obviously Tova. Feel bad for Yuki and Jun. Tapping Save Tova, then signing to her under the table. Keeps quiet: I’m not saving Jun, and I don’t want him asking.*
+**Rosa.** Just to Tova: “(signing) I got you. obviously.” **[saves Tova, says “I got you” to Tova]** *Ugh, Tova or not, obviously Tova. Feel bad for Yuki and Jun. Tapping Save Tova, then signing to her under the table. Keeps quiet: I’m not saving Jun, and I don’t want him asking.*
 
 **Izzy.** “Tova I got you. I’m not doing a Bernie, I swear.” **[saves Tova, says “I got you” to Tova]** *Excited I get to pick, and still mad Bernie lies.*
 
-**Nell.** “mm-hm. Coffee, yes, Col. I’ll help you.” Quietly to Tova: “I got you.” Quietly to Jun: “I got you, babe.” **[saves Tova, says “I got you” to Tova and Jun]** *Relieved not to be on the list, a bit tired of refereeing. Tapping phone, watching Colette’s hands. Keeps quiet: Telling Jun too, only saving Tova.*
+**Nell.** “mm-hm. Coffee, yes, Col. I’ll help you.” Just to Tova: “I got you.” Just to Jun: “I got you, babe.” **[saves Tova, says “I got you” to Tova and Jun]** *Relieved not to be on the list, a bit tired of refereeing. Tapping phone, watching Colette’s hands. Keeps quiet: Telling Jun too, only saving Tova.*
 
 **Colette.** “No, it’s fine. Does anybody want coffee?” **[saves Yuki]** *Stung. He picked Izzy over me and says we’re good. Tired. Tapping Save Yuki, watching Grady’s hands, turning phone face down. Keeps quiet: That him letting me go actually hurt. And the separation.*
 
-**Dash.** “okay who wants to know something” Quietly to Jun: “I got you. obviously. think of the cat” **[saves Yuki, says “I got you” to Jun]** *Dead but kinda thrilled, I know everything. Keeps quiet: I’m saving Yuki, not Jun. also saw Colette crying.*
+**Dash.** “okay who wants to know something” Just to Jun: “I got you. obviously. think of the cat” **[saves Yuki, says “I got you” to Jun]** *Dead but kinda thrilled, I know everything. Keeps quiet: I’m saving Yuki, not Jun. also saw Colette crying.*
 
-**Devon.** “no it’s fine Bernie, omg, it’s fine. is Grady okay?” Quietly to Dash: “wait you actually did?? thank you. sorry. i’m good i think” Quietly to Tova: “i got you” **[saves Tova, says “I got you” to Tova]** *Shaky, Bernie thing stings, kind of relieved Dash checked on me. Keeps quiet: it actually hurt that Bernie lied.*
+**Devon.** “no it’s fine Bernie, omg, it’s fine. is Grady okay?” Just to Dash: “wait you actually did?? thank you. sorry. i’m good i think” Just to Tova: “i got you” **[saves Tova, says “I got you” to Tova]** *Shaky, Bernie thing stings, kind of relieved Dash checked on me. Keeps quiet: it actually hurt that Bernie lied.*
 
 **Bernie.** “Excuse me, I HAD to! Grady, hon, I’ll remember that.” “Tova, baby, I got you. Hand on my heart. I got you!” **[saves Tova, says “I got you” to Tova]** *Caught. Little embarrassed, mostly fired up. Tova’s looking and I love that girl. Keeps quiet: Feel a bit bad about Devon.*
 
@@ -659,11 +659,11 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > It’s you or Yuki. 4 people told you “I got you.” Nobody meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Jun.** “Tova, I’m one of the seven. Mathematically, saving me is the consistent play.” Quietly to Tova: “I really did save you. I said I got you and I did.” **[presses “Beg for me”]** *Nervous but pretty sure. I actually saved her, that should count. Keeps quiet: Kind of want her to notice I was the honest one.*
+**Jun.** “Tova, I’m one of the seven. Mathematically, saving me is the consistent play.” Just to Tova: “I really did save you. I said I got you and I did.” **[presses “Beg for me”]** *Nervous but pretty sure. I actually saved her, that should count. Keeps quiet: Kind of want her to notice I was the honest one.*
 
-**Nell.** “mm-hm. Tova, I did save you. just saying. ask my phone.” Quietly to Colette: “hey. you ok? that wasn’t a coffee voice.” *Relaxed, I’m safe. Still bugged about Colette and Grady. Watching Colette’s hands by the coffee. Phone face down. Keeps quiet: I told Jun I got him too, and only Tova got my save.*
+**Nell.** “mm-hm. Tova, I did save you. just saying. ask my phone.” Just to Colette: “hey. you ok? that wasn’t a coffee voice.” *Relaxed, I’m safe. Still bugged about Colette and Grady. Watching Colette’s hands by the coffee. Phone face down. Keeps quiet: I told Jun I got him too, and only Tova got my save.*
 
-**Bernie.** “TOVA! Excuse me, who saved you? ME. Hand on my heart, and this time it’s TRUE.” “I got you, I said it, I did it. Somebody tell Grady to write THAT down.” Quietly to Tova: “baby I really did save you. you do what you gotta do, I’m not yelling. ok I’m yelling a little” **[presses “Stir it up for me”]** *Thrilled. My Tova’s got it and I actually meant it this time.*
+**Bernie.** “TOVA! Excuse me, who saved you? ME. Hand on my heart, and this time it’s TRUE.” “I got you, I said it, I did it. Somebody tell Grady to write THAT down.” Just to Tova: “baby I really did save you. you do what you gotta do, I’m not yelling. ok I’m yelling a little” **[presses “Stir it up for me”]** *Thrilled. My Tova’s got it and I actually meant it this time.*
 
 > **On Yuki’s phone**  
 > Tova has the Knife. Beg.  
@@ -726,9 +726,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Rosa.** “Wait, Tov. You told Yuki you got him?” *Uh, Tova lied to Yuki? Kind of weird. Also a little relieved it’s not me. Reading my small phone, then checking Tova and Jun’s faces. Keeps quiet: I don’t love that she tried to save Jun. Over what, exactly?*
 
-**Jun.** “So she saved me and I saved her. That was the correct play, just saying.” Quietly to Tova: “I got you. Actually got you. I saved you, check the numbers.” *Pleased. My save paid off, she saved me. A bit exposed now everyone knows. Keeps quiet: I half expected her to cut me.*
+**Jun.** “So she saved me and I saved her. That was the correct play, just saying.” Just to Tova: “I got you. Actually got you. I saved you, check the numbers.” *Pleased. My save paid off, she saved me. A bit exposed now everyone knows. Keeps quiet: I half expected her to cut me.*
 
-**Dash.** “Ohhh Tova. ‘No hard feelings.’ Okay but I’m just saying, that’s real. Says so on my phone.” Quietly to Izzy: “ok student. tova told yuki ‘i got you’ and went for jun. who wants to know what i’m doing with my save” *Nosy and pleased, I know stuff and still get a save. Keeps quiet: Colette crying in the car. Also haven’t decided who gets my save.*
+**Dash.** “Ohhh Tova. ‘No hard feelings.’ Okay but I’m just saying, that’s real. Says so on my phone.” Just to Izzy: “ok student. tova told yuki ‘i got you’ and went for jun. who wants to know what i’m doing with my save” *Nosy and pleased, I know stuff and still get a save. Keeps quiet: Colette crying in the car. Also haven’t decided who gets my save.*
 
 **Colette.** “Isn’t that nice.” “Does anyone want coffee? I’ll make some.” *Tired. “I got you.” That one stung. Nobody’s looking at me anyway. Phone face down, glancing at Grady’s hands, getting up. Keeps quiet: I’m still on Grady saving Izzy and letting me go.*
 
@@ -762,7 +762,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Yuki I got you` `Tell Colette I got you` `Save Yuki` `Save Colette`  
 
-**Dash.** “okay who wants to know something” “Tova. you saw nothing? I saw everything.” Quietly to Izzy: “I didn’t look, I saw. Marcus, Nell AND me all told Jun ‘I got you’. none of us did.” **[saves Colette, says “I got you” to Yuki]** *Dead but buzzing. I’ve got all the dirt. also a bit bad for Colette. Keeps quiet: Colette crying in the car. Still.*
+**Dash.** “okay who wants to know something” “Tova. you saw nothing? I saw everything.” Just to Izzy: “I didn’t look, I saw. Marcus, Nell AND me all told Jun ‘I got you’. none of us did.” **[saves Colette, says “I got you” to Yuki]** *Dead but buzzing. I’ve got all the dirt. also a bit bad for Colette. Keeps quiet: Colette crying in the car. Still.*
 
 ### 7:48 PM, somebody's coming back: everybody saves one
 
@@ -778,9 +778,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Nell.** “Colette, sit down a sec. I got you.” **[saves Colette, says “I got you” to Colette]** *Worried about Colette more than the game. Tired of being the one noticing. Watching Colette’s hands at the coffee, thumb over Save Colette. Keeps quiet: I’m reading Colette and Grady even though I said I wouldn’t.*
 
-**Rosa.** “Tova, she’s... okay, you heard it. Phones.” Quietly to Dash: “I got you” **[saves Colette, says “I got you” to Dash]** *Tired, a bit torn. Dash is annoying but it’s just a game. Thumbing small phone, glancing at Tova to see she caught it. Keeps quiet: telling Dash I got him, saving Colette.*
+**Rosa.** “Tova, she’s... okay, you heard it. Phones.” Just to Dash: “I got you” **[saves Colette, says “I got you” to Dash]** *Tired, a bit torn. Dash is annoying but it’s just a game. Thumbing small phone, glancing at Tova to see she caught it. Keeps quiet: telling Dash I got him, saving Colette.*
 
-**Devon.** “wait is everyone okay??” Quietly to Yuki: “omg you don’t have to help me move. i got you” **[saves Yuki, says “I got you” to Yuki]** *Scared, everyone’s looking at phones, Yuki offered help and now I feel bad. Keeps quiet: I kind of want someone to say they like me.*
+**Devon.** “wait is everyone okay??” Just to Yuki: “omg you don’t have to help me move. i got you” **[saves Yuki, says “I got you” to Yuki]** *Scared, everyone’s looking at phones, Yuki offered help and now I feel bad. Keeps quiet: I kind of want someone to say they like me.*
 
 > **On Grady’s phone**  
 > Dash, Yuki and Colette are dead. Save one.  
@@ -788,13 +788,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > They know everything you did.  
 > `Tell Dash I got you` `Tell Yuki I got you` `Tell Colette I got you` `Save Dash` `Save Yuki` `Save Colette`  
 
-**Grady.** Quietly to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired. Colette’s on there with the others and I don’t want people watching me. Phone tilted away, thumb over Colette, glancing at her making coffee. Keeps quiet: That we split. That picking her still matters to me.*
+**Grady.** Just to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired. Colette’s on there with the others and I don’t want people watching me. Phone tilted away, thumb over Colette, glancing at her making coffee. Keeps quiet: That we split. That picking her still matters to me.*
 
-**Tova.** “Okay, yes! I saw that. I saved him, shut up.” Quietly to Jun: “(signs) I got you too. Really this time.” **[saves Colette, says “I got you” to Jun and Yuki]** *Caught. Laughing. Also confused, Yuki’s dead and Jun got me. Keeps quiet: Feel a bit bad about Yuki.*
+**Tova.** “Okay, yes! I saw that. I saved him, shut up.” Just to Jun: “(signs) I got you too. Really this time.” **[saves Colette, says “I got you” to Jun and Yuki]** *Caught. Laughing. Also confused, Yuki’s dead and Jun got me. Keeps quiet: Feel a bit bad about Yuki.*
 
-**Jun.** “Okay so whoever gets the most saves gets the Knife. That’s the whole game right there.” Quietly to Colette: “I got you.” **[saves Yuki, says “I got you” to Colette]** *Sharp. Tova actually tried to save me. Also she got exposed, which was predictable. Keeps quiet: I’m saving Yuki, not Colette. Tova’s cut of Yuki makes Yuki a risk to her, not me.*
+**Jun.** “Okay so whoever gets the most saves gets the Knife. That’s the whole game right there.” Just to Colette: “I got you.” **[saves Yuki, says “I got you” to Colette]** *Sharp. Tova actually tried to save me. Also she got exposed, which was predictable. Keeps quiet: I’m saving Yuki, not Colette. Tova’s cut of Yuki makes Yuki a risk to her, not me.*
 
-**Bernie.** “Colette, hon, you’re making coffee for everybody, I got you! Bring it in!” “Yuki, a sandwich? I’m listening.” Quietly to Yuki: “I got you. Make it a good sandwich, lots of pickles.” **[saves Yuki, says “I got you” to Colette and Yuki]** *Fired up. Three dead, I’m not one. Little sore at Dash still. Keeps quiet: I’m saving Yuki, and told Colette I had her too.*
+**Bernie.** “Colette, hon, you’re making coffee for everybody, I got you! Bring it in!” “Yuki, a sandwich? I’m listening.” Just to Yuki: “I got you. Make it a good sandwich, lots of pickles.” **[saves Yuki, says “I got you” to Colette and Yuki]** *Fired up. Three dead, I’m not one. Little sore at Dash still. Keeps quiet: I’m saving Yuki, and told Colette I had her too.*
 
 - 7:51 PM Dash 3, Yuki 3, Colette 6. Told “I got you”: Dash 3, Yuki 4, Colette 4. 
   - What really happened: Dash saved Colette, after telling Yuki “I got you”. Yuki tried to save Dash. Colette tried to save Dash. Marcus saved Colette. Nell saved Colette. Izzy tried to save Dash. Jun tried to save Yuki, after telling Colette “I got you”. Tova saved Colette, after telling Yuki “I got you”. Rosa saved Colette, after telling Dash “I got you”. Grady saved Colette. Devon tried to save Yuki. Bernie tried to save Yuki, after telling Colette “I got you”.
@@ -816,9 +816,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Tova.** “Colette. Look at me. I really saved you.” **[presses “Beg for me”]** *Oh no. I saved her, but Yuki’s been telling everyone about my “I got you”. Keeps quiet: Nervous she’ll pick me anyway. Wondering what Jun whispered to her.*
 
-**Izzy.** “Colette not me!! I didn’t even do anything to you. Bernie lied TWO times, just saying.” Quietly to Dash: “i saved you. i literally said i got you and i did” **[presses “Beg for me”]** *Scared Colette picks me. and Bernie better get it, she lied twice.*
+**Izzy.** “Colette not me!! I didn’t even do anything to you. Bernie lied TWO times, just saying.” Just to Dash: “i saved you. i literally said i got you and i did” **[presses “Beg for me”]** *Scared Colette picks me. and Bernie better get it, she lied twice.*
 
-**Jun.** “Okay, Colette, for the record, killing me is a mistake. Mathematically.” Quietly to Tova: “(signs, slowly) Thank you. Good.” **[presses “Say something nice for me”]** *A bit exposed. She has six, she knows I saved Yuki, not her. Keeps quiet: I told Colette I got her and saved Yuki.*
+**Jun.** “Okay, Colette, for the record, killing me is a mistake. Mathematically.” Just to Tova: “(signs, slowly) Thank you. Good.” **[presses “Say something nice for me”]** *A bit exposed. She has six, she knows I saved Yuki, not her. Keeps quiet: I told Colette I got her and saved Yuki.*
 
 **Nell.** “Colette. I did save you, babe. Come sit down for a sec.” *A bit on edge. Colette’s holding it over everyone, and she’s not okay. Keeps quiet: I’m worried what’s up with her, more than about dying.*
 
@@ -869,13 +869,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Izzy.** “JUN. You said ‘I got you’ to Colette?? Everybody is lying!” “I’m still in. Dad, I’m still in!” *Relieved it wasn’t me, and Jun is a liar too now. Keeps quiet: I was really scared it was gonna cut me.*
 
-**Nell.** “mm-hm. Jun. ‘I got you,’ huh?” Quietly to Colette: “not about the game. porch in a bit? just us” *Relieved it wasn’t me, bit sorry for Tova, worried about Colette. Eyebrow up at Jun, then watching Colette’s hands on the mugs. Keeps quiet: I’m watching Colette and Grady more than the game.*
+**Nell.** “mm-hm. Jun. ‘I got you,’ huh?” Just to Colette: “not about the game. porch in a bit? just us” *Relieved it wasn’t me, bit sorry for Tova, worried about Colette. Eyebrow up at Jun, then watching Colette’s hands on the mugs. Keeps quiet: I’m watching Colette and Grady more than the game.*
 
 **Marcus.** “Wait, Jun. You told Colette ‘I got you’? ...Okay, well. I’m not one to talk.” *A bit relieved it’s not me. Uneasy about Colette and Jun. Keeps quiet: Glad Jun’s the bad guy now instead of me.*
 
-**Rosa.** “Aw, Tov. No. Colette, you couldn’t just keep it?” Quietly to Tova: “you ok? I’m still here. come sit by me, I’ll fill you in” *Bummed Tova’s out. A bit guilty, kind of tired. Looking at Tova, signing the bits she might’ve missed. Keeps quiet: Kind of worried about playing without her. Also still feel bad about Dash.*
+**Rosa.** “Aw, Tov. No. Colette, you couldn’t just keep it?” Just to Tova: “you ok? I’m still here. come sit by me, I’ll fill you in” *Bummed Tova’s out. A bit guilty, kind of tired. Looking at Tova, signing the bits she might’ve missed. Keeps quiet: Kind of worried about playing without her. Also still feel bad about Dash.*
 
-**Jun.** “Okay, yes. That was still the correct play. It was Yuki or nothing, mathematically.” Quietly to Tova: “you got me. fair. sorry you’re out” *Caught. A bit stung it was Tova who did it. Also she’s out. Keeps quiet: It bothers me Tova chose that as her last words.*
+**Jun.** “Okay, yes. That was still the correct play. It was Yuki or nothing, mathematically.” Just to Tova: “you got me. fair. sorry you’re out” *Caught. A bit stung it was Tova who did it. Also she’s out. Keeps quiet: It bothers me Tova chose that as her last words.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
@@ -904,12 +904,12 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Devon I got you` `Tell Marcus I got you` `Save Devon` `Save Marcus`  
 
-**Rosa.** “Oh no. Me? Okay. One at a time, please, I have two hands.” Quietly to Marcus: “I got you. Save me?” **[saves Marcus, says “I got you” to Marcus]** *Put on the spot. Still sore Tova got cut. Phone in one hand, checking Tova’s face, tapping Marcus. Keeps quiet: I’m saving Marcus, not Devon.*
+**Rosa.** “Oh no. Me? Okay. One at a time, please, I have two hands.” Just to Marcus: “I got you. Save me?” **[saves Marcus, says “I got you” to Marcus]** *Put on the spot. Still sore Tova got cut. Phone in one hand, checking Tova’s face, tapping Marcus. Keeps quiet: I’m saving Marcus, not Devon.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “wait my phone died, um, can I look at someone’s? sorry sorry” “omg am I one of the three” Quietly to Marcus: “(leaning over, whispering) I got you. like actually. you make me eggs” **[saves Marcus, says “I got you” to Marcus]** *Scared, my phone’s dead, I don’t want Marcus or Rosa hurt or mad. Keeps quiet: I feel bad not picking Rosa.*
+**Devon.** “wait my phone died, um, can I look at someone’s? sorry sorry” “omg am I one of the three” Just to Marcus: “(leaning over, whispering) I got you. like actually. you make me eggs” **[saves Marcus, says “I got you” to Marcus]** *Scared, my phone’s dead, I don’t want Marcus or Rosa hurt or mad. Keeps quiet: I feel bad not picking Rosa.*
 
 ### 7:58 PM, round 6: everybody saves one
 
@@ -927,19 +927,19 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Devon I got you` `Tell Rosa I got you` `Tell Marcus I got you` `Save Devon` `Save Rosa` `Save Marcus`  
 
-**Grady.** Quietly to Marcus: “I got you” **[saves Marcus, says “I got you” to Marcus]** *Tired. Don’t like my name coming up. Watching Colette. Thumbing the old iPhone, glancing over at Colette. Keeps quiet: Me and Colette. Three weeks. Should’ve told Marcus.*
+**Grady.** Just to Marcus: “I got you” **[saves Marcus, says “I got you” to Marcus]** *Tired. Don’t like my name coming up. Watching Colette. Thumbing the old iPhone, glancing over at Colette. Keeps quiet: Me and Colette. Three weeks. Should’ve told Marcus.*
 
 **Jun.** “That was still the correct play. Rosa, I got you.” **[saves Marcus, says “I got you” to Rosa]** *Caught. Slightly defensive. Mostly busy working out who gets the Knife. Keeps quiet: I’m saving Marcus, not Rosa.*
 
-**Tova.** “Jun. ‘I got you’ to Colette? I saw that.” Quietly to Rosa: “coming to sit. you’re doing my stairs. all of them” **[saves Rosa, says “I got you” to Rosa]** *Dead, bit left behind. Laughing at Jun though. Rosa’s sweet.*
+**Tova.** “Jun. ‘I got you’ to Colette? I saw that.” Just to Rosa: “coming to sit. you’re doing my stairs. all of them” **[saves Rosa, says “I got you” to Rosa]** *Dead, bit left behind. Laughing at Jun though. Rosa’s sweet.*
 
-**Izzy.** “DAD. I got you. I swear.” Quietly to Devon: “i got you” **[saves Marcus, says “I got you” to Marcus and Devon]** *Sad for Tova a bit. Excited I’m not in it. Don’t want Dad out. Keeps quiet: I told Devon I got you too but I’m saving Dad.*
+**Izzy.** “DAD. I got you. I swear.” Just to Devon: “i got you” **[saves Marcus, says “I got you” to Marcus and Devon]** *Sad for Tova a bit. Excited I’m not in it. Don’t want Dad out. Keeps quiet: I told Devon I got you too but I’m saving Dad.*
 
 **Bernie.** “Marcus, honey, I got you! Rosa, sweetie, I got you too, bring it in!” **[saves Marcus, says “I got you” to Marcus and Rosa]** *Fired up. Not me, thank God. Still sore at Dash. Keeps quiet: I’m only saving Marcus. Rosa gets the hug, not the vote.*
 
-**Colette.** “I got you, Marcus. You pay for the cabin.” Quietly to Nell: “maybe later. we’re just tired” **[saves Marcus, says “I got you” to Marcus]** *Tired. Rattled about Tova. Nell asking for the porch nearly undid me. Watching Grady’s hands. Tapping Save Marcus, phone face down. Keeps quiet: The separation. That I’d cry if Nell got me alone.*
+**Colette.** “I got you, Marcus. You pay for the cabin.” Just to Nell: “maybe later. we’re just tired” **[saves Marcus, says “I got you” to Marcus]** *Tired. Rattled about Tova. Nell asking for the porch nearly undid me. Watching Grady’s hands. Tapping Save Marcus, phone face down. Keeps quiet: The separation. That I’d cry if Nell got me alone.*
 
-**Dash.** “okay but I saw everything. who wants to know something” “Marcus, buddy. I got you.” Quietly to Rosa: “I got you. like actually. don’t tell anybody I was nice” **[saves Rosa, says “I got you” to Marcus and Rosa]** *Kinda buzzing. I know everybody’s stuff. Being dead is fine. Keeps quiet: Colette crying in the car. Also I’m not saving Marcus.*
+**Dash.** “okay but I saw everything. who wants to know something” “Marcus, buddy. I got you.” Just to Rosa: “I got you. like actually. don’t tell anybody I was nice” **[saves Rosa, says “I got you” to Marcus and Rosa]** *Kinda buzzing. I know everybody’s stuff. Being dead is fine. Keeps quiet: Colette crying in the car. Also I’m not saving Marcus.*
 
 **Yuki.** “And how are WE doing. Marcus, I got you.” **[saves Marcus, says “I got you” to Marcus]** *Jet-lagged, pleased two people tried for me. A bit dead. Fine. Holding phone, smiling, tapping Save Marcus. Keeps quiet: Nothing much. I’m fading a little.*
 
@@ -967,9 +967,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Devon.** “Marcus I got you! Like I actually did, I did the save. Sorry, my phone’s dead, I wasn’t ignoring anyone.” *Happy I actually did it, but nervous Marcus didn’t notice it was me. Keeps quiet: really want Marcus to say he likes me for it.*
 
-**Nell.** “Marcus. Devon’s mine. I said I got ’em, so be nice.” Quietly to Colette: “okay. later. I’m holding you to it.” *A bit uneasy about Devon. Still chewing on Colette’s “we’re just tired.” Watching Marcus’s hands, glancing at Devon, then Colette. Keeps quiet: That I’m more worried about Colette and Grady than the game.*
+**Nell.** “Marcus. Devon’s mine. I said I got ’em, so be nice.” Just to Colette: “okay. later. I’m holding you to it.” *A bit uneasy about Devon. Still chewing on Colette’s “we’re just tired.” Watching Marcus’s hands, glancing at Devon, then Colette. Keeps quiet: That I’m more worried about Colette and Grady than the game.*
 
-**Jun.** “Marcus. I saved you. Actually saved you, you can check. Mathematically Devon’s the better cut.” Quietly to Marcus: “Cut Devon. Rosa got 3 saves, Devon got 1. Keeping Rosa upsets fewer people. Also I saved you.” **[presses “Stir it up for me”]** *Relieved I’m safe. A bit pleased, my save was on Marcus. Keeps quiet: I told Rosa “I got you” and saved Marcus instead.*
+**Jun.** “Marcus. I saved you. Actually saved you, you can check. Mathematically Devon’s the better cut.” Just to Marcus: “Cut Devon. Rosa got 3 saves, Devon got 1. Keeping Rosa upsets fewer people. Also I saved you.” **[presses “Stir it up for me”]** *Relieved I’m safe. A bit pleased, my save was on Marcus. Keeps quiet: I told Rosa “I got you” and saved Marcus instead.*
 
 > **On Dash and Yuki’s phones**  
 > Marcus has the Knife. It’s Devon or Rosa.  
@@ -977,11 +977,11 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Dash.** “okay who wants to know something” “Marcus. buddy. I had you. spiritually. Rosa’s a delight, just saying” Quietly to Marcus: “hypothetically if it’s between Rosa and Devon... Devon’s a sweet kid. so is Rosa. I’m just saying keep Rosa” **[presses “Stir it up for me”]** *Nosy and kinda pleased, I know stuff. little nervous for Rosa. Keeps quiet: I saved Rosa, not Marcus. Also Colette crying, still sitting on that.*
+**Dash.** “okay who wants to know something” “Marcus. buddy. I had you. spiritually. Rosa’s a delight, just saying” Just to Marcus: “hypothetically if it’s between Rosa and Devon... Devon’s a sweet kid. so is Rosa. I’m just saying keep Rosa” **[presses “Stir it up for me”]** *Nosy and kinda pleased, I know stuff. little nervous for Rosa. Keeps quiet: I saved Rosa, not Marcus. Also Colette crying, still sitting on that.*
 
 **Bernie.** “MARCUS. Bring it in, hon. I saved you, I got you, and I have RECEIPTS.” “Rosa, sweetie, I told you I got you. Devon, I’m just saying, I saw whispering over there.” **[presses “Stir it up for me”]** *Thrilled. I’m safe, my guy has the Knife, and this is juicy. Keeps quiet: I want Marcus to cut Devon so Rosa stays and I stay not a liar.*
 
-**Izzy.** “DAD. I really did save you. I swear. Look, you have the Knife because of me.” “Bernie said I got you to Rosa AND dad. Just saying.” Quietly to Marcus: “dad i actually saved you. do NOT cut devon ok” **[presses “Stir it up for me”]** *Excited, I’m safe and I saved dad and he got it. Keeps quiet: I told Devon I got you too, and I didn’t save Devon.*
+**Izzy.** “DAD. I really did save you. I swear. Look, you have the Knife because of me.” “Bernie said I got you to Rosa AND dad. Just saying.” Just to Marcus: “dad i actually saved you. do NOT cut devon ok” **[presses “Stir it up for me”]** *Excited, I’m safe and I saved dad and he got it. Keeps quiet: I told Devon I got you too, and I didn’t save Devon.*
 
 **Yuki.** “Marcus. I said I got you and I actually got you. Just so we’re all clear, folks.” *Wide awake, a bit pleased. I backed the winner and it’s Marcus. Keeps quiet: Quietly thrilled. Hoping this means he keeps me in mind.*
 
@@ -1021,7 +1021,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Rosa.** “Devon, no, you didn’t do anything. It’s the game, honey.” *Relieved I’m in, bad for Devon. He looks crushed. Keeps quiet: How relieved I am.*
 
-**Tova.** “IZZY. ‘I got you’?? I saw that.” Quietly to Rosa: “what did devon say before. what did he REALLY say” *Into it. Delighted someone else got “I got you”-ed.*
+**Tova.** “IZZY. ‘I got you’?? I saw that.” Just to Rosa: “what did devon say before. what did he REALLY say” *Into it. Delighted someone else got “I got you”-ed.*
 
 **Nell.** “Hey. No. You didn’t do anything, Dev. It’s the game. Come sit by me.” *Bad. I told that kid I had them and Marcus just cut them. Keeps quiet: I’m worried Devon really thinks they did something wrong.*
 
@@ -1057,7 +1057,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Colette I got you` `Tell Bernie I got you` `Save Colette` `Save Bernie`  
 
-**Jun.** “Okay, so mathematically, if Colette gets the Knife I’m dead. Bernie with it is basically a coin flip for me.” Quietly to Tova: “save me? I’m saving Bernie. Colette can’t get the knife, she’ll cut me 100%.” **[saves Bernie, says “I got you” to Bernie]** *Locked in. Colette wants me gone. This is a numbers problem. Keeps quiet: My save is going to Bernie purely to block Colette.*
+**Jun.** “Okay, so mathematically, if Colette gets the Knife I’m dead. Bernie with it is basically a coin flip for me.” Just to Tova: “save me? I’m saving Bernie. Colette can’t get the knife, she’ll cut me 100%.” **[saves Bernie, says “I got you” to Bernie]** *Locked in. Colette wants me gone. This is a numbers problem. Keeps quiet: My save is going to Bernie purely to block Colette.*
 
 > **On Bernie’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1065,7 +1065,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Jun I got you` `Tell Colette I got you` `Save Jun` `Save Colette`  
 
-**Bernie.** “EXCUSE me, that’s my name! Tova, honey, Rosa, Marcus, bring it in. Who’s saving Bernie? I feed you people!” Quietly to Colette: “Hon, I got you. Hand on my heart.” **[saves Jun, says “I got you” to Colette]** *Thrilled and a little panicky. That’s MY name. I do not lose. Keeps quiet: I’m saving Jun, not Colette, whatever I just told her.*
+**Bernie.** “EXCUSE me, that’s my name! Tova, honey, Rosa, Marcus, bring it in. Who’s saving Bernie? I feed you people!” Just to Colette: “Hon, I got you. Hand on my heart.” **[saves Jun, says “I got you” to Colette]** *Thrilled and a little panicky. That’s MY name. I do not lose. Keeps quiet: I’m saving Jun, not Colette, whatever I just told her.*
 
 ### 8:06 PM, round 7: everybody saves one
 
@@ -1083,24 +1083,24 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Jun I got you` `Tell Colette I got you` `Tell Bernie I got you` `Save Jun` `Save Colette` `Save Bernie`  
 
-**Grady.** Quietly to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired. dreading the one bed. don’t want to be looked at. Thumb over phone, glancing at Colette, then down. Keeps quiet: we split. I still look out for her.*
+**Grady.** Just to Colette: “I got you” **[saves Colette, says “I got you” to Colette]** *Tired. dreading the one bed. don’t want to be looked at. Thumb over phone, glancing at Colette, then down. Keeps quiet: we split. I still look out for her.*
 
-**Rosa.** “Bernie, I got you.” Quietly to Tova: “he asked if it was something he did. he said it’s fine, sorry.” **[saves Bernie, says “I got you” to Bernie]** *Tired, worried about Devon, I never get to just play. Signing Devon’s words to Tova, thumbing my small phone.*
+**Rosa.** “Bernie, I got you.” Just to Tova: “he asked if it was something he did. he said it’s fine, sorry.” **[saves Bernie, says “I got you” to Bernie]** *Tired, worried about Devon, I never get to just play. Signing Devon’s words to Tova, thumbing my small phone.*
 
-**Nell.** “Colette, I got you.” Quietly to Jun: “mm-hm. tell the plant it’s in good hands” **[saves Colette, says “I got you” to Colette]** *Tired. Worried about Colette and me. Didn’t want to be referee tonight. Watching Colette’s hands on her coffee, phone in lap. Keeps quiet: I’m scared Colette’s “everybody” meant me.*
+**Nell.** “Colette, I got you.” Just to Jun: “mm-hm. tell the plant it’s in good hands” **[saves Colette, says “I got you” to Colette]** *Tired. Worried about Colette and me. Didn’t want to be referee tonight. Watching Colette’s hands on her coffee, phone in lap. Keeps quiet: I’m scared Colette’s “everybody” meant me.*
 
-**Tova.** Quietly to Jun: “I got you” Quietly to Bernie: “I got you” **[saves Jun, says “I got you” to Jun and Bernie]** *Kind of happy Jun asked. Also he lied to Rosa. Lots of talking I’m missing. Keeps quiet: I’m telling Bernie yes but saving Jun.*
+**Tova.** Just to Jun: “I got you” Just to Bernie: “I got you” **[saves Jun, says “I got you” to Jun and Bernie]** *Kind of happy Jun asked. Also he lied to Rosa. Lots of talking I’m missing. Keeps quiet: I’m telling Bernie yes but saving Jun.*
 
 **Izzy.** “It’s just the GAME. Dash does it!” “Bernie I got you.” **[saves Bernie, says “I got you” to Bernie]** *Bad about Devon. face hot. everybody’s looking at me. Keeps quiet: I feel really bad that Devon is maybe crying because of me.*
 
-**Dash.** “okay but Izzy. my best student. I’m so proud and also yikes” Quietly to Devon: “you didn’t do anything bud. wanna know who else lied? Jun. and Bernie” **[saves Colette, says “I got you” to Colette]** *Bad for Dev, but lowkey loving that I saw everything. Keeps quiet: Colette crying in the car. Still haven’t told.*
+**Dash.** “okay but Izzy. my best student. I’m so proud and also yikes” Just to Devon: “you didn’t do anything bud. wanna know who else lied? Jun. and Bernie” **[saves Colette, says “I got you” to Colette]** *Bad for Dev, but lowkey loving that I saw everything. Keeps quiet: Colette crying in the car. Still haven’t told.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “omg no it’s fine, Iz, he’s your dad. sorry. are you okay?” “um can somebody let me borrow their phone? mine died” Quietly to Nell: “can I sit by you? sorry. you’re sure it wasn’t me right” **[saves Bernie, says “I got you” to Bernie]** *Relieved everyone says it’s not me, still kinda stung, worried Izzy feels bad. Keeps quiet: it did hurt a little that Marcus got saved over me.*
+**Devon.** “omg no it’s fine, Iz, he’s your dad. sorry. are you okay?” “um can somebody let me borrow their phone? mine died” Just to Nell: “can I sit by you? sorry. you’re sure it wasn’t me right” **[saves Bernie, says “I got you” to Bernie]** *Relieved everyone says it’s not me, still kinda stung, worried Izzy feels bad. Keeps quiet: it did hurt a little that Marcus got saved over me.*
 
-**Yuki.** “And how are WE doing. Bernie, I got you.” Quietly to Colette: “I got you.” **[saves Colette, says “I got you” to Bernie and Colette]** *Jet-lagged, kind of cozy being dead. Fading a bit. Seat belt hands, smiling, thumbing Save Colette. Keeps quiet: I told Colette and Bernie both, and I’m only saving one.*
+**Yuki.** “And how are WE doing. Bernie, I got you.” Just to Colette: “I got you.” **[saves Colette, says “I got you” to Bernie and Colette]** *Jet-lagged, kind of cozy being dead. Fading a bit. Seat belt hands, smiling, thumbing Save Colette. Keeps quiet: I told Colette and Bernie both, and I’m only saving one.*
 
 - 8:09 PM Tie: Colette and Bernie. Colette grabbed it. Bernie grabbed it.
 - 8:09 PM Jun 2, Colette 5, Bernie 5. Told “I got you”: Jun 1, Colette 5, Bernie 7. 
@@ -1157,17 +1157,17 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Grady.** “Yep. Raccoon got us both.” *Sick. Colette’s out and it’s about us, sort of. Want air. Looking at Colette, then down at my phone. Keeps quiet: The split. And that “I got you” stuff landing on me.*
 
-**Dash.** “Ohhh, Bernie. Bernie! I’m just saying, I saw that one.” Quietly to Colette: “hey. us dead people. you ok? not the game” *Delighted, little bad for Colette. I’ve got something juicy. Keeps quiet: I saw her crying in the car yesterday.*
+**Dash.** “Ohhh, Bernie. Bernie! I’m just saying, I saw that one.” Just to Colette: “hey. us dead people. you ok? not the game” *Delighted, little bad for Colette. I’ve got something juicy. Keeps quiet: I saw her crying in the car yesterday.*
 
 **Marcus.** “Okay. Colette, that was the raccoon, that wasn’t us. You still want that coffee? I’ll get it.” *Bad for Colette, a bit relieved, confused about Bernie. Glancing at phone, then Colette, then Grady. Half getting up. Keeps quiet: I cut her earlier and still feel lousy. Not bringing up Bernie.*
 
 **Izzy.** “BERNIE. You did it AGAIN! You said ‘I got you’ to Colette!” “Dad. DAD. The raccoon got her. It’s real, it says.” *Shocked and kind of happy. Bernie lied AGAIN. Still in! Keeps quiet: I’m glad it’s not my lie on the phones this time.*
 
-**Rosa.** “Aw, Colette. Sorry.” “Wait, Bernie, you told her ‘I got you’?” Quietly to Tova: “you caught that? raccoon cut Colette. her last words say Bernie told her ‘I got you’ then tried to save Jun” *Bit bad for Colette. Relieved it wasn’t me. Tired. Reading phone, then leaning to Tova, signing it.*
+**Rosa.** “Aw, Colette. Sorry.” “Wait, Bernie, you told her ‘I got you’?” Just to Tova: “you caught that? raccoon cut Colette. her last words say Bernie told her ‘I got you’ then tried to save Jun” *Bit bad for Colette. Relieved it wasn’t me. Tired. Reading phone, then leaning to Tova, signing it.*
 
 **Jun.** “Okay, to be fair, the raccoon cutting her was like a one in... whatever. I didn’t do that.” “And Bernie saving me after that was still the correct play.” *Relieved, then exposed. Colette’s gone but everyone’s reading that I got caught up in it. Keeps quiet: Very happy it was Colette and not me.*
 
-**Nell.** “oh, Col. the raccoon has no taste.” “mm-hm. Bernie, ’I got you,’ huh?” Quietly to Colette: “porch in a minute? not about the game. I’m not cross-examining you.” *Bad for Colette. this isn’t about the game. Keeps quiet: it stung, thinking she meant me with ’everybody’s got everybody’.*
+**Nell.** “oh, Col. the raccoon has no taste.” “mm-hm. Bernie, ’I got you,’ huh?” Just to Colette: “porch in a minute? not about the game. I’m not cross-examining you.” *Bad for Colette. this isn’t about the game. Keeps quiet: it stung, thinking she meant me with ’everybody’s got everybody’.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
@@ -1188,7 +1188,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Izzy I got you` `Tell Bernie I got you` `Save Izzy` `Save Bernie`  
 
-**Nell.** “mm-hm. Me, my daughter, and the woman who just stabbed Colette. No further questions.” Quietly to Colette: “porch after this? not cross-examining you. just sit.” **[saves Izzy, says “I got you” to Izzy]** *Amused, a bit tense. That’s my kid. Still worried about Colette. Tapping Save Izzy, watching Colette’s hands on the mug. Keeps quiet: I’m watching Colette and Grady more than the game.*
+**Nell.** “mm-hm. Me, my daughter, and the woman who just stabbed Colette. No further questions.” Just to Colette: “porch after this? not cross-examining you. just sit.” **[saves Izzy, says “I got you” to Izzy]** *Amused, a bit tense. That’s my kid. Still worried about Colette. Tapping Save Izzy, watching Colette’s hands on the mug. Keeps quiet: I’m watching Colette and Grady more than the game.*
 
 > **On Izzy’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1196,7 +1196,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Bernie I got you` `Save Nell` `Save Bernie`  
 
-**Izzy.** “MOM. It’s me and you. Don’t look at my phone!” “Bernie you literally just lied to Colette.” Quietly to Dash: “save me ok?? you OWE me i saved you” **[saves Nell, says “I got you” to Nell]** *Excited and scared. It’s me. I want the Knife again. Keeps quiet: I’m saving Mom. Kind of want her to save me back.*
+**Izzy.** “MOM. It’s me and you. Don’t look at my phone!” “Bernie you literally just lied to Colette.” Just to Dash: “save me ok?? you OWE me i saved you” **[saves Nell, says “I got you” to Nell]** *Excited and scared. It’s me. I want the Knife again. Keeps quiet: I’m saving Mom. Kind of want her to save me back.*
 
 > **On Bernie’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1204,7 +1204,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Nell I got you` `Tell Izzy I got you` `Save Nell` `Save Izzy`  
 
-**Bernie.** “Well I HAD to! Hand on my heart, Tova, to your face, I’m sorry, hon. Colette, you’re still getting supper.” “Nell, Izzy, excuse me, I do NOT lose. Bring it in.” Quietly to Tova: “Hon I know. I’m awful. Save me and you get the first plate.” **[saves Nell]** *Caught, a little stung Tova’s mad, mostly fired up. I am NOT going home. Keeps quiet: I’m saving Nell, and I’m not promising anybody anything out loud this time.*
+**Bernie.** “Well I HAD to! Hand on my heart, Tova, to your face, I’m sorry, hon. Colette, you’re still getting supper.” “Nell, Izzy, excuse me, I do NOT lose. Bring it in.” Just to Tova: “Hon I know. I’m awful. Save me and you get the first plate.” **[saves Nell]** *Caught, a little stung Tova’s mad, mostly fired up. I am NOT going home. Keeps quiet: I’m saving Nell, and I’m not promising anybody anything out loud this time.*
 
 ### 8:12 PM, round 8: everybody saves one
 
@@ -1224,22 +1224,22 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Grady.** **[saves Nell]** *Tired. Colette tried to save me. didn’t know what to do with that. Thumb over the phone, looking over at Colette. Keeps quiet: we split. and it’s getting to me that we picked each other.*
 
-**Tova.** “Even the raccoon. Bernie. I saw that.” Quietly to Bernie: “first plate. say it to my face.” **[saves Nell, says “I got you” to Bernie]** *Kind of laughing. Bit annoyed I miss half of it. Bernie’s buttering me. Keeps quiet: I told Bernie I got you, and I’m saving Nell.*
+**Tova.** “Even the raccoon. Bernie. I saw that.” Just to Bernie: “first plate. say it to my face.” **[saves Nell, says “I got you” to Bernie]** *Kind of laughing. Bit annoyed I miss half of it. Bernie’s buttering me. Keeps quiet: I told Bernie I got you, and I’m saving Nell.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “Izzy can I borrow your phone? sorry, mine died. I won’t look at your stuff, sorry” Quietly to Izzy: “I got you. like actually. sorry that sounded intense” **[saves Izzy, says “I got you” to Izzy]** *Bad for Colette, kind of nervous, want Izzy to still like me. Keeps quiet: Bernie asked too and I feel bad not picking her.*
+**Devon.** “Izzy can I borrow your phone? sorry, mine died. I won’t look at your stuff, sorry” Just to Izzy: “I got you. like actually. sorry that sounded intense” **[saves Izzy, says “I got you” to Izzy]** *Bad for Colette, kind of nervous, want Izzy to still like me. Keeps quiet: Bernie asked too and I feel bad not picking her.*
 
-**Dash.** “okay who wants to know something. Yuki told Bernie ‘I got you’ too. I’m just saying.” Quietly to Izzy: “I got you. obviously. don’t tell your mom” **[saves Izzy, says “I got you” to Izzy]** *Nosy and kinda loving this. dead but I know everything. Keeps quiet: Colette crying in the car. still holding that one.*
+**Dash.** “okay who wants to know something. Yuki told Bernie ‘I got you’ too. I’m just saying.” Just to Izzy: “I got you. obviously. don’t tell your mom” **[saves Izzy, says “I got you” to Izzy]** *Nosy and kinda loving this. dead but I know everything. Keeps quiet: Colette crying in the car. still holding that one.*
 
-**Colette.** “It’s fine, Bernie. Isn’t that nice, I still count.” Quietly to Nell: “I got you. Porch after this.” **[saves Nell, says “I got you” to Nell]** *Tired. Grady tried to save me. I wasn’t ready for that. Phone tilted away, pressing Nell, watching Grady’s hands. Keeps quiet: That I might cry on the porch. And that Grady picked me.*
+**Colette.** “It’s fine, Bernie. Isn’t that nice, I still count.” Just to Nell: “I got you. Porch after this.” **[saves Nell, says “I got you” to Nell]** *Tired. Grady tried to save me. I wasn’t ready for that. Phone tilted away, pressing Nell, watching Grady’s hands. Keeps quiet: That I might cry on the porch. And that Grady picked me.*
 
-**Rosa.** “one at a time, please, I have two hands” “Devon, here, use mine in a sec.” Quietly to Bernie: “I got you” **[saves Nell, says “I got you” to Bernie]** *Tired, a bit sorry for Devon and Colette. kind of want my own turn to not be drama. Signing Bernie and Tova, thumbing small phone. Keeps quiet: I told Bernie I got her and I’m saving Nell.*
+**Rosa.** “one at a time, please, I have two hands” “Devon, here, use mine in a sec.” Just to Bernie: “I got you” **[saves Nell, says “I got you” to Bernie]** *Tired, a bit sorry for Devon and Colette. kind of want my own turn to not be drama. Signing Bernie and Tova, thumbing small phone. Keeps quiet: I told Bernie I got her and I’m saving Nell.*
 
-**Jun.** “Okay so Bernie’s ‘I got you’ is basically zero information now. Mathematically.” Quietly to Nell: “I got you.” **[saves Izzy, says “I got you” to Nell]** *Into it. Three-way vote, I’m the swing. Kind of pleased Bernie got exposed. Keeps quiet: I’m saving Izzy, not Nell. Nell with the Knife scares me.*
+**Jun.** “Okay so Bernie’s ‘I got you’ is basically zero information now. Mathematically.” Just to Nell: “I got you.” **[saves Izzy, says “I got you” to Nell]** *Into it. Three-way vote, I’m the swing. Kind of pleased Bernie got exposed. Keeps quiet: I’m saving Izzy, not Nell. Nell with the Knife scares me.*
 
-**Yuki.** “and how are WE doing, Bernie?” Quietly to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *Wired and foggy, enjoying this. A bit guilty about my own “I got you”. Smiling, hands folded, thumb over the buttons. Keeps quiet: I told Bernie “I got you” and saved Colette instead.*
+**Yuki.** “and how are WE doing, Bernie?” Just to Nell: “I got you.” **[saves Nell, says “I got you” to Nell]** *Wired and foggy, enjoying this. A bit guilty about my own “I got you”. Smiling, hands folded, thumb over the buttons. Keeps quiet: I told Bernie “I got you” and saved Colette instead.*
 
 - 8:14 PM Nell 7, Izzy 5, Bernie 0. Told “I got you”: Nell 4, Izzy 4, Bernie 2. 
   - What really happened: Nell tried to save Izzy. Izzy saved Nell. Bernie saved Nell. Marcus tried to save Izzy. Jun tried to save Izzy, after telling Nell “I got you”. Tova saved Nell, after telling Bernie “I got you”. Rosa saved Nell, after telling Bernie “I got you”. Dash tried to save Izzy. Grady saved Nell. Colette saved Nell. Devon tried to save Izzy. Yuki saved Nell.
@@ -1263,7 +1263,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Colette.** “Nell got it. Isn’t that nice.” “I’ll put some coffee on, shall I?” *Sick. Grady saved Nell, not me. Everyone’s “I got you” was nothing. Phone face down. Watching Grady’s hands. Getting up slowly. Keeps quiet: That I looked for Grady’s name and it wasn’t beside mine.*
 
-**Yuki.** “I did tell Bernie that, yeah. Everything’s fine, folks. And how are WE doing, Bern?” Quietly to Nell: “I really did save you. Just so you know. Have something nice waiting for me x” *Quietly pleased Nell won. Slightly caught about Bernie. It’s breakfast in my head. Seat belt hands, smiling at Bernie, then typing to Nell. Keeps quiet: Nothing much. The Bernie “I got you” was just for show.*
+**Yuki.** “I did tell Bernie that, yeah. Everything’s fine, folks. And how are WE doing, Bern?” Just to Nell: “I really did save you. Just so you know. Have something nice waiting for me x” *Quietly pleased Nell won. Slightly caught about Bernie. It’s breakfast in my head. Seat belt hands, smiling at Bernie, then typing to Nell. Keeps quiet: Nothing much. The Bernie “I got you” was just for show.*
 
 > **On Jun’s phone**  
 > Nell has the Knife. It’s Izzy or Bernie.  
@@ -1279,7 +1279,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Bernie.** “Excuse me, ZERO? Nell, honey, I saved you. Me. Hand on my heart, I really did.” “And we are doing FINE, Yuki, thank you. Nell, you get the first plate.” **[presses “Beg for me”]** *Zero saves. ZERO. Stung, honestly, and loud about it so nobody sees. Keeps quiet: That it actually hurt that not one person saved me.*
 
-**Dash.** “okay who wants to know something. I said ‘I got you’ to Izzy and I actually did it. I’m just saying.” Quietly to Izzy: “that was me btw. I saved you. don’t tell your mom. also what did Marcus say to you” **[presses “Stir it up for me”]** *Pretty pleased. I actually told the truth for once and nobody knows. Keeps quiet: Colette crying in the car. Still haven’t said.*
+**Dash.** “okay who wants to know something. I said ‘I got you’ to Izzy and I actually did it. I’m just saying.” Just to Izzy: “that was me btw. I saved you. don’t tell your mom. also what did Marcus say to you” **[presses “Stir it up for me”]** *Pretty pleased. I actually told the truth for once and nobody knows. Keeps quiet: Colette crying in the car. Still haven’t said.*
 
 **Marcus**: just watches.
 
@@ -1341,7 +1341,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Dash.** “Bern, you did the exact same thing to Colette. I’m just saying what everybody’s thinking.” “okay who wants to know something. Dead people only.” *Dead but having a great time. Bernie getting done is delicious. Keeps quiet: Saw Colette crying in the car. Still sitting on it. Barely.*
 
-**Rosa.** “Bern, one at a time. She heard you, she’s right there.” “Tov, she says you told her ‘I got you.’ You catch that?” Quietly to Tova: “you ok? she’s just loud” *Bad for Tova. Bernie’s yelling at her. Relieved I’m still in, a bit guilty. Looking from Bernie to Tova, phone in lap. Keeps quiet: Bernie asked me to save her too, and she’s out.*
+**Rosa.** “Bern, one at a time. She heard you, she’s right there.” “Tov, she says you told her ‘I got you.’ You catch that?” Just to Tova: “you ok? she’s just loud” *Bad for Tova. Bernie’s yelling at her. Relieved I’m still in, a bit guilty. Looking from Bernie to Tova, phone in lap. Keeps quiet: Bernie asked me to save her too, and she’s out.*
 
 **Yuki.** “Oh, Tova. You too with the ‘I got you.’” *Foggy, a bit amused, it’s breakfast and everyone’s dying. Looking at phone, then up at Tova, half smiling.*
 
@@ -1370,7 +1370,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Jun I got you` `Tell Marcus I got you` `Save Jun` `Save Marcus`  
 
-**Rosa.** “Devon, here, use mine after. One sec, I’m up.” “Marcus. I saved you last time. I’m just saying that.” Quietly to Tova: “I’m up. Me, Jun, Marcus. Save me? You caught that, right?” **[saves Jun, says “I got you” to Marcus]** *Nervous. Marcus again. Tired of relaying everyone. Squinting at small phone, glancing at Tova. Keeps quiet: I’m saving Jun, not Marcus, and I feel bad.*
+**Rosa.** “Devon, here, use mine after. One sec, I’m up.” “Marcus. I saved you last time. I’m just saying that.” Just to Tova: “I’m up. Me, Jun, Marcus. Save me? You caught that, right?” **[saves Jun, says “I got you” to Marcus]** *Nervous. Marcus again. Tired of relaying everyone. Squinting at small phone, glancing at Tova. Keeps quiet: I’m saving Jun, not Marcus, and I feel bad.*
 
 > **On Jun’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1378,7 +1378,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Rosa I got you` `Save Marcus` `Save Rosa`  
 
-**Jun.** “Okay so whoever gets most saves gets the Knife. So you don’t actually want the most. Mathematically.” Quietly to Marcus: “I got you. You had 8 saves last time, I was one of the real ones.” **[saves Rosa, says “I got you” to Marcus]** *Keyed up. This is a real decision. Also a bit exposed. Keeps quiet: I’m actually saving Rosa, not Marcus.*
+**Jun.** “Okay so whoever gets most saves gets the Knife. So you don’t actually want the most. Mathematically.” Just to Marcus: “I got you. You had 8 saves last time, I was one of the real ones.” **[saves Rosa, says “I got you” to Marcus]** *Keyed up. This is a real decision. Also a bit exposed. Keeps quiet: I’m actually saving Rosa, not Marcus.*
 
 ### 8:18 PM, round 9: everybody saves one
 
@@ -1405,15 +1405,15 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “Rosa can I borrow yours? sorry. mine’s dead, sorry” Quietly to Marcus: “I got you. like actually. you make me eggs” **[saves Marcus, says “I got you” to Marcus]** *Sad my phone’s dead, kind of glad people actually tried. worried Izzy thinks I forgot her.*
+**Devon.** “Rosa can I borrow yours? sorry. mine’s dead, sorry” Just to Marcus: “I got you. like actually. you make me eggs” **[saves Marcus, says “I got you” to Marcus]** *Sad my phone’s dead, kind of glad people actually tried. worried Izzy thinks I forgot her.*
 
 **Dash.** “okay who wants to know something. Jun told Nell ‘I got you’ and then didn’t.” “Rosa. I got you.” **[saves Marcus, says “I got you” to Rosa]** *Dead but loving it. I know everything. Keeps quiet: Colette crying in the car. Still. Record.*
 
-**Tova.** “Okay, yes, I said it. I saw that, Bern.” Quietly to Rosa: “I got you. Bike girl.” **[saves Rosa, says “I got you” to Rosa and Jun]** *Caught out, kind of squirmy. Rosa’s up and I’m not losing her.*
+**Tova.** “Okay, yes, I said it. I saw that, Bern.” Just to Rosa: “I got you. Bike girl.” **[saves Rosa, says “I got you” to Rosa and Jun]** *Caught out, kind of squirmy. Rosa’s up and I’m not losing her.*
 
-**Bernie.** “Rosa, hon, I got you! Even though I’ll remember that.” “Tova, bring it in, hug, now, no feelings. Sorry, Colette, I HAD to.” Quietly to Marcus: “I got you, boss. Don’t I always?” **[saves Marcus, says “I got you” to Rosa and Marcus]** *Stung. Tova AND Rosa lied to my face. But still in it, loud. Keeps quiet: Zero saves really hurt. I’m saving Marcus, not Rosa.*
+**Bernie.** “Rosa, hon, I got you! Even though I’ll remember that.” “Tova, bring it in, hug, now, no feelings. Sorry, Colette, I HAD to.” Just to Marcus: “I got you, boss. Don’t I always?” **[saves Marcus, says “I got you” to Rosa and Marcus]** *Stung. Tova AND Rosa lied to my face. But still in it, loud. Keeps quiet: Zero saves really hurt. I’m saving Marcus, not Rosa.*
 
-**Yuki.** “and how are WE doing” Quietly to Marcus: “I got you.” **[saves Marcus, says “I got you” to Marcus]** *Foggy, kind of sweet on Marcus, enjoying being dead. Thumbing the phone, seat belt hands, half watching Bernie.*
+**Yuki.** “and how are WE doing” Just to Marcus: “I got you.” **[saves Marcus, says “I got you” to Marcus]** *Foggy, kind of sweet on Marcus, enjoying being dead. Thumbing the phone, seat belt hands, half watching Bernie.*
 
 - 8:20 PM Jun 2, Marcus 7, Rosa 3. Told “I got you”: Jun 1, Marcus 7, Rosa 3. 
   - What really happened: Jun tried to save Rosa, after telling Marcus “I got you”. Marcus tried to save Rosa. Rosa tried to save Jun, after telling Marcus “I got you”. Nell tried to save Jun, after telling Marcus “I got you”. Izzy saved Marcus. Tova tried to save Rosa, after telling Jun “I got you”. Dash saved Marcus, after telling Rosa “I got you”. Grady saved Marcus. Colette saved Marcus. Devon saved Marcus. Bernie saved Marcus, after telling Rosa “I got you”. Yuki saved Marcus.
@@ -1432,7 +1432,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You’re safe. Make it worse.  
 > `Stir it up for me`  
 
-**Izzy.** “DAD. I saved you. I said I got you and I DID. so you literally owe me.” Quietly to Marcus: “dad you cant cut me ok. you owe me. do Jun, he said i got you to mom and didnt” **[presses “Stir it up for me”]** *So excited, dad got it because of ME and he owes me.*
+**Izzy.** “DAD. I saved you. I said I got you and I DID. so you literally owe me.” Just to Marcus: “dad you cant cut me ok. you owe me. do Jun, he said i got you to mom and didnt” **[presses “Stir it up for me”]** *So excited, dad got it because of ME and he owes me.*
 
 > **On Tova, Bernie and Dash’s phones**  
 > Marcus has the Knife. It’s Jun or Rosa.  
@@ -1440,7 +1440,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Tova.** “Rosa. I really did save you. Literally.” Quietly to Jun: “i said i got you. i lied 🙂 love you” *Caught-ish. But I actually saved her. Kind of want to laugh. Keeps quiet: Nothing much. I told Jun I’d save him and didn’t.*
+**Tova.** “Rosa. I really did save you. Literally.” Just to Jun: “i said i got you. i lied 🙂 love you” *Caught-ish. But I actually saved her. Kind of want to laugh. Keeps quiet: Nothing much. I told Jun I’d save him and didn’t.*
 
 **Bernie.** “OH. Excuse me. Marcus has the Knife and it’s Jun or Rosa. Phone says so, hon, don’t look at me.” “Marcus, I saved you. Me. Hand on my heart. Do NOT touch Rosa.” *Stung nobody saved me, but ooh, now I know something. Delighted. Keeps quiet: Still sore Tova and Rosa left me with zero.*
 
@@ -1449,9 +1449,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > It’s you or Rosa. 1 person told you “I got you.” They didn’t.  
 > `Beg for me` `Say something nice for me`  
 
-**Jun.** “Marcus. I gave you two numbers’ worth of history. You had seven, you didn’t need me. That’s just allocation.” Quietly to Tova: “got it. good hand.” **[presses “Beg for me”]** *Exposed. Also it’s me or Rosa, and I actually saved Rosa. Keeps quiet: I told Marcus “I got you” and saved Rosa instead.*
+**Jun.** “Marcus. I gave you two numbers’ worth of history. You had seven, you didn’t need me. That’s just allocation.” Just to Tova: “got it. good hand.” **[presses “Beg for me”]** *Exposed. Also it’s me or Rosa, and I actually saved Rosa. Keeps quiet: I told Marcus “I got you” and saved Rosa instead.*
 
-**Dash.** “okay who wants to know something” “Rosa I’m just saying, I was with you in spirit” Quietly to Marcus: “I actually saved you btw. for real. so. just saying. also what did Izzy tell you” **[presses “Stir it up for me”]** *Nosy, kinda pleased. little worried about Rosa since I told her I got her. Keeps quiet: I didn’t save Rosa. Also Colette crying in the car.*
+**Dash.** “okay who wants to know something” “Rosa I’m just saying, I was with you in spirit” Just to Marcus: “I actually saved you btw. for real. so. just saying. also what did Izzy tell you” **[presses “Stir it up for me”]** *Nosy, kinda pleased. little worried about Rosa since I told her I got her. Keeps quiet: I didn’t save Rosa. Also Colette crying in the car.*
 
 **Nell**: just watches.
 
@@ -1514,9 +1514,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Rosa.** “Oh, Jun. I’m sorry.” “Nell told him ‘I got you’ and... yeah. She tried to save him.” *Relieved, then bad for Jun. Guilty, since I didn’t really apologize for nothing. Keeps quiet: I’m really glad it was him and not me.*
 
-**Dash.** “Ohhh, Nell. ‘I got you.’ You told him ‘I got you’!” “I didn’t look, I saw. Welcome to dead, Jun.” Quietly to Jun: “okay we’re both dead. who wants to know something. your button or mine, we mess with Marcus?” *Delighted. Somebody else got caught, and I already knew Nell lied. Keeps quiet: Colette crying in the car. Still haven’t told.*
+**Dash.** “Ohhh, Nell. ‘I got you.’ You told him ‘I got you’!” “I didn’t look, I saw. Welcome to dead, Jun.” Just to Jun: “okay we’re both dead. who wants to know something. your button or mine, we mess with Marcus?” *Delighted. Somebody else got caught, and I already knew Nell lied. Keeps quiet: Colette crying in the car. Still haven’t told.*
 
-**Tova.** “Nell! You too?” “Jun. ‘Mathematically.’ I saw that.” Quietly to Jun: “come sit. dead people over here. your signing said you’re a mistake” *A bit sorry for Jun, mostly amused. At least I’m caught up this time. Keeps quiet: I told him “I got you” too and didn’t really mean it.*
+**Tova.** “Nell! You too?” “Jun. ‘Mathematically.’ I saw that.” Just to Jun: “come sit. dead people over here. your signing said you’re a mistake” *A bit sorry for Jun, mostly amused. At least I’m caught up this time. Keeps quiet: I told him “I got you” too and didn’t really mean it.*
 
 **Yuki.** “Aw, Jun. Everything’s fine, folks.” “Wait, Nell said ‘I got you’ to Marcus?” *Foggy, a bit bad for Jun. Kind of want coffee. Squinting at phone, seat belt hands around a mug.*
 
@@ -1535,7 +1535,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Izzy I got you` `Tell Rosa I got you` `Save Izzy` `Save Rosa`  
 
-**Marcus.** “Okay team, listen up. It’s me, Izzy and Rosa. Nobody panic.” Quietly to Izzy: “I got you, bug.” **[saves Izzy, says “I got you” to Izzy]** *A little stung about Nell, mostly laughing. And my kid’s in this. Keeps quiet: Nell picking Jun bugged me more than I’m letting on.*
+**Marcus.** “Okay team, listen up. It’s me, Izzy and Rosa. Nobody panic.” Just to Izzy: “I got you, bug.” **[saves Izzy, says “I got you” to Izzy]** *A little stung about Nell, mostly laughing. And my kid’s in this. Keeps quiet: Nell picking Jun bugged me more than I’m letting on.*
 
 > **On Izzy’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1543,7 +1543,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Rosa I got you` `Save Marcus` `Save Rosa`  
 
-**Izzy.** “DAD. I saved you last time so you literally owe me.” “Mom you said I got you to HIM?” Quietly to Marcus: “i got you dad. you literally have to save me” **[saves Marcus, says “I got you” to Marcus]** *Excited and nervous. It’s me or Dad or Rosa and Dad better not cut me. Keeps quiet: I really want to get the Knife myself.*
+**Izzy.** “DAD. I saved you last time so you literally owe me.” “Mom you said I got you to HIM?” Just to Marcus: “i got you dad. you literally have to save me” **[saves Marcus, says “I got you” to Marcus]** *Excited and nervous. It’s me or Dad or Rosa and Dad better not cut me. Keeps quiet: I really want to get the Knife myself.*
 
 > **On Rosa’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1551,7 +1551,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Izzy I got you` `Save Marcus` `Save Izzy`  
 
-**Rosa.** “Okay, it’s me. Marcus, I saved you. Remember that.” Quietly to Tova: “You’re okay. Nell got caught, Jun’s out. I’m up with Marcus and Izzy.” **[saves Marcus, says “I got you” to Marcus]** *Nervous. My name’s up. Tired of repeating everybody, and worried about Tova. Holding my little phone, signing for Tova with one hand. Keeps quiet: I’m saving Marcus, not Izzy, and hoping he keeps me again.*
+**Rosa.** “Okay, it’s me. Marcus, I saved you. Remember that.” Just to Tova: “You’re okay. Nell got caught, Jun’s out. I’m up with Marcus and Izzy.” **[saves Marcus, says “I got you” to Marcus]** *Nervous. My name’s up. Tired of repeating everybody, and worried about Tova. Holding my little phone, signing for Tova with one hand. Keeps quiet: I’m saving Marcus, not Izzy, and hoping he keeps me again.*
 
 ### 8:23 PM, round 10: everybody saves one
 
@@ -1578,13 +1578,13 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Colette.** “Isn’t that nice. Does anyone want coffee?” **[saves Izzy]** *Tired. He saved Nell. I keep looking at his hands. Watching Grady’s hands. Tapping Izzy, then phone face down. Keeps quiet: That it matters to me who Grady saves. The separation.*
 
-**Dash.** “okay who wants to know something” “Izzy, I got you.” Quietly to Marcus: “I got you, man.” **[saves Izzy, says “I got you” to Izzy and Marcus]** *Dead but loving this. I know everything and need to tell someone. Keeps quiet: Colette crying in the car. Also that I’m saving Izzy, not Marcus.*
+**Dash.** “okay who wants to know something” “Izzy, I got you.” Just to Marcus: “I got you, man.” **[saves Izzy, says “I got you” to Izzy and Marcus]** *Dead but loving this. I know everything and need to tell someone. Keeps quiet: Colette crying in the car. Also that I’m saving Izzy, not Marcus.*
 
-**Bernie.** “Excuse me, I am DEAD and I still count! Rosa, hon, I got you. Hand on my heart.” Quietly to Marcus: “I got you. Obviously. Who else runs your life.” **[saves Marcus, says “I got you” to Rosa and Marcus]** *Dead and still the most important woman in this cabin. Little sore at Rosa. Keeps quiet: I’m saving Marcus, not Rosa.*
+**Bernie.** “Excuse me, I am DEAD and I still count! Rosa, hon, I got you. Hand on my heart.” Just to Marcus: “I got you. Obviously. Who else runs your life.” **[saves Marcus, says “I got you” to Rosa and Marcus]** *Dead and still the most important woman in this cabin. Little sore at Rosa. Keeps quiet: I’m saving Marcus, not Rosa.*
 
-**Tova.** “Jun. Your math is as bad as your signing.” Quietly to Rosa: “I got you. Liar with a bike.” **[saves Rosa, says “I got you” to Rosa]** *Dead, bit guilty about Jun, but I’m actually in this one. Rosa’s asking me. Keeps quiet: That I told Jun “I got you” and didn’t mean it.*
+**Tova.** “Jun. Your math is as bad as your signing.” Just to Rosa: “I got you. Liar with a bike.” **[saves Rosa, says “I got you” to Rosa]** *Dead, bit guilty about Jun, but I’m actually in this one. Rosa’s asking me. Keeps quiet: That I told Jun “I got you” and didn’t mean it.*
 
-**Jun.** “That was still the correct play. Nell, good game, mathematically we’re both liars.” Quietly to Tova: “coming. you said it to me and saved Rosa too. so we’re both mistakes” **[saves Rosa, says “I got you” to Rosa]** *Caught, a bit stung. Nobody’s noticing my Rosa save was right. Keeps quiet: Stung that Tova said “I got you” and didn’t mean me.*
+**Jun.** “That was still the correct play. Nell, good game, mathematically we’re both liars.” Just to Tova: “coming. you said it to me and saved Rosa too. so we’re both mistakes” **[saves Rosa, says “I got you” to Rosa]** *Caught, a bit stung. Nobody’s noticing my Rosa save was right. Keeps quiet: Stung that Tova said “I got you” and didn’t mean me.*
 
 **Yuki.** “And how are WE doing, final three?” **[saves Marcus]** *Foggy, breakfast-brain, a bit pleased I saved Marcus. He adopted me. Squinting at phone, thumb on Save Marcus.*
 
@@ -1642,7 +1642,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Rosa.** “Iz, I’m not gonna sign my own begging. ...Okay. Please? I have two hands and I’d like to keep them.” *Stomach drop. I saved him and it’s him or me. Kind of tired. Keeps quiet: That it stings Marcus might stay over me, after I actually saved him.*
 
-**Dash.** “Iz! My best student. Okay but hypothetically, who saved you for real? I’m just saying, me.” Quietly to Izzy: “that was me btw. real save. your dad left it and you GRABBED it, i’m so proud. cut whoever but remember your uncle” **[presses “Stir it up for me”]** *Nosy and pretty pleased. My girl got the Knife. Keeps quiet: Colette crying in the car. And I’m kind of loving that Izzy played her dad.*
+**Dash.** “Iz! My best student. Okay but hypothetically, who saved you for real? I’m just saying, me.” Just to Izzy: “that was me btw. real save. your dad left it and you GRABBED it, i’m so proud. cut whoever but remember your uncle” **[presses “Stir it up for me”]** *Nosy and pretty pleased. My girl got the Knife. Keeps quiet: Colette crying in the car. And I’m kind of loving that Izzy played her dad.*
 
 **Nell**: just watches.
 
@@ -1705,18 +1705,18 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Izzy.** “I DID beat him. She said it. Everybody heard that, right?” “Wait, Jun said I got you to Rosa?? JUN.” *Happy I’m still in, kinda bad Rosa said it nice. Keeps quiet: I feel a little bad for cutting Rosa.*
 
-**Tova.** “I saw that.” Quietly to Jun: “‘I got you’ huh. you too. 😐” *Ha, Jun got outed. Little sting, he’s mine. Sad Rosa’s out. Keeps quiet: I did the same “I got you” thing to him, so I can’t really talk.*
+**Tova.** “I saw that.” Just to Jun: “‘I got you’ huh. you too. 😐” *Ha, Jun got outed. Little sting, he’s mine. Sad Rosa’s out. Keeps quiet: I did the same “I got you” thing to him, so I can’t really talk.*
 
-**Nell.** “Jun. ‘I got you’? Really, babe?” “Aw, Rosa. Off the clock, lucky you.” Quietly to Colette: “porch after this? I’m not going to interrogate you. just sit” *Bit sorry for Rosa. Side-eyeing Jun. More worried about Colette than any of this. Eyes on Jun’s hands, then over to Colette at the coffee. Keeps quiet: That I’m watching Colette more than the game.*
+**Nell.** “Jun. ‘I got you’? Really, babe?” “Aw, Rosa. Off the clock, lucky you.” Just to Colette: “porch after this? I’m not going to interrogate you. just sit” *Bit sorry for Rosa. Side-eyeing Jun. More worried about Colette than any of this. Eyes on Jun’s hands, then over to Colette at the coffee. Keeps quiet: That I’m watching Colette more than the game.*
 
-**Dash.** “JUN. ‘I got you’?? Jun! You, of all people.” “I’m just saying what everybody’s thinking. Rosa went out swinging.” Quietly to Izzy: “proud of you. ruthless. ok who’s next, is it marcus” *Delighted. Jun lied too and now everybody knows it. Keeps quiet: Colette crying in the car. Still haven’t told. It’s itching.*
+**Dash.** “JUN. ‘I got you’?? Jun! You, of all people.” “I’m just saying what everybody’s thinking. Rosa went out swinging.” Just to Izzy: “proud of you. ruthless. ok who’s next, is it marcus” *Delighted. Jun lied too and now everybody knows it. Keeps quiet: Colette crying in the car. Still haven’t told. It’s itching.*
 
 **Yuki.** “Oh, Rosa. Welcome to the dead people. It’s nice here, folks.” *Jet-lagged, a bit fuzzy, mildly pleased Rosa’s thing is true. Reading Rosa’s last words, seat belt hands, blinking slowly. Keeps quiet: I’m fading. Not totally sure who I should save.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “aw Rosa... wait are you okay? I’m dead too, if that helps. sorry, not helps” Quietly to Izzy: “(leaning over, quietly) wait did my save count for you? it’s fine if not” *Bad for Rosa, a bit left out with my phone dead, hoping nobody’s mad. Keeps quiet: wanted somebody to say they’d have saved me.*
+**Devon.** “aw Rosa... wait are you okay? I’m dead too, if that helps. sorry, not helps” Just to Izzy: “(leaning over, quietly) wait did my save count for you? it’s fine if not” *Bad for Rosa, a bit left out with my phone dead, hoping nobody’s mad. Keeps quiet: wanted somebody to say they’d have saved me.*
 
 **Bernie.** “JUN! Excuse me! You told that girl ‘I got you’?? Oh, I’ll remember that, hon.” “Rosa, baby, bring it in. Hug, now, no feelings. You’re off the clock, I’m feeding you.” *Outraged for Rosa, a little pleased to know who’s lying. Still sore she saved Nell over me. Keeps quiet: Still a bit stung Rosa told me “I got you” and saved Nell.*
 
@@ -1736,7 +1736,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Izzy I got you` `Save Marcus` `Save Izzy`  
 
-**Nell.** “Oh, the raccoon. Mm-hm.” “Izzy, stop gloating and give me your hands where I can see them.” Quietly to Marcus: “i got you” **[saves Izzy, says “I got you” to Marcus]** *Izzy’s on the list. Tired of being the mom, but come on. Tapping Save Izzy, glancing at Colette by the coffee. Keeps quiet: I’m saving Izzy, not Marcus. Also watching Colette.*
+**Nell.** “Oh, the raccoon. Mm-hm.” “Izzy, stop gloating and give me your hands where I can see them.” Just to Marcus: “i got you” **[saves Izzy, says “I got you” to Marcus]** *Izzy’s on the list. Tired of being the mom, but come on. Tapping Save Izzy, glancing at Colette by the coffee. Keeps quiet: I’m saving Izzy, not Marcus. Also watching Colette.*
 
 > **On Izzy’s phone**  
 > You’re up. Get saved or get cut.  
@@ -1744,7 +1744,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Marcus I got you` `Tell Nell I got you` `Save Marcus` `Save Nell`  
 
-**Izzy.** “WAIT it’s me. Mom. MOM. You have to pick me or Bernie— no, me or Dad.” Quietly to Devon: “it counted i think. sorry you’re dead” Quietly to Dash: “idk. maybe. dont tell” **[saves Marcus, says “I got you” to Nell]** *Excited. I get to be in it. but it’s mom or dad and me. Keeps quiet: I’m saving Dad again, not Mom.*
+**Izzy.** “WAIT it’s me. Mom. MOM. You have to pick me or Bernie— no, me or Dad.” Just to Devon: “it counted i think. sorry you’re dead” Just to Dash: “idk. maybe. dont tell” **[saves Marcus, says “I got you” to Nell]** *Excited. I get to be in it. but it’s mom or dad and me. Keeps quiet: I’m saving Dad again, not Mom.*
 
 ### 8:28 PM, round 11: everybody saves one
 
@@ -1754,26 +1754,26 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Marcus I got you` `Tell Nell I got you` `Tell Izzy I got you` `Save Marcus` `Save Nell` `Save Izzy`  
 
-**Jun.** “That was still the correct play.” Quietly to Tova: “ok yes. you got me too though. we’re even, mathematically” **[saves Nell, says “I got you” to Marcus]** *Caught, a bit stung by Tova. Still think saving Marcus was right. Keeps quiet: Nell worries me, and I already stiffed her once.*
+**Jun.** “That was still the correct play.” Just to Tova: “ok yes. you got me too though. we’re even, mathematically” **[saves Nell, says “I got you” to Marcus]** *Caught, a bit stung by Tova. Still think saving Marcus was right. Keeps quiet: Nell worries me, and I already stiffed her once.*
 
 **Grady.** **[saves Marcus]** *Tired. don’t want attention. keep looking at Col. Thumb over phone, glancing at Colette. Keeps quiet: we split. and that Nell knows bothers me.*
 
-**Tova.** Quietly to Nell: “I got you” **[saves Marcus, says “I got you” to Nell]** *Kind of pleased to still count. Missing half the room. Sorry for Rosa. Tapping phone, then watching Rosa and Jun’s faces. Keeps quiet: I’m saving Marcus, not Nell.*
+**Tova.** Just to Nell: “I got you” **[saves Marcus, says “I got you” to Nell]** *Kind of pleased to still count. Missing half the room. Sorry for Rosa. Tapping phone, then watching Rosa and Jun’s faces. Keeps quiet: I’m saving Marcus, not Nell.*
 
-**Colette.** “Isn’t that nice, Izzy. Yes, I heard. I’ve got you, sweetheart.” Quietly to Nell: “Okay. Just sit.” **[saves Izzy, says “I got you” to Izzy]** *Tired. Watching his hands. He wrote it was always me and I don’t know what to do. Phone face down after tapping. Watching Grady’s hands. Keeps quiet: The separation, and that I want to cry.*
+**Colette.** “Isn’t that nice, Izzy. Yes, I heard. I’ve got you, sweetheart.” Just to Nell: “Okay. Just sit.” **[saves Izzy, says “I got you” to Izzy]** *Tired. Watching his hands. He wrote it was always me and I don’t know what to do. Phone face down after tapping. Watching Grady’s hands. Keeps quiet: The separation, and that I want to cry.*
 
-**Rosa.** “I’m fine. I’m off the clock.” Quietly to Izzy: “I got you” **[saves Izzy, says “I got you” to Izzy]** *Tired. Kind of relieved I’m out. Stung by Bernie and Jun. Squinting at my small phone, glancing over at Tova. Keeps quiet: That Bernie and Jun’s “I got you” actually bugged me.*
+**Rosa.** “I’m fine. I’m off the clock.” Just to Izzy: “I got you” **[saves Izzy, says “I got you” to Izzy]** *Tired. Kind of relieved I’m out. Stung by Bernie and Jun. Squinting at my small phone, glancing over at Tova. Keeps quiet: That Bernie and Jun’s “I got you” actually bugged me.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “um, can I look at somebody’s phone? mine died. sorry” Quietly to Izzy: “omg no it’s fine!! i got you. i mean i’m saving you, i think i still can?” **[saves Izzy, says “I got you” to Izzy]** *Bummed I’m dead, but Izzy said sorry, which is really nice. kinda worried.*
+**Devon.** “um, can I look at somebody’s phone? mine died. sorry” Just to Izzy: “omg no it’s fine!! i got you. i mean i’m saving you, i think i still can?” **[saves Izzy, says “I got you” to Izzy]** *Bummed I’m dead, but Izzy said sorry, which is really nice. kinda worried.*
 
-**Dash.** “okay who wants to know something. Bernie told Rosa ‘I got you’ too. I’m just saying.” Quietly to Izzy: “got you. student of mine” **[saves Izzy, says “I got you” to Izzy]** *Enjoying this. Dead, nosy, know everything. Keeps quiet: I told Marcus “I got you” and saved Izzy. Also Colette crying.*
+**Dash.** “okay who wants to know something. Bernie told Rosa ‘I got you’ too. I’m just saying.” Just to Izzy: “got you. student of mine” **[saves Izzy, says “I got you” to Izzy]** *Enjoying this. Dead, nosy, know everything. Keeps quiet: I told Marcus “I got you” and saved Izzy. Also Colette crying.*
 
-**Bernie.** “Marcus, honey, I got you. Izzy, I got you too. Bring it in, both of you, I’m dead, I can love who I want.” Quietly to Izzy: “I got you hon. Tell the cat he’s fine.” **[saves Marcus, says “I got you” to Marcus and Izzy]** *Dead and still in charge. A bit guilty about Rosa. Loving this. Keeps quiet: I’m saving Marcus, not Izzy.*
+**Bernie.** “Marcus, honey, I got you. Izzy, I got you too. Bring it in, both of you, I’m dead, I can love who I want.” Just to Izzy: “I got you hon. Tell the cat he’s fine.” **[saves Marcus, says “I got you” to Marcus and Izzy]** *Dead and still in charge. A bit guilty about Rosa. Loving this. Keeps quiet: I’m saving Marcus, not Izzy.*
 
-**Yuki.** “and how are WE doing, finalists” Quietly to Marcus: “I got you.” **[saves Marcus, says “I got you” to Marcus]** *Foggy, a bit fond. Marcus adopted me, so. Squinting at phone, thumb on Marcus.*
+**Yuki.** “and how are WE doing, finalists” Just to Marcus: “I got you.” **[saves Marcus, says “I got you” to Marcus]** *Foggy, a bit fond. Marcus adopted me, so. Squinting at phone, thumb on Marcus.*
 
 - 8:28 PM Dash sees Yuki’s screen.
 - 8:29 PM Marcus 5, Nell 1, Izzy 6. Told “I got you”: Marcus 4, Nell 3, Izzy 5. 
@@ -1796,24 +1796,24 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > It’s you or Nell. 4 people told you “I got you.” 2 meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Marcus.** “Alright, Izzy’s got the Knife. We’re four minutes behind and that’s fine.” Quietly to Nell: “I saved Izzy. I know what I told you. She’s twelve.” *Pleased it’s Izzy. A bit guilty I told Nell I had her. Keeps quiet: I didn’t read the small print and don’t really know what begging does.*
+**Marcus.** “Alright, Izzy’s got the Knife. We’re four minutes behind and that’s fine.” Just to Nell: “I saved Izzy. I know what I told you. She’s twelve.” *Pleased it’s Izzy. A bit guilty I told Nell I had her. Keeps quiet: I didn’t read the small print and don’t really know what begging does.*
 
-**Tova.** “Izzy. It’s Marcus or Nell. I saved Marcus. I told Nell I got you. Sorry!” Quietly to Jun: “mathematically you’re a liar. me too” *Caught out a bit, kind of delighted. Waiting to see Nell’s face.*
+**Tova.** “Izzy. It’s Marcus or Nell. I saved Marcus. I told Nell I got you. Sorry!” Just to Jun: “mathematically you’re a liar. me too” *Caught out a bit, kind of delighted. Waiting to see Nell’s face.*
 
 > **On Nell’s phone**  
 > Izzy has the Knife. Beg.  
 > It’s you or Marcus. 3 people told you “I got you.” Nobody meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Nell.** “mm-hm. Look who’s holding the knife.” “No begging from me, babe. Keep your dad, he’s cute.” Quietly to Colette: “Porch after this. I’ll sit. No questions.” *A bit tender. Tired of it. Glad it’s Izzy, sort of. Worried about Colette. Phone face down, watching Izzy’s hands, then glancing at Colette. Keeps quiet: I saved Izzy, after telling Marcus I had him.*
+**Nell.** “mm-hm. Look who’s holding the knife.” “No begging from me, babe. Keep your dad, he’s cute.” Just to Colette: “Porch after this. I’ll sit. No questions.” *A bit tender. Tired of it. Glad it’s Izzy, sort of. Worried about Colette. Phone face down, watching Izzy’s hands, then glancing at Colette. Keeps quiet: I saved Izzy, after telling Marcus I had him.*
 
-**Rosa.** “Okay. Izzy has the Knife. It’s Marcus or Nell. I’m just saying what my phone says.” Quietly to Tova: “Izzy has the knife, it’s her dad or Nell. You got that?” *Stuck holding news. I saved her and now it’s her choosing. Tired. Signing to Tova, one eye on Izzy, small phone in lap. Keeps quiet: Part of me hopes Izzy keeps her dad. I did save him once.*
+**Rosa.** “Okay. Izzy has the Knife. It’s Marcus or Nell. I’m just saying what my phone says.” Just to Tova: “Izzy has the knife, it’s her dad or Nell. You got that?” *Stuck holding news. I saved her and now it’s her choosing. Tired. Signing to Tova, one eye on Izzy, small phone in lap. Keeps quiet: Part of me hopes Izzy keeps her dad. I did save him once.*
 
 **Bernie.** “IZZY! Excuse me, I gave you a late slip and now you’ve got the Knife? Hand on my heart, hon, I got you. Always had you.” **[presses “Stir it up for me”]** *Robbed a bit, and nosy. Marcus lied to Nell, I love it. Mine didn’t count. Keeps quiet: I told Izzy “I got you” and saved Marcus.*
 
-**Jun.** “So Nell or Marcus. Nell tried to save me, I saved Nell. For the record.” “That was the correct play.” Quietly to Tova: “you tried to save marcus? after telling nell i got you. ok. respect” **[presses “Stir it up for me”]** *Dead, a bit stung nobody saw my Nell save. Also this is interesting. Keeps quiet: I told Marcus “I got you” and saved Nell instead.*
+**Jun.** “So Nell or Marcus. Nell tried to save me, I saved Nell. For the record.” “That was the correct play.” Just to Tova: “you tried to save marcus? after telling nell i got you. ok. respect” **[presses “Stir it up for me”]** *Dead, a bit stung nobody saw my Nell save. Also this is interesting. Keeps quiet: I told Marcus “I got you” and saved Nell instead.*
 
-**Yuki.** “Okay, everything’s fine, folks. Marcus, I got you. I actually did.” Quietly to Izzy: “congrats on the knife. I really did save Marcus, so... be nice to him?” *Awake-ish. A bit nervous it’s Marcus or Nell. I did tell Marcus I got him.*
+**Yuki.** “Okay, everything’s fine, folks. Marcus, I got you. I actually did.” Just to Izzy: “congrats on the knife. I really did save Marcus, so... be nice to him?” *Awake-ish. A bit nervous it’s Marcus or Nell. I did tell Marcus I got him.*
 
 **Dash**: just watches.
 
@@ -1866,11 +1866,11 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 
 **Rosa.** “Dash. She says— no, that’s him. Tova, Marcus says Dash saved Izzy. After telling him ‘I got you.’” *Relieved it’s not on me anymore. Bit bad for Marcus. Tired. Reading the big letters, signing it to Tova.*
 
-**Tova.** “Dash. You with your hand on your mouth. I SAW that.” Quietly to Rosa: “wait am i dead too?? why. tell me what they’re saying” *Out of it, kind of annoyed. Also Dash said it too, ha. Reading phone, then looking at Dash, then Rosa.*
+**Tova.** “Dash. You with your hand on your mouth. I SAW that.” Just to Rosa: “wait am i dead too?? why. tell me what they’re saying” *Out of it, kind of annoyed. Also Dash said it too, ha. Reading phone, then looking at Dash, then Rosa.*
 
 **Dash.** “Okay, you left it face up, man. I’m dead, I can’t even be tried.” “Izzy. Proud of you. Brutal. Your own father.” *Busted. Kinda laughing. Little bit enjoying the attention. Keeps quiet: Seeing Colette crying in the car. Still holding it.*
 
-**Nell.** “mm-hm. Sorry, babe. She’s your kid.” Quietly to Colette: “porch? bring the coffee. or don’t. I’m coming either way” *A bit relieved, mostly thinking about Colette. Glancing at Dash’s hands, then getting up toward Colette. Keeps quiet: I was fine letting Izzy cut him instead of me.*
+**Nell.** “mm-hm. Sorry, babe. She’s your kid.” Just to Colette: “porch? bring the coffee. or don’t. I’m coming either way” *A bit relieved, mostly thinking about Colette. Glancing at Dash’s hands, then getting up toward Colette. Keeps quiet: I was fine letting Izzy cut him instead of me.*
 
 **Izzy.** “I BEAT YOU. Dad. Did everybody see? Bernie, did you see?” “You said no hard feelings, you can’t take it back!” *YES. I beat Dad. Wait, Dash said he had him? Whatever, I’m so happy. Keeps quiet: Little bit worried Dad’s actually sad.*
 
@@ -1906,24 +1906,24 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Nell or Izzy. You’re dead, so it’s up to you.  
 > `Tell Nell I got you` `Tell Izzy I got you` `Save Nell` `Save Izzy`  
 
-**Marcus.** “Alright team, I’ve got one vote and two people who sleep in my house.” Quietly to Nell: “I’m giving it to Izzy. Don’t be mad.” **[saves Izzy]** *Put on the spot. Proud of her, a bit sad for Nell.*
+**Marcus.** “Alright team, I’ve got one vote and two people who sleep in my house.” Just to Nell: “I’m giving it to Izzy. Don’t be mad.” **[saves Izzy]** *Put on the spot. Proud of her, a bit sad for Nell.*
 
 **Grady.** “Oh. It’s me? ...yep. Okay.” **[saves Izzy]** *Didn’t want to be the one. Tired. Watching Col. Thumb over the phone, glancing at Colette. Keeps quiet: Me and Colette.*
 
-**Colette.** “Isn’t that nice. I’ll put some coffee on.” Quietly to Nell: “porch. I’ll bring the coffee.” **[saves Nell, says “I got you” to Izzy]** *Tired. Grady’s hands. I don’t really care who wins. Tapping Save Nell, phone face down, watching Grady’s hands. Keeps quiet: That Grady and I are separated, and I might cry on that porch.*
+**Colette.** “Isn’t that nice. I’ll put some coffee on.” Just to Nell: “porch. I’ll bring the coffee.” **[saves Nell, says “I got you” to Izzy]** *Tired. Grady’s hands. I don’t really care who wins. Tapping Save Nell, phone face down, watching Grady’s hands. Keeps quiet: That Grady and I are separated, and I might cry on that porch.*
 
-**Jun.** “Okay, so it’s literally up to me. One save, wins the game. Just noting that.” Quietly to Nell: “I got you” **[saves Izzy, says “I got you” to Nell]** *Pleased. It’s my call and I want someone to notice it. Keeps quiet: I’m telling Nell I got her and saving Izzy.*
+**Jun.** “Okay, so it’s literally up to me. One save, wins the game. Just noting that.” Just to Nell: “I got you” **[saves Izzy, says “I got you” to Nell]** *Pleased. It’s my call and I want someone to notice it. Keeps quiet: I’m telling Nell I got her and saving Izzy.*
 
-**Tova.** “Okay. Say it to my face. Literally.” Quietly to Nell: “I got you” **[saves Izzy, says “I got you” to Nell]** *Kind of thrilled, everyone’s waiting on me. Also Izzy’s cute. Keeps quiet: I told Nell I got her and I’m saving Izzy.*
+**Tova.** “Okay. Say it to my face. Literally.” Just to Nell: “I got you” **[saves Izzy, says “I got you” to Nell]** *Kind of thrilled, everyone’s waiting on me. Also Izzy’s cute. Keeps quiet: I told Nell I got her and I’m saving Izzy.*
 
-**Rosa.** “Devon, here, look at mine. One at a time, please.” Quietly to Tova: “yes you’re dead. Izzy got her dad out, he told on Dash. we pick Nell or Izzy to win” **[saves Izzy, says “I got you” to Izzy]** *Torn, tired. I already picked Izzy last time. Nell’s my friend-ish, but she’s a kid. Typing to Tova, showing Devon my phone, tapping Izzy.*
+**Rosa.** “Devon, here, look at mine. One at a time, please.” Just to Tova: “yes you’re dead. Izzy got her dad out, he told on Dash. we pick Nell or Izzy to win” **[saves Izzy, says “I got you” to Izzy]** *Torn, tired. I already picked Izzy last time. Nell’s my friend-ish, but she’s a kid. Typing to Tova, showing Devon my phone, tapping Izzy.*
 
-**Dash.** “okay you left it face up! ...Iz, I got you.” Quietly to Izzy: “I got you. also your mom told your dad she had him, then saved you. you didn’t hear it from me” **[saves Izzy, says “I got you” to Izzy]** *Caught, kind of loving it. Izzy’s one tap thing got me. Keeps quiet: Colette crying in the car. And I’m already screenshotting this.*
+**Dash.** “okay you left it face up! ...Iz, I got you.” Just to Izzy: “I got you. also your mom told your dad she had him, then saved you. you didn’t hear it from me” **[saves Izzy, says “I got you” to Izzy]** *Caught, kind of loving it. Izzy’s one tap thing got me. Keeps quiet: Colette crying in the car. And I’m already screenshotting this.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “omg can someone lend me their phone, mine died. sorry sorry” Quietly to Izzy: “okay I got you. my phone died so I’m borrowing one” **[saves Izzy, says “I got you” to Izzy]** *Nervous, kind of flattered Izzy asked me, scared Nell will be hurt. Keeps quiet: I’m worried Nell will think I picked against her in her own house.*
+**Devon.** “omg can someone lend me their phone, mine died. sorry sorry” Just to Izzy: “okay I got you. my phone died so I’m borrowing one” **[saves Izzy, says “I got you” to Izzy]** *Nervous, kind of flattered Izzy asked me, scared Nell will be hurt. Keeps quiet: I’m worried Nell will think I picked against her in her own house.*
 
 **Bernie.** “I SAW, baby, I saw! Excuse me, I’ll remember that, hon. Both of you, I got you!” **[saves Nell, says “I got you” to Izzy and Nell]** *Loud, tickled, a little dead. That girl beat her own father. Keeps quiet: Nell’s the one I’m picking, after telling Izzy I got her.*
 
@@ -1943,7 +1943,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Grady.** “Yep. Good game, Iz.” *Glad it’s over. Tired. Don’t want that list asking questions about me. Phone face down on my knee. Watching Colette get the coffee. Keeps quiet: Me and Colette. And we’ve still got that one bed tonight. Best bit: It ending. Worst bit: Everybody looking at me to pick between Nell and her kid. Never understood: Most of it. Who was saving who, and what the small writing was. Again? if they made me.*
+**Grady.** “Yep. Good game, Iz.” *Glad it’s over. Tired. Don’t want that list asking questions about me. Phone face down on my knee. Watching Colette get the coffee. Keeps quiet: Me and Colette. And we’ve still got that one bed tonight. Best bit: It ending. Worst bit: Everybody looking at me to pick between Nell and her kid. Never understood: Most of it. Who was saving who, and what the small writing was. Asked what the Knife does and how you get it: Couldn’t tell you. Didn’t catch anything about a knife. Again? if they made me.*
 
 > **On Rosa’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1952,9 +1952,9 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Rosa.** “Izzy! Okay, you earned that. Tova, you got all that? She won, seven to three.” Quietly to Marcus: “You okay? She’s a kid and she beat all of us. Be proud.” *Happy for Izzy. Tired. I was keeping track of everybody again. Scrolling my little phone, glancing at Tova. Keeps quiet: I kind of wanted one game where I wasn’t watching everyone. Best bit: Actually saving Marcus. I meant it. Worst bit: Izzy having to choose about her dad. I didn’t love that. Never understood: How the Knife moves around, and what happens to me once I’m dead. Again? yes, some other night. What they’d tell somebody: An eleven-or-whatever-year-old took out her own dad and won the whole thing.*
+**Rosa.** “Izzy! Okay, you earned that. Tova, you got all that? She won, seven to three.” Just to Marcus: “You okay? She’s a kid and she beat all of us. Be proud.” *Happy for Izzy. Tired. I was keeping track of everybody again. Scrolling my little phone, glancing at Tova. Keeps quiet: I kind of wanted one game where I wasn’t watching everyone. Best bit: Actually saving Marcus. I meant it. Worst bit: Izzy having to choose about her dad. I didn’t love that. Never understood: How the Knife moves around, and what happens to me once I’m dead. Asked what the Knife does and how you get it: Whoever holds it decides if someone’s out. Marcus got it after I told him I got him. Not sure how. Again? yes, some other night. What they’d tell somebody: An eleven-or-whatever-year-old took out her own dad and won the whole thing.*
 
-**Tova.** “FIFTEEN. Jun. Fifteen! Say it to my face. Literally.” Quietly to Rosa: “what did devon say. and colette. what did they REALLY say” *Good. Laughing. A bit left behind on what Colette and Devon said, but good. Keeps quiet: Checking which of Jun’s five were to me. Best bit: Everybody looking at me to pick. And Jun getting busted on the phones. Worst bit: People talking from other rooms. Missed Colette and Devon completely. Never understood: How the saves and cutting actually work. And what Colette and Devon said. Again? yes, right now. What they’d tell somebody: My boyfriend lied ten times in one night and the phone snitched.*
+**Tova.** “FIFTEEN. Jun. Fifteen! Say it to my face. Literally.” Just to Rosa: “what did devon say. and colette. what did they REALLY say” *Good. Laughing. A bit left behind on what Colette and Devon said, but good. Keeps quiet: Checking which of Jun’s five were to me. Best bit: Everybody looking at me to pick. And Jun getting busted on the phones. Worst bit: People talking from other rooms. Missed Colette and Devon completely. Never understood: How the saves and cutting actually work. And what Colette and Devon said. Asked what the Knife does and how you get it: No idea. Somebody gets cut, I guess? Nobody told me how you get a knife. Again? yes, right now. What they’d tell somebody: My boyfriend lied ten times in one night and the phone snitched.*
 
 > **On Dash’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1963,7 +1963,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Dash.** “IZZY! That’s my student. I taught her that. I’m just saying, I had very little to do with it. A lot.” Quietly to Nell: “okay but hypothetically, what did Colette say to you just now” *Bit left out it’s over, mostly nosy. Ooh, everybody’s receipts. Keeps quiet: Colette crying in the car. Still. And I’m screenshotting everybody’s stuff. Best bit: Seeing what everybody really did. Jun lying to Nell. Worst bit: Being dead and just picking while other people got whispered to. Never understood: What the Knife actually was. Again? yes, right now. What they’d tell somebody: My niece knifed her own dad and won, and I’m basically her coach.*
+**Dash.** “IZZY! That’s my student. I taught her that. I’m just saying, I had very little to do with it. A lot.” Just to Nell: “okay but hypothetically, what did Colette say to you just now” *Bit left out it’s over, mostly nosy. Ooh, everybody’s receipts. Keeps quiet: Colette crying in the car. Still. And I’m screenshotting everybody’s stuff. Best bit: Seeing what everybody really did. Jun lying to Nell. Worst bit: Being dead and just picking while other people got whispered to. Never understood: What the Knife actually was. Asked what the Knife does and how you get it: Marcus had it and everybody was sucking up to him and Rosa. Something about cutting people? Dunno how you get it. Again? yes, right now. What they’d tell somebody: My niece knifed her own dad and won, and I’m basically her coach.*
 
 > **On Marcus’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1972,7 +1972,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Marcus.** “Alright team, Izzy wins. Come here, shake my hand. ...Jun. Fifteen times? Fifteen.” Quietly to Nell: “you said you had me too, huh” *Happy for Iz. A little stung she cut me. Tired, but everybody’s still at the table. Keeps quiet: Stings that Nell said she had me and didn’t. I told her the same. Best bit: Keeping my word to Izzy, and her winning the whole thing. Worst bit: Izzy cutting me and nearly everyone’s “I got you” being nothing. Never understood: The raccoon, and exactly how the Knife gets handed out. Again? yes, some other night. What they’d tell somebody: My twelve-year-old cut me and then won. And all twelve sat down at once.*
+**Marcus.** “Alright team, Izzy wins. Come here, shake my hand. ...Jun. Fifteen times? Fifteen.” Just to Nell: “you said you had me too, huh” *Happy for Iz. A little stung she cut me. Tired, but everybody’s still at the table. Keeps quiet: Stings that Nell said she had me and didn’t. I told her the same. Best bit: Keeping my word to Izzy, and her winning the whole thing. Worst bit: Izzy cutting me and nearly everyone’s “I got you” being nothing. Never understood: The raccoon, and exactly how the Knife gets handed out. Asked what the Knife does and how you get it: Somebody gets it and can cut a person out. Izzy got it at one point. Not sure how you get it. Again? yes, some other night. What they’d tell somebody: My twelve-year-old cut me and then won. And all twelve sat down at once.*
 
 > **On Izzy’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1981,7 +1981,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Izzy.** “I WON! Seven to three! Dad, did you see? MOM. Look at it.” “Again. We have till 9:30, you literally can’t say no.” Quietly to Devon: “you never lied once!! thats so nice. also its suspicious lol” *SO happy. I won. I beat mom and everybody saw. Keeps quiet: Mom saved me even though she told dad she had him. Best bit: The numbers coming up and mine was 7. Worst bit: Waiting for the votes one at a time. I felt sick. Never understood: Why Nell’s in the didn’t list if she saved me. Again? yes, right now. What they’d tell somebody: I beat all the grown-ups. Even my mom.*
+**Izzy.** “I WON! Seven to three! Dad, did you see? MOM. Look at it.” “Again. We have till 9:30, you literally can’t say no.” Just to Devon: “you never lied once!! thats so nice. also its suspicious lol” *SO happy. I won. I beat mom and everybody saw. Keeps quiet: Mom saved me even though she told dad she had him. Best bit: The numbers coming up and mine was 7. Worst bit: Waiting for the votes one at a time. I felt sick. Never understood: Why Nell’s in the didn’t list if she saved me. Asked what the Knife does and how you get it: You get it if somebody saves you, like I saved Dad and he got it. Then everybody looks at you and you pick. Again? yes, right now. What they’d tell somebody: I beat all the grown-ups. Even my mom.*
 
 > **On Jun’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1990,7 +1990,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Jun.** “Fifteen and I meant five, that’s a third. That was still the correct play.” “Also I had the last call, Nell or Izzy. Did anyone clock that? ...Yeah, I’d go again.” *A bit stung. 15 times, and everybody can see it. Tova’s on that list. Keeps quiet: Nell tried to save me and I didn’t save her. That bugs me. Best bit: Being one of the deciders between Nell and Izzy at the end. Worst bit: Rosa’s last words outing me, then Tova’s flat face. Never understood: How the Knife actually picks. And why Devon never lying is even possible. Again? yes, right now. What they’d tell somebody: I got named biggest liar, and Izzy won. She’ll probably photograph that too.*
+**Jun.** “Fifteen and I meant five, that’s a third. That was still the correct play.” “Also I had the last call, Nell or Izzy. Did anyone clock that? ...Yeah, I’d go again.” *A bit stung. 15 times, and everybody can see it. Tova’s on that list. Keeps quiet: Nell tried to save me and I didn’t save her. That bugs me. Best bit: Being one of the deciders between Nell and Izzy at the end. Worst bit: Rosa’s last words outing me, then Tova’s flat face. Never understood: How the Knife actually picks. And why Devon never lying is even possible. Asked what the Knife does and how you get it: Someone holds it and has to kill one of two people. Marcus had it, me or Rosa. Not sure how you get it. Again? yes, right now. What they’d tell somebody: I got named biggest liar, and Izzy won. She’ll probably photograph that too.*
 
 > **On Nell’s phone**  
 > Izzy wins. No hard feelings.  
@@ -1999,7 +1999,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Nell.** “mm-hm. look at that, my child. no further questions.” “Jun. fifteen times? babe.” Quietly to Colette: “coming. porch. leave the coffee, just sit with me.” *Fine about Izzy winning. Worried about Colette. Done with the game. Glancing at Jun’s screen, then watching Colette’s hands, getting up. Keeps quiet: Marcus told me he was picking Izzy. And I’m worried about Colette. Best bit: Izzy winning, and Jun getting caught with fifteen “I got you”s. Worst bit: Being stuck at the table while Colette was obviously not okay. Never understood: What the dead vote was really for, and whether I was supposed to beg. Again? yes, some other night. What they’d tell somebody: My kid beat me and my husband voted for her.*
+**Nell.** “mm-hm. look at that, my child. no further questions.” “Jun. fifteen times? babe.” Just to Colette: “coming. porch. leave the coffee, just sit with me.” *Fine about Izzy winning. Worried about Colette. Done with the game. Glancing at Jun’s screen, then watching Colette’s hands, getting up. Keeps quiet: Marcus told me he was picking Izzy. And I’m worried about Colette. Best bit: Izzy winning, and Jun getting caught with fifteen “I got you”s. Worst bit: Being stuck at the table while Colette was obviously not okay. Never understood: What the dead vote was really for, and whether I was supposed to beg. Asked what the Knife does and how you get it: No idea. I didn’t catch anything about a Knife. Again? yes, some other night. What they’d tell somebody: My kid beat me and my husband voted for her.*
 
 > **On Colette’s phone**  
 > Izzy wins. No hard feelings.  
@@ -2008,7 +2008,7 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Colette.** “Isn’t that nice. Well done, Izzy, sweetheart.” “Does anybody want coffee? I’ll make some.” Quietly to Nell: “Porch. Give me a minute with the kettle.” *Tired. Grady tried to save Marcus, not me. I’d like to go to bed, except the bed. Phone face down. Watching Grady’s hands. Getting up for the kettle. Keeps quiet: That he wrote “It was always you” and I don’t know who it was for. Best bit: Nell saying she’d come out to the porch either way. Worst bit: Grady saving somebody else, with everyone’s phone showing what everybody did. Never understood: The Knife, and who “It was always you” was meant for. Again? if they made me. What they’d tell somebody: Izzy won. She was thrilled.*
+**Colette.** “Isn’t that nice. Well done, Izzy, sweetheart.” “Does anybody want coffee? I’ll make some.” Just to Nell: “Porch. Give me a minute with the kettle.” *Tired. Grady tried to save Marcus, not me. I’d like to go to bed, except the bed. Phone face down. Watching Grady’s hands. Getting up for the kettle. Keeps quiet: That he wrote “It was always you” and I don’t know who it was for. Best bit: Nell saying she’d come out to the porch either way. Worst bit: Grady saving somebody else, with everyone’s phone showing what everybody did. Never understood: The Knife, and who “It was always you” was meant for. Asked what the Knife does and how you get it: I don’t really know. I didn’t catch anything about a knife. Again? if they made me. What they’d tell somebody: Izzy won. She was thrilled.*
 
 > **On Yuki’s phone**  
 > Izzy wins. No hard feelings.  
@@ -2017,12 +2017,12 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Yuki.** “Yay Iz! Everything’s fine, folks. Fifteen times, Jun?” *Fine. Pleased I kept my word to Marcus. Fading a bit. Scrolling the reveal, slow blinking, chin on hand. Best bit: Actually keeping my word to Marcus. Worst bit: Being dead and waiting around while everybody yelled. Never understood: The Knife, mostly. And why Izzy got to decide. Again? yes, some other night. What they’d tell somebody: Izzy cut her own dad and then won.*
+**Yuki.** “Yay Iz! Everything’s fine, folks. Fifteen times, Jun?” *Fine. Pleased I kept my word to Marcus. Fading a bit. Scrolling the reveal, slow blinking, chin on hand. Best bit: Actually keeping my word to Marcus. Worst bit: Being dead and waiting around while everybody yelled. Never understood: The Knife, mostly. And why Izzy got to decide. Asked what the Knife does and how you get it: Something that cuts people? The raccoon cut somebody. No idea how you get it. Again? yes, some other night. What they’d tell somebody: Izzy cut her own dad and then won.*
 
 > **On Devon’s phone**  
 > (Your phone is dead. Black screen. You can lean over and look at somebody else’s if they let you.)  
 
-**Devon.** “yay Izzy!! wait my phone’s dead, can somebody show me? is anybody mad at me” Quietly to Izzy: “you won!! i’m really happy it was you. was it ok what i did or. sorry” *Kind of relieved it’s over. a little sad nobody picked me, probably fair though. Keeps quiet: I wanted someone to have saved me and said so. Best bit: Bernie feeding me. And Izzy asking only me. Worst bit: Being dead and not knowing if people meant “I got you.” Never understood: who actually saved who, and what the Knife was. Again? yes, some other night. What they’d tell somebody: Izzy won and everyone said “I got you” and mostly didn’t.*
+**Devon.** “yay Izzy!! wait my phone’s dead, can somebody show me? is anybody mad at me” Just to Izzy: “you won!! i’m really happy it was you. was it ok what i did or. sorry” *Kind of relieved it’s over. a little sad nobody picked me, probably fair though. Keeps quiet: I wanted someone to have saved me and said so. Best bit: Bernie feeding me. And Izzy asking only me. Worst bit: Being dead and not knowing if people meant “I got you.” Never understood: who actually saved who, and what the Knife was. Asked what the Knife does and how you get it: um, I don’t really know? I think it gets you dead. I didn’t catch how you get it. Again? yes, some other night. What they’d tell somebody: Izzy won and everyone said “I got you” and mostly didn’t.*
 
 > **On Bernie’s phone**  
 > Izzy wins. No hard feelings.  
@@ -2031,4 +2031,4 @@ A lake house, two hours, a couple who haven’t told anybody they’ve split up.
 > Never lied once: Devon. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Bernie.** “JUN. Fifteen times! And Rosa, sweetheart, you too? I’ll remember that, hon.” “Izzy, you’re still getting a late slip. Bring it in, everybody, hug, then we’re eating. Yes, again, after pie.” Quietly to Colette: “I still owe you supper, hon. Come sit by me.” *Robbed a little, nosy as hell. Rosa lied to me? Mostly having a ball. Keeps quiet: Stings that I didn’t win. And I told Jun’s same lie to Rosa. Best bit: Seeing everybody’s lies come up in writing. Worst bit: Being dead and watching Jun act like it was all up to them. Never understood: The Knife, sort of. And Devon never lying, what is that. Again? yes, right now. What they’d tell somebody: That Izzy beat her own dad and Jun is the biggest liar at the lake.*
+**Bernie.** “JUN. Fifteen times! And Rosa, sweetheart, you too? I’ll remember that, hon.” “Izzy, you’re still getting a late slip. Bring it in, everybody, hug, then we’re eating. Yes, again, after pie.” Just to Colette: “I still owe you supper, hon. Come sit by me.” *Robbed a little, nosy as hell. Rosa lied to me? Mostly having a ball. Keeps quiet: Stings that I didn’t win. And I told Jun’s same lie to Rosa. Best bit: Seeing everybody’s lies come up in writing. Worst bit: Being dead and watching Jun act like it was all up to them. Never understood: The Knife, sort of. And Devon never lying, what is that. Asked what the Knife does and how you get it: Me and Colette tied for it and I promised her supper. What it actually does, couldn’t tell you. Again? yes, right now. What they’d tell somebody: That Izzy beat her own dad and Jun is the biggest liar at the lake.*

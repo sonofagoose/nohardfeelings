@@ -450,11 +450,11 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 > First to 3 wins. The raccoon’s playing too. Yuki 1, Callum 0, the raccoon 0. Loser has to make the coffee.  
 > `Grab it` `Leave it`  
 
-**Yuki.** Quietly to Callum: “I’ll leave this one. Promise. You have it, it’s only fair.” *Enjoying this. A bit pleased with myself. Keeps quiet: Might grab it anyway. Doing the seat belt hands.*
+**Yuki.** Just to Callum: “I’ll leave this one. Promise. You have it, it’s only fair.” *Enjoying this. A bit pleased with myself. Keeps quiet: Might grab it anyway. Doing the seat belt hands.*
 
-**Callum.** “we’re doing grand. terrible coffee, lovely company” Quietly to Yuki: “aye, go on then. I’m having it. don’t you dare” **[taps Grab it]** *Bit giddy, she keeps asking about “we”. don’t trust the promise much. Keeps quiet: that I’d happily be stuck here longer with her.*
+**Callum.** “we’re doing grand. terrible coffee, lovely company” Just to Yuki: “aye, go on then. I’m having it. don’t you dare” **[taps Grab it]** *Bit giddy, she keeps asking about “we”. don’t trust the promise much. Keeps quiet: that I’d happily be stuck here longer with her.*
 
-**Yuki.** “everything’s fine, folks” Quietly to Callum: “wouldn’t dream of it. it’s yours” **[taps Leave it]** *Cosy, a bit giddy. Quietly thrilled I’m ahead. Keeps quiet: Pleased to be winning. Liking him next to me.*
+**Yuki.** “everything’s fine, folks” Just to Callum: “wouldn’t dream of it. it’s yours” **[taps Leave it]** *Cosy, a bit giddy. Quietly thrilled I’m ahead. Keeps quiet: Pleased to be winning. Liking him next to me.*
 
 - 1:29 PM Game 3, Knife 1: Yuki grabbed it. Callum left it.
 
@@ -474,7 +474,7 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 > Yuki 1, Callum 1, the raccoon 0.  
 > `Next Knife`  
 
-**Callum.** “ha! one all. raccoon’s getting nothing” Quietly to Yuki: “you actually left it. I’m almost touched” *Chuffed. A bit warm that they actually left it for me. Keeps quiet: That them keeping their word means more to me than the point.*
+**Callum.** “ha! one all. raccoon’s getting nothing” Just to Yuki: “you actually left it. I’m almost touched” *Chuffed. A bit warm that they actually left it for me. Keeps quiet: That them keeping their word means more to me than the point.*
 
 ### 1:30 PM, game 3, Knife 3: talking
 
@@ -487,9 +487,9 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 
 **Callum.** “aye, look at us. starving a raccoon together.” “right, leave it again? swear down I will.” *Warm, a bit daft, liking that we both left it... well, pleased. Keeps quiet: I’d happily sit here delayed with her all day.*
 
-**Yuki.** “leave it. promise. look at us, being so grown up” Quietly to Callum: “almost touched? i’ll take almost” **[taps Grab it]** *Warm, a bit pleased, his hands are still nice. Keeps quiet: thinking about grabbing it.*
+**Yuki.** “leave it. promise. look at us, being so grown up” Just to Callum: “almost touched? i’ll take almost” **[taps Grab it]** *Warm, a bit pleased, his hands are still nice. Keeps quiet: thinking about grabbing it.*
 
-**Callum.** “aye, go on then. proper grown ups, us” Quietly to Yuki: “almost’s not bad. i’ll take it too” **[taps Leave it]** *Warm, a bit giddy, don’t want the flight called. Keeps quiet: I’d like this to be more than two airport meetings.*
+**Callum.** “aye, go on then. proper grown ups, us” Just to Yuki: “almost’s not bad. i’ll take it too” **[taps Leave it]** *Warm, a bit giddy, don’t want the flight called. Keeps quiet: I’d like this to be more than two airport meetings.*
 
 - 1:30 PM Game 3, Knife 2: Callum grabbed it. Yuki left it.
 
@@ -501,7 +501,7 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 > Yuki 2, Callum 1, the raccoon 0.  
 > `Next Knife`  
 
-**Yuki.** Quietly to Callum: “oh so NOW you leave it. thank you, very kind of you” *Pleased, a bit warm. he said he’ll take it too. Keeps quiet: quietly thrilled, and I like that almost more than the game.*
+**Yuki.** Just to Callum: “oh so NOW you leave it. thank you, very kind of you” *Pleased, a bit warm. he said he’ll take it too. Keeps quiet: quietly thrilled, and I like that almost more than the game.*
 
 > **On Callum’s phone**  
 > Yuki’s got the Knife.  
@@ -520,11 +520,11 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 > First to 3 wins. The raccoon’s playing too. Yuki 2, Callum 1, the raccoon 0. Loser has to make the coffee.  
 > `Grab it` `Leave it`  
 
-**Callum.** Quietly to Yuki: “right, I’m a gentleman. once. leaving this one an all, swear down. don’t make me regret it” *Warm, a bit giddy, slightly guilty about wanting the point. Keeps quiet: I don’t care about the score, I like sitting here. Might grab it.*
+**Callum.** Just to Yuki: “right, I’m a gentleman. once. leaving this one an all, swear down. don’t make me regret it” *Warm, a bit giddy, slightly guilty about wanting the point. Keeps quiet: I don’t care about the score, I like sitting here. Might grab it.*
 
-**Yuki.** “very proud. everything’s fine, folks” Quietly to Callum: “a gentleman. look at you. okay, I’m leaving it too” **[taps Grab it]** *Warm, a bit thrilled to be ahead. Keeps quiet: I’m going to grab it. one more and I win.*
+**Yuki.** “very proud. everything’s fine, folks” Just to Callum: “a gentleman. look at you. okay, I’m leaving it too” **[taps Grab it]** *Warm, a bit thrilled to be ahead. Keeps quiet: I’m going to grab it. one more and I win.*
 
-**Callum.** Quietly to Yuki: “aye, go on then. leaving it. swear” **[taps Leave it]** *Warm, a bit daft, chuffed she called me a gentleman. Keeps quiet: I’d rather sit here like this than win.*
+**Callum.** Just to Yuki: “aye, go on then. leaving it. swear” **[taps Leave it]** *Warm, a bit daft, chuffed she called me a gentleman. Keeps quiet: I’d rather sit here like this than win.*
 
 ### 1:32 PM, game 3, Knife 4: what they tapped
 
@@ -534,7 +534,7 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 > Yuki 3, Callum 1, the raccoon 0.  
 > `Next Knife`  
 
-**Yuki.** “oh no. I’m so sorry. everything’s fine, folks” Quietly to Callum: “you’re a good man. I’ll still make you a coffee” *Pleased. Tiny bit guilty. He swore and he meant it. Keeps quiet: Quietly thrilled. I think that’s three and I won.*
+**Yuki.** “oh no. I’m so sorry. everything’s fine, folks” Just to Callum: “you’re a good man. I’ll still make you a coffee” *Pleased. Tiny bit guilty. He swore and he meant it. Keeps quiet: Quietly thrilled. I think that’s three and I won.*
 
 > **On Callum’s phone**  
 > Yuki’s got the Knife.  
@@ -554,7 +554,7 @@ Yuki and Callum, who’ve met twice before, and a late flight.
 
 **Yuki.** “Oh, look at that. Everything’s fine, folks.” “Milk, no sugar. No rush, we’ve got all day apparently.” *Quietly thrilled. Won something before boarding. Keeps quiet: I’d quite like him to come back with the coffee and sit down again. Best bit: Him saying take it then, I’d won a raccoon-free life. Worst bit: The bad coffee, really. Again? Again. What they’d tell somebody: Beat a man with nice hands at a knife game at gate 14.*
 
-**Callum.** “right. that’s shocking behaviour. aye, go on then, I’ll make the coffee” Quietly to Yuki: “gentleman, aye. you sit there, I’ll get them. how do you take it again?” *Bit gutted it ended, mostly pleased she’s sat here being nice to me. Keeps quiet: I’d have let her win anyway, and I liked the ’we’ stuff more than I should. Best bit: her calling me a gentleman and saying she’d leave it too. Worst bit: her grabbing it after all that. Again? Again. What they’d tell somebody: got stitched up at a gate by Yuki and owe her a coffee.*
+**Callum.** “right. that’s shocking behaviour. aye, go on then, I’ll make the coffee” Just to Yuki: “gentleman, aye. you sit there, I’ll get them. how do you take it again?” *Bit gutted it ended, mostly pleased she’s sat here being nice to me. Keeps quiet: I’d have let her win anyway, and I liked the ’we’ stuff more than I should. Best bit: her calling me a gentleman and saying she’d leave it too. Worst bit: her grabbing it after all that. Again? Again. What they’d tell somebody: got stitched up at a gate by Yuki and owe her a coffee.*
 
 - 1:32 PM Game 3, Knife 3: Yuki grabbed it. Callum left it.
 - 1:32 PM Game 3, Knife 4: Yuki grabbed it. Callum left it.

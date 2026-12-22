@@ -49,7 +49,7 @@ Izzy, Pip and Mateo.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Izzy I got you` `Tell Mateo I got you` `Save Izzy` `Save Mateo`  
 
-**Pip.** Quietly to Izzy: “i got you” **[saves Izzy, says “I got you” to Izzy and Mateo]** *Focused. a bit nervous. Mateo’s loud. Keeps quiet: I want to win and get the Knife without them noticing.*
+**Pip.** Just to Izzy: “i got you” **[saves Izzy, says “I got you” to Izzy and Mateo]** *Focused. a bit nervous. Mateo’s loud. Keeps quiet: I want to win and get the Knife without them noticing.*
 
 > **On Izzy’s phone**  
 > You’re up. Get saved or get cut.  
@@ -57,7 +57,7 @@ Izzy, Pip and Mateo.
 > You save one too. Not yourself.  
 > `Beg somebody` `Tell Pip I got you` `Tell Mateo I got you` `Save Pip` `Save Mateo`  
 
-**Izzy.** “That is NOT me in the trash, Mateo. MOM. Okay nobody cut me.” Quietly to Pip: “save me and I save you. you literally have to. I got you” **[saves Pip, says “I got you” to Pip]** *Nervous and excited, I wanna get the Knife SO bad. Keeps quiet: I want the Knife and I’d probably cut Mateo.*
+**Izzy.** “That is NOT me in the trash, Mateo. MOM. Okay nobody cut me.” Just to Pip: “save me and I save you. you literally have to. I got you” **[saves Pip, says “I got you” to Pip]** *Nervous and excited, I wanna get the Knife SO bad. Keeps quiet: I want the Knife and I’d probably cut Mateo.*
 
 > **On Mateo’s phone**  
 > You’re up. Get saved or get cut.  
@@ -77,7 +77,7 @@ Izzy, Pip and Mateo.
 > It’s you or Mateo. 1 person told you “I got you.” And meant it.  
 > `Beg for me` `Say something nice for me`  
 
-**Pip.** Quietly to Izzy: “it was me” *Nervous. I did save her. she should know. Keeps quiet: I also told Mateo I got you.*
+**Pip.** Just to Izzy: “it was me” *Nervous. I did save her. she should know. Keeps quiet: I also told Mateo I got you.*
 
 > **On Mateo’s phone**  
 > Izzy has the Knife. Beg.  
@@ -164,7 +164,7 @@ Izzy, Pip and Mateo.
 > Never lied once: Mateo. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Mateo.** “bro I never lied once, SUSPICIOUS, the raccoon thinks I’m sus” “can we go again” *Happy I never lied and Izzy won, kinda hyper. Keeps quiet: kinda glad Izzy won because I picked her. Best bit: Izzy begging me to save her. Worst bit: being dead and just waiting. Never understood: why the raccoon is disappointed in me, and what I pressed earlier. Again? yes, right now. What they’d tell somebody: Izzy was begging me and I decided who won.*
+**Mateo.** “bro I never lied once, SUSPICIOUS, the raccoon thinks I’m sus” “can we go again” *Happy I never lied and Izzy won, kinda hyper. Keeps quiet: kinda glad Izzy won because I picked her. Best bit: Izzy begging me to save her. Worst bit: being dead and just waiting. Never understood: why the raccoon is disappointed in me, and what I pressed earlier. Asked what the Knife does and how you get it: Izzy had it and cut me. I think you get it from somebody saving you or something. Again? yes, right now. What they’d tell somebody: Izzy was begging me and I decided who won.*
 
 > **On Izzy and Pip’s phones**  
 > Izzy wins. No hard feelings.  
@@ -173,6 +173,6 @@ Izzy, Pip and Mateo.
 > Never lied once: Mateo. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Izzy.** “I WON! One to zero! Pip did you see? Mateo you PICKED me, you can’t take it back!” “MOM. MOM. I won dad’s game!” Quietly to Pip: “you did save me tho. ur still my best friend ok” *I WON. So happy. I beat both of them and everybody saw. Keeps quiet: I kind of feel bad I cut Mateo and he still picked me. Best bit: When it said Izzy 1, Pip 0 and then Izzy wins. Worst bit: Waiting for Mateo to pick. I thought he was gonna pick Pip. Never understood: Why the raccoon is disappointed in me. I won. Again? yes, right now. What they’d tell somebody: I beat Mateo and Pip and Mateo picked me even though I cut him.*
+**Izzy.** “I WON! One to zero! Pip did you see? Mateo you PICKED me, you can’t take it back!” “MOM. MOM. I won dad’s game!” Just to Pip: “you did save me tho. ur still my best friend ok” *I WON. So happy. I beat both of them and everybody saw. Keeps quiet: I kind of feel bad I cut Mateo and he still picked me. Best bit: When it said Izzy 1, Pip 0 and then Izzy wins. Worst bit: Waiting for Mateo to pick. I thought he was gonna pick Pip. Never understood: Why the raccoon is disappointed in me. I won. Asked what the Knife does and how you get it: You get it in the game somehow and you cut somebody and they’re out. I got it and cut Mateo. Again? yes, right now. What they’d tell somebody: I beat Mateo and Pip and Mateo picked me even though I cut him.*
 
-**Pip.** “you said you would.” *Lost. a bit annoyed he picked her. not really mad. Keeps quiet: wanted to win. also he was always going to pick Izzy. Best bit: Mateo yelling that’s Izzy in the trash. Worst bit: knowing Mateo would pick, after I lied to him. Never understood: the raccoon. Again? yes, right now. What they’d tell somebody: Mateo got cut by Izzy and still picked her.*
+**Pip.** “you said you would.” *Lost. a bit annoyed he picked her. not really mad. Keeps quiet: wanted to win. also he was always going to pick Izzy. Best bit: Mateo yelling that’s Izzy in the trash. Worst bit: knowing Mateo would pick, after I lied to him. Never understood: the raccoon. Asked what the Knife does and how you get it: it cuts somebody out. don’t leave it out or the raccoon gets it. not sure how you get it. Again? yes, right now. What they’d tell somebody: Mateo got cut by Izzy and still picked her.*

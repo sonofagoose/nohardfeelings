@@ -84,7 +84,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Tell them anything you like. It’s free. You only get to save one.  
 > `Tell Lupe I got you` `Tell Amara I got you` `Tell Manny I got you` `Save Lupe` `Save Amara` `Save Manny`  
 
-**Hector.** “No rush. Eat something, all of you. Manny, you’re not trash.” Quietly to Lupe: “I got you.” **[saves Lupe, says “I got you” to Lupe]** *Tired. Kind of amused. Ear on the timer. Thumbing the floury phone, glancing at the oven.*
+**Hector.** “No rush. Eat something, all of you. Manny, you’re not trash.” Just to Lupe: “I got you.” **[saves Lupe, says “I got you” to Lupe]** *Tired. Kind of amused. Ear on the timer. Thumbing the floury phone, glancing at the oven.*
 
 **Stan.** “Nobody asked me... all right. Amara. She says good morning like she means it. Tap that.” “Lupe, I got you. Eat your own pastry.” **[saves Amara, says “I got you” to Lupe]** *Not picked. Fine by me. Little pleased someone’d read it to me. Chewing a broken croissant, squinting at Lupe’s phone. Keeps quiet: I liked being asked.*
 
@@ -306,7 +306,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Tell them anything you like. It’s free. You only get to save one. You’re dead, and you still count.  
 > `Tell Hector I got you` `Tell Amara I got you` `Tell Manny I got you` `Save Hector` `Save Amara` `Save Manny`  
 
-**Lupe.** “Ay, mira, Manny, yes it’s you! Eat something first, you’re so skinny. I got you, mijo.” Quietly to Hector: “Mijo, I got you too. You know I raised you.” **[saves Manny, says “I got you” to Manny and Hector]** *Tickled, cozy, a little nosy. My babies all sorry-ing each other. Keeps quiet: I told both of them I got them, only one gets it.*
+**Lupe.** “Ay, mira, Manny, yes it’s you! Eat something first, you’re so skinny. I got you, mijo.” Just to Hector: “Mijo, I got you too. You know I raised you.” **[saves Manny, says “I got you” to Manny and Hector]** *Tickled, cozy, a little nosy. My babies all sorry-ing each other. Keeps quiet: I told both of them I got them, only one gets it.*
 
 **Stan.** “Oh, now you’re askin’ me. Dead man. ...Amara, I got you. Quit apologizin’.” **[saves Amara, says “I got you” to Amara]** *Pleased they’re asking. Still sore at Manny. Soft on Amara. Keeps quiet: Liked that Amara tried. Liked being asked.*
 
@@ -320,7 +320,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Only one of you grabs it? That one’s saved. You both grab it, or nobody does? The raccoon takes it, and he cuts anybody he likes.  
 > `Grab it` `Leave it`  
 
-**Amara.** Quietly to Hector: “Chef. I mean Hector. You take it. I leave it, I promise. I got you.” *Nervous. It is my boss. I don’t want to make a problem. Keeps quiet: I want to win a little. My finger is near Grab.*
+**Amara.** Just to Hector: “Chef. I mean Hector. You take it. I leave it, I promise. I got you.” *Nervous. It is my boss. I don’t want to make a problem. Keeps quiet: I want to win a little. My finger is near Grab.*
 
 > **On Hector’s phone**  
 > You and Amara tied. The Knife’s on the floor between you.  
@@ -328,9 +328,9 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Only one of you grabs it? That one’s saved. You both grab it, or nobody does? The raccoon takes it, and he cuts anybody he likes.  
 > `Grab it` `Leave it`  
 
-**Hector.** “No rush. Somebody eat that broken croissant.” Quietly to Amara: “No. You grab it. I’m leaving it. I’m asleep at eight anyway.” **[taps Leave it]** *Tired, fine. Kid’s too polite. Rather she stays in. Wiping flour off the phone, one eye on the timer.*
+**Hector.** “No rush. Somebody eat that broken croissant.” Just to Amara: “No. You grab it. I’m leaving it. I’m asleep at eight anyway.” **[taps Leave it]** *Tired, fine. Kid’s too polite. Rather she stays in. Wiping flour off the phone, one eye on the timer.*
 
-**Amara.** Quietly to Hector: “Are you sure, chef? I mean Hector. I said I got you.” **[taps Grab it]** *Worried. Hector is giving me the safe one and I promised to leave it. Keeps quiet: I am afraid it is a test, or a joke I don’t understand.*
+**Amara.** Just to Hector: “Are you sure, chef? I mean Hector. I said I got you.” **[taps Grab it]** *Worried. Hector is giving me the safe one and I promised to leave it. Keeps quiet: I am afraid it is a test, or a joke I don’t understand.*
 
 - 4:22 AM Hector 2, Amara 2, Manny 1. Told “I got you”: Hector 2, Amara 1, Manny 1. 
   - What really happened: Hector saved Amara. Amara tried to save Hector. Manny tried to save Hector. Lupe tried to save Manny, after telling Hector “I got you”. Stan saved Amara.
@@ -357,7 +357,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Tell them. Or lie.  
 > `Stir it up for me`  
 
-**Lupe.** “Ay, mija, look at you with the knife. Eat something first, nobody cuts on an empty stomach.” Quietly to Amara: “Mija, I’m not saying anything, I’m just saying, Manny is so skinny. And Hector is my boy. Ay, I can’t.” **[presses “Stir it up for me”]** *Ay, nervous. I promised both my boys and only one was mine. Keeps quiet: I told Hector “I got you” but saved Manny.*
+**Lupe.** “Ay, mija, look at you with the knife. Eat something first, nobody cuts on an empty stomach.” Just to Amara: “Mija, I’m not saying anything, I’m just saying, Manny is so skinny. And Hector is my boy. Ay, I can’t.” **[presses “Stir it up for me”]** *Ay, nervous. I promised both my boys and only one was mine. Keeps quiet: I told Hector “I got you” but saved Manny.*
 
 **Stan**: just watches.
 
@@ -416,7 +416,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > You cut some of them. Go and be nice.  
 > `Beg somebody`  
 
-**Hector.** “No rush. It’s me or Amara. Manny, you burned it, you eat it. Have a concha.” Quietly to Lupe: “Eleven years, jefa. You pick. No hard feelings if it’s the new girl.” *Tired, a little amused, soft on the new girl. Sitting on a flour sack, thumbing the phone, eye on timer. Keeps quiet: I did leave Manny the knife. Feel a bit bad.*
+**Hector.** “No rush. It’s me or Amara. Manny, you burned it, you eat it. Have a concha.” Just to Lupe: “Eleven years, jefa. You pick. No hard feelings if it’s the new girl.” *Tired, a little amused, soft on the new girl. Sitting on a flour sack, thumbing the phone, eye on timer. Keeps quiet: I did leave Manny the knife. Feel a bit bad.*
 
 > **On Amara’s phone**  
 > You or Hector. The dead pick the winner.  
@@ -434,7 +434,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 
 **Manny.** “huh? oh. it’s me? aight.” “nah you’re good Amara. Hector told me grab it, I grabbed it.” **[saves Amara]** *Tired. kinda bad, both of em are fine. One headphone in, eating the concha, thumb on Save Amara.*
 
-**Lupe.** “Ay, no, mira, yes I said it! I’m dead, leave me alone. Manny, eat something.” “Amara, mija, no sorry. Hector, she tried to save you, you know that?” Quietly to Hector: “Mijo, you already saved her. Let the new girl have it. I got you anyway, eat.” **[saves Amara, says “I got you” to Hector]** *Ay, caught. Laughing. And my boy gives the choice to me. Keeps quiet: I’m giving it to Amara, not my boy.*
+**Lupe.** “Ay, no, mira, yes I said it! I’m dead, leave me alone. Manny, eat something.” “Amara, mija, no sorry. Hector, she tried to save you, you know that?” Just to Hector: “Mijo, you already saved her. Let the new girl have it. I got you anyway, eat.” **[saves Amara, says “I got you” to Hector]** *Ay, caught. Laughing. And my boy gives the choice to me. Keeps quiet: I’m giving it to Amara, not my boy.*
 
 **Stan.** “Now you ask me. ...What’s it say, Hector or Amara? Amara. Tap it. She tried for me, said sorry twice.” “Hector, you’re a decent boss. Don’t make nothing of it.” **[saves Amara]** *Pleased they asked me. Not gonna say so. Keeps quiet: I liked being the one to decide.*
 
@@ -452,9 +452,9 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Never lied once: Hector. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Manny.** “oh. nice, Amara.” “Lupe, six times? that’s cold. ...aight gimme the cake.” *Tired. kinda good Amara got it. little bad about Stan still. Eating a broken pastry, scrolling a little, one headphone in. Best bit: Amara winning after she said sorry twice. Worst bit: cutting Stan. Never understood: the Knife, kinda. and who was supposed to be blamed for it. Again? yes, some other night. What they’d tell somebody: Lupe lied like half the time and made me eat first.*
+**Manny.** “oh. nice, Amara.” “Lupe, six times? that’s cold. ...aight gimme the cake.” *Tired. kinda good Amara got it. little bad about Stan still. Eating a broken pastry, scrolling a little, one headphone in. Best bit: Amara winning after she said sorry twice. Worst bit: cutting Stan. Never understood: the Knife, kinda. and who was supposed to be blamed for it. Asked what the Knife does and how you get it: somebody gets it and has to cut somebody? Amara got it even though I saved Hector. not sure how. Again? yes, some other night. What they’d tell somebody: Lupe lied like half the time and made me eat first.*
 
-**Hector.** “There you go, new girl. You earned it, I just stood here.” “Lupe. ‘I got you.’ Mm-hm. Eat your broken concha.” *Tired. Good tired. Little bad about Lupe saying that and then not. Eating a broken piece, glancing at the oven timer. Keeps quiet: Stung a little that I got zero. Best bit: Manny going “huh? oh. it’s me? aight.” Worst bit: Pulling six trays and coming back lost. Never understood: Who had the knife when, and what the saves really did. Again? yes, some other night. What they’d tell somebody: Lupe lied to my face at four in the morning.*
+**Hector.** “There you go, new girl. You earned it, I just stood here.” “Lupe. ‘I got you.’ Mm-hm. Eat your broken concha.” *Tired. Good tired. Little bad about Lupe saying that and then not. Eating a broken piece, glancing at the oven timer. Keeps quiet: Stung a little that I got zero. Best bit: Manny going “huh? oh. it’s me? aight.” Worst bit: Pulling six trays and coming back lost. Never understood: Who had the knife when, and what the saves really did. Asked what the Knife does and how you get it: Somebody holds it, you leave it or grab it. Whoever gets stuck with it, I think they’re dead. Again? yes, some other night. What they’d tell somebody: Lupe lied to my face at four in the morning.*
 
 > **On Amara’s phone**  
 > Amara wins. No hard feelings.  
@@ -463,7 +463,7 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Never lied once: Hector. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Amara.** “Me? ...I win? Is it allowed?” “Thank you, Stan. Lupe, I am sorry. Sorry. Yes, I play again, after the timer.” *Surprised. Happy, a bit shy. Also bad that I did not trust Hector enough. Keeps quiet: I said “I got you” to Hector and I am scared the phone shows it. Best bit: Stan saying “I’m saving Amara.” Worst bit: Choosing between Hector and Manny with everybody looking. Never understood: The Knife and cutting, and when “I got you” is true or a joke. Again? yes, some other night. What they’d tell somebody: I won a game at work, and they saved me.*
+**Amara.** “Me? ...I win? Is it allowed?” “Thank you, Stan. Lupe, I am sorry. Sorry. Yes, I play again, after the timer.” *Surprised. Happy, a bit shy. Also bad that I did not trust Hector enough. Keeps quiet: I said “I got you” to Hector and I am scared the phone shows it. Best bit: Stan saying “I’m saving Amara.” Worst bit: Choosing between Hector and Manny with everybody looking. Never understood: The Knife and cutting, and when “I got you” is true or a joke. Asked what the Knife does and how you get it: I think it cuts a person out. Hector told me grab it and he gave it to me. I am not sure how. Again? yes, some other night. What they’d tell somebody: I won a game at work, and they saved me.*
 
 > **On Lupe’s phone**  
 > Amara wins. No hard feelings.  
@@ -472,6 +472,6 @@ The night shift at a bakery, on flour sacks. Stan has a flip phone.
 > Never lied once: Hector. Suspicious.  
 > `Again` `See what everybody did`  
 
-**Lupe.** “Ay, mija, you won! Look at her! Eat something first, here, the broken concha.” “Stan! You told me ’I got you’! No, no, I’m not mad, I’m just saying. Again, before the timer.” *Happy for Amara. Laughing, a little caught about the “I got you.” Best bit: Stan showing everybody that Amara tried for him and said sorry twice. Worst bit: Being dead and waiting with nothing to cut or save. Never understood: The Knife, a little. And all that small writing. Again? yes, right now. What they’d tell somebody: I’d call Rosa: your raccoon game, Stan lied to my face and the new girl won!*
+**Lupe.** “Ay, mija, you won! Look at her! Eat something first, here, the broken concha.” “Stan! You told me ’I got you’! No, no, I’m not mad, I’m just saying. Again, before the timer.” *Happy for Amara. Laughing, a little caught about the “I got you.” Best bit: Stan showing everybody that Amara tried for him and said sorry twice. Worst bit: Being dead and waiting with nothing to cut or save. Never understood: The Knife, a little. And all that small writing. Asked what the Knife does and how you get it: Somebody grabs it, like Amara did, and Hector let her. I think it cuts people. Manny said Hector told him grab it. Again? yes, right now. What they’d tell somebody: I’d call Rosa: your raccoon game, Stan lied to my face and the new girl won!*
 
-**Stan.** “Amara. Well. Somebody who says good morning. In my day you lied to a man’s face, now it’s all on the phone.” “What’s it say about me. Read it, Lupe.” *Sore Hector got nothing. Glad it’s Amara. Liked being the one asked. Squinting at Lupe’s screen, picking at a broken concha. Keeps quiet: I picked Hector for the Knife. Hope he don’t look. And I liked deciding it. Best bit: When they left it to me. Worst bit: Begging that new kid to keep me, and he cut me anyway... or cut somebody. Never understood: The raccoon. And the Knife. Again? yes, some other night. What they’d tell somebody: Tell my wife they had me deciding the whole thing. Stupid game.*
+**Stan.** “Amara. Well. Somebody who says good morning. In my day you lied to a man’s face, now it’s all on the phone.” “What’s it say about me. Read it, Lupe.” *Sore Hector got nothing. Glad it’s Amara. Liked being the one asked. Squinting at Lupe’s screen, picking at a broken concha. Keeps quiet: I picked Hector for the Knife. Hope he don’t look. And I liked deciding it. Best bit: When they left it to me. Worst bit: Begging that new kid to keep me, and he cut me anyway... or cut somebody. Never understood: The raccoon. And the Knife. Asked what the Knife does and how you get it: Somebody gets it by getting picked, and they cut a person out. Raccoon’s mixed up in it somehow. Again? yes, some other night. What they’d tell somebody: Tell my wife they had me deciding the whole thing. Stupid game.*
