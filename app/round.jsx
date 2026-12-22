@@ -165,7 +165,7 @@ export function Floor(g) {
   const big = duel ? W.floor.duel : in_ ? (last ? W.floor.lastYou(name(others[0])) : W.floor.tieYou(others.map(name))) : lie ? W.floor.dead : last ? W.floor.last(t.who.map(name)) : W.floor.tie(t.who.map(name))
   const who = in_ ? others[seat % others.length] : t.who[seat % t.who.length], other = rest(t.who, who).filter((x) => x !== me)[0]
   return (
-    <Spot k={lie ? 'trash floorish' : 'floor'} top={<><Big>{big}</Big>{read ? <Loud lines={last ? W.aloud.last(t.who.map(name)) : W.aloud.tie({ who: t.who.map(name), third: t.third && name(t.third), nobody })} /> : lie ? <p class="lead">{W.floor.deadWhy(v.people.filter((p) => !p.alive).length)}</p> : <Rules rows={rows} />}{duel && <><p class="lead">{W.floor.first}</p><Score v={v} N={N} /></>}</>}
+    <Spot k={lie ? 'trash floorish' : 'floor'} top={<><Big>{big}</Big>{read ? <Loud lines={last ? W.aloud.last(t.who.map(name)) : W.aloud.tie({ who: t.who.map(name), third: t.third && name(t.third), nobody })} /> : lie ? <p class="lead">{W.floor.deadWhy(v.people.filter((p) => !p.alive).length)}</p> : <Rules rows={rows} />}{duel && <><p class="lead">{W.floor.first(v.stake)}</p><Score v={v} N={N} /></>}</>}
       foot={in_ ? (v.mine.tap ? <p class="waiting big2">{W.floor.done} {W.floor.waiting(others.map(name))}</p> : <>
         <p class="tiny">{W.floor.talk} {W.floor.noTap}</p>
         <div class="pair">{mixed(['grab', 'leave'], 'tap' + v.game + r.n).map((x) => <Btn k="ink" key={x} disabled={wait > 0} onClick={() => act({ t: 'tap', v: x })}>{W.floor[x]}</Btn>)}</div>

@@ -139,7 +139,7 @@ export const floor = {
   },
   talk: 'Talk. Promise anything. Then tap one, in secret.', wait: 'Talk first', grab: 'Grab it', leave: 'Leave it', done: 'Done. Look innocent.', waiting: (n) => `Waiting on ${list(n)}.`,
   third: 'If they both leave it, you’re cut. So talk.', dead: 'Make them both grab it.', deadWhy: (n) => (n === 1 ? 'If they do, you win. Just you. From the trash.' : `If they do, you win. All ${n} of you.`), record: (n, said, meant) => (said ? `${n} said “I got you” ${times(said)} and meant it ${meant === 0 ? 'never' : times(meant)}.` : `${n} never told anybody “I got you.”`),
-  first: 'First to three wins. The raccoon’s playing too.', noTap: 'If you don’t tap, you left it.',
+  first: (t) => (t ? `First to three. Loser has to ${t}. If the raccoon wins, you both do.` : 'First to three wins. The raccoon’s playing too.'), noTap: 'If you don’t tap, you left it.',
   result: { one: (g, l) => `${g} grabbed it. ${list(l)} left it.`, both: 'They both left it.', bothYou: 'You both left it.', all: 'They both grabbed it.', allYou: 'You both grabbed it.', three: (g) => (g.length === 3 ? 'All three grabbed it.' : g.length ? `${list(g)} both grabbed it.` : 'Nobody grabbed it.') },
 }
 
@@ -150,7 +150,7 @@ export const raccoon = {
 
 export const dead = {
   big: 'You’re dead. Now you know everything.', small: 'Pick one true thing. It goes on everybody’s phone. Those are your last words.', show: 'Show everybody', none: 'Say nothing. Spooky.', nothing: 'There’s nothing juicy to show. Everybody told the truth. Gross.', lied: 'Lied to you', liedOther: 'Lied', saved: 'Tried to save you', other: 'Also true',
-  works: 'The raccoon works for you now.', pick: 'Who do you want up next?', pickSmall: 'The dead pick one. He pulls the other two out of the trash.', three: 'Three left. They’re all up next.', last: 'Two left. The Knife’s going on the floor.', back: 'The raccoon’s about to get the wrong trash.', job: 'When he gets the Knife, you tell him who to cut. And if the last two both grab it at the end, you win. All of you.', first: 'You’re the first one here. It gets busier.', company: (n) => `In here with you: ${list(n)}.`,
+  works: 'The raccoon works for you now.', pick: 'Who do you want up next?', pickSmall: 'The dead pick one. The raccoon pulls the other two out of the trash.', three: 'Three left. They’re all up next.', last: 'Two left. The Knife’s going on the floor.', back: 'The raccoon’s about to get the wrong trash.', job: 'When he gets the Knife, you tell him who to cut. And if the last two both grab it at the end, you win. All of you.', first: 'You’re the first one here. It gets busier.', company: (n) => `In here with you: ${list(n)}.`,
   welcome: 'Welcome to the trash.', hush: 'Say whatever you like to them. Just don’t show anybody your phone.', nobody: 'Don’t show anybody this. You can say whatever you like.', loud: 'Read it out loud.', said: 'I said it', sit: 'You’re the first one dead, so you pick the spot. That’s where the dead sit now.', sitWith: (n) => `Go sit with ${list(n)}. You all know the same things now, so talk.`, up: 'Get up. Those seats are for dead people.',
 }
 export const after = {

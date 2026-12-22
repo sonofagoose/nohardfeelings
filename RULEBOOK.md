@@ -139,7 +139,7 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **The envelope:** after every count, wrap the slips in a piece of paper with the three names on it, in order, and put it in the envelope. Only the dead open it. That’s how they know.
 - **Last words:** take one slip out of the envelope, read out both sides, and say who they’d told “I got you.”
 - **The Knife:** a spoon. Hold it when you say it.
-- **The floor:** put the spoon on the floor. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
+- **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.
 - **Luck:** put the names in the cup and pull one.
 - **Taking forever?** Somebody dead keeps the time. They’ve got nothing else on.

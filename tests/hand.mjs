@@ -31,6 +31,7 @@ function next() {
   for (const n of game.people) G.arrive(S.room, { name: n, tz: TZ }, ctx())
   const host = game.people[0]; if (game.apart) act(host, { t: 'where', apart: true })
   if (game.finale) { const [e, f] = game.finale.split('T'), [y, m, dd] = e.split('-').map(Number); act(host, { t: 'finale', at: momentIn(TZ, y, m, dd, Number(f.split(':')[0])) }) }
+  if (game.stake) act(host, { t: 'stake', text: game.stake })
   act(host, { t: 'go' }); say(`${at()}  ${host} starts it. ${S.room.seats.length} people.`)
   if (S.room.stage === 'read') { stop('read'); later(50 * SEC); act(nm(S.room.reader), { t: 'read' }); say(`${at()}  ${host} has read it out loud.`) }
   next()

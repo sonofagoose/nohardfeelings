@@ -1,5 +1,6 @@
 // What's on somebody's phone, word for word, at any moment of a game played by hand.
 //   node tests/says.mjs playthroughs/by-hand/seven.json "round 2 knife" Wes,Ren
+//   node tests/says.mjs playthroughs/by-hand/seven.json all      every phone, the whole game
 // The moments are: read, names, talk, saved, count, floor, hands, knife, raccoon, cut, words, end. Leave them out to list them.
 import { readFileSync } from 'node:fs'
 import * as G from '../game/rules.js'
@@ -9,14 +10,14 @@ import { onePhone } from './page.mjs'
 const [, , file, when, who] = process.argv, { stops } = playByHand(JSON.parse(readFileSync(file, 'utf8')))
 if (!when) { console.log(stops.map((s) => s.what).join('\n')); process.exit() }
 const { page, bad, close } = await onePhone()
-for (const s of stops.filter((s) => when.split('|').some((w) => s.what === w.trim()))) {
+for (const s of stops.filter((s) => when === 'all' || when.split('|').some((w) => s.what === w.trim()))) {
   const people = !who || who === 'all' ? s.room.seats.map((x) => x.name) : who.split(',')
   for (const n of people) {
     const seat = s.room.seats.find((x) => x.name === n); if (!seat) continue
     const ctx = { now: s.now, rnd: Math.random, online: null }, seen = { eyes: 1 }
     for (const x of s.room.rounds) for (const k of ['count', 'floor', 'wrong']) seen[`${s.room.game}:${x.n}:${k}`] = 1
     await page.evaluate((x) => window.show(x), JSON.parse(JSON.stringify({ view: G.view(s.room, seat.id, ctx), mail: G.mailFor(s.room, seat.id), over: null, seen, rules: true })))
-    await page.waitForTimeout(450); const said = await page.evaluate(() => document.getElementById('app').innerText)
+    await page.waitForTimeout(when === 'all' ? 60 : 450); const said = await page.evaluate(() => document.getElementById('app').innerText)
     console.log(`\n### ${s.what}: ${n}\n` + said.replace(/\n{2,}/g, '\n').trim())
   }
 }
