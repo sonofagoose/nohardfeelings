@@ -14,7 +14,8 @@ import * as W from '../game/words.js'
 import { plainCode, prettyCode, linkCode } from '../game/codes.js'
 import { Raccoon } from './art.jsx'
 import { Btn, Letters, Sheet } from './bits.jsx'
-import { Play, How, Plain } from './play.jsx'
+import { Play } from './play.jsx'
+import { How } from './sheets.jsx'
 import { call, connect, games, keyFor, remember, forget } from './net.js'
 import { practice } from './practice.js'
 
@@ -30,7 +31,7 @@ function App() {
   if (r.at === 'practice') return <Practice {...r} home={home} />
   if (r.at === 'new') return <Name title="What do they call you?" button="Make the room" back={home} send={async (name) => { const x = await call('new', { name, tz: tz() }); if (x.no) return x; remember(x.code, { key: x.key, name }); path(x.code); go({ at: 'game', code: x.code, k: x.key }) }} />
   if (r.at === 'join') return <Join code={r.code} home={home} inn={(code, k, name) => { if (k) remember(code, { key: k, name }); path(code); go({ at: 'game', code, k }) }} />
-  if (r.at === 'pretend') return <Pretend home={home} start={(name, n) => go({ at: 'practice', name, n })} />
+  if (r.at === 'pretend') return <Pretend home={home} start={(name, n, days) => go({ at: 'practice', name, n, days })} />
   return <Home go={go} />
 }
 
@@ -69,14 +70,14 @@ function Game({ code, k, home }) {
 }
 
 function Pretend({ home, start }) {
-  const [n, set] = useState(7)
+  const [n, set] = useState(7), [days, setDays] = useState(false)
   useEffect(() => { document.body.dataset.spot = 'fridge' }, [])
-  return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n)} extra={<div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(20, n + 1))} aria-label="More">+</Btn></div>} />
+  return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(20, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
 }
-function Practice({ name, n, home }) {
-  const conn = useMemo(() => practice(name, n), []), [who, set] = useState(conn.me)
+function Practice({ name, n, days, home }) {
+  const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me)
   useEffect(() => { window.nhf = conn; return () => conn.close() }, [conn])
-  return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Look at</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'your phone' : s.name}</button>)}<button type="button" class="skip" onClick={conn.skip}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
+  return <><nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Look at</span>{conn.seats().map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'your phone' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }
 
 render(<App />, document.getElementById('app'))

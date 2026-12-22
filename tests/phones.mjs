@@ -5,6 +5,7 @@ import { mkdtempSync, mkdirSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { createRequire } from 'node:module'
+import { move } from './thumbs.mjs'
 const { chromium } = createRequire(import.meta.url)('playwright')
 
 const N = Number(process.argv[2] || 7), shots = process.argv[3], port = 8800 + N, at = `http://127.0.0.1:${port}`
@@ -28,22 +29,6 @@ async function phone(name) {
 const tap = (p, text) => p.page.getByRole('button', { name: text, exact: false }).first().click({ timeout: 8000 })
 async function join_(p, code) { await p.page.goto(at + '/' + (Math.random() < 0.5 ? code : '')); if (await p.page.getByRole('button', { name: 'I’ve got a code' }).count()) { await tap(p, 'I’ve got a code'); await p.page.fill('#code', code.replace('-', ' ')); await tap(p, 'Next') } await p.page.fill('#name', p.name); await tap(p, 'I’m in') }
 
-// what somebody with thumbs does next
-const move = (page) => page.evaluate(() => {
-  const all = (s) => [...document.querySelectorAll(s)].filter((x) => !x.disabled), any = (a) => a[Math.floor(Math.random() * a.length)], say = (e, w) => { e.click(); return w }, spot = document.body.dataset.spot
-  if (document.querySelector('.hold')) return say(any(all('.hold .btn')), 'carry on')
-  const line = all('.sheet .bubble'); if (line.length) return say(any(line), 'said something')
-  if (document.querySelector('.sheet')) return say(document.querySelector('.sheet .x'), 'closed it')
-  const ask = all('.ask .btn.ink'); if (ask.length) return say(any(ask), 'let them in')
-  const things = all('.thing'); if (things.length) return say(things[0], 'last words')
-  const sure = all('.sure .btn.red'); if (sure.length) return say(sure[0], 'cut')
-  const chop = all('.cutme'); if (chop.length) return document.querySelector('.cutting') ? null : say(any(chop), 'the Knife')
-  const ok = all('.foot > .btn').find((b) => /^(Okay|Fine|Go again)$/.test(b.textContent)); if (ok) return say(ok, 'okay')
-  const saves = all('.row .btn.go'); if (saves.length) return Math.random() < 0.3 ? say(any(all('.gotbtn')), 'told') : say(any(saves), 'saved')
-  const floor = all('.floor .pair:not(.small) .btn, .floorish .pair:not(.small) .btn').filter((b) => /^(Grab it|Leave it)$/.test(b.textContent)); if (floor.length) return say(any(floor), 'tapped')
-  const pk = all('.scene .picks .btn'); if (pk.length && !pk.some((b) => b.getAttribute('aria-pressed') === 'true')) return say(any(pk), 'picked')
-  return null
-})
 const seen = new Set()
 async function shoot(p) {
   if (!shots) return

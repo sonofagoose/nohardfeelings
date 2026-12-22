@@ -1,12 +1,15 @@
 // One rule at a time.
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import * as G from '../game/rules.js'
-import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, HOUR, MIN, SEC } from '../game/clock.js'
+import * as W from '../game/words.js'
+import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, clockTime, spans, HOUR, MIN, SEC, SHOW } from '../game/clock.js'
 import { table, maybe, dice, T0 } from './table.js'
 
 // ---------- one rule at a time ----------
-const saveAll = (t, how) => { for (const [who, x] of Object.entries(how)) t.act(who, { t: 'save', who: x }); t.later(3 * SEC) }
+// everybody saves somebody, the last ten seconds run out, and whoever's up gets to beg
+const saveAll = (t, how) => { for (const [who, x] of Object.entries(how)) t.act(who, { t: 'save', who: x }); if (t.room.stage === 'save') t.due(); if (t.room.stage === 'knife') t.later(SHOW + 10 * SEC) }
 function set3(t, up) { const r = G.now3(t.room); t.room.trash = G.living(t.room).filter((x) => !up.includes(x)); r.up = up } // put these three up
 
 test('most saves gets the Knife and cuts one of the other two', () => {
@@ -23,32 +26,32 @@ test('most saves gets the Knife and cuts one of the other two', () => {
   t.act(b, { t: 'words', fact: dead.trueThings[0].id }); assert.equal(G.view(t.room, c, t.ctx).round.words.who, d)
   assert.throws(() => t.act(b, { t: 'words', fact: 'none' }), /once/)
   t.act(b, { t: 'pick', who: e }); assert.throws(() => t.act(c, { t: 'pick', who: e }), /alive/)
-  t.later(15 * SEC); const r = G.now3(t.room); assert.equal(r.pick, e); assert.ok(r.up.includes(e)); assert.equal(r.n, 2)
+  t.later(24 * SEC); const r = G.now3(t.room); assert.equal(r.pick, e); assert.ok(r.up.includes(e)); assert.equal(r.n, 2)
 })
 
 const tieUp = (n = 6) => { const t = table(n); t.go(); const [a, b, c, d, e, f] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: b, [e]: a, [f]: b }); assert.equal(t.room.stage, 'floor'); return t }
 test('a tie: both leave it and the third one is cut', () => {
   const t = tieUp(), [a, b, c, d] = t.ids
-  assert.throws(() => t.act(a, { t: 'tap', v: 'leave' }), /talk/); t.later(16 * SEC)
+  assert.throws(() => t.act(a, { t: 'tap', v: 'leave' }), /talk/); t.later(SHOW + 16 * SEC)
   assert.throws(() => t.act(c, { t: 'tap', v: 'leave' }), /odd/)
   t.act(a, { t: 'tap', v: 'leave' }); assert.equal(G.view(t.room, b, t.ctx).round.tie.taps, null); t.act(b, { t: 'tap', v: 'leave' })
   const r = G.now3(t.room); assert.equal(r.cut, c); assert.equal(r.how, 'floor'); assert.equal(r.by, null)
 })
-test('a tie: one grabs it and gets the Knife', () => { const t = tieUp(), [a, b, c] = t.ids; t.later(16 * SEC); t.act(a, { t: 'tap', v: 'leave' }); t.act(b, { t: 'tap', v: 'grab' }); assert.equal(t.room.stage, 'knife'); assert.equal(G.now3(t.room).knife, b); assert.deepEqual(G.options(t.room).sort(), [a, c].sort()) })
+test('a tie: one grabs it and gets the Knife', () => { const t = tieUp(), [a, b, c] = t.ids; t.later(SHOW + 16 * SEC); t.act(a, { t: 'tap', v: 'leave' }); t.act(b, { t: 'tap', v: 'grab' }); assert.equal(t.room.stage, 'knife'); assert.throws(() => t.act(b, { t: 'cut', who: a }), /beg/, 'they get ten seconds to beg'); assert.equal(G.now3(t.room).knife, b); assert.deepEqual(G.options(t.room).sort(), [a, c].sort()) })
 test('a tie: both grab it, nobody is dead yet, and the raccoon picks any of the three', () => {
   const seen = new Set()
-  for (let seed = 1; seed < 40; seed++) { const t = tieUp(); t.ctx.rnd = dice(seed); t.later(16 * SEC); t.act(t.ids[0], { t: 'tap', v: 'grab' }); t.act(t.ids[1], { t: 'tap', v: 'grab' }); const r = G.now3(t.room); assert.equal(r.how, 'raccoon'); assert.ok(r.up.includes(r.cut)); seen.add(r.cut) }
+  for (let seed = 1; seed < 40; seed++) { const t = tieUp(); t.ctx.rnd = dice(seed); t.later(SHOW + 16 * SEC); t.act(t.ids[0], { t: 'tap', v: 'grab' }); t.act(t.ids[1], { t: 'tap', v: 'grab' }); const r = G.now3(t.room); assert.equal(r.how, 'raccoon'); assert.ok(r.up.includes(r.cut)); seen.add(r.cut) }
   assert.equal(seen.size, 3)
 })
 test('nobody taps: that counts as leaving it', () => { const t = tieUp(); t.due(); assert.equal(G.now3(t.room).cut, t.ids[2]) })
 test('three tied: only one grab gets it, anything else is the raccoon\'s', () => {
   for (const [taps, how] of [[['grab', 'leave', 'leave'], 'one'], [['leave', 'leave', 'leave'], 'raccoon'], [['grab', 'grab', 'leave'], 'raccoon']]) {
     const t = table(3); t.go(); const [a, b, c] = t.ids; saveAll(t, { [a]: b, [b]: c, [c]: a }); assert.equal(t.room.stage, 'floor'); assert.equal(G.now3(t.room).tie.third, null)
-    t.later(16 * SEC); t.ids.forEach((x, i) => t.act(x, { t: 'tap', v: taps[i] })); assert.equal(G.now3(t.room).tie.how, how)
+    t.later(SHOW + 16 * SEC); t.ids.forEach((x, i) => t.act(x, { t: 'tap', v: taps[i] })); assert.equal(G.now3(t.room).tie.how, how)
   }
 })
 test('handing the Knife to the raccoon: the dead say who, and it can be you', () => {
-  const t = table(5); t.go(); let [a, b, c, d, e] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a, [e]: b }); t.act(a, { t: 'cut', who: b }); t.act(b, { t: 'words', fact: 'none' }); t.act(b, { t: 'pick', who: a }); t.later(20 * SEC)
+  const t = table(5); t.go(); let [a, b, c, d, e] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a, [e]: b }); t.act(a, { t: 'cut', who: b }); t.act(b, { t: 'words', fact: 'none' }); t.act(b, { t: 'pick', who: a }); t.later(25 * SEC)
   const up = G.now3(t.room).up; assert.ok(up.includes(a)); const others = t.ids.filter((x) => x !== a), x = {}; for (const o of others) x[o] = a; x[a] = up.find((u) => u !== a); saveAll(t, x)
   assert.equal(G.now3(t.room).knife, a); t.act(a, { t: 'hand' }); assert.equal(t.room.stage, 'raccoon')
   assert.ok(G.view(t.room, b, t.ctx).risk.includes(a)); assert.throws(() => t.act(c, { t: 'order', who: a }), /alive/)
@@ -68,11 +71,11 @@ test('the end: both leave it and both win, one grabs and wins alone, both grab a
 })
 test('two people: same three lines, first to three', () => {
   const t = table(2); t.go(); const [a, b] = t.ids
-  const round = (x, y) => { t.later(16 * SEC); t.act(a, { t: 'tap', v: x }); t.act(b, { t: 'tap', v: y }); if (t.room.stage === 'after') { t.act(a, { t: 'next' }); t.act(b, { t: 'next' }) } }
+  const round = (x, y) => { t.later(SHOW + 16 * SEC); t.act(a, { t: 'tap', v: x }); t.act(b, { t: 'tap', v: y }); if (t.room.stage === 'after') { t.act(a, { t: 'next' }); t.act(b, { t: 'next' }) } }
   round('leave', 'leave'); assert.deepEqual(t.room.duel.score, { [a]: 1, [b]: 1, raccoon: 0 }); round('grab', 'grab'); assert.equal(t.room.duel.score.raccoon, 1); round('leave', 'leave'); round('grab', 'leave'); assert.equal(t.room.result.how, 'one'); assert.deepEqual(t.room.result.who, [a])
 })
 test('the same person can\'t be picked by the dead twice in a row', () => {
-  const t = table(7); t.go(); const [a, b, c, d] = t.ids; set3(t, [a, b, c]); saveAll(t, Object.fromEntries(t.ids.map((x) => [x, x === a ? b : a]))); t.act(a, { t: 'cut', who: b }); t.act(b, { t: 'words', fact: 'none' }); t.act(b, { t: 'pick', who: d }); t.later(20 * SEC)
+  const t = table(7); t.go(); const [a, b, c, d] = t.ids; set3(t, [a, b, c]); saveAll(t, Object.fromEntries(t.ids.map((x) => [x, x === a ? b : a]))); t.act(a, { t: 'cut', who: b }); t.act(b, { t: 'words', fact: 'none' }); t.act(b, { t: 'pick', who: d }); t.later(25 * SEC)
   const r = G.now3(t.room); assert.equal(r.pick, d); saveAll(t, Object.fromEntries(t.ids.map((x) => [x, x === d ? r.up.find((u) => u !== d) : d]))); t.act(d, { t: 'cut', who: r.up.find((u) => u !== d) })
   assert.throws(() => t.act(b, { t: 'pick', who: d }), /again/)
 })
@@ -85,7 +88,7 @@ test('somebody comes back from the dead once, has the Knife, and can cut anybody
     seen++; const r = G.now3(t.room), who = r.knife, v = G.view(t.room, who, t.ctx)
     assert.ok(v.you.alive && v.you.back === r.n); assert.equal(v.risk.length, G.living(t.room).length - 1)
     assert.ok(v.truth && v.truth.every((x) => x.n < r.n), 'they still know what they saw, and nothing newer')
-    t.act(who, { t: 'cut', who: v.risk[0] }); assert.equal(t.room.trash.length, G.living(t.room).length)
+    t.later(SHOW + 10 * SEC); t.act(who, { t: 'cut', who: v.risk[0] }); assert.equal(t.room.trash.length, G.living(t.room).length)
   }
   assert.ok(seen >= 8)
 })
@@ -132,4 +135,57 @@ test('the clock knows about time zones and the night the clocks change', () => {
   const tz = 'America/Chicago', t = momentIn(tz, 2027, 3, 13, 20); assert.equal(clockIn(tz, t).h, 20); assert.equal(clockIn(tz, nextAt(tz, t, 20)).h, 20); assert.equal(nextAt(tz, t, 20) - t, 23 * HOUR)
   const d = dayTimes(tz, momentIn(tz, 2027, 1, 5, 20), false, null); assert.deepEqual([d.count, d.floor, d.knife, d.raccoon, d.names].map((x) => { const c = clockIn(tz, x); return c.h + c.min / 60 }), [12, 14, 18, 19.5, 20])
   assert.equal(clockIn(tz, suggestFinale(tz, T0, 20)).h, 20)
+})
+
+test('a deal: only the three who are up can make one, only the person it\'s made to hears it, and nothing makes you keep it', () => {
+  const t = table(6); t.go(); const [a, b, c, d, e] = t.ids; set3(t, [a, b, c])
+  assert.throws(() => t.act(d, { t: 'deal', to: a, cut: b }), /odd/, 'you\'re not up'); assert.throws(() => t.act(a, { t: 'deal', to: d }), /odd/, 'you couldn\'t cut them anyway'); assert.throws(() => t.act(a, { t: 'deal', to: b, cut: b }), /odd/)
+  t.act(a, { t: 'deal', to: d, cut: b }); t.later(SEC); t.act(a, { t: 'deal', to: b }); t.later(SEC)
+  const see = (x) => G.view(t.room, x, t.ctx); assert.deepEqual(see(d).offers, { [a]: b }); assert.deepEqual(see(b).offers, { [a]: 'spare' }); assert.deepEqual(see(e).offers, {}); assert.ok(!JSON.stringify(see(e)).includes('spare')); assert.deepEqual(see(a).mine.deals, { [d]: b, [b]: 'spare' })
+  saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a, [e]: a, [t.ids[5]]: a }); t.act(a, { t: 'cut', who: b }); assert.equal(see(b).offers[a], 'spare'); assert.equal(see(b).truth[0].dealt[a][d], b)
+})
+
+test('whoever the last words are about says one thing back, and everybody sees it', () => {
+  const t = table(6); t.go(); const [a, b, c, d, e, f] = t.ids; set3(t, [a, b, c]); t.act(d, { t: 'got', to: b }); saveAll(t, { [a]: c, [b]: a, [c]: a, [d]: a, [e]: a, [f]: a }); t.act(a, { t: 'cut', who: b })
+  assert.throws(() => t.act(d, { t: 'explain', text: 'wait' }), /late/); t.act(b, { t: 'words', fact: '1:' + d }); assert.throws(() => t.act(e, { t: 'explain', text: 'not mine' }), /late/)
+  t.act(d, { t: 'explain', text: 'Ask me WHY I lied.' }); assert.throws(() => t.act(d, { t: 'explain', text: 'and another thing' }), /once/)
+  assert.equal(G.view(t.room, e, t.ctx).round.words.reply, 'Ask me WHY I lied.'); assert.equal(G.view(t.room, b, t.ctx).heard[1].meant, 0); assert.equal(G.view(t.room, b, t.ctx).heard[1].said[0], d)
+})
+
+test('in one place, one person reads the rules out loud first, and can make somebody else do it', () => {
+  const t = table(5, { heard: false }); t.go(); const [a, b] = t.ids; assert.equal(t.room.stage, 'read'); assert.equal(t.room.reader, a); assert.equal(t.room.rounds.length, 0)
+  assert.throws(() => t.act(b, { t: 'read' }), /late/); t.act(a, { t: 'pass' }); assert.notEqual(t.room.reader, a)
+  const late = G.arrive(t.room, { name: 'Marcus' }, t.ctx).door; t.act(b, { t: 'door', id: late, ok: true }); assert.ok(G.seatOf(t.room, late).alive)
+  t.act(t.room.reader, { t: 'read' }); assert.equal(t.room.stage, 'save'); assert.ok(t.room.seats.every((s) => s.heard))
+  // next game: only if somebody new sat down, and then somebody who knows it reads it to them
+  const again = () => { t.room.stage = 'over'; for (const id of t.ids) try { t.act(id, { t: 'again' }) } catch {} }
+  again(); assert.equal(t.room.stage, 'lobby'); t.go(); assert.equal(t.room.stage, 'save')
+  again(); const f = G.arrive(t.room, { name: 'Fern' }, t.ctx).seat; t.go(); assert.equal(t.room.stage, 'read'); assert.deepEqual(G.view(t.room, b, t.ctx).fresh, [f]); assert.notEqual(t.room.reader, f)
+  for (const x of [table(2, { heard: false }), table(6, { heard: false, apart: true })]) { x.go(); assert.notEqual(x.room.stage, 'read') }
+  const q = table(4, { heard: false }); q.go(); q.act(q.ids[0], { t: 'bye' }); assert.equal(q.room.stage, 'read'); assert.notEqual(q.room.reader, q.ids[0]); q.act(q.ids[1], { t: 'bye' }); assert.equal(q.room.stage, 'lobby')
+  const z = table(4, { heard: false }); z.go(); z.due(); assert.equal(z.room.stage, 'save', 'nobody reads it: it starts anyway')
+})
+test('everybody\'s in: ten more seconds to change somebody\'s mind, and never before there\'s been time to talk', () => {
+  const t = table(5); t.go(); const at = t.ctx.now, up = G.now3(t.room).up, s = (id) => t.act(id, { t: 'save', who: up.find((x) => x !== id) })
+  t.ids.forEach(s); assert.equal(t.room.due, at + 45 * SEC); t.ctx.now = at + 40 * SEC; s(t.ids[0]); assert.equal(t.room.due, at + 45 * SEC)
+  const q = table(5); q.go(); q.ctx.now += 90 * SEC; const u = G.now3(q.room).up; q.ids.forEach((id) => q.act(id, { t: 'save', who: u.find((x) => x !== id) })); assert.equal(q.room.due, q.ctx.now + 10 * SEC)
+})
+test('not done yelling: a minute more, once each', () => {
+  const t = table(6); t.go(); const [a, b, c, d, e, f] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a, [e]: a, [f]: a }); t.act(a, { t: 'cut', who: b }); assert.throws(() => t.act(c, { t: 'more' }), /late/)
+  t.act(b, { t: 'words', fact: 'none' }); t.act(b, { t: 'pick', who: d }); const due = t.room.due; t.act(c, { t: 'more' }); assert.equal(t.room.due, due + MIN); assert.throws(() => t.act(c, { t: 'more' }), /once/); t.act(e, { t: 'more' }); assert.equal(t.room.due, due + 2 * MIN)
+})
+
+test('the rulebook says what the phones say', () => {
+  const book = readFileSync(new URL('../RULEBOOK.md', import.meta.url), 'utf8')
+  const box = book.split('\n').filter((l) => l.startsWith('> ')).map((l) => l.slice(2)).filter(Boolean)
+  assert.deepEqual(box, W.reading, 'the words somebody reads out loud are the same in both')
+  // the table of how long it takes, against the game's own numbers
+  const words = { 'half an hour': 30, 'an hour': 60, 'an hour and three quarters': 105, 'under three hours': 165, 'four and a half hours': 270, 'a whole day': 690 }
+  for (const [, n, t] of book.matchAll(/^\| (\d+) \| (.+?) \|$/gm)) assert.equal(words[t] ?? Number(t.split(' ')[0]), aboutHowLong(Number(n)), `${n} people: ${t}`)
+  const d = dayTimes('America/Chicago', T0, false, null), at = (t) => clockTime(t, 'America/Chicago')
+  assert.deepEqual([d.names, d.count, d.floor, d.knife, d.raccoon].map(at), ['8 PM', 'noon', '2 PM', '6 PM', '7:30 PM'].map((x) => x.replace(' ', '\u00a0')))
+  assert.match(book, /three names at 8 at night, the count at noon, the floor by 2, the Knife by 6, the raccoon by 7:30/)
+  assert.equal(spans('fast', 7).beg, 10 * SEC); assert.match(book, /ten seconds to beg/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
+  assert.equal(G.TO, 3); assert.match(book, /First to three/); assert.equal(G.MOST, 20); assert.match(book, /2 to 20 people/)
+  assert.ok(!/\bvot(e|ing)\b/i.test(book), 'you save somebody, you never vote')
 })

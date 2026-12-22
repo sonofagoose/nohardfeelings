@@ -4,6 +4,8 @@ export const SEC = 1000
 export const MIN = 60 * SEC
 export const HOUR = 60 * MIN
 export const DAY = 24 * HOUR
+// How long the phones take to show a count, or what two people did about the Knife on the floor.
+export const SHOW = 6 * SEC
 
 // In one place, up to twelve still in: the longest anybody can stall, in minutes.
 // The count happens as soon as everybody's saved somebody, so it's usually quicker.
@@ -17,10 +19,11 @@ const SLOW = { 13: 20, 14: 25, 15: 35, 16: 45, 17: 60, 18: 75, 19: 90, 20: 105 }
 export function spans(pace, living) {
   if (pace === 'slow') {
     const s = SLOW[Math.min(20, Math.max(13, living))] * MIN
-    return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
+    return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
   }
   const k = pace === 'finale' ? 1.5 : 1 // typing is slower than talking
-  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 25 * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
+  // afterWords: somebody reads their last words out loud, somebody else has to explain themselves, everybody yells
+  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 24 * SEC, slowDead: 20 * SEC, beg: 10 * k * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
 }
 
 // ---------- days ----------
@@ -66,6 +69,21 @@ export const dailyRounds = (n) => Math.max(0, n - LIVE) + (n >= 14 ? 1 : 0)
 export function suggestFinale(tz, now, n) {
   const first = dayTimes(tz, now, true, null).names
   return daysOn(tz, first, Math.max(0, dailyRounds(n) - 1))
+}
+
+// A time the way somebody says it: "noon", "6 PM", "tomorrow at 8 PM", "Friday at noon".
+// tz is whose clock to read it off. Leave it out and it's this phone's own.
+export function clockTime(ms, tz, lang = 'en-US') {
+  const f = (o) => new Intl.DateTimeFormat(lang, { timeZone: tz, ...o }), p = clockIn(tz || f({}).resolvedOptions().timeZone, ms)
+  if (!p.min && p.h % 24 === 0) return 'midnight'
+  if (!p.min && p.h === 12) return 'noon'
+  return f(!p.min && f({ hour: 'numeric' }).resolvedOptions().hour12 ? { hour: 'numeric' } : { hour: 'numeric', minute: '2-digit' }).format(ms).replace(/\s/g, '\u00a0')
+}
+export function dayTime(ms, now, tz, lang = 'en-US') {
+  const t = clockTime(ms, tz, lang), day = (x) => new Intl.DateTimeFormat('en-CA', { timeZone: tz }).format(x), on = t === 'midnight' ? ms - 1 : ms
+  if (day(on) === day(now)) return t
+  if (day(on - DAY) === day(now)) return `tomorrow at ${t}`
+  return `${new Intl.DateTimeFormat(lang, { timeZone: tz, weekday: 'long' }).format(on)} at ${t}`
 }
 
 // What to tell people before they start. Minutes in one place, counted from the times above.

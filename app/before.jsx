@@ -1,0 +1,55 @@
+// Before anybody's name comes out: the fridge, and somebody reading the rules out loud.
+import { useState, useEffect, useMemo } from 'preact/hooks'
+import qrcode from 'qrcode-generator'
+import * as W from '../game/words.js'
+import { Raccoon, Magnet } from './art.jsx'
+import { Big, Btn, Letters, Spot, fullDay, tilts } from './bits.jsx'
+import { prettyCode } from '../game/codes.js'
+import { knowsRules } from './net.js'
+import { aboutHowLong, suggestFinale, DAY } from '../game/clock.js'
+
+export function Square({ text, class: c = '' }) {
+  const d = useMemo(() => { const q = qrcode(0, 'M'); q.addData(text); q.make(); const n = q.getModuleCount(); let p = ''; for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (q.isDark(y, x)) p += `M${x + 2} ${y + 2}h1v1h-1z`; return { p, n: n + 4 } }, [text])
+  return <svg class={'square ' + c} viewBox={`0 0 ${d.n} ${d.n}`} role="img" aria-label="Point a phone camera at this to get in" shape-rendering="crispEdges"><rect width={d.n} height={d.n} fill="#fff" /><path d={d.p} fill="#1b1426" /></svg>
+}
+export const linkTo = (code) => `${location.origin}/${prettyCode(code).toLowerCase().replace(' ', '-')}`
+
+export function Lobby({ v, act, me, site, open, conn }) {
+  const n = v.people.length, host = v.people.find((p) => p.host), iAm = v.you.host, link = linkTo(v.code)
+  const when = v.apart && n > 8 ? v.finale || suggestFinale(v.tz, Date.now(), n) : null
+  const send = async () => { try { if (navigator.share) await navigator.share({ title: W.TITLE, text: `No Hard Feelings. The code is ${prettyCode(v.code)}.`, url: link }); else { await navigator.clipboard.writeText(link); open({ k: 'copied', link }) } } catch {} }
+  const about = n === 1 ? W.lobby.alone : n === 2 ? W.lobby.two : when ? W.lobby.days(n, fullDay(when)) : W.lobby.about(n, aboutHowLong(n))
+  return (
+    <Spot k="fridge" top={iAm
+      ? <><div class="letin">{!conn.pretend && <Square text={link} class="huge" />}<Big class="mid2">{W.lobby.go}</Big></div><p class="lead">{W.lobby.type(site)}</p><Letters text={prettyCode(v.code)} class="codeletters" /></>
+      : <><Big>{W.lobby.inn}</Big><p class="lead">{W.lobby.waiting(host?.name || 'somebody')}</p><div class="letin small">{!conn.pretend && <Square text={link} />}<div><p><b>{W.lobby.show}</b></p><Letters text={prettyCode(v.code)} class="codeletters two" /></div></div></>}
+      foot={iAm ? <>
+        <p class="about">{about}</p>
+        <Btn k="go wide" disabled={n < 2} onClick={() => act({ t: 'go' })}>{W.lobby.start}{n > 1 && <small>{W.lobby.startSub}</small>}</Btn>
+        <div class="under"><button type="button" class="more" onClick={send}>{W.lobby.send}</button>{n > 2 && n < 9 && <button type="button" class="more" onClick={() => act({ t: 'where', apart: !v.apart })}>{v.apart ? W.lobby.together : W.lobby.apart}</button>}</div></>
+        : n > 2 ? <p class="about">{about}</p> : <p class="about">{W.home.line}</p>}>
+      <ul class="door">{v.people.map((p, i) => <li key={p.id} style={{ '--t': `${tilts[i % 6]}deg` }}><button type="button" class="stuck" onClick={() => (p.id === me ? open({ k: 'magnet' }) : iAm && open({ k: 'kick', id: p.id }))} aria-label={p.id === me ? `${p.name}. ${W.lobby.magnet}` : p.name}><Magnet m={p.magnet} /><span class="nm">{p.name}</span></button></li>)}</ul>
+      <p class="hint">{W.lobby.magnet}.</p>
+      {v.apart && n < 9 && <p class="lead center">{W.lobby.apartOn} {W.lobby.call}</p>}
+      {iAm && n >= 9 && <fieldset class="where"><legend>{W.lobby.where}</legend><Btn k={!v.apart ? 'ink' : ''} aria-pressed={!v.apart} onClick={() => act({ t: 'where', apart: false })}>{W.lobby.yes}</Btn><Btn k={v.apart ? 'ink' : ''} aria-pressed={v.apart} onClick={() => act({ t: 'where', apart: true })}>{W.lobby.no}</Btn>
+        {when ? <><Btn k="small" onClick={() => act({ t: 'finale', at: when - DAY })}>{W.slow.sooner}</Btn><Btn k="small" onClick={() => act({ t: 'finale', at: when + DAY })}>{W.slow.later}</Btn></> : <small>{W.lobby.call}</small>}</fieldset>}
+      {iAm && n === 2 && <Stake v={v} act={act} />}
+      {!iAm && n === 2 && v.stake && <p class="lead center"><b>{W.lobby.stake} {v.stake}.</b></p>}
+    </Spot>
+  )
+}
+function Stake({ v, act }) {
+  const [own, set] = useState('')
+  return <fieldset class="stake"><legend>{W.lobby.stake}</legend><div class="opts">{W.lobby.stakes.map((s) => <Btn k={'small ' + (v.stake === s ? 'ink' : '')} aria-pressed={v.stake === s} onClick={() => act({ t: 'stake', text: s })}>{s}</Btn>)}<Btn k={'small ' + (!v.stake ? 'ink' : '')} aria-pressed={!v.stake} onClick={() => act({ t: 'stake', text: '' })}>{W.lobby.pride}</Btn></div>
+    <form class="own" onSubmit={(e) => { e.preventDefault(); act({ t: 'stake', text: own }) }}><input value={own} maxLength={40} onInput={(e) => set(e.target.value)} placeholder="Or type it" aria-label="Loser has to" /><Btn type="submit" k="small" disabled={!own.trim()}>Set it</Btn></form></fieldset>
+}
+
+// In one place, one phone has something to read and every other phone says to look at them.
+export function Read({ v, me, name, act }) {
+  const fresh = (v.fresh || []).filter((x) => x !== v.reader)
+  useEffect(() => { knowsRules(true) }, [])
+  if (v.reader === me) return <Spot k="table" top={<Big>{fresh.length ? W.read.fresh(fresh.map(name)) : W.read.big}</Big>} foot={<><Btn k="go wide" onClick={() => act({ t: 'read' })}>{W.read.done}</Btn><Btn k="wide quiet" onClick={() => act({ t: 'pass' })}>{W.read.pass}</Btn></>}><figure class="note loud">{W.reading.map((l) => <p>{l}</p>)}</figure></Spot>
+  return <Spot k="table" top={<><Big>{W.read.look(name(v.reader))}</Big><p class="lead">{fresh.includes(me) ? W.read.foryou : fresh.length ? W.read.rerun(fresh.map(name)) : W.read.small(name(v.reader))}</p></>}><div class="mid pop"><Raccoon mood="grin" /></div></Spot>
+}
+// Everybody somewhere else reads it to themselves.
+export const Intro = ({ done }) => <Spot k="table" top={<Big>{W.read.alone.big}</Big>} foot={<Btn k="go wide" onClick={done}>{W.read.alone.ok}</Btn>}><figure class="note loud">{W.reading.slice(0, -1).map((l) => <p>{l}</p>)}</figure></Spot>

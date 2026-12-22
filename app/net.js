@@ -5,8 +5,16 @@ const KEEP = 'nhf.games'
 const read = () => { try { return JSON.parse(localStorage.getItem(KEEP) || '{}') || {} } catch { return {} } }
 const write = (o) => { try { localStorage.setItem(KEEP, JSON.stringify(o)) } catch {} }
 export const games = () => Object.entries(read()).map(([code, g]) => ({ code, ...g })).sort((a, b) => b.at - a.at)
-export const remember = (code, g) => { const all = read(); all[code] = { ...all[code], ...g, at: Date.now() }; for (const k of Object.keys(all)) if (Date.now() - all[k].at > 60 * 864e5) delete all[k]; write(all) }
-export const forget = (code) => { const all = read(); delete all[code]; write(all) }
+export const remember = (code, g) => { const all = read(); all[code] = { ...all[code], ...g, at: Date.now() }; for (const k of Object.keys(all)) if (Date.now() - all[k].at > 60 * 864e5) { delete all[k]; try { localStorage.removeItem(SEEN + k) } catch {} } write(all) }
+export const forget = (code) => { const all = read(); delete all[code]; write(all); try { localStorage.removeItem(SEEN + code) } catch {} }
+
+// What this phone has already shown you, so nothing plays twice and nothing gets missed.
+const SEEN = 'nhf.seen.', READ = 'nhf.read'
+let told = false
+export function seenIn(conn, who) { if (conn.pretend) return ((conn.mem ||= {})[who] ||= {}); try { return JSON.parse(localStorage.getItem(SEEN + conn.code) || '{}') || {} } catch { return {} } }
+export function keepSeen(conn, who, o) { if (conn.pretend) return void (conn.mem[who] = o); try { localStorage.setItem(SEEN + conn.code, JSON.stringify(o)) } catch {} }
+// somebody's read you the rules, or you've read them yourself
+export function knowsRules(yes) { if (yes) { told = true; try { localStorage.setItem(READ, '1') } catch {} } try { return told || localStorage.getItem(READ) === '1' } catch { return told } }
 export const keyFor = (code) => read()[code]?.key || null
 
 export async function call(path, body, key) {
@@ -25,6 +33,7 @@ export function connect(code, key) {
   // The room sends what's changed since last time. A tap's own answer is a whole view, and counts only if it's newer.
   const got = (m) => {
     if (m.no) return stop(m.no)
+    if ('over' in m) { state.over = m.over; return say() }
     if (m.waiting) { state.waiting = m.waiting; state.status = 'on'; return say() }
     if (!m.view) return
     if (m.all) state.mail = m.mail || []
@@ -32,6 +41,7 @@ export function connect(code, key) {
     if (m.full || m.rev > rev) {
       const view = m.full || m.whole ? m.view : { ...state.view, ...m.view }
       for (const k of m.gone || []) delete view[k]
+      if (view.stage !== 'knife') state.over = null
       rev = m.rev; state.view = view; state.offset = view.now - Date.now()
     }
     state.waiting = null; state.status = 'on'; say()
@@ -58,6 +68,7 @@ export function connect(code, key) {
   open()
   return {
     code,
+    hover(id) { try { ws?.readyState === 1 && ws.send(JSON.stringify({ over: id })) } catch {} },
     sub(f) { subs.add(f); f({ ...state }); return () => subs.delete(f) },
     async act(a) {
       const id = Math.random().toString(36).slice(2, 12)

@@ -139,6 +139,13 @@ export class Room extends DurableObject {
       ws.serializeAttachment({ sid: a.sid, ...me, here: m.here !== false, on: true })
       this.tellAll(ws); return this.send(ws, this.env2(), { game: m.game, alive: m.alive, m: Number(m.m) })
     }
+    if ('over' in m) {
+      const r = this.room, t = Date.now()
+      if (!a.on || !a.seat || r?.stage !== 'knife' || G.now3(r).knife !== a.seat || t - (this.swung || 0) < 40) return
+      const over = G.options(r).includes(m.over) ? m.over : null
+      this.swung = t; for (const w of this.ctx.getWebSockets()) if (w !== ws && w.deserializeAttachment()?.seat) try { w.send(JSON.stringify({ over })) } catch {}
+      return
+    }
     if ('here' in m && a.on) { ws.serializeAttachment({ ...a, here: !!m.here }); this.tellAll() }
   }
   webSocketClose(ws) { this.left(ws) }
