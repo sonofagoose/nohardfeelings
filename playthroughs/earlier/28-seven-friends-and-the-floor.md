@@ -6,7 +6,7 @@ Theo’s living room, Fern late.
 
 **What it showed**
 
-- Everybody in the room could explain the Knife on the floor afterwards. It’s the first rule in any version that worked on everybody.
+- Seven of the eight could explain the Knife on the floor on the way out, and Dom had half of it. No rule in any version had ever done that.
 - At 8:05 PM Dom comes back from the dead: “OBJECTION. I died a hero and I’m in the wrong trash”.
 - Dom also wanted to know whose side the raccoon was on. Nobody could tell him.
 

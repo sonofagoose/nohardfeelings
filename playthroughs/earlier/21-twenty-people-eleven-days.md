@@ -6,7 +6,7 @@ The same twenty in a group chat.
 
 **What it showed**
 
-- Theo and Ren tie at the very end, and eighteen or nineteen of the twenty never understood how Ren won. Everybody sees what a tie does now, before it happens.
+- Theo and Ren tie at the very end, and eighteen of the twenty never understood how Ren won. Everybody sees what a tie does now, before it happens.
 - Fourteen of twenty said the worst part was being out and watching.
 
 *Every person here was played by a separate mind that only knew what that person would know. They’re made up, and so is the evening. [How these were played](../README.md).*

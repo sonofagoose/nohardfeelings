@@ -6,7 +6,7 @@ Theo’s living room, Fern late.
 
 **What it showed**
 
-- Seven of the ten asked who the raccoon was.
+- On the way out, eight of the ten said the raccoon was something they’d never understood. Dom: “How is a raccoon winning.”
 - The phone told people to say it to all three, so nobody could be blamed for lying. Priya, caught: “Point of order, I was told to say it to all three.” Now it only says you can.
 
 *Every person here was played by a separate mind that only knew what that person would know. They’re made up, and so is the evening. [How these were played](../README.md).*

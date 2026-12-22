@@ -8,7 +8,7 @@ The same seven, the same night, the same luck. One rule different.
 
 - This is the game where it turned into itself. At 7:54 PM Theo, dead, shows everybody that Priya promised two people and voted for a third. Dom: “PRIYA. You promised two people? In this house?”
 - They’re still throwing it at her at 8:12 PM.
-- Six of the seven understood it after one round, and nobody had read them any rules.
+- Nobody read them any rules, and they all played it. On the way out Theo and Ren had no questions. Wes had one: “Why dead people vote. And what the Knife is.” Wes had been holding the Knife.
 - At 8:14 PM Wes gets the Knife from two people who wanted to punish him. They thought a vote was a bad thing.
 
 *Every person here was played by a separate mind that only knew what that person would know. They’re made up, and so is the evening. [How these were played](../README.md).*

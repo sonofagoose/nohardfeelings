@@ -1,0 +1,182 @@
+# What changed and why
+
+The rules, the words and the screens, and the moment each one came from. The numbers are [the forty-one games](README.md#the-forty-one), and I’ve put the time in so you can go and read what happened around it. The titles are the five stories.
+
+Some of it didn’t come from a moment at all. Those parts say so, and [they’re all together near the end](#nobody-made-me-do-these).
+
+## A round
+
+**A raccoon picks the three names.** A person used to. In [01](earlier/01-seven-friends-the-old-rules.md) at 8:06 PM it was Wes, who was already out: “Wait, I’m picking? Uh, sure. Those three.” Nobody wants that job. So it’s luck, and luck’s got a face.
+
+**You save one of them, and you can tell all three it’s them.** This is the whole game, and it turned up in [06](earlier/06-seven-friends-promises.md) at 7:55 PM. You could promise as many people as you liked and only keep one of those promises. Theo got cut, and showed everybody that Priya had promised two people and picked a third. Dom: “PRIYA. You promised two people? In this house? In front of the sliders?” They were still throwing it at her at 8:12.
+
+**Whoever has the Knife can only cut one of the other two.** When you could cut anybody, people cut whoever they knew least. Gloria, on day 6 of [04](earlier/04-twenty-people-two-weeks-the-old-rules.md): “Odell honey I am sorry, I hardly know you so it has to be you. Come Sunday I am making a roast. Love Mom” On day 14 he was still thinking about it. Now it’s always somebody who was up there with you, and you’ve been promising each other things the whole time.
+
+**“I can’t. Give it to the raccoon.”** Kelsey asked for this in [01](earlier/01-seven-friends-the-old-rules.md) at 7:51 PM, before anybody had played anything: “If you get the Knife, do you have to cut somebody? Or can you just... not?” In [17](earlier/17-four-outside-a-restaurant-again.md) she got it twice and hated it both times. “I brought Mina, I can’t... no hard feelings? Sorry. I hate this.” So now you can hand it over. The first person who ever did was Kelsey, in [25](earlier/25-four-and-the-floor.md), and the raccoon cut Mina. Three minutes later she did it again, and he cut her. That’s why it says “Could be you.”
+
+**Nobody can hold it up.** In [04](earlier/04-twenty-people-two-weeks-the-old-rules.md), Lorna, Wes, Tasha and Dom all had the Knife and never used it. Now if you don’t save anybody, the count happens without you, and if you don’t use the Knife, the raccoon does.
+
+**Once your name’s been out, it stays out until the trash is empty.** The raccoon pulled Ren three rounds in a row in [It’s fine](stories/seven-its-fine.md), and Wes’s name hadn’t come out once. “I’m not upset. I’m counting.”
+
+## The Knife on the floor
+
+**Grab it or leave it.** When two people tied, they each used to say “mine” or “yours,” and if everybody said “yours” they went again. At 10:26 AM in [12](earlier/12-five-in-a-van.md), Fern and Ty said “yours” three times running, because he’s sweet and she’d promised him flowers forever. At 8:29 PM in [14](earlier/14-nine-friends.md), Caleb, Wes and Kelsey did the same thing, and Wes only wanted it to be over so he could look at the score. Now you get one go, and leaving it does something: you’re both safe, and the third one’s cut.
+
+**You see all three things that could happen before you tap.** Theo and Ren tied at the very end of [21](earlier/21-twenty-people-eleven-days.md), after eleven days, and eighteen of the twenty never understood how Ren won. Then Priya, the day after [30](earlier/30-twenty-people-thirteen-days.md): “nobody ever explained what happens on a tie.” So it’s on the screen, and the first time it happens somebody dead reads it out loud to everybody.
+
+**Every game ends on it.** That was an accident. The dead used to pick who won, and in [40](earlier/40-seven-friends-and-a-raccoon-with-a-job.md) they tied, so the Knife ended up on the floor between Theo and Tasha with everybody else standing round them. Theo, at 8:21 PM: “okay okay okay. Tash. I’m leaving it. No wait, I promise, I’m leaving it, leave it with me.” He grabbed it. All seven of them could tell me how the floor works on the way out. The next game, [41](earlier/41-a-birthday-dinner-again.md), ended the old way, and hardly anybody followed it. So the old way’s gone.
+
+**You can both win.** Theo and Ren lost to a raccoon twice in [23](earlier/23-two-people-and-the-floor.md), because leaving it never got anybody anything. Theo’s worst bit: “Nobody scoring at all. Felt a bit dumb ending on the raccoon.” So now if you both leave it that’s a point each, and at the end of a big game it means you both win. There was a TV show that ended this way, and [about half of them left it](what-real-people-do.md#in-a-room).
+
+**If you both grab it, the dead win.** It used to be the raccoon, all by himself. Dom, on the way out of [29](earlier/29-nine-friends-and-the-floor.md): “How is a raccoon winning.” Now there’s a room full of dead people with a very good reason to get you both to grab it.
+
+## Being dead
+
+**Dead is good.** It wasn’t. Four of the seven in [01](earlier/01-seven-friends-the-old-rules.md) said the worst part of the night was being out. Dom: “Being dead and just sitting there with a clementine.” In [30](earlier/30-twenty-people-thirteen-days.md) it was thirteen of the twenty. Tasha: “Being out on day one and just watching for twelve days.” So every version since the first has given the dead something else to do.
+
+**They know what everybody really did, and they get to prove one thing.** Nobody got caught lying in [01](earlier/01-seven-friends-the-old-rules.md), because nobody could prove it. In [06](earlier/06-seven-friends-promises.md) at 7:55 PM, Theo could, and Dom was delighted: “Theo, buddy, you’ve been dead nine seconds and you’re already snitching. I’m so proud.” It has to be something nobody’s shown yet, because in that same game at 8:12 Ren was still holding up round one.
+
+**It can be your own save.** Priya, in [It’s fine](stories/seven-its-fine.md): “I literally saved you!” She had. Nobody believed her, and the game wouldn’t let her prove it. Now it does, and if it was for the person who cut you, it’s second on the list so you don’t miss it.
+
+**They don’t have to say the worst thing they’ve found.** Opal found it in [The card table](stories/four-the-card-table.md) and put it at the bottom of the pile. Grady had one in [No, you go ahead](stories/twelve-no-you-go-ahead.md) that would’ve been the gasp of the night. There’s always another one on the list, and there’s always “Say nothing. Spooky.”
+
+**They save somebody every round, and nobody waits for them.** They’ve had that since [05](earlier/05-seven-friends-hands-up.md). The part about not waiting is from [It’s fine](stories/seven-its-fine.md). “You can go watch your game,” Kelsey tells Wes, right after she’s cut him, and he does. If a dead person doesn’t save anybody, the count goes ahead.
+
+**They pick who’s up.** Saving wasn’t enough to do. Ren, after [30](earlier/30-twenty-people-thirteen-days.md): “After day 7, just saving one name at 8pm while everyone else mattered.”
+
+**The raccoon works for them.** Dom wanted to know, on the way out of [28](earlier/28-seven-friends-and-the-floor.md): “The raccoon. Whose side is that guy on.” Nobody could tell him. In [29](earlier/29-nine-friends-and-the-floor.md), eight of the ten said they’d never understood the raccoon. So now he’s got a boss. Mateo, who’s thirteen, at 3:17 PM in [37](earlier/37-three-kids-and-his-raccoon.md): “bro the raccoon works for me now”. Lupe, at a quarter past four in the morning in [39](earlier/39-a-bakery-with-staff.md): “I’m dead and I got staff.”
+
+**He gets the wrong trash, once.** Fourteen of the twenty in [21](earlier/21-twenty-people-eleven-days.md) said the worst part was being out and watching, so one of the dead gets to come back. Dom found out he was one of the three in [28](earlier/28-seven-friends-and-the-floor.md), at 8:05 PM: “OBJECTION. I died a hero and I’m in the wrong trash.” Whoever hasn’t been in it goes first, because in [You know I got you](stories/twenty-you-know-i-got-you.md) it was Greg twice in a row.
+
+**The first one dead picks the spot.** Dom, in [14](earlier/14-nine-friends.md) at 8:31 PM: “Kelsey! Welcome to being dead. We have chips.”
+
+## Just two of you
+
+**It’s the same game as everybody else’s.** It used to be a different one, with numbers on cards. Ren, after [02](earlier/02-two-people-the-old-rules.md): “I beat Theo at a number game and he got defensive about it.” So now you start at the end.
+
+**The loser has to do something.** Imani, in [08](earlier/08-two-people-and-the-ice-cream.md), at 8:30 PM: “I’ll play your game if there’s ice cream in my hand first.” It stays on the screen the whole time, because in [The dishes](stories/two-the-dishes.md) the dishes didn’t come up until it was all over.
+
+**The raccoon’s on the scoreboard.** Callum and Yuki spent most of [31](earlier/31-two-people-at-gate-14.md) losing to him at an airport. Callum, at 1:22 PM: “right. that’s shocking behavior. we’re feeding that raccoon”. The phone was showing nothing to nothing.
+
+**The two buttons look the same, and they move.** “Grab it” used to be red and always on the left, and in [The dishes](stories/two-the-dishes.md) they’re sitting across a kitchen table from each other. You could see which way a thumb went.
+
+## The words
+
+**You “save” people.** You used to “vote for” them, and everybody kept getting hurt by whoever had helped them. Mina, in [11](earlier/11-four-outside-a-restaurant.md) at 6:47 PM, finding out that Tasha had voted for her: “Oh. Okay, noted, Tasha.” That vote’s the only reason Mina was still in it. Ray, in [13](earlier/13-five-after-lunch.md) at 3:13 PM: “Hollis. You voted for me? That’s not very nice.” [Real people do it too](what-real-people-do.md#in-a-room). They’ll forgive a lie before they’ll forgive a vote.
+
+Then it was “give somebody the Knife.” Mina again, on the way out of [20](earlier/20-nine-friends-again.md): “Something you give someone that’s bad for them, I think. I gave it to Tasha after saying I got you.” So in [22](earlier/22-which-word-means-help.md) I showed sixteen people both ways of saying it. “Alex tried to give you the Knife” got four of them to think Alex was on their side. “Alex tried to save you” got all sixteen.
+
+**“I got you” gets explained.** Amara, in [34](earlier/34-five-at-four-in-the-morning.md), at five past four in the morning: “Sorry, what is ‘I got you’? Got me... like catch?” It’s in the part that gets read out loud now.
+
+**It says you can lie. It never says you should.** Priya got caught in [29](earlier/29-nine-friends-and-the-floor.md) at 9:05 PM: “Point of order, I was told to say it to all three. Mean it once. That was the rule.” She was right. The phone had told everybody to, so nobody could be blamed for it, and that’s no fun.
+
+**The big words are enough.** What Theo never understood in [20](earlier/20-nine-friends-again.md): “What all the small writing was.” Mateo, in [37](earlier/37-three-kids-and-his-raccoon.md) at 3:14 PM: “wait what did I press”. Every screen has one big line, and if that’s all you read, you know what to do. Wes gets through all of [It’s fine](stories/seven-its-fine.md) like that.
+
+**So how you get the Knife is in the big words too.** This is the newest one. There’ve been sixteen games with three or more people since it’s been called saving, and on the way out I asked everybody what the Knife does and how you get it. That’s 112 people. Eleven of them knew it had something to do with being saved, and only Priya, after thirteen days of [30](earlier/30-twenty-people-thirteen-days.md), had all of it: “Whoever gets saved the most gets the Knife and cuts one of the other two.” It had been on all their phones the whole time, in the small words. Now every count ends with it. “Nell got the most saves, so Nell gets the Knife.”
+
+**“You win.”** Amara won [34](earlier/34-five-at-four-in-the-morning.md) and didn’t know: “Me? ...I win? Is it allowed?”
+
+**Nobody’s the biggest liar by accident.** Mina, on the way out of [25](earlier/25-four-and-the-floor.md), with everybody’s phone saying it was her: “Biggest liar? Oh no. I’m so sorry, I thought that’s just what you say!” You’ve got to break three now.
+
+**The last screen knows who was nice to you.** Kelsey saved Tasha every single time in [It’s fine](stories/seven-its-fine.md), and Tasha cut her, and she’d never have brought it up. In [No, you go ahead](stories/twelve-no-you-go-ahead.md), four people did it for Izzy. If somebody never once let you down, it says so, and it starts with the ones who got cut for it.
+
+**You always come first.** At the end of [You know I got you](stories/twenty-you-know-i-got-you.md) Hollis’s phone said “Ray and you both win.” Nobody talks like that.
+
+## Everybody in one room
+
+This got its own going over. For every screen I asked one thing. If you’re all standing in the same kitchen, does this make you look at each other, or at your phone?
+
+**One person reads it out loud, and everybody else’s phone says “Look at Theo.”** Tasha, in [38](earlier/38-four-and-a-kind-raccoon.md) at 6:40 PM: “we’re not just standing here staring at our phones.” It’s seven lines, and they’re all you need for round one.
+
+**There’s nothing you can only hear.** Tova’s deaf. She couldn’t get into [41](earlier/41-a-birthday-dinner-again.md) at first, because the code got said out loud. “Wait, what’s the code? Say it to my face.” So once you’re in, your phone shows the way in too, with a big square for somebody else’s camera. And whatever’s being read out loud is on your phone if you want it. In [No, you go ahead](stories/twelve-no-you-go-ahead.md) she’s finished the rules before Marcus has.
+
+**The code’s two silly words.** Bernie, in a loud restaurant, in [35](earlier/35-a-birthday-dinner.md): “What was it, Marcus, knot? Like a knot?” You can yell SOUP TAXI across a room and nobody asks you to spell it.
+
+**Your phone hands you something to say, and you say it to their face.** Tasha, in [17](earlier/17-four-outside-a-restaurant-again.md) at 6:47 PM: “Oh, no hard feelings? Caleb. Look at me when you say that.” The phones used to want you to type. Now they only do that if you’re not in the room.
+
+**They get ten seconds to beg, and the Knife can’t move until it’s over.** In [05](earlier/05-seven-friends-hands-up.md) at 8:00 PM it was up to Wes: “Uh, sorry. Kelsey, I guess? You said it was fine.” That’s all of it. He tapped it and went back to the score.
+
+**If you get caught, your phone’s got an excuse for you.** Tasha, in [14](earlier/14-nine-friends.md) at 8:54 PM: “Okay, but ask me WHY I lied.” [Real people freeze](what-real-people-do.md#in-a-room) when somebody asks them that. And it says what just happened in plain words, because of what Mina was keeping to herself at 8:31 in the same game: “I don’t know why the Caleb vote matters and I’m scared to ask.”
+
+**“We’re not done yelling.”** The next three names used to land in the middle of it, and the yelling’s the game. That’s [It’s fine](stories/seven-its-fine.md).
+
+**One more minute, if most of you were busy talking.** In round nine of [No, you go ahead](stories/twelve-no-you-go-ahead.md), five people never got round to saving anybody. Now a phone that’s holding things up knocks out loud first, and if it’s most of you the raccoon sighs and waits.
+
+**“Hide your phone.”** Dash, at 6:50 PM in [35](earlier/35-a-birthday-dinner.md): “I’m peeking at Rosa’s and Winnie’s phones while they join.” In [41](earlier/41-a-birthday-dinner-again.md) he does it again. So who you saved hides itself, and you hold a button down to see it. Every phone puts the names in its own order as well, because in [No, you go ahead](stories/twelve-no-you-go-ahead.md) he was watching Rosa’s thumb.
+
+**“Wave, so they know who you are.”** Wes, in [29](earlier/29-nine-friends-and-the-floor.md) at 8:39 PM: “wait, who’s that again? Tasha?” There were nine of them. It says it when there’s eight or more.
+
+**You can play on a friend’s phone.** Ty, in [12](earlier/12-five-in-a-van.md) at 10:38 AM: “wait my phone died. what’d Dom do? can somebody lemme see”. Devon’s died in the middle of [36](earlier/36-twelve-at-a-cabin.md), and Nell handed over hers: “Devon, here, use mine. ...No, that’s the work one. Here.” Two other people have to say it’s really you, because of everything else on this page.
+
+**You can play with no phone in your hand.** Sam drove the whole way in [03](earlier/03-four-in-a-van-the-old-rules.md), [12](earlier/12-five-in-a-van.md), [18](earlier/18-five-in-a-van-again.md) and [26](earlier/26-five-in-a-van-one-more-time.md). “I’m driving, so read it to me.” Stan did all of [34](earlier/34-five-at-four-in-the-morning.md) by talking. Somebody taps it for you, and you find out if you can trust them.
+
+## For days
+
+**What gets people to open it again is somebody they know.** On day 3 of [04](earlier/04-twenty-people-two-weeks-the-old-rules.md) I asked what it’d take. Caleb: “Kels texting me, or somebody saying my name in there.” Three days later, Gloria: “One of my kids writing me, or it buzzing with my name.” So the messages are in the game, and when your phone taps you it says who and what.
+
+**“If you get it, who are you cutting?”** Priya typed that out in [21](earlier/21-twenty-people-eleven-days.md) on day 3, and Simone did on day 9. Ren in [30](earlier/30-twenty-people-thirteen-days.md), on day 2: “sixteen. cute. who are you cutting”. So it’s a button. So’s the answer, and that one’s Ren’s too, from [14](earlier/14-nine-friends.md) at 8:14 PM: “vote Dom. I won’t cut you.”
+
+**What you know about somebody.** Tasha, after [29](earlier/29-nine-friends-and-the-floor.md): “Ren, lemme see yours. I need to see who said what about my haircut.” Tap anybody’s name, and there’s everything they’ve told you, and what they really did once somebody’s shown it.
+
+**“While you were gone.”** Fern got to [01](earlier/01-seven-friends-the-old-rules.md) an hour late, and at the end she was still asking: “was I alive this whole time”. In [28](earlier/28-seven-friends-and-the-floor.md), at 8:05 PM: “why am I dead? I literally just got here”. So if you’ve been away, the first thing you get is what you missed, in order, and it’s short.
+
+**Three names at eight at night, the count at noon.** [Evenings are when people look at their phones](what-real-people-do.md#for-days), and by noon most people are at lunch. At 2 PM on day 3 of [30](earlier/30-twenty-people-thirteen-days.md) Nadia’s “Asleep, eye mask on, phone on Do Not Disturb.” So nothing runs out in the middle of an afternoon any more. In [You know I got you](stories/twenty-you-know-i-got-you.md) the floor did, while she was asleep with somebody’s life in her hands, and now that’s good until five.
+
+**It asks to tap you once you’ve saved somebody.** Twenty-nine of the forty people who got invited to [21](earlier/21-twenty-people-eleven-days.md) and [30](earlier/30-twenty-people-thirteen-days.md) said yes before anything had even happened. [Real ones say yes about one time in five](what-real-people-do.md#for-days). So it waits until there’s something you’d be sorry to miss.
+
+**Somebody can always wander off.** Fern has the Knife in [You know I got you](stories/twenty-you-know-i-got-you.md) and sleeps right through it, and nothing stops. The raccoon does it, and she reads about it at one in the morning.
+
+**A few that only turned up at two weeks,** all from [You know I got you](stories/twenty-you-know-i-got-you.md). The dead’s pick sticks even if somebody wanders off first. The trash doesn’t fill up again just because somebody came back from the dead, because Dom went ten rounds without coming up. And on the last night the game asks each person if they’re in the room, because Ray cut Nadia for not being there.
+
+## Real life
+
+**Late means you’re dead, unless nobody’s been counted yet.** That’s Fern in [28](earlier/28-seven-friends-and-the-floor.md) again. Everybody else had been at it for a while, so she starts out dead, and dead’s a good way to start.
+
+**You can leave.** Tasha, in [14](earlier/14-nine-friends.md) at 8:55 PM: “I leave at ten to ten.” You’re dead, in a nice way, and nobody has to do it to you.
+
+**“Hold on, everybody.”** Hector plays every minute of [34](earlier/34-five-at-four-in-the-morning.md) with one ear on the oven.
+
+**If you go quiet for two counts you’re dead, and you can walk back in.** [Real people go quiet](what-real-people-do.md#for-days), in every long game I could find.
+
+## On paper
+
+All of it’s from [The card table](stories/four-the-card-table.md). Dots, because Opal knows Walt’s handwriting. Counting the slips first, because of “Did I do mine already?” If nobody can tell what your hand’s doing, it’s a fist. And the table’s fine, because nobody there was getting a spoon off the floor.
+
+## What’s gone
+
+- **Playing as numbers.** In [03](earlier/03-four-in-a-van-the-old-rules.md) everybody had two each, so half the time nobody knew which friend had just been cut.
+- **Favors.** Seven people were dealt one in [01](earlier/01-seven-friends-the-old-rules.md), and in more than an hour nobody gave one to anybody. Ren, at 7:51 PM: “Say that again, slower. The favor thing. I can’t use mine, so I give it to somebody?”
+- **Pinky promises.** Dom, while Theo was still explaining it all: “And what’s a Pinky. Do I have to give Ren my actual finger?” Everybody got one. Now a promise costs nothing, and you can make as many as you’ve got the face for.
+- **The Shield.** Being saved does the same job, and it’s one thing to explain in place of two.
+- **Somebody in charge.** Theo spent the first five minutes of [01](earlier/01-seven-friends-the-old-rules.md) reading out rules, and then took questions.
+- **Putting your hand up to say who you voted for.** That was [05](earlier/05-seven-friends-hands-up.md). Hardly anybody lied, and when they did it didn’t matter.
+- **Notes with no name on them.** In thirteen days of [30](earlier/30-twenty-people-thirteen-days.md), one person used them.
+- **The dead picking the winner.** That’s the ending nobody followed in [41](earlier/41-a-birthday-dinner-again.md).
+
+## Nobody made me do these
+
+They came from thinking about it. If real people trip over one of them, it should go.
+
+- **The sound comes out of the phone it’s about,** so everybody looks up at the right person. When your name comes out of the trash, yours pops.
+- **You can watch the Knife.** While somebody’s deciding, everybody’s phone shows whose name it’s over.
+- **It never counts in the first forty-five seconds,** however fast you all tap. And once the last person’s in, there’s ten more, so somebody can panic.
+- **You can prove it, and it proves nothing.** If somebody wants to see, save them right in front of them. Then change it.
+- **“Look at Wes. Say it.”** Everybody says “No hard feelings” at the start, whoever’s holding the Knife says it every time, and everybody says it at the end.
+- **The kitchen.** There’s a raccoon, so there’s a trash can. There’s a trash can, so it’s a kitchen, and it’s late. You’re at the table when you’re safe, you’re inside the trash when you’re dead, and everybody’s got their own magnet for the fridge.
+- **It only asks if you’re all in one place when there’s nine or more of you.** Eight people are in a kitchen. Twenty could be anywhere.
+- **The dead can’t pick the same person twice running.** They’d do it, too.
+- **Practice with pretend people.** So you can see what it is before you’ve talked anybody into it.
+- **One tip a round,** for the three rounds after the first one. Never two.
+- **Strangers.** The old codes were short enough to guess. There’s about seven thousand of these, so forty wrong guesses gets you told to wait ten minutes, and once a game’s going somebody inside has to let you in.
+- **How long it says it’ll take.** That’s a guess.
+
+## What I’d watch for
+
+When somebody real finally plays it:
+
+1. After round one, ask one of them how you get the Knife.
+2. Watch the ten seconds. It could be too short to beg in, or a long time to stand there.
+3. Look for the moment when everybody’s looking down. Whatever screen that is, it’s wrong.
+4. Write down when it started and when it finished.
+
+Then change it, and put the reason here.
