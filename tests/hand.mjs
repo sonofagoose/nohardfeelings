@@ -42,8 +42,8 @@ function next() {
 for (const p of game.rounds) {
   if (S.room.stage === 'over') break
   const sleep = new Set(p.asleep || []), awake = (n) => !sleep.has(n)
-  // favors, each at the moment its person would do it: when the names come out, once everybody's saved, with the Knife out, on the floor, or after
-  const favors = (when) => { for (const f of (p.favors || []).filter((x) => x.at === when && !x.done)) { f.done = 1; const k = S.room.seats.find((s) => s.name === f.by)?.favor?.k; later(2 * SEC); if (!act(f.by, { t: 'favor', to: f.to ? ID(f.to) : undefined })) continue; say(`${at()}  FAVOR: ${W.favor.did(k, f.by, f.to || nm(r().tie?.dropped) || '?', r().aside ? nm(r().aside.with) : null)}`); stop('favor ' + f.by); if (k === 'light') { later(4 * SEC); const n = p.shine?.[f.to] || S.room.rounds.filter((x) => x.counted).pop().n; act(f.to, { t: 'shine', n }); say(`   ${f.to} looks at round ${n}`); stop('shine ' + f.to) } } }
+  // favors, each at the moment its person would do it: when the names come out, in the middle of the talking, once everybody's saved, with the Knife out, on the floor, or after
+  const favors = (when) => { for (const f of (p.favors || []).filter((x) => x.at === when && !x.done)) { f.done = 1; const k = S.room.seats.find((s) => s.name === f.by)?.favor?.k; later(2 * SEC); if (!act(f.by, { t: 'favor', to: f.to ? ID(f.to) : undefined })) continue; say(`${at()}  FAVOR: ${W.favor.did(k, f.by, f.to || nm(r().tie?.dropped) || '?', k === 'pantry' && r().aside ? nm(r().aside.with) : null)}`); stop('favor ' + f.by); if (k === 'light') { later(4 * SEC); const n = p.shine?.[f.to] || S.room.rounds.filter((x) => x.counted).pop().n; act(f.to, { t: 'shine', n }); say(`   ${f.to} looks at round ${n}`); stop('shine ' + f.to) } } }
   // who's actually in the room tonight
   if (p.here) for (const x of S.room.seats) act(x.name, { t: 'far', v: !p.here.includes(x.name) })
   for (const n of p.bye || []) { act(n, { t: 'bye' }); say(`${at()}  ${n} has to go`) }
@@ -54,7 +54,7 @@ for (const p of game.rounds) {
     // "I won't cut you" can go in writing. Who they'd cut, they say out loud, so there's nothing to tap.
     for (const [n, d] of Object.entries(p.deal || {})) for (const [to, cut] of Object.entries(d)) { if (cut) continue; later(500); act(n, { t: 'deal', to: ID(to), text: W.deal.spare }) }
     if (!x.times) later(ends)
-    stop('talk')
+    stop('talk'); favors('talk')
     for (const s of S.room.seats) { if (!awake(s.name) || s.left) continue; const n = s.name, want = first(p.save?.[n] ?? game.like?.[n] ?? [], up.filter((y) => y !== s.id)) || nm(up.filter((y) => y !== s.id)[Math.floor(rnd() * up.filter((y) => y !== s.id).length)]); act(n, { t: 'save', who: ID(want) }) }
     const say1 = Object.entries(x.told).filter(([, l]) => l.length).map(([a, l]) => `${nm(a)} to ${names(l)}`).join('; '), say2 = Object.entries(x.deals).map(([a, d]) => `${nm(a)} to ${names(Object.keys(d))}`).join('; ')
     if (say1) say(`   “I got you”: ${say1}`); if (say2) say(`   “I won’t cut you”: ${say2}`)

@@ -4,10 +4,13 @@ A game for 2 to 20 people who think they know each other.
 
 Three names come out of the trash. Everybody secretly saves one of them, and tells them all “I got you.” Whoever gets the most saves gets the Knife, and has to cut one of the other two. It’s polite to say “No hard feelings.”
 
+Everybody’s got one favor to do, and you can’t do yourself a favor. So whatever you need, you’re going to have to get it out of somebody else.
+
 You play it in one room. Your phones keep the secrets and the time, and the rest is you talking. Or play it with pen and paper, and a spoon.
 
-- **[The rules](RULEBOOK.md).** Seven lines to tell everybody, and then everything else.
-- **[The games it came from](playthroughs/README.md).** Five of them written out like stories, who was playing, and where every rule, word and screen came from. They’re all made-up people. Nobody real has played it yet.
+- **[The rules](RULEBOOK.md).** Eight lines to tell everybody, and then everything else.
+- **[The games it came from](playthroughs/README.md).** Written out like stories, with who was playing, and where every rule, word and screen came from. They’re all made-up people. Nobody real has played it yet.
+- **[What I got wrong](playthroughs/what-i-got-wrong.md).** I took the favors out, and I had the phones doing people’s talking. They’re back, and they’ve stopped.
 
 ## Running it
 

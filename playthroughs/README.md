@@ -4,22 +4,34 @@
 
 ## Start here
 
-Five games on the rules as they are now, written as stories. Everything it says was on somebody’s phone really is what the phones say.
+Three games on the rules as they are now, written as stories. Everything it says was on somebody’s phone really is what the phones say.
 
 | | |
 | --- | --- |
 | [The dishes](stories/two-the-dishes.md) | Two people. Seven minutes in a kitchen, and somebody has to do the dishes. |
-| [The card table](stories/four-the-card-table.md) | Four people and no phones. A sun room, a cup and a spoon. |
-| [It’s fine](stories/seven-its-fine.md) | Seven friends on a Friday. If you only read one, read this one. |
-| [No, you go ahead](stories/twelve-no-you-go-ahead.md) | Twelve people in a cabin, and two of them have something they haven’t told the others. |
-| [You know I got you](stories/twenty-you-know-i-got-you.md) | Twenty people for two weeks, and what they’re doing at two o’clock on a Wednesday. |
+| [The card table](stories/four-the-card-table.md) | Four people and no phones. A sun room, a mug, a spoon and seven index cards. |
+| [I always save Ren](stories/seven-i-always-save-ren.md) | Seven friends on a Friday. If you only read one, read this one. |
 
 Then there’s:
 
+- **[What I got wrong](what-i-got-wrong.md).** I’d taken the favors out of the game, and I’d left the phones doing people’s talking. This is what I found when I went back through all of it.
 - **[What changed and why](what-changed-and-why.md).** The rules, the words and the screens, and the moment each one came from.
 - **[What real people do](what-real-people-do.md).** Real players and real numbers, with links. It’s the other half of this folder.
 - **[What this game is when it’s going well](what-this-game-is.md).** One page, written before anything else was.
 - **The people.** [The first twenty-four](cast/first-cast.md) were written before the first game. [The other twenty-eight](cast/fresh-cast.md) came later, so the rules would have to work on somebody they hadn’t been made for.
+
+### Before the favors came back
+
+Four games on the rules as they stood on December 22. There are no favors in them, whoever might get cut gets ten seconds, and the phones still had lines ready for people to say. A lot of the game comes from these, so they’re kept as they were.
+
+| | |
+| --- | --- |
+| [The card table, the first time](before-the-favors/four-the-card-table.md) | The same four people. Where the dots and the fist come from. |
+| [It’s fine](before-the-favors/seven-its-fine.md) | The same seven friends, on a different night. |
+| [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) | Twelve people in a cabin, and two of them have something they haven’t told the others. |
+| [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) | Twenty people for two weeks, and what they’re doing at two o’clock on a Wednesday. |
+
+**I haven’t played twelve or twenty people on the rules as they are now.** That’s the biggest hole in this folder.
 
 ## How they were played
 
@@ -33,7 +45,7 @@ So when somebody gets caught in one of these, they got caught. Nobody had planne
 
 They read like notes, because that’s what they are. There’s about 400,000 words, and nobody should read all of it. The top of each page says what it showed.
 
-### The last five
+### The stories
 
 I played everybody in the stories myself. Playing people as separate minds costs a lot, and forty-one was a lot of times to do it.
 
@@ -45,11 +57,14 @@ The rules changed in the middle of it once. Priya couldn’t prove she’d saved
 
 Then the phones changed. They’d been telling everybody who to look at and what to say, and when I read the stories back, the best things in them were people ignoring that. So [the phones don’t do it any more](what-changed-and-why.md#everybody-in-one-room), and I played them again that way: the three where everybody’s in one room, and the last night of the two weeks. The plans are the same, except that seven times somebody says “I got you” out loud who used to send it.
 
+Then the favors came back, and that changes who gets cut, so there was no playing the same plans again. I started the two-person, four-person and seven-person games over. Wes put an oven mitt on Priya in the third minute, and nothing after that was the same night.
+
 ## What none of this can tell you
 
 - **How long it takes.** The time you see before you press Start is my guess.
 - **Whether it’s funny.** I think so. I also wrote both sides.
 - **Whether twenty real people keep it up for two weeks.** Going by [real ones](what-real-people-do.md), five or six of them won’t.
+- **Whether a big game works with favors.** Twelve people in a cabin and twenty over two weeks were both played before the favors came back. In a game that runs for days, a favor might be the thing that makes somebody open it again. I don’t know, because I haven’t played it.
 - **Whether somebody new gets it.** This is the one I’d watch. On the way out of sixteen of those games I asked everybody what the Knife does and how you get it. That’s 112 people. Eleven of them knew it had something to do with being saved, and one of them had all of it. The rule had been on their phones the whole time, in the small words. Now somebody tells everybody before you start, and every count ends with it in the big ones. I haven’t tried that on separate minds, so I don’t know that it worked.
 - **What it’s like with the sound on, in a room.** Nobody’s ever heard it.
 
@@ -119,7 +134,7 @@ He works for the dead now, and 40 ended so well by accident that it’s how ever
 
 ## Playing them again
 
-The plans for the last five are in [by-hand](by-hand). From the top of the repo, after `npm ci`:
+The plans for the stories are in [by-hand](by-hand). The ones from before the favors are in a folder inside it, and they still play, with nobody doing a favor. From the top of the repo, after `npm ci`:
 
 ```
 node tests/hand.mjs playthroughs/by-hand/seven.json

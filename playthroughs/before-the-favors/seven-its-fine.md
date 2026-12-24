@@ -1,5 +1,7 @@
 # It’s fine
 
+> **This is from before the favors came back.** It’s the same seven people as [I always save Ren](../stories/seven-i-always-save-ren.md), on the game as it stood on December 22: no favors, ten seconds to beg, and “I got you” on a button. The phones say different things now. It’s kept because a lot of the game still comes from it.
+
 *Seven friends. Theo and Ren’s living room, a Friday in January, 8:20 to 8:43 PM.*
 
 Theo runs a restaurant kitchen, so Fridays cost him. He traded away two Mondays to get this one, and he’s made enough food for a wedding.
@@ -532,4 +534,4 @@ It’s 8:43. The sitter’s good until 9:30. Somebody’s already pressed Again.
 - **“That’s how she looked at me.”** I didn’t change anything about that one. A lie you told in round five costs you the game in round seven, when you’re finally telling the truth.
 - It took 23 minutes, but that’s my guess at how long they’d talk. The games where everybody was played by a separate mind ran longer, so the rulebook still says about 40.
 
-*[I played all seven](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/seven.json).*
+*[I played all seven](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/before-the-favors/seven.json).*

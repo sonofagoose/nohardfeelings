@@ -1,5 +1,7 @@
 # No, you go ahead
 
+> **This is from before the favors came back, and I haven’t played these twelve again since.** There are no favors in it, whoever might get cut gets ten seconds, and “I got you” is still a button. [What changed, and why](../what-i-got-wrong.md).
+
 *Twelve people in a rented cabin on a lake, a Saturday in January, 8:10 to 9:14 PM.*
 
 There’s a schedule on the fridge. It says 6:30 SOUP, 7:15 DISHES (EVERYBODY), 8:00 GAME, and at the bottom, underlined, ROSA IS OFF THE CLOCK. It’s ten past eight. Marcus says they’re ten minutes behind and that’s fine.
@@ -764,4 +766,4 @@ This time she means it.
 - **Some of it was thin.** Rosa getting cut in round ten was over before anybody sat down, and most of the kitchen saved Izzy just to see what she’d do.
 - **It took 64 minutes and the phone said about an hour and three quarters.** Those times are my guess at how long twelve people talk. Somebody real has to play it before anybody knows which one’s right.
 
-*[I played all twelve](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/twelve.json).*
+*[I played all twelve](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/before-the-favors/twelve.json).*

@@ -19,7 +19,7 @@ export function tapFor(room, id, e, now) {
     wrong: () => W.push.wrong(r.up.includes(id), others(r.up)),
     hurry: () => (e.at === 'floor' ? W.push.hurryFloor(others(r.tie.who), when) : e.at === 'knife' ? W.push.hurryKnife(options(room).map(name), when) : W.push.hurry(when)),
     tie: () => (r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.third(r.tie.who.map(name))),
-    favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? name(r.aside.with) : null), W.favor.then(e.f, N(e.to))),
+    favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? (r.aside.with === e.by ? N(e.by, true) : N(r.aside.with)) : null), W.favor.then(e.f, N(e.to))),
     shine: () => W.push.shine(W.favor.light.saw(name(e.who), e.round)),
     last: () => W.push.last(r.tie.who.map(name), r.tie.who.includes(id) && others(r.tie.who)[0]),
     back: () => W.push.back(name(e.who), e.who === id),

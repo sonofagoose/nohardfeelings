@@ -84,7 +84,7 @@ await ctx.addInitScript(() => Object.defineProperty(Notification, 'permission', 
 await page.goto(link); await page.waitForSelector('.bar'); await saveOne(page); await shot('a-tapme'); assert.match(await page.textContent('.tapme .btn'), /Tap me/)
 const ios = await browser.newContext({ viewport: { width: 390, height: 780 }, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' }); await ios.addInitScript(() => { delete window.PushManager })
 const ip = await ios.newPage(); ip.on('pageerror', (e) => bad.push(e.message)); await ip.goto(`${link}?me=${seats[4].key}`); await ip.waitForSelector('.bar'); await saveOne(ip); if (shots) await ip.screenshot({ path: join(shots, 'b-iphone.png') })
-await ip.getByRole('button', { name: 'Home Screen' }).click(); await ip.waitForSelector('.steps'); if (shots) { await ip.waitForTimeout(500); await ip.screenshot({ path: join(shots, 'c-steps.png') }) }
+await ip.getByRole('button', { name: 'Home Screen' }).click(); await ip.waitForSelector('.steps'); await ip.waitForFunction(() => location.search.includes('me=')); if (shots) { await ip.waitForTimeout(500); await ip.screenshot({ path: join(shots, 'c-steps.png') }) }
 assert.equal(ip.url(), `${link}?me=${seats[4].key}`); assert.match(await ip.evaluate(() => document.querySelector('link[rel=manifest]').href), /app\.webmanifest\?me=/)
-await ip.getByRole('button', { name: 'Close' }).click(); await ip.waitForTimeout(200); assert.equal(ip.url(), link); console.log('ok  the iPhone steps carry your seat along, and put the address back after')
+await ip.getByRole('button', { name: 'Close' }).click(); await ip.waitForFunction(() => !location.search); assert.equal(ip.url(), link); console.log('ok  the iPhone steps carry your seat along, and put the address back after')
 assert.deepEqual(bad, []); console.log('all good'); await done(0)

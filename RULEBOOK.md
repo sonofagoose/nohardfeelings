@@ -188,7 +188,7 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **Favors:** write the seven on cards, shuffle them, and deal one each, face up. To do one, say so and hand them the card. It stays in front of them until it’s done, and then it goes in the drawer.
 - **The flashlight:** they take one round’s slips out of the envelope, read them where nobody can see, and wrap them up again.
 - **The superglue:** they put their dots on a slip where everybody can see, right now, and it stays on the table until the count.
-- **A second magnet:** they fold in a second slip, just like the first.
+- **A second magnet:** they fold in a second slip, just like the first. So that round there’s one more slip than there are people.
 - **The pantry:** it doesn’t have to be a pantry. The hall will do.
 - **Notes:** a scrap of paper, folded. Whoever’s holding it can wave it around later.
 - **The Knife:** a spoon. Whoever’s got it is going to point it at people.

@@ -278,7 +278,8 @@ function toFloor(room, who, ctx, dropped) {
   r.tie = { who, third: !end && who.length === 2 ? r.up.find((x) => !who.includes(x)) : null, taps: {}, how: null, i: ++r.floors, dropped: dropped || null }
   room.stage = 'floor'
   room.opens = ctx.now + (r.kind === 'last' ? s.lastLock : s.lock) + (r.counted === ctx.now ? SHOW : 0)
-  room.due = r.times ? Math.max(ctx.now + 20 * MIN, r.times.floor) : ctx.now + (r.kind === 'last' ? s.last : s.floor); nudge(room, ctx)
+  // over days, a Knife somebody dropped stays down for at least an hour, so nobody loses it for being at work
+  room.due = r.times ? Math.max(ctx.now + (dropped ? HOUR : 20 * MIN), r.times.floor) : ctx.now + (r.kind === 'last' ? s.last : s.floor); nudge(room, ctx)
   if (!end) { if (!dropped) feed(room, ctx, 'tie', { who }); tell(room, 'tie', r.up, { who, dropped: dropped || null }) } else if (r.kind === 'last') tell(room, 'last', room.seats.filter((x) => !x.left).map((x) => x.id), { who })
   for (const id of who) if (seatOf(room, id).left) r.tie.taps[id] = 'leave'
 }

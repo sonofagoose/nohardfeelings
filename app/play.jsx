@@ -161,7 +161,7 @@ function Did({ e, g, done }) {
   const { N, name, v, me, rings } = g, a = v.round?.aside
   useEffect(() => { if (e.k === 'favor' && rings(e.who)) play(e.f === 'butter' ? 'drop' : 'favor'); if (e.to === me) buzz([40, 40, 120]); const t = setTimeout(done, 8000); return () => clearTimeout(t) }, [])
   const mine = e.f === 'pantry' && a && [a.who, a.with].includes(me)
-  const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? name(a.with) : null)
+  const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? (a.with === e.who ? N(e.who, true) : N(a.with)) : null)
   return <button type="button" class="favdid" role="status" onClick={done}><Favor k={e.k === 'shine' ? 'light' : e.f} /><span><b>{line}</b>{e.k === 'favor' && !mine && ' ' + W.favor.then(e.f, N(e.to))}</span></button>
 }
 // Two people are in the pantry. Everybody else waits.

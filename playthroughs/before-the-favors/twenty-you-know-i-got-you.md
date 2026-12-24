@@ -1,5 +1,7 @@
 # You know I got you
 
+> **This is from before the favors came back, and I haven’t played these twenty again since.** There are no favors in it, and the phones still have ready-made lines for people who aren’t in the room. [What changed, and why](../what-i-got-wrong.md).
+
 *Twenty people, all over the place, for two weeks in February. They’re only in one room for the last half hour.*
 
 Theo has Mondays off. It’s a quarter after seven and he’s at the kitchen table with a beer and a group chat with nineteen other people in it, and he’s typing.
@@ -817,4 +819,4 @@ It’s Bea. They’ve just unlocked the pouches.
 - **Kelsey’s phone had it the whole time.** What somebody really did, one line a round, started out as a way to look up who’d lied to you.
 - **A lot of it was flat.** Most of these people gave it less than a minute a day after the first few. Saturday the sixth got a paragraph and that’s about what it was worth. Ty was in it for four minutes out of two weeks. I can’t tell you if twenty real people would still be opening it on day six. [Plenty of real ones don’t](../what-real-people-do.md), in every long game I could find.
 
-*[I played all twenty](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/twenty.json).*
+*[I played all twenty](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/before-the-favors/twenty.json).*

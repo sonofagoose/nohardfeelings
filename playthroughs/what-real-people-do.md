@@ -10,7 +10,7 @@ Under each one is what’s in the game because of it.
 
 **A game that doesn’t tell you what’s going on loses you.** Some students played Avalon on a website with no instructions. “It made the experience confusing and everyone lost interest.” And “it took several rounds for everyone to understand when they were evil.” ([one of them](https://mechanicsofmagic.com/?p=15177))
 
-> Somebody tells everybody seven lines and you’re playing. Every other rule shows up on the screen when it’s happening to you, in the big words.
+> Somebody tells everybody eight lines and you’re playing. Every other rule shows up on the screen when it’s happening to you, in the big words.
 
 **One person who’d sooner be somewhere else can stop a small game.** About Coup: “A rogue, unwilling participant in Coup is like filling a petrol car with diesel – it’ll bring everything to a juddering stop.” ([a reviewer](https://www.meeplelikeus.co.uk/coup-2012/))
 
@@ -18,7 +18,7 @@ Under each one is what’s in the game because of it.
 
 **Some people hate lying, and being accused is worse.** “…having the group turn against me and all my friends and randos interrogating and accusing me… it’s like a special hell-dream come to life.” ([a comment](https://news.ycombinator.com/item?id=47693112)) And somebody who’s played Secret Hitler: “I voted no. Katrina immediately said, ‘Why are you voting no? That makes no sense,’ and I froze a bit trying to justify it.” ([a student](https://mechanicsofmagic.com/2026/04/07/jolie-critical-play-bluffing-secret-hitler/))
 
-> You don’t have to say one word to play this. You tap a name, and that’s your turn. Who you saved is a secret, so nobody alive can make you explain it. And if somebody dead tells on you and you’re standing there with your mouth open, there’s a button that says “Got nothing?” and it’s got a line you can borrow. It only turns up then, and nobody’s making you press it.
+> You don’t have to say one word to play this. You tap a name, and that’s your turn. Who you saved is a secret, so nobody alive can make you explain it. For a while, if somebody dead told on you, your phone had a line ready for you. I took that out. A room that’s just caught somebody doesn’t leave a silence that needs filling.
 
 **People hold a vote against you. They don’t hold a lie against you nearly as much.** This is the best thing I found. There was a TV show called Golden Balls where you could vote somebody off, and it ended with two people each secretly picking “split” or “steal.” Three economists went through all of it. “Contestants are less likely to cooperate if their opponent has tried to vote them off the show at an earlier stage of the game.” But they “do not appear to reciprocate against opponents who have lied earlier in the game.” ([the paper](https://repub.eur.nl/pub/31292/SplitorSteal_2012.pdf))
 
@@ -62,7 +62,7 @@ Under each one is what’s in the game because of it.
 
 **Whoever isn’t there gets it.** Crypto: The Game was Survivor on your phone, for ten days. “The easiest one was to target anyone who was away from their keyboard during the voting period. Because that was their bad.” ([a player](https://unchainedcrypto.com/day-6-of-crypto-the-game-brutally-exposes-the-problem-of-trust-in-a-digital-world/))
 
-> Ray does this to Nadia on [the last night](stories/twenty-you-know-i-got-you.md). It’s fair, and it’s a bit sad, so the game does what it can. Whoever isn’t in the room gets a button that sends the begging, and everybody gets longer.
+> Ray does this to Nadia on [the last night](before-the-favors/twenty-you-know-i-got-you.md). It’s fair, and it’s a bit sad, so the game does what it can. Whoever isn’t in the room gets a box to type in, and everybody gets longer.
 
 **Evenings are when they look.** Two weeks of 42 people’s phones: “Attentiveness was highest during the evening, that is, between 18:00 and 21:00.” ([counted](https://pielot.org/pubs/Dingler2015-MobileHCI-Attentiveness.pdf))
 

@@ -8,7 +8,7 @@ import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, clock
 import { table, maybe, dice, T0 } from './table.js'
 
 // ---------- one rule at a time ----------
-// everybody saves somebody, the last ten seconds run out, and whoever's up gets to beg
+// everybody saves somebody, the last ten seconds run out, and whoever's up gets their half a minute
 const saveAll = (t, how) => { for (const [who, x] of Object.entries(how)) t.act(who, { t: 'save', who: x }); if (t.room.stage === 'save') t.due(); if (t.room.stage === 'knife') t.later(SHOW + 30 * SEC) }
 function set3(t, up) { const r = G.now3(t.room); t.room.trash = G.living(t.room).filter((x) => !up.includes(x)); r.up = up } // put these three up
 
@@ -431,4 +431,13 @@ test('no favors once it\'s down to two, and none for the dead', () => {
   if (t.room.stage === 'floor') { t.later(SHOW + 16 * SEC); for (const id of G.now3(t.room).tie.who) t.act(id, { t: 'tap', v: 'leave' }) } else { t.later(SHOW + 30 * SEC); t.act(G.now3(t.room).knife, { t: 'cut', who: G.options(t.room)[0] }) }
   const gone = G.dead(t.room)[0], left = G.living(t.room); assert.throws(() => t.act(gone, { t: 'favor', to: left[0] }), /nofavor/)
   t.act(gone, { t: 'words', fact: 'none' }); t.later(40 * SEC); assert.equal(G.now3(t.room).kind, 'last'); assert.throws(() => t.act(left[0], { t: 'favor', to: left[1] }), /notnow/)
+})
+
+test('over days: a dropped Knife stays on the floor at least an hour, and the pantry is an hour with nobody else writing in', () => {
+  const t = table(12, { apart: true }); t.go(); const r = G.now3(t.room), [a, b, c] = r.up, rest = t.ids.filter((x) => !r.up.includes(x))
+  for (const id of t.ids) t.act(id, { t: 'save', who: id === a ? b : a }); while (t.room.stage === 'save') t.due()
+  assert.equal(t.room.stage, 'knife'); assert.equal(r.knife, a); assert.equal(G.paceOf(t.room, t.ctx.now), 'days')
+  hand(t, rest[0], 'pantry'); hand(t, rest[1], 'butter')
+  const now = t.ctx.now; t.act(rest[0], { t: 'favor', to: b }); assert.equal(r.aside.until, Math.min(t.room.due - MIN, now + HOUR)); assert.throws(() => t.act(a, { t: 'cut', who: c }), /beg/); assert.throws(() => t.act(c, { t: 'note', to: a, text: 'hey' }), /pantry/)
+  t.ctx.now = t.room.due - 10 * MIN; t.act(rest[1], { t: 'favor' }); assert.equal(t.room.stage, 'floor'); assert.ok(t.room.due >= t.ctx.now + HOUR, 'an hour, even this late in the day')
 })

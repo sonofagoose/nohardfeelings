@@ -1,0 +1,5 @@
+{"people": ["Birdie", "Opal", "Walt", "Cilla"], "when": "2027-01-12T13:10", "seed": 23, "rounds": [
+  {"talk": 130, "got": {"Opal": ["Birdie", "Cilla"], "Cilla": ["Birdie", "Opal"], "Walt": ["Opal", "Birdie"]}, "save": {"Walt": "Opal", "Opal": "Cilla", "Birdie": "Cilla", "Cilla": "Opal"}, "tap": {"Opal": "leave", "Cilla": "leave", "Birdie": "grab"}, "knife": {"Opal": "Birdie", "Cilla": "Opal", "Birdie": "Opal"}, "words": {"Birdie": "Opal", "Opal": "Birdie", "Cilla": "Opal"}},
+  {"talk": 110, "got": {"Cilla": ["Opal", "Walt"], "Opal": ["Walt"], "Walt": ["Opal", "Cilla"]}, "save": {"Walt": "Cilla", "Opal": "Walt", "Birdie": "Cilla", "Cilla": "Walt"}, "tap": {"Walt": "grab", "Cilla": "grab"}, "floorTalk": 35, "order": {"Birdie": "Opal"}, "words": {"Opal": "Cilla"}},
+  {"tap": {"Walt": "grab", "Cilla": "leave"}, "floorTalk": 60}
+]}
