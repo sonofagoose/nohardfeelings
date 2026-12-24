@@ -193,7 +193,7 @@ button { touch-action: manipulation; }
 @keyframes chopL { to { transform: translate(-26px, -10px) rotate(-11deg); } }
 @keyframes chopR { to { transform: translate(26px, 16px) rotate(12deg); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
-@media (max-height: 760px) { .scene .loud { font-size: 1.18rem; gap: .6rem; } .square.huge { width: min(46vw, 11rem); } .chop.n2 { grid-template-columns: 1fr 1fr; gap: .4rem; padding: 1.1rem .6rem 1.2rem; } .chop.n2::after { display: none; } .chop.n2 .nm.long { font-size: 1.3rem; } .chop.n2 .slip { padding-left: .7rem; padding-right: .7rem; } }
+@media (max-height: 760px) { .scene .loud { font-size: 1.1rem; line-height: 1.26; gap: .5rem; padding-top: .9rem; padding-bottom: 1rem; } .square.huge { width: min(46vw, 11rem); } .chop.n2 { grid-template-columns: 1fr 1fr; gap: .4rem; padding: 1.1rem .6rem 1.2rem; } .chop.n2::after { display: none; } .chop.n2 .nm.long { font-size: 1.3rem; } .chop.n2 .slip { padding-left: .7rem; padding-right: .7rem; } }
 /* not much room: the Knife goes beside the words, so there's always enough of it to pick up */
 @media (max-height: 700px) { .grip { flex-direction: row; align-items: flex-start; justify-content: center; } .grip .dragme { flex: 1; text-align: left; padding-top: .5rem; } .grip .dragme:only-child { text-align: center; } .blade { width: 3.2rem; margin: -1.5rem .6rem -3.2rem 0; } }
 /* short phones: the thing you have to do comes before the drawing of it */
@@ -249,3 +249,42 @@ button { touch-action: manipulation; }
   .bar > * + *, .tools > * + *, .did > * + *, .own > * + *, .who > * + *, .inbox li > * + *, .toast > * + *, .truth li > * + *, .people button > * + *, .peekbar > * + *, .letin > * + *, .score > * + *, .howmany > * + * { margin-left: .6rem; }
   .door > *, .opts > *, .ask > *, .lineacts > *, .under > *, .slip > * { margin: .3rem; } .word + .word { margin-left: .3em; }
 }
+
+/* ---------- favors ---------- */
+.favor { width: 2rem; height: 2rem; flex: none; overflow: visible; }
+.chip.fav { display: inline-grid; place-items: center; width: 2.6rem; padding: 0; background: #fff; border-color: var(--ink); animation: favchip 2.4s ease-in-out 3; }
+.chip.fav .favor { width: 1.75rem; height: 1.75rem; }
+@keyframes favchip { 50% { transform: rotate(-8deg) scale(1.12); } }
+@media (prefers-reduced-motion: reduce) { .chip.fav { animation: none; } }
+.ask.one { flex-wrap: nowrap; align-items: center; } .ask.one p { width: auto; flex: 1; margin: 0; } .ask.one .favor { width: 1.9rem; height: 1.9rem; }
+.favdid { display: flex; align-items: center; gap: .6rem; width: 100%; margin: 0; padding: .55rem .9rem; border: 0; border-bottom: 3px solid var(--ink); background: #fff; color: var(--ink); font: inherit; font-size: .98rem; line-height: 1.25; text-align: left; animation: favdid .35s cubic-bezier(.3, 1.6, .6, 1); }
+.favdid .favor { width: 2.3rem; height: 2.3rem; }
+@keyframes favdid { from { transform: translateY(-100%); } }
+.ask.taped { display: flex; align-items: center; gap: .6rem; }
+.ask.taped .favor { width: 1.8rem; height: 1.8rem; }
+.ask.taped p { margin: 0; flex: 1; }
+.strip.aside { display: flex; align-items: center; gap: .5rem; text-align: left; }
+.strip.aside .favor { width: 1.5rem; height: 1.5rem; }
+.strip.aside .count { margin-left: auto; font: 400 1.3rem/1 var(--letters); }
+.slip .favor.worn { position: absolute; right: -.75rem; top: -.75rem; width: 1.7rem; height: 1.7rem; transform: rotate(12deg); filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .25)); }
+.slip .favor.worn + .favor.worn { right: .7rem; }
+.rowname { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.rowname:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: .5rem; }
+.rows .row .acts .btn.go { min-width: 5.6rem; font-size: 1.08rem; padding: .7rem 1.2rem; }
+.stuck { display: flex; flex-wrap: wrap; gap: .15rem .6rem; margin: .3rem 0 0; font-size: .97rem; font-weight: 700; }
+.stuck span { display: inline-flex; align-items: center; gap: .2rem; }
+.stuck .magnet { width: 1.25rem; height: 1.25rem; }
+.cutme.safe { opacity: .55; filter: saturate(.6); }
+.favhead { display: flex; align-items: center; gap: .9rem; margin: .2rem 0 .6rem; }
+.favhead .favor { width: 4.2rem; height: 4.2rem; }
+.favhead p { margin: 0 0 .2rem; }
+.favorsheet h3 { margin: .8rem 0 .4rem; font: 400 1.2rem/1.1 var(--letters); }
+.hasfavor { display: flex; align-items: center; gap: .6rem; margin: .1rem 0 .5rem; padding: .45rem .6rem; border: 2px solid var(--ink); border-radius: .7rem; background: #fff; }
+.hasfavor.spent { opacity: .5; }
+.hasfavor .favor { width: 1.9rem; height: 1.9rem; }
+.hasfavor small { display: block; font-size: .8rem; line-height: 1.25; }
+.people .favor.has { width: 1.6rem; height: 1.6rem; margin-left: auto; }
+.people .favor.spent { opacity: .3; filter: grayscale(1); }
+.talk .opts { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.talk .opts span { font-size: .85rem; font-weight: 700; }
+.own.write { margin: .6rem auto 0; width: min(100%, 22rem); }

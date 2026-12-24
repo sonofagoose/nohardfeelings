@@ -3,12 +3,12 @@ import { useState, useEffect } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { list, cutLine } from '../game/words.js'
 import { Raccoon, Can } from './art.jsx'
-import { Big, Btn, Nothing, Say, Slip, Spot, buzz, dayTime, morgue } from './bits.jsx'
+import { Big, Btn, Write, Slip, Spot, buzz, dayTime, morgue } from './bits.jsx'
 import { LastWords, Score, tieLine } from './round.jsx'
 import { play } from './sound.js'
 
 // what whoever had the Knife promised you, and what they did
-const kept = ({ v, me, name }) => { const r = v.round, h = r.by || r.handed || r.unused, promise = h && h !== me && v.offers?.[h]; return promise ? W.deal.kept({ from: h, promise, cut: r.cut, name, me, how: r.how }) : null }
+const kept = ({ v, me, name }) => { const r = v.round, h = r.by || r.handed || r.unused, promise = h && h !== me && v.offers?.[h]; return promise ? W.deal.kept({ from: h, cut: r.cut, name, me, how: r.how }) : null }
 
 // You've been cut. One true thing, and then you're one of them.
 export function Dying(g) {
@@ -39,7 +39,6 @@ export function After(g) {
   // in one room everybody saw who got cut, so once there's something better to say, it says that instead
   const big = mine ? W.dead.welcome : about ? { guilt: W.after.youGuilt(name(r.cut)), nice: W.after.youNice }[what] || W.after.you : (room && verdict) || cutLine(r, me, name, N)
   const lead = mine ? (company.length ? W.dead.company(company) : W.dead.first) : about || (room && verdict) ? '' : verdict || (r.how === 'knife' ? `“${W.after.nhf}”` : '')
-  const say = { g, kind: { guilt: 'sorry', bad: 'explain', nice: 'bow', odd: 'shrug' }[what], to: 'all', names: { a: name(r.cut) } }
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{big}</Big>{lead && <p class="lead">{lead}</p>}{promise && !mine && !told && <p class="lead">{promise}</p>}</>}
     foot={<>
       {(!w || next) && <p class="waiting">{!w ? W.after.picking(name(r.cut)) : next}</p>}
@@ -48,7 +47,7 @@ export function After(g) {
       {dead && w && <div class={chat ? 'pair small' : ''}>{chat && <Btn onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}<Btn k={chat ? '' : 'wide quiet'} onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn></div>}
     </>}>
     {told ? <LastWords r={r} name={name} N={N} plain={mine} /> : w?.none ? <p class="lead center">{W.after.none(name(r.cut))}</p> : !mine && <div class="mid"><Can eyes class="shake" /></div>}
-    {about && !w.reply && <><Nothing {...say} /><Say {...say} onSend={(text) => act({ t: 'explain', text })} /></>}
+    {about && !w.reply && <Write g={g} to="all" label={W.notes.back} onSend={(text) => act({ t: 'explain', text })} />}
     {dead && v.canPick && <Picks {...g} />}
     {mine && <div class="job"><Raccoon mood="grin" vest /><p>{W.dead.works} {W.dead.job}</p>{near && <p>{W.dead.hush}</p>}</div>}
   </Spot>
@@ -70,7 +69,7 @@ export function End(g) {
   for (const x of a.loyal || []) aw.push(W.end.loyal(x.who.map(name), name(x.to), x.cut))
   if (a.lied) aw.push(W.end.lied(name(a.lied[0]), a.lied[1]))
   if (a.honest?.length) aw.push(W.end.honest(a.honest.map(name)))
-  if (a.nice) aw.push(W.end.nice(name(a.nice[0]), a.nice[1]))
+  if (a.grave?.length) aw.push(W.favor.grave(a.grave.map((x) => W.favor.has(name(x.id), W.favor.short[x.k].toLowerCase()))))
   if (a.knife) aw.push(W.end.knife(a.knife.who.map(name), a.knife.n))
   if (a.raccoon > 1) aw.push(W.end.raccoonCut(a.raccoon)); else if (a.quiet?.length) aw.push(W.end.quiet(a.quiet.map(name)))
   useEffect(() => { if (rings(...res.who)) play(bin ? 'chitter' : 'win'); if (won) buzz([60, 60, 60, 60, 300]) }, [])

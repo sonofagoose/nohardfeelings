@@ -1,4 +1,4 @@
-// Everything drawn: the raccoon, the Knife, the trash can and everybody's magnet.
+// Everything drawn: the raccoon, the Knife, the trash can, everybody's magnet, and the seven favors.
 const INK = '#1b1426', FUR = '#8d8599', DARK = '#3b2a4d', PALE = '#fffdf7'
 const line = { stroke: INK, 'stroke-width': 6, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }
 
@@ -76,3 +76,15 @@ export const Magnet = ({ m, plain, class: c = '', label }) => (
     {plain ? <><circle cx="32" cy="32" r="25" fill="#2b1b3d" {...o} /><path d="M16 26c3-7 9-11 16-11" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round" /></> : MAGNET[m]?.[1]}
   </svg>
 )
+
+// The favors. Seven things out of the junk drawer, drawn the same way as the magnets.
+export const FAVOR = {
+  mitt: <><path d="M22 50V37C10 35 6 25 12 21c5-3 9 2 10 7V17C22 3 52 3 52 18v32z" fill="#ff5a5f" {...o} /><path d="M18 46h38v13H18z" fill="#fff" {...o} /><path d="M27 46v13M37 46v13M47 46v13" stroke="#e63946" stroke-width="3" /></>,
+  light: <><path d="M44 18L62 8v48L44 46z" fill="#ffe45c" stroke="#ffe45c" stroke-width="2" stroke-linejoin="round" /><path d="M4 25h24v14H4z" fill="#3a86ff" {...o} /><path d="M28 21l16-7v36l-16-7z" fill="#b7c3cc" {...o} /><circle cx="15" cy="32" r="3.4" fill={INK} /></>,
+  magnet: <><path d="M9 8h15v26c0 5 3 8 8 8s8-3 8-8V8h15v26c0 14-9 24-23 24S9 48 9 34z" fill="#e63946" {...o} /><path d="M9 8h15v11H9zM40 8h15v11H40z" fill="#eef3f6" {...o} /></>,
+  glue: <><path d="M27 3h10l2 11H25z" fill="#ff9f1c" {...o} /><path d="M23 14h18l5 9H18z" fill="#fff" {...o} /><path d="M18 23h28l4 36H14z" fill="#4cc9f0" {...o} /><path d="M19 35h26M18 44h28" stroke="#fff" stroke-width="3.4" stroke-linecap="round" /></>,
+  pantry: <><path d="M12 5h40v55H12z" fill="#c9702c" {...o} /><path d="M19 12h26v17H19zM19 36h26v17H19z" fill="#e9a35b" {...o} stroke-width="2.6" /><circle cx="46" cy="33" r="3.6" fill="#ffd23f" {...o} stroke-width="2.6" /></>,
+  butter: <><path d="M3 46h58l-7 11H10z" fill="#dfe7ec" {...o} /><path d="M10 26h38v20H10z" fill="#ffe066" {...o} /><path d="M10 26l8-9h38l-8 9z" fill="#fff3a3" {...o} /><path d="M48 26l8-9v20l-8 9z" fill="#f5c800" {...o} /><path d="M23 26v20" {...o} stroke-width="2.6" /></>,
+  tape: <><path d="M26 12h34l-5 7 5 7H40" fill="#c5ced6" {...o} /><circle cx="27" cy="35" r="23" fill="#8b9ba8" {...o} /><circle cx="27" cy="35" r="9" fill={PALE} {...o} /></>,
+}
+export const Favor = ({ k, class: c = '', label }) => <svg viewBox="0 0 64 64" class={'favor ' + c} role={label ? 'img' : undefined} aria-label={label} aria-hidden={label ? undefined : 'true'}>{FAVOR[k]}</svg>

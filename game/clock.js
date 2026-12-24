@@ -23,7 +23,7 @@ export function spans(pace, living) {
   }
   const k = pace === 'finale' ? 1.5 : 1 // typing is slower than talking
   // afterWords: somebody reads their last words out loud, somebody else has to explain themselves, everybody yells
-  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 24 * SEC, slowDead: 20 * SEC, beg: 10 * k * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
+  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 24 * SEC, slowDead: 20 * SEC, beg: 30 * k * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
 }
 
 // ---------- days ----------

@@ -20,7 +20,10 @@ export const pick = (rnd, a) => a[Math.floor(rnd() * a.length)]
 
 // One random thing each person might do, looking only at their own phone.
 export function maybe(v, rnd) {
-  const r = v.round, me = v.you.id
+  const r = v.round, me = v.you.id, mine = v.people.find((p) => p.id === me).favor
+  if (v.you.light && rnd() < 0.5) return { t: 'shine', n: pick(rnd, v.rounds.filter((x) => x.tally)).n }
+  // a favor, now and then, for whoever comes to hand. Some of them get told no, and that's fine.
+  if (mine && !mine.used && !mine.lost && v.you.alive && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) && r && ['cut', 'back'].includes(r.kind) && rnd() < 0.06) return { t: 'favor', to: pick(rnd, mine.k === 'mitt' && r.kind === 'cut' ? r.up : v.people.map((p) => p.id)) }
   if (v.stage === 'save') {
     const three = r.up.filter((x) => x !== me)
     if (rnd() < 0.4) return { t: 'got', to: pick(rnd, three), text: 'Like a cold.' }
@@ -28,8 +31,8 @@ export function maybe(v, rnd) {
   }
   if (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap && v.now >= v.opens) return { t: 'tap', v: pick(rnd, ['grab', 'leave']) }
   if (v.stage === 'read') return v.reader === me ? { t: rnd() < 0.2 ? 'pass' : 'read' } : undefined
-  if (v.stage === 'knife' && r.knife === me && !(v.now < v.opens)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.risk) }
-  if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return { t: 'order', who: pick(rnd, v.risk) }
+  if (v.stage === 'knife' && r.knife === me && !(v.now < v.opens)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.can) }
+  if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return { t: 'order', who: pick(rnd, v.can) }
   if (v.stage === 'after' && v.trueThings) return { t: 'words', fact: v.trueThings.length ? pick(rnd, v.trueThings).id : 'none' }
   if (v.stage === 'after' && v.canPick && !v.mine.pick) return { t: 'pick', who: pick(rnd, v.canPick) }
   if (v.stage === 'after' && v.duel && !v.ready.includes(me)) return { t: 'next' }
@@ -61,7 +64,7 @@ export function playOut(n, opt) {
     if (r && ['cut', 'back'].includes(r.kind)) { assert.equal(r.up.length, 3); assert.equal(new Set(r.up).size, 3) }
     if (steps % 11 === 0) checkSecrets(t, everDead)
     const id = pick(rnd, t.ids.filter((x) => rnd() > (opt?.lazy || 0) || x === t.ids[0])), a = maybe(G.view(t.room, id, t.ctx), rnd)
-    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou'].includes(e.message), e.message) } }
+    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou', 'beg', 'glued', 'tape', 'pantry', 'selfish', 'nomitt', 'twice', 'seesall', 'dark', 'noknife', 'notnow', 'nofavor', 'odd'].includes(e.message), e.message) } }
     if (rnd() < 0.5) t.later(rnd() * (t.room.days && G.paceOf(t.room, t.ctx.now) === 'days' ? 40 * MIN : 3 * SEC))
     if (rnd() < 0.02) t.due()
   }

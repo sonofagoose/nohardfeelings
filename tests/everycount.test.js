@@ -14,7 +14,8 @@ for (const apart of [false, true]) for (const [lo, hi] of [[2, 9], [10, 15], [16
     const backs = g.room.rounds.filter((r) => r.kind === 'back').length
     if (!apart) assert.ok(backs <= 1); if (n <= 5) assert.equal(backs, 0)
     for (const r of g.room.rounds) if (r.cut && r.how === 'knife') assert.notEqual(r.cut, r.by)
-    if (g.room.days) assert.ok(g.ctx.now >= g.room.finale, 'a long game never ends before its last night')
+    // unless everybody but one wandered off, and then there's nobody left to have a last night with
+    if (g.room.days && !['alone', 'nobody'].includes(res.how)) assert.ok(g.ctx.now >= g.room.finale, 'a long game never ends before its last night')
   }
 })
 

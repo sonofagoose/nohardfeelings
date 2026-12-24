@@ -2,8 +2,8 @@
 import { useState, useEffect, useRef } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { list, GOT } from '../game/words.js'
-import { Raccoon, Magnet, MAGNET } from './art.jsx'
-import { Btn, Letters, Lines, Sheet, Who, dayTime, useDraft } from './bits.jsx'
+import { Raccoon, Magnet, MAGNET, Favor } from './art.jsx'
+import { Btn, Letters, Sheet, Who, dayTime, useDraft } from './bits.jsx'
 import { Square, linkTo } from './before.jsx'
 import { know } from './know.js'
 import { How } from './book.jsx'
@@ -11,14 +11,12 @@ import { prettyCode } from '../game/codes.js'
 import { setSound, soundOn } from './sound.js'
 import { Keep, canKeep } from './taps.jsx'
 
-const ab = (l) => ({ a: l[0], b: l[1] })
 
 export function Sheets(g) {
   const { sheet: s, close, v, act, name, me, open, person, by } = g, up = v.round?.up || []
-  if (s.k === 'got') return <Sheet title={`Tell ${name(s.to)} ${GOT}`} onClose={close}><p class="tiny">{W.save.means}{by(s.to) && ' ' + W.save.loudly}</p><Lines kind="got" id={'got' + s.to} front="I got you." onSend={(text, made) => { act({ t: 'got', to: s.to, text, made }); close() }} /></Sheet>
-  if (s.k === 'beg') return s.to ? <Sheet title={`Beg ${name(s.to)}`} onClose={close}><Lines kind="plea" id={'beg' + s.to} names={ab(up.filter((x) => x !== me && x !== s.to).map(name))} onSend={(text, made) => { act({ t: 'note', to: s.to, text, made, k: 'beg' }); close() }} /></Sheet>
-    : <Sheet title={W.save.beg} onClose={close}><Choose {...g} pick={(to) => open({ k: 'beg', to })} /></Sheet>
-  if (s.k === 'deal') return <Deal {...g} key={s.to} />
+  if (s.k === 'favor') return <FavorSheet {...g} />
+  if (s.k === 'light') return <Sheet title={W.favor.light.big} onClose={close}><p class="tiny">{W.favor.light.small} {W.favor.light.keep}</p><div class="menu">{v.rounds.filter((x) => x.tally).map((x) => <Btn k="wide" onClick={async () => { const y = await act({ t: 'shine', n: x.n }); if (!y?.no) open({ k: 'lit', n: x.n }) }}>{W.favor.light.round(x.n, x.up.map(name), x.cut && name(x.cut))}</Btn>)}</div></Sheet>
+  if (s.k === 'lit') return <Lit {...g} />
   if (s.k === 'magnet') return <Sheet title="Pick your magnet" onClose={close}><div class="maggrid">{MAGNET.map(([label], i) => { const taken = v.people.some((p) => p.magnet === i && p.id !== me); return <button type="button" disabled={taken} aria-pressed={person[me].magnet === i} aria-label={label + (taken ? ', taken' : '')} onClick={() => { act({ t: 'magnet', m: i }); close() }}><Magnet m={i} /></button> })}</div></Sheet>
   if (s.k === 'kick') return <Sheet title={`Take ${name(s.id)} off the list?`} onClose={close}><Btn k="red wide" onClick={() => { act({ t: 'kick', id: s.id }); close() }}>Take them off</Btn><Btn k="wide" onClick={close}>Never mind</Btn></Sheet>
   if (s.k === 'copied') return <Sheet title="Link copied" onClose={close}><p>{s.link}</p><Btn k="ink wide" onClick={close}>Okay</Btn></Sheet>
@@ -28,20 +26,31 @@ export function Sheets(g) {
   if (s.k === 'how') return <Sheet title={W.home.how} onClose={close}><How /></Sheet>
   if (s.k === 'keep') return <Sheet title={W.tap.keep} onClose={close}><Keep conn={g.conn} /></Sheet>
   if (s.k === 'friend') return <Sheet title={W.friend.big} onClose={close}><p class="tiny">{W.friend.small}</p><div class="picks">{v.people.filter((p) => p.id !== me && !p.left && !g.friend.has(p.name)).sort((a, b) => a.here - b.here).map((p) => <Btn onClick={() => { g.friend.ask(p.name); close() }}><Who p={p} /></Btn>)}</div></Sheet>
-  if (s.k === 'people') return <Sheet title="Everybody" onClose={close}><People {...g} /></Sheet>
+  if (s.k === 'people') return <Sheet title={W.notes.title} onClose={close}><p class="tiny">{W.notes.sub}</p><People {...g} /></Sheet>
   if (s.k === 'talk') return <Talk {...g} key={s.to} />
   if (s.k === 'menu') return <Menu {...g} />
   return null
 }
 
-const Choose = ({ v, me, pick }) => <div class="picks">{v.people.filter((p) => p.id !== me && !p.left).map((p) => <Btn onClick={() => pick(p.id)}><Who p={p} /></Btn>)}</div>
-
-// Whoever's up says who they'd cut. To everybody, or a different thing to everybody.
-function Deal({ sheet, v, me, name, act, open, close }) {
-  const to = sheet.to, r = v.round, could = (r.kind === 'back' ? v.people.filter((p) => p.alive).map((p) => p.id) : r.up).filter((x) => x !== me)
-  if (!to) return <Sheet title={W.deal.who} onClose={close}><p class="tiny">{W.deal.means}</p><Choose v={v} me={me} pick={(x) => open({ k: 'deal', to: x })} /></Sheet>
-  const say = (cut, text) => { act({ t: 'deal', to, cut, text, made: 1 }); close() }
-  return <Sheet title={W.deal.what(name(to))} onClose={close}>{could.includes(to) && <Btn k="wide" onClick={() => say(null, W.deal.spare)}>“{W.deal.spare}”</Btn>}{could.filter((x) => x !== to).slice(0, 12).map((x) => <Btn k="wide" onClick={() => say(x, W.deal.cut(name(x)))}>“{W.deal.cut(name(x))}”</Btn>)}<p class="tiny">{W.deal.means}</p></Sheet>
+// Your favor: what it does, and who it could be for right now. It's never for you.
+function FavorSheet({ v, me, name, act, close, person }) {
+  const f = person[me]?.favor, r = v.round, st = v.stage, [to, pick] = useState(null)
+  if (!f || f.used || f.lost || !r) return null
+  const k = f.k, holder = st === 'knife' && r.knife !== 'raccoon' ? r.knife : null, counted = v.rounds.some((x) => x.tally)
+  const ok = { mitt: (p) => p.alive && st !== 'after' && p.id !== r.knife && (r.kind === 'back' || r.up.includes(p.id)) && !r.mitts.includes(p.id), light: (p) => p.alive && counted, magnet: () => true, glue: (p) => st === 'save' && !Object.hasOwn(r.glued, p.id), pantry: (p) => holder && p.id !== holder, butter: (p) => p.id === holder && r.kind === 'cut', tape: (p) => !p.tape }[k]
+  const can = v.people.filter((p) => p.id !== me && !p.left && ok(p))
+  const go = async () => { const x = await act({ t: 'favor', to }); if (!x?.no) close(); else pick(null) }
+  return <Sheet title={W.favor.name[k]} onClose={close} class="favorsheet">
+    <div class="favhead"><Favor k={k} /><div><p><b>{W.favor.does[k]}</b></p><p class="tiny">{W.favor.small[k]}</p></div></div>
+    <p class="tiny"><b>{W.favor.law}</b> {W.favor.one}</p>
+    {to ? <div class="sure"><p>{W.favor.ask[k](name(to), holder && name(holder))}</p><Btn k="go" onClick={go}>{W.favor.sure}</Btn><Btn onClick={() => pick(null)}>{W.favor.wait}</Btn></div>
+      : can.length ? <><h3>{W.favor.who}</h3><div class="picks">{can.map((p) => <Btn onClick={() => pick(p.id)}><Who p={p} /></Btn>)}</div></> : <p class="lead">{W.favor.when[k]}</p>}
+  </Sheet>
+}
+// One round, by flashlight: who everybody really saved. Only on the phone of whoever was handed it.
+function Lit({ sheet, v, N, close }) {
+  const x = (v.lit || []).find((y) => y.n === sheet.n); if (!x) return null
+  return <Sheet title={W.favor.light.title(x.n)} onClose={close} class="truth"><section><ul>{v.people.filter((p) => x.did[p.id]).map((p) => <li><Magnet m={p.magnet} /><span>{W.favor.light.saved(N(p.id, true), N(x.did[p.id]))}</span></li>)}</ul></section><p class="tiny"><b>{W.favor.light.hush}</b></p></Sheet>
 }
 
 function Menu({ v, act, open, close, sheet, conn, near, onLeave, site, taps, friend }) {
@@ -72,26 +81,36 @@ const state = (p, { v, me, name }) => { const r = v.round; return p.left ? 'had 
 function People(g) {
   const { v, me, mail, open, near } = g, isnt = (p) => state(p, g) + (near && p.far && !p.left ? `, ${W.room.isnt}` : '')
   const last = (id) => mail.filter((m) => (id === 'dead' || id === 'all' ? m.to === id : (m.from === id && m.to === me) || (m.to === id && m.from === me))).slice(-1)[0]
-  const row = (id, magnet, label, sub, off) => { const m = last(id); return <li class={off ? 'off' : ''}><button type="button" onClick={() => open({ k: 'talk', to: id })}>{magnet}<span class="mainline"><b>{label}</b><small>{sub}</small>{m && <small class="lastline">{m.from === me ? 'You: ' : ''}{m.k === 'got' ? '“I got you.” ' : ''}{m.text}</small>}</span></button></li> }
+  const fav = (p) => p.favor && <Favor k={p.favor.k} class={'has' + (p.favor.used || p.favor.lost ? ' spent' : '')} label={W.favor.short[p.favor.k] + (p.favor.used ? ', ' + W.favor.gone : p.favor.lost ? ', ' + W.favor.lost : '')} />
+  const row = (id, magnet, label, sub, off, end) => { const m = last(id); return <li class={off ? 'off' : ''}><button type="button" onClick={() => open({ k: 'talk', to: id })}>{magnet}<span class="mainline"><b>{label}</b><small>{sub}</small>{m && <small class="lastline">{m.from === me ? 'You: ' : ''}{m.k === 'got' ? '“I got you.” ' : ''}{m.text}</small>}</span>{end}</button></li> }
   return <ul class="people">
     {(v.pace === 'days' || v.people.some((p) => p.far && !p.left)) && row('all', <span class="ic" aria-hidden="true">📣</span>, 'Everybody', 'one big chat')}
     {row('dead', <Raccoon class="mini" paws={false} />, 'The dead', v.you.alive ? 'slide a note under the lid' : 'just us in here')}
-    {v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p)))}
-    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p), true))}
+    {(v.lit || []).map((x) => <li><button type="button" onClick={() => open({ k: 'lit', n: x.n })}><Favor k="light" /><span class="mainline"><b>{W.favor.light.title(x.n)}</b><small>{W.favor.light.again}</small></span></button></li>)}
+    {v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', taped shut' : '') + (p.extra ? ', two magnets' : ''), false, fav(p)))}
+    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', taped shut' : '') + (p.extra ? ', two magnets' : ''), true, fav(p)))}
   </ul>
 }
 
-// One person: what you know about them, and everything the two of you have said.
+// One person: their favor, what you know about them, and the notes the two of you have passed.
+// Two things go in writing with one tap, and the game holds you to those. The rest you type yourself.
 function Talk(g) {
-  const { sheet, v, name, N, me, mail, act, open, close, person } = g, to = sheet.to, p = person[to], end = useRef(), [t, set] = useDraft('talk' + to), [wide, widen] = useState(false), r = v.round
+  const { sheet, v, name, N, me, mail, act, close, person } = g, to = sheet.to, p = person[to], end = useRef(), [t, set] = useDraft('talk' + to), [wide, widen] = useState(false), r = v.round
   const all = mail.filter((m) => (to === 'dead' || to === 'all' ? m.to === to : (m.from === to && m.to === me) || (m.to === to && m.from === me))), title = to === 'dead' ? 'The dead' : to === 'all' ? 'Everybody' : name(to), facts = p && r ? know(v, mail, to, N) : []
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }) }, [all.length])
-  const saving = p && v.stage === 'save'
-  return <Sheet title={title} onClose={close} class="talk">{to === 'dead' && v.you.alive && <p class="tiny">They can read this. You can’t read them.</p>}
-    {p && <><p class="tiny">{state(p, g)}</p>{r && <section class="known"><h3>{v.you.alive ? W.know.title(p.name) : W.know.dead(p.name)}</h3>{facts.length ? <ul>{(wide ? facts : facts.slice(0, 3)).map((f) => <li><b>{W.know.round(f.n)}.</b> {f.text}</li>)}</ul> : <p>{W.know.nothing}</p>}{!wide && facts.length > 3 && <button type="button" class="more" onClick={() => widen(true)}>{W.know.more}</button>}</section>}</>}
-    <div class={'msgs' + (p ? ' less' : '')}>{all.map((m) => <p class={'msg' + (m.from === me ? ' me' : '')} key={m.i}>{(to === 'dead' || to === 'all') && m.from !== me && <b class="from">{name(m.from)}</b>}{m.k === 'got' && <b>“I got you.” </b>}{m.text}{m.made ? <span class="made" title="ready-made">✂</span> : null}</p>)}{!all.length && !p && <p class="tiny">Nothing yet. Go on.</p>}<div ref={end} /></div>
-    {saving && <div class="opts">{r.up.includes(to) && <Btn k="small" onClick={() => open({ k: 'got', to })}>{GOT}</Btn>}{r.up.includes(to) && <Btn k="small" onClick={() => act({ t: 'note', to, text: W.deal.ask, k: 'ask', made: 1 })}>{W.deal.askSub}</Btn>}{r.up.includes(me) && <Btn k="small" onClick={() => open({ k: 'deal', to })}>{W.deal.open}</Btn>}</div>}
-    <form class="own" onSubmit={(e) => { e.preventDefault(); if (!t.trim()) return; act({ t: 'note', to, text: t, k: 'note' }); set('') }}><input value={t} onInput={(e) => set(e.target.value)} maxLength={240} placeholder={`Write to ${title === 'The dead' ? 'the dead' : title === 'Everybody' ? 'everybody' : title}`} aria-label="Your message" enterKeyHint="send" /><Btn k="ink" type="submit" disabled={!t.trim()}>Send</Btn></form></Sheet>
+  const saving = p && r && v.stage === 'save', taped = person[me]?.tape
+  const canGot = saving && r.up.includes(to) && !v.mine.told.includes(to), canSpare = saving && r.up.includes(me) && (r.kind === 'back' ? p.alive : r.up.includes(to)) && !v.mine.deals?.[to]
+  const f = p?.favor
+  return <Sheet title={title} onClose={close} class="talk">{to === 'dead' && v.you.alive && <p class="tiny">{W.notes.deadRead}</p>}
+    {p && <><p class="tiny">{state(p, g)}{p.tape ? ', taped shut' : ''}</p>
+      {f && <p class={'hasfavor' + (f.used || f.lost ? ' spent' : '')}><Favor k={f.k} /><span><b>{W.favor.name[f.k]}{f.used ? `, ${W.favor.gone}` : f.lost ? `, ${W.favor.lost}` : ''}</b>{!f.used && !f.lost && <small>{W.favor.does[f.k]}</small>}</span></p>}
+      {r && <section class="known"><h3>{v.you.alive ? W.know.title(p.name) : W.know.dead(p.name)}</h3>{facts.length ? <ul>{(wide ? facts : facts.slice(0, 3)).map((x) => <li><b>{W.know.round(x.n)}.</b> {x.text}</li>)}</ul> : <p>{W.know.nothing}</p>}{!wide && facts.length > 3 && <button type="button" class="more" onClick={() => widen(true)}>{W.know.more}</button>}</section>}</>}
+    <div class={'msgs' + (p ? ' less' : '')}>{all.map((m) => <p class={'msg' + (m.from === me ? ' me' : '')} key={m.i}>{(to === 'dead' || to === 'all') && m.from !== me && <b class="from">{name(m.from)}</b>}{m.k === 'got' && <b>“{W.notes.got}” </b>}{m.k === 'deal' ? <b>“{W.notes.spare}”</b> : m.text}</p>)}{!all.length && <p class="tiny">{p ? W.notes.sub : W.notes.none}</p>}<div ref={end} /></div>
+    {taped ? <p class="tiny"><b>{W.notes.taped}</b></p> : <>
+      {(canGot || canSpare) && <div class="opts"><span>{W.notes.writing}</span>{canGot && <Btn k="small" onClick={() => act({ t: 'got', to, text: '' })}>“{W.notes.got}”</Btn>}{canSpare && <Btn k="small" onClick={() => act({ t: 'deal', to, text: W.notes.spare })}>“{W.notes.spare}”</Btn>}</div>}
+      {(canGot || canSpare) && <p class="tiny">{W.notes.means}</p>}
+      <form class="own" onSubmit={(e) => { e.preventDefault(); if (!t.trim()) return; act({ t: 'note', to, text: t }); set('') }}><input value={t} onInput={(e) => set(e.target.value)} maxLength={240} placeholder={to === 'dead' ? W.notes.dead : to === 'all' ? W.notes.all : W.notes.to(title)} aria-label="Your note" enterKeyHint="send" /><Btn k="ink" type="submit" disabled={!t.trim()}>{W.notes.send}</Btn></form></>}
+  </Sheet>
 }
 
 function Truth({ v, name, N, close, near }) {

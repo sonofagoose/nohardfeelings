@@ -1,8 +1,8 @@
 // The whole game on one phone. Which screen you see depends on what's happening and which side of it you're on.
 import { useState, useEffect, useRef } from 'preact/hooks'
 import * as W from '../game/words.js'
-import { Raccoon, Magnet } from './art.jsx'
-import { Big, Btn, Clock, Spot, buzz, holding } from './bits.jsx'
+import { Raccoon, Magnet, Favor } from './art.jsx'
+import { Big, Btn, Clock, Spot, buzz, holding, useLeft } from './bits.jsx'
 import { Lobby, Read, Intro } from './before.jsx'
 import { Boss, Count, Floor, FloorShow, Hold, Point, Risk, Save, Watch, Wrong } from './round.jsx'
 import { After, Dying, End, Rest } from './after.jsx'
@@ -15,9 +15,9 @@ import { TapMe, useTaps } from './taps.jsx'
 export const owes = (v) => { const r = v?.round, me = v?.you.id; return !!r && ((v.stage === 'save' && !v.mine.save) || (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap) || (v.stage === 'knife' && r.knife === me) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
 
 export function Play({ conn, onLeave, site, friend }) {
-  const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null)
+  const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null), [did, setDid] = useState(null)
   const who = useRef(conn.who?.() || '').current, [seen, setSeen] = useState(() => seenIn(conn, who))
-  const heard = useRef(null), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
+  const heard = useRef(null), fed = useRef(null), sheetRef = useRef(null), eyes = useRef(seen.eyes || null), back = useRef(true), status = useRef('')
   sheetRef.current = sheet
   useEffect(() => conn.sub(setSt), [conn])
   const v = st?.view, mail = st?.mail || [], taps = useTaps(conn, !!v && (v.days || v.pace === 'slow' || v.you.far) && !['lobby', 'over'].includes(v.stage))
@@ -34,8 +34,16 @@ export function Play({ conn, onLeave, site, friend }) {
     const m = mail.filter((x) => x.i > h.i && x.from !== v.you.id).pop(); if (!m) return
     const at = m.to === 'dead' ? 'dead' : m.to === 'all' ? 'all' : m.from
     if (sheetRef.current?.k === 'talk' && sheetRef.current.to === at) return
-    setToast({ ...m, at })
+    setToast({ ...m, at }); if (m.to === v.you.id) play('psst')
   }, [mail, v?.game])
+
+  // Somebody did somebody a favor. Everybody's phone says so.
+  useEffect(() => {
+    if (!v) return
+    const n = v.feed.length, was = fed.current; fed.current = { game: v.game, n }
+    if (!was || was.game !== v.game || n <= was.n) return
+    const e = v.feed.slice(was.n).filter((x) => x.k === 'favor' || x.k === 'shine').pop(); if (e) setDid({ ...e, key: v.game + ':' + n })
+  }, [v?.feed.length, v?.game])
 
   // Phone in your pocket for a minute or more? Then it knows where you stopped looking.
   useEffect(() => {
@@ -97,6 +105,8 @@ export function Play({ conn, onLeave, site, friend }) {
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
   const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
   const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
+  // your favor's in your pocket until you do it for somebody, or you're cut
+  const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && ['cut', 'back'].includes(r.kind) && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage)
   const whose = v.stage === 'knife' ? (holder ? 'You’ve' : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.includes(mine) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
   const slow = v.pace === 'days' || v.pace === 'slow'
   return (
@@ -104,13 +114,16 @@ export function Play({ conn, onLeave, site, friend }) {
       {v.stage !== 'lobby' && <header class={'bar' + (hush ? ' hush' : '')}>
         {!['over', 'read'].includes(v.stage) && <Clock v={v} offset={st.offset} stage={stage} whose={whose} />}
         <span class="tools">
-          <button type="button" class="chip" onClick={() => { open({ k: 'people' }); allRead() }} aria-label={`Everybody${unread ? `, ${unread} new` : ''}`}>Everybody{unread > 0 && <b class="dot">{unread}</b>}</button>
+          {pocket && <button type="button" class="chip fav" onClick={() => open({ k: 'favor' })} aria-label={`${W.favor.chip}: ${W.favor.short[fav.k]}`}><Favor k={fav.k} /></button>}
+          <button type="button" class="chip" onClick={() => { open({ k: 'people' }); allRead() }} aria-label={`${W.notes.chip}${unread ? `, ${unread} new` : ''}`}>{W.notes.chip}{unread > 0 && <b class="dot">{unread}</b>}</button>
           <button type="button" class="chip" onClick={() => open({ k: 'menu' })} aria-label="Menu">•••</button>
         </span>
       </header>}
       {st.status === 'off' && <p class="strip" role="status">{W.nopes.net}</p>}
       {gap !== null && !slow && v.stage !== 'over' && <button type="button" class="strip" onClick={() => { open({ k: 'gone', from: gap }); setGap(null) }}>{W.slow.strip} <u>{W.slow.missed}</u></button>}
       <Asks {...g} />
+      {did && !hush && <Did key={did.key} e={did} g={g} done={() => setDid(null)} />}
+      {!hush && r?.aside && v.stage === 'knife' && <Aside g={g} />}
       <Screen {...g} slow={slow} />
       {toast && !hush && !heardIt && <button type="button" class="toast" role="status" onClick={() => { setToast(null); allRead(); open({ k: 'talk', to: toast.at }) }}><Magnet m={person[toast.from]?.magnet} /><span><b>{name(toast.from)}{toast.at === 'dead' ? ' to the dead' : ''}: </b>{toast.k === 'got' && <b>“I got you.” </b>}{toast.text}</span></button>}
       {oops && <p class="oops" role="alert">{oops}</p>}
@@ -133,18 +146,36 @@ function useWake(on) {
 }
 
 // Things that need a yes from somebody: a latecomer at the door, or one of us on a new phone.
-function Asks({ v, act, name, me, conn }) {
+function Asks({ v, act, name, me, conn, open, person }) {
   return <>
+    {v.you.light && <div class="ask one" role="alert"><Favor k="light" /><p><b>{W.favor.light.big}</b></p><Btn k="ink" onClick={() => open({ k: 'light' })}>{W.favor.light.pick}</Btn></div>}
+    {person[me]?.tape && <div class="ask taped" role="status"><Favor k="tape" /><p><b>{W.favor.taped}</b> {W.favor.tapedSmall}</p></div>}
     {v.you.ask && !conn.pretend && <div class="ask" role="alert"><p>{W.room.ask}</p><Btn k="ink" onClick={() => act({ t: 'far', v: false })}>{W.room.yes}</Btn><Btn onClick={() => act({ t: 'far', v: true })}>{W.room.no}</Btn></div>}
     {v.doors.map((d) => <div class="ask" role="alert"><p>{W.late.door(d.name)}</p><Btn k="ink" onClick={() => act({ t: 'door', id: d.id, ok: true })}>{W.late.yes}</Btn><Btn onClick={() => act({ t: 'door', id: d.id, ok: false })}>{W.late.no}</Btn></div>)}
     {v.claims.filter((c) => c.by !== me).map((c) => <div class="ask" role="alert"><p>{c.seat === me ? W.phone.askYou : c.by ? W.friend.ask(name(c.by), name(c.seat)) : W.phone.ask(name(c.seat))}{c.mine && ' ' + W.phone.more}</p>{!c.mine && <Btn k="ink" onClick={() => act({ t: 'claim', id: c.id, ok: true })}>{c.seat === me ? W.phone.yesYou : W.phone.yes}</Btn>}<Btn onClick={() => act({ t: 'claim', id: c.id, ok: false })}>{c.seat === me ? W.phone.noYou : W.phone.no}</Btn></div>)}
   </>
 }
 
+// Somebody did somebody a favor: who, what, and what comes of it. It comes out of the phone of whoever did it.
+function Did({ e, g, done }) {
+  const { N, name, v, me, rings } = g, a = v.round?.aside
+  useEffect(() => { if (e.k === 'favor' && rings(e.who)) play(e.f === 'butter' ? 'drop' : 'favor'); if (e.to === me) buzz([40, 40, 120]); const t = setTimeout(done, 8000); return () => clearTimeout(t) }, [])
+  const mine = e.f === 'pantry' && a && [a.who, a.with].includes(me)
+  const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? name(a.with) : null)
+  return <button type="button" class="favdid" role="status" onClick={done}><Favor k={e.k === 'shine' ? 'light' : e.f} /><span><b>{line}</b>{e.k === 'favor' && !mine && ' ' + W.favor.then(e.f, N(e.to))}</span></button>
+}
+// Two people are in the pantry. Everybody else waits.
+function Aside({ g }) {
+  const { v, name, me, offset } = g, a = v.round.aside, left = useLeft(a.until, offset), mine = [a.who, a.with].includes(me)
+  if (!left) return null
+  return <p class="strip aside" role="status"><Favor k="pantry" /><b>{mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.pantry.them(name(a.who), name(a.with))}</b> {!mine && W.favor.pantry.small} <span class="count">{left > 99 ? '' : left}</span></p>
+}
+
 // Three things play out by themselves, once each, before you're shown what to do about them.
+// The Knife can end up on the floor more than once in a round, if somebody butters somebody's fingers.
 function playing(v, seen) {
-  const r = v.round, saw = (w) => seen[`${v.game}:${r.n}:${w}`]
-  return !r ? null : r.kind === 'back' && v.stage === 'save' && !saw('wrong') ? 'wrong' : r.tally && !saw('count') ? 'count' : r.tie?.how && r.kind !== 'duel' && !saw('floor') ? 'floor' : null
+  const r = v.round, saw = (w) => seen[`${v.game}:${r.n}:${w}`], fl = 'floor' + (r?.tie?.i > 1 ? r.tie.i : '')
+  return !r ? null : r.kind === 'back' && v.stage === 'save' && !saw('wrong') ? 'wrong' : r.tally && !saw('count') ? 'count' : r.tie?.how && r.kind !== 'duel' && !saw(fl) ? fl : null
 }
 function Screen(g) {
   const { v, me, seen, mark, k, gap, caughtUp, slow } = g, r = v.round, once = (w) => !seen[`${v.game}:${w}`], did = (w) => () => mark(`${v.game}:${w}`)
@@ -156,7 +187,7 @@ function Screen(g) {
   if (v.stage === 'rest') return <Rest {...g} />
   const show = playing(v, seen)
   g.conn.showing = show && (() => mark(k(show)))
-  if (show) { const It = { wrong: Wrong, count: Count, floor: FloorShow }[show]; return <It {...g} key={k(show)} done={() => mark(k(show))} /> }
+  if (show) { const It = show.startsWith('floor') ? FloorShow : { wrong: Wrong, count: Count }[show]; return <It {...g} key={k(show)} done={() => mark(k(show))} /> }
   if (v.stage === 'over') return <End {...g} />
   if (v.stage === 'save') return <Save {...g} key={k('save')} />
   if (v.stage === 'floor') return <Floor {...g} key={k('floorplay')} />

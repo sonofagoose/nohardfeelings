@@ -59,38 +59,17 @@ const drafts = new Map()
 export const holding = (id) => { whose = id }
 export function useDraft(what) { const id = useRef(whose + ' ' + what).current, [t, set] = useState(drafts.get(id) || ''); return [t, (x) => { x ? drafts.set(id, x) : drafts.delete(id); set(x) }] }
 
-const used = new Set()
-// Three ready-made lines, three more if you hate those, or type your own.
-export function Lines({ kind, id, names, front = '', onSend, placeholder = 'Or type your own' }) {
-  const [three, set] = useState(() => W.pull3(kind, used, names)), [own, setOwn] = useDraft(id || kind)
-  return (
-    <div class="lines">
-      {three.map((t) => <button type="button" class="bubble" key={t} onClick={() => { used.add(t); onSend(t, 1) }}>{front && <b>{front} </b>}{t}</button>)}
-      <button type="button" class="more" onClick={() => { three.forEach((t) => used.add(t)); set(W.pull3(kind, used, names)) }}>Three more</button>
-      <form class="own" onSubmit={(e) => { e.preventDefault(); if (own.trim() || front) { onSend(own.trim(), 0); setOwn('') } }}><input value={own} onInput={(e) => setOwn(e.target.value)} maxLength={240} placeholder={placeholder} aria-label={placeholder} enterKeyHint="send" /><Btn k="ink" type="submit" disabled={!own.trim() && !front}>Send</Btn></form>
-    </div>
-  )
-}
-
 // If they're right there, you look up and talk to them. Your phone's got nothing to do with it, so it keeps quiet.
 export const talking = ({ v, me, near, by, spread }, to) => !spread && (to === 'all' ? near : to === 'dead' ? v.people.some((p) => !p.alive && p.id !== me && by(p.id)) : by(to))
 // You're dead, somebody else is too, and they aren't close enough to lean over to.
 export const morgue = (g) => !talking(g, 'dead') && g.v.people.some((p) => !p.alive && !p.left && p.id !== g.me)
-const lineOf = ({ v, me }, kind, names, again) => W.lineFor(kind, { seed: v.code + v.game + kind, n: v.round?.n || 0, i: v.people.findIndex((p) => p.id === me), of: v.people.length, again }, names)
 
-// Something to send to somebody who isn't in the room with you.
-export function Say({ g, kind, to, names, k = 'note', onSend }) {
-  const [again, more] = useState(0), [sent, setSent] = useState(false); if (talking(g, to)) return null
-  const line = lineOf(g, kind, names, again), send = async () => { const x = await (onSend ? onSend(line, 1) : g.act({ t: 'note', to, text: line, made: 1, k })); if (!x?.no) setSent(true) }
-  return <figure class="line"><blockquote key={line}>{line}</blockquote>
-    <div class="lineacts">
-      <Btn k="ink small" disabled={sent} onClick={send}>{sent ? W.say.sent : to === 'all' ? W.say.sendAll : to === 'dead' ? W.say.sendDead : W.say.send(g.name(to))}</Btn>
-      <Btn k="small" onClick={() => { more(again + 1); setSent(false) }}>{W.say.other}</Btn>
-    </div></figure>
-}
-// Everybody's looking at you and nothing's coming out. It stays shut until you ask it. Pretend people hear whatever you got.
-export function Nothing({ g, kind, to, names }) {
-  const [n, set] = useState(0); if (!talking(g, to)) return null
-  return <div class="nothing">{n > 0 && <figure class="line"><blockquote key={n}>{lineOf(g, kind, names, n - 1)}</blockquote></figure>}
-    <button type="button" class="more" onClick={() => { g.conn.aloud?.(to, lineOf(g, kind, names, n)); set(n + 1) }}>{n ? W.say.other : W.say.nothing}</button></div>
+// Somebody who isn't in the room can't hear you, so there's a box to type in. Your own words. If they're right there, there's no box.
+export function Write({ g, to, label, onSend }) {
+  const [t, set] = useDraft('write' + to), [sent, setSent] = useState(false), me = g.v.people.find((p) => p.id === g.me)
+  if (talking(g, to)) return null
+  if (me?.tape) return <p class="tiny center">{W.notes.taped}</p>
+  const send = async (e) => { e.preventDefault(); if (!t.trim()) return; const x = await (onSend ? onSend(t.trim()) : g.act({ t: 'note', to, text: t.trim() })); if (!x?.no) { set(''); setSent(true); setTimeout(() => setSent(false), 2500) } }
+  const ph = label || (to === 'dead' ? W.notes.dead : to === 'all' ? W.notes.all : W.notes.to(g.name(to)))
+  return <form class="own write" onSubmit={send}><input value={t} onInput={(e) => set(e.target.value)} maxLength={240} placeholder={sent ? W.notes.sent : ph} aria-label={ph} enterKeyHint="send" /><Btn k="ink" type="submit" disabled={!t.trim()}>{W.notes.send}</Btn></form>
 }

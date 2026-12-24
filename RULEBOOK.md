@@ -2,7 +2,7 @@
 
 A game for 2 to 20 people who think they know each other.
 
-**With phones:** one person opens **nohardfeelings.ampactor.dev** and taps “Start a game.” Everybody else points a camera at that phone, or opens the same page and types the two silly words. The phones do the secret parts and the counting. You do the talking.
+**With phones:** one person opens **nohardfeelings.ampactor.dev** and taps “Start a game.” Everybody else points a camera at that phone, or opens the same page and types the two silly words. The phones keep the secrets, keep the time and say what just happened. You do the talking.
 
 **With pen and paper:** same game, same rules. You need paper, pens, a cup, an envelope and a spoon. The cup is the trash. The spoon is the Knife. How to do the secret parts is at the end.
 
@@ -20,6 +20,8 @@ Somebody tells everybody this, in these words or their own:
 >
 > If you get cut, you’re dead. The dead find out who lied, and they talk.
 >
+> Everybody’s got one favor to do. You can’t do yourself a favor.
+>
 > Get to the last two and you could win. That part gets weird.
 >
 > And when you cut somebody, it’s polite to say “No hard feelings.”
@@ -32,21 +34,59 @@ That’s enough to play. The rest can wait until it happens to you.
 
 **2. Everybody saves one of the three.** In secret, and you can change it until the count. Everybody does it, including the three who are up. You can’t save yourself.
 
-Meanwhile, talk. “I got you” means “I’m saving you.” Tell one of them, or tell all three. If you’re up, tell people who you’d cut. None of it has to be true.
+Meanwhile, talk. Across the room, in the hall, in somebody’s ear. “I got you” means “I’m saving you.” Tell one of them, or tell all three. If you’re up, tell people who you’d cut. None of it has to be true.
 
 Once everybody’s saved somebody, you’ve got ten more seconds, and then it’s too late to beg.
 
 **3. Count the saves.** Whoever got the most is safe, and gets the Knife.
 
-**4. Whoever has the Knife cuts one of the other two.** They get ten seconds first, to talk their way out of it. The phone with the Knife ticks, so nobody has to watch a clock. Then one of them’s dead. It’s polite to say “No hard feelings.”
+**4. Whoever has the Knife cuts one of the other two.** They get half a minute first, to talk their way out of it, and everybody else gets half a minute to make it worse. This is when most favors get done. The phone with the Knife ticks for the last ten seconds, so nobody has to watch a clock. Then one of them’s dead. It’s polite to say “No hard feelings.”
 
 If you can’t do it, give the Knife to the raccoon. Then it’s not up to you any more, and it could be you.
 
 Then there’s some yelling. Then three more names, and round you go until two people are left.
 
+## Favors
+
+Everybody gets one before the first three names, and everybody can see whose is whose.
+
+**You can’t do yourself a favor.** It only works on somebody else. So if you need one, you’re going to have to ask.
+
+- You get one for the whole game.
+- Say it out loud, and then do it. Every phone says so.
+- A favor’s the only thing in this game that gets paid on the spot. A promise can come later, or never.
+- If you’re cut with it still in your pocket, it’s gone.
+- The dead can’t do one. You can still do one for them.
+- No favors once it’s down to the last two, and none in a game for two.
+
+| Favor | What it does for somebody else | When |
+| --- | --- | --- |
+| The oven mitt | They can’t be cut this round. It goes on one of the three who are up. If everybody who could be cut is wearing one, mitts don’t count. | Before the cut |
+| The flashlight | They look at one round that’s been counted, and see who everybody really saved. Nobody else sees. They can say whatever they like about it. | After the first count |
+| A second magnet | Their next save counts twice. It works on the dead, because the dead still save. | Any time |
+| The superglue | Their magnet’s glued down. Everybody sees who they’re saving this round, and they can’t change it. It’s the only way anybody can prove a thing. | Before the count |
+| The pantry | Twenty seconds alone with whoever has the Knife. Nobody else gets a word in, and the Knife can’t move until they’re out. | While somebody’s holding the Knife |
+| The butter | Whoever’s holding the Knife drops it. Now it’s on the floor between the other two, and if they both leave it, the one who dropped it is cut. | While somebody’s holding the Knife |
+| The duct tape | Not a word out of them until somebody’s cut. Pointing’s fine. | Any time |
+
+Not all of them are nice. Nobody said a favor had to be.
+
+Seven people get one of each. With more of you, there’s two of some, and with fewer, some stay in the drawer.
+
+## Notes
+
+A phone’s good at one thing a mouth isn’t: nobody else hears it. Tap a name and pass them a note. Say what you like in it.
+
+Two things can go in writing with one tap, and the game holds you to those:
+
+- **“I got you.”** To any of the three who are up.
+- **“I won’t cut you.”** If you’re up, to either of the other two.
+
+They’re still free, and they still don’t have to be true. But if it’s in writing, the dead can show everybody. If you only said it out loud, it’s your word against theirs. So when somebody says “I got you,” you can always say “put it in writing.”
+
 ## A tie: the Knife’s on the floor
 
-If two people tie for the most saves, the Knife’s on the floor between them. Talk first. Promise anything. Then you each choose in secret, and show at the same time.
+If two people tie for the most saves, the Knife’s on the floor between them. It also ends up there if somebody butters somebody’s fingers. Talk first. Promise anything. Then you each choose in secret, and show at the same time.
 
 - **You both leave it?** You’re both safe, and the third one’s cut.
 - **One of you grabs it?** That one gets the Knife.
@@ -60,11 +100,12 @@ If you don’t choose, you left it.
 
 When you’re cut, you know everything. You see who everybody really saved, this round and every round before it. And you’ve got things to do:
 
-- **Last words.** You show everybody one true thing: who one person really saved, and who they’d told “I got you.” It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it. A phone only knows what got sent on it, so if somebody lied to your face, show who they really saved. You know the rest.
+- **Last words.** You show everybody one true thing: who one person really saved, and who they’d told “I got you” in writing. It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it. A phone only knows what’s in writing, so if somebody lied to your face, show who they really saved. You know the rest.
 - **You’ve got company.** Everybody dead knows the same things you do, and you can talk about it all you like.
 - **You still save somebody every round.** Your save counts the same as anybody’s.
 - **You pick who’s up.** Every round, the dead choose one of the three. Whoever the most of you pick is up, and a split is luck. Not the same person twice in a row. The raccoon pulls the other two out of the trash.
 - **The raccoon works for you.** When he has the Knife, the dead tell him who to cut. Most of you decides it, and a split is luck.
+- **You can’t do favors, but people can do them for you.** A second magnet makes your save count twice. Duct tape means you know too much.
 - **You can still win.** Keep reading.
 
 You can tell the living anything you like. It doesn’t have to be true: only last words are proven. Just don’t show anybody your phone, or what’s in the envelope.
@@ -87,6 +128,8 @@ Two left. The Knife’s on the floor between them. Everybody can say whatever th
 - **One of them grabs it?** That one wins.
 - **They both grab it?** The dead win. All of them.
 
+No favors now. It’s just the two of them and the Knife.
+
 No hard feelings.
 
 ## Just two of you
@@ -98,6 +141,8 @@ You start at the end. The Knife’s on the floor, again and again.
 - **You both grab it?** The raccoon gets a point.
 
 First to three. Decide before you start what the loser has to do. If you both get there together, nobody has to. If the raccoon wins, you both have to.
+
+There aren’t any favors with two. You can’t do yourself one, and you’re not doing them one.
 
 ## Real life
 
@@ -127,7 +172,7 @@ More people, more time. In one place, or all on one call:
 
 **Thirteen or more in one place?** It runs behind the rest of your day until twelve are left. The count’s at a time on the clock, so everybody can wander off and scheme. Whoever might get cut gets two minutes to beg, because they’ve got to find you first.
 
-**Somebody’s not in the room?** They say so on their phone, and then it’s got buttons for sending what everybody else just says. Everybody gets a bit longer, because typing’s slower than talking. All on one call counts as being in the room.
+**Somebody’s not in the room?** They say so on their phone, and then they type what everybody else just says. Everybody gets a bit longer, because typing’s slower than talking. All on one call counts as being in the room.
 
 **Nine or more of you, and you’re not in one place?** You play one round a day: three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 (6:30 if it was on the floor), the raccoon by 7:30. When about eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
 
@@ -139,7 +184,13 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **Saving:** lay the three names in a row. One dot saves the first, two dots the second, three dots the third. Put your dots on the outside of a slip and your own name on the inside, and fold it. Dots, because somebody here knows your handwriting.
 - **Counting:** count the slips first, because somebody always forgets. Then somebody counts the dots out loud, and doesn’t open a thing.
 - **The envelope:** after every count, wrap the slips in a piece of paper with the three names on it, in order, and put it in the envelope. Only the dead open it. That’s how they know.
-- **Last words:** take one slip out of the envelope, yours counts, read out both sides, and say who they’d told “I got you.”
+- **Last words:** take one slip out of the envelope, yours counts, and read out both sides. If you’ve got a note from them that says different, now’s the time.
+- **Favors:** write the seven on cards, shuffle them, and deal one each, face up. To do one, say so and hand them the card. It stays in front of them until it’s done, and then it goes in the drawer.
+- **The flashlight:** they take one round’s slips out of the envelope, read them where nobody can see, and wrap them up again.
+- **The superglue:** they put their dots on a slip where everybody can see, right now, and it stays on the table until the count.
+- **A second magnet:** they fold in a second slip, just like the first.
+- **The pantry:** it doesn’t have to be a pantry. The hall will do.
+- **Notes:** a scrap of paper, folded. Whoever’s holding it can wave it around later.
 - **The Knife:** a spoon. Whoever’s got it is going to point it at people.
 - **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.

@@ -46,6 +46,10 @@ export const SOUNDS = {
   // the lid going on. You're in there.
   lid(c, o, t) { SOUNDS.chop(c, o, t); const a = t + 0.22; metal(c, o, a, [311, 467, 703, 1109, 1720], 0.55, 0.9); hiss(c, o, a, { f: 900, q: 0.8, peak: 0.5, long: 0.12 }); [0.26, 0.4, 0.5, 0.57].forEach((d, i) => metal(c, o, a + d, [467, 745, 1240], 0.22 * 0.7 ** i, 0.16)) },
   // caught
+  // somebody did somebody a favor
+  favor(c, o, t) { [[0, 587], [0.1, 784], [0.2, 1175]].forEach(([d, f], i) => tone(c, o, t + d, { f, type: 'triangle', peak: 0.3, long: i === 2 ? 0.45 : 0.14, soft: 0.006 })) },
+  // a note, slid across the table
+  psst(c, o, t) { hiss(c, o, t, { f: 2600, to: 5200, q: 1.2, peak: 0.16, long: 0.16 }); hiss(c, o, t + 0.13, { f: 3400, to: 1800, q: 1.2, peak: 0.1, long: 0.12 }) },
   womp(c, o, t) { for (const [d, f, to, long] of [[0, 262, 247, 0.3], [0.3, 247, 233, 0.3], [0.6, 233, 150, 0.95]]) { const g = env(c, t + d, 0.34, long, 0.03), l = c.createBiquadFilter(), x = c.createOscillator(), w = c.createOscillator(), wg = c.createGain(); x.type = 'sawtooth'; x.frequency.setValueAtTime(f, t + d); x.frequency.exponentialRampToValueAtTime(to, t + d + long); l.type = 'lowpass'; l.frequency.setValueAtTime(2400, t + d); l.frequency.exponentialRampToValueAtTime(700, t + d + long); w.frequency.value = 6; wg.gain.value = 7; w.connect(wg); wg.connect(x.frequency); x.connect(l); l.connect(g); g.connect(o); x.start(t + d); w.start(t + d); x.stop(t + d + long + 0.03); w.stop(t + d + long + 0.03) } },
   // caught being nice
   ding(c, o, t) { [[0, 1319], [0.13, 1760], [0.26, 2217]].forEach(([d, f]) => { tone(c, o, t + d, { f, peak: 0.3, long: 0.9 }); tone(c, o, t + d, { f: f * 2.01, peak: 0.1, long: 0.4 }) }) },
