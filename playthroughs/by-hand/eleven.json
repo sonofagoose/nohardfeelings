@@ -563,10 +563,16 @@
    "asleep": [
     "Imani"
    ],
-   "floorTalk": 75,
-   "tap": {
-    "Kelsey": "leave",
-    "Mina": "leave"
+   "talk": 170,
+   "save": {
+    "Theo": "Kelsey",
+    "Priya": "Mina",
+    "Caleb": "Kelsey",
+    "Jonah": "Mina",
+    "Tasha": "Kelsey",
+    "Wes": "Mina",
+    "Dom": "Mina",
+    "Ren": "Mina"
    }
   }
  ]

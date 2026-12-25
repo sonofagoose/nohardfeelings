@@ -244,11 +244,14 @@
    }
   },
   {
-   "tap": {
-    "Theo": "grab",
-    "Tasha": "grab"
-   },
-   "floorTalk": 75
+   "talk": 160,
+   "save": {
+    "Wes": "Theo",
+    "Dom": "Tasha",
+    "Kelsey": "Theo",
+    "Priya": "Tasha",
+    "Ren": "Tasha"
+   }
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Two taps to nothing
 
-*Eleven people. Theo and Ren’s living room on Presidents’ Day, a Monday in February, 7:55 to 8:39 PM.*
+*Eleven people. Theo and Ren’s living room on Presidents’ Day, a Monday in February, 7:55 to 8:42 PM.*
 
 Theo’s off on Mondays, and the schools are shut, so for once it’s everybody.
 
@@ -428,9 +428,15 @@ That’s twenty-five minutes after Caleb said it.
 
 Ren, Mina and Kelsey. The dead picked Ren.
 
-There are five of them in the doorway now, and Priya’s worked something out. She says it quietly, to the dead. If the last two both grab it, the dead win. “Kelsey’s never grabbed anything. If those two are the last two, we get nothing.”
+There are five of them in the doorway now, and the dead pick who wins. So they’ve started to care who they’ll be picking from.
 
-So the dead save Ren, who’ll cut one of them. Ren, five. Kelsey, three. Mina, two.
+“If it’s Kelsey and Mina at the end, what do we even ask them?” says Priya. “Neither of them’s done anything.”
+
+“That’s the point of them,” says Dom.
+
+“I want somebody up there with something to answer for.”
+
+So three of the dead save Ren. So does Theo, who’s got some making up to do, and so does Tasha, who always does. Ren, five. Kelsey, three. Mina, two.
 
 > **Mina’s phone:** Ren has to cut you or Kelsey.
 
@@ -460,11 +466,17 @@ Twice in eleven minutes.
 
 > **Theo’s phone:** Imani had to go. Dead, but in a nice way. The dead picked Kelsey. You’re up. Get saved or get cut. It’s you, Tasha or Kelsey.
 
-Ren’s back in the doorway, and now she’s running it. “Give it to Theo. He’ll hand it to the raccoon. He always does. Then we say Kelsey.”
+Ren’s back in the doorway, and now she’s running it.
+
+“If Kelsey’s in the last two, it’s over,” says Ren. “We’d all pick her. Nobody’s got a thing on her.”
+
+“That’s true,” says Caleb.
+
+“So give it to Theo. He’ll hand it to the raccoon. He always does. Then we say Kelsey.”
 
 “That’s my best friend,” says Dom.
 
-“It’s a game, Dominic.”
+“It’s a game, Dominic. I want him up there. I want him to have to ask me.”
 
 Caleb won’t. He saves Kelsey. The other five save Theo.
 
@@ -480,7 +492,9 @@ Tasha’s counting on her fingers. “Who saved Theo? I didn’t. Kelsey didn’
 
 “Cut me,” says Kelsey. “It’s fine. I don’t mind. It’s fine.”
 
-Nobody can cut somebody who says that. His phone starts to tick.
+“If you take HER to the end, you lose,” says Tasha. “They’re all going to pick her!”
+
+“I know,” says Theo. He does know. But nobody can cut somebody who says that. His phone starts to tick.
 
 “No hard feelings,” says Theo. “Please. Tasha.”
 
@@ -506,7 +520,7 @@ All three are up: Theo, Kelsey and Mina. There are seven in the doorway, and the
 
 > **Kelsey’s phone:** Here’s the Knife. Cut Theo or Mina.
 
-“Cut me,” says Theo. “I cut Tasha. I gave Ren to a raccoon. Does anybody need a drink?” He’s picking up plates.
+“Cut me,” says Theo. “I cut Tasha. I gave Ren to a raccoon. I’m not beating either of you in front of *them*. Does anybody need a drink?” He’s picking up plates.
 
 “Sorry,” says Kelsey. “No hard feelings?”
 
@@ -516,48 +530,125 @@ All three are up: Theo, Kelsey and Mina. There are seven in the doorway, and the
 
 ## The last two, 8:37 PM
 
-> **Kelsey’s phone:** It’s you and Mina. The Knife’s on the floor. You both leave it? You both win. One of you grabs it? That one wins. You both grab it? The dead win. All of them.
+> **Kelsey’s phone:** It’s you or Mina. The dead pick who wins. You cut Theo. No hard feelings?
 
-> **Ren’s phone:** Make them both grab it. If they do, you win. All 9 of you.
+> **Mina’s phone:** It’s you or Kelsey. The dead pick who wins. You cut Caleb. No hard feelings?
 
-So they try.
+There are eight of them now, and they come out of the doorway. They sit down all the way along the couch, and on both arms, and on the floor in front of it. It looks like a bus.
 
-“Kels,” says Dom. “Grab it. I’ve got a baby coming.”
+> **Ren’s phone:** Kelsey or Mina. Pick who wins. Kelsey. Left it on the floor, and you got cut. Saved you once. Mina. Left it on the floor, and you got cut. Saved you once.
 
-“You buttered me,” says Ren, to Mina. “You’ll grab.”
+“Go on, then,” says Ren. “Why you?”
 
-“That was different,” says Mina.
+Kelsey and Mina are still on the floor, next to each other, with their backs to the bookcase.
 
-“Technically one of you could win by herself,” says Priya.
+“I think you should pick Mina,” says Kelsey.
 
-“Kels,” says Caleb. “Leave it.” He’d win if she didn’t.
+“What?” says Mina.
 
-“I’m leaving it,” says Kelsey. “Sorry.”
+“She’s only been here since September. And she’s really good at it. And I brought her, so.”
 
-“You don’t have to say sorry,” says Mina.
+“Point of order,” says Priya. “You’re supposed to say *you*.”
 
-“Sorry.”
+“I’d rather not,” says Kelsey.
 
-> **Kelsey’s phone:** You and Mina both win. You both left it. Nobody’s going to believe this.
+“Mina,” says Dom. “Your witness.”
 
-> **Dom’s phone:** Kelsey and Mina both win. They both left it. Who does that?
+“I think you should pick Kelsey,” says Mina.
 
-And under that, on everybody’s:
+“Oh my GOD,” says Tasha.
+
+“She saved me every single time. The first time, it counted twice.”
+
+“Objection,” says Dom. “This is the worst argument I’ve ever seen.”
+
+“She cut me,” says Theo. “It was very nice.”
+
+> **Caleb’s phone:** Kelsey or Mina. Pick who wins. Mina. Cut you. Kelsey. Never did a thing for you.
+
+“It says you never did a thing for me, Kels,” says Caleb.
+
+Kelsey goes red. She can’t help it. “Well,” she says.
+
+“No, that’s fair,” says Caleb. “That’s fair.”
+
+Priya’s been waiting for this. “Mina. At 8:27, you buttered Ren.”
+
+“Yes,” says Mina. “Sorry.”
+
+“Were you sorry at the time?”
+
+Mina thinks about it. You can see her decide to say it.
+
+“Not very,” says Mina.
+
+There’s a noise all the way along the couch.
+
+“She had BUTTER,” says Jonah. “The whole TIME. That’s literally a play.”
+
+Ren leans forward. “Would you do it again?”
+
+“I’d need more butter,” says Mina.
+
+Dom has to get off the arm of the couch and go and stand by himself for a minute.
+
+> **Every phone:** The raccoon’s counting. This one’s out in the open.
+
+> **Every phone:** Theo saved Kelsey.
+
+> **Every phone:** Priya saved Mina.
+
+> **Every phone:** Caleb saved Kelsey.
+
+“I got you,” says Caleb. “You know I got you.”
+
+> **Every phone:** Jonah saved Mina.
+
+> **Every phone:** Tasha saved Kelsey.
+
+“Somebody has to,” says Tasha.
+
+> **Every phone:** Wes saved Mina.
+
+“Priya said,” says Wes.
+
+“You’re not supposed to SAY,” says Priya.
+
+That’s three each.
+
+> **Every phone:** Dom saved Mina.
+
+“‘I’d need more BUTTER,’” says Dom. He’s wiping his eyes.
+
+> **Every phone:** Ren saved Mina.
+
+“You buttered me,” says Ren. She puts her phone down on her knee, and she looks at Mina for a while. “Cute.”
+
+> **Mina’s phone:** You got the most saves. You win.
+
+> **Dom’s phone:** Mina wins. The dead saved Mina, 5 to 3. No hard feelings.
+
+Kelsey’s got both arms round her. Anybody walking in would think it was Kelsey who’d won.
 
 > **Every phone:** Mina and Caleb saved Kelsey every single time. Must be nice. Kelsey saved Mina every single time. Nobody noticed.
 
 > **Every phone:** Still in somebody’s pocket: Ren’s superglue, Priya’s superglue, Wes’s flashlight and Jonah’s oven mitt.
 
-It’s 8:39. Tasha’s got fifty-one minutes of babysitter. Imani’s asleep in the spare room. Wes says it’s the fourth quarter.
+It’s 8:42. Tasha’s got forty-eight minutes of babysitter. Imani’s asleep in the spare room. Wes says it’s the fourth quarter.
 
 “I think I won?” says Mina. “Is that okay?”
 
-“Put that on my tombstone,” says Dom.
+“Give me your phone,” says Ren.
+
+Mina does. There’s one person from this room in it, and that’s Kelsey. Ren puts herself in, and hands it to Theo. It goes all the way along the couch. Dom does Imani’s as well.
+
+When it comes back, there’s ten.
 
 ## What this game changed
 
 The plan’s in [eleven.json](../by-hand/eleven.json). I wrote down what each of them would do, and the real rules said what came of it.
 
+- **The dead pick who wins.** I’ve played this one from 8:25 twice. The first time, the last two had the Knife on the floor between them and nobody else had a say. Priya worked out that if neither of them grabbed it, the dead got nothing, and Ren spent ten minutes trying to fix it. Then Kelsey and Mina both left it, and both won. It was sweet. It was also eight people who knew everything about everybody, sitting in a doorway, and nobody asked them a thing. So that changed, and I went back to 8:25 and played it again. [The rest of why](../what-changed-and-why.md#the-end).
 - **Nine or more of you is sides.** That’s the reason for this game. What I’d built before was one big lot at every size: twenty people each saving one of three names, slower and slower. [The page about that](../the-first-goal.md) has the rest.
 - **A flashlight shows who tapped what.** At 8:04 it said “Dots cut Stripes. 2 taps to nothing,” and Tasha said “I didn’t TAP,” and there was nothing in the game that could show it. A flashlight only showed saves. So that’s what I changed, and then I played it again from 8:08, and Theo’s got used. The first time through, Ren stayed sure it was Tasha, told her “I got you” in writing, and saved somebody else.
 - **Four flashlights in three games, and that’s the first one anybody’s used.** Wes still has his.
@@ -570,8 +661,9 @@ The plan’s in [eleven.json](../by-hand/eleven.json). I wrote down what each of
 
 Three things happened that aren’t rules, and I’d watch for them with real people.
 
-- **The dead went after whoever wouldn’t grab.** Priya saw it at 8:25 and Ren ran it from 8:29. If the last two both grab it, the dead win, so anybody who never grabs is in their way. It didn’t work. It did get Tasha cut.
+- **The dead start picking the last two before there’s a last two.** They want somebody worth asking. That’s how Tasha got cut, and it was meant to be Kelsey. I like it. It could also turn into the dead running everything, and there’s a lot of them by the end.
+
 - **The same person kept getting the Knife.** Kelsey, twice at the end, and both times somebody said “cut me.” It’s kind, and it might get dull.
 - **Nobody did anything with the superglue.** There were two. Ren lost hers when she was cut the first time, and coming back from the dead doesn’t bring a favor back with you.
 
-And it took forty-four minutes. The phone said an hour and a half. I’d trust the phone: these eleven don’t dither, because I don’t.
+And it took forty-seven minutes. The phone said an hour and a half. I’d trust the phone: these eleven don’t dither, because I don’t.

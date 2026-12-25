@@ -16,9 +16,10 @@ That gives a test you can run on any version: take the rule for seven people and
 | --- | --- | --- | --- | --- |
 | The first rulebook | The table votes one person the Knife. Everybody bargains. The Knife cuts somebody. The cut become the judges. | One law ran through all of it: whatever you hold only works for somebody else. But it was four games by head count: one for two, one for three or four, one table for five to ten, and separate tables for more. | Very. Sworn promises that cost you, a jury of the dead, and powers you could only give away. | Two to twenty or more. Past ten, the tables played apart and only the dead went between them. |
 | Renamed No Hard Feelings | The same rules with party words. | The same. | The same. | The same. |
-| My redesign, December 22 | A raccoon pulls three names. Everybody saves one. Most saves gets the Knife and cuts one of the other two. The dead know everything. | Better at the small end. Two people on the floor is how every game ends, and three people up is every round. Worse at the big end: one lot of people at every size. | Less. No jury, no sworn promises, no powers. | Two to twenty, and no more. |
+| My redesign, December 22 | A raccoon pulls three names. Everybody saves one. Most saves gets the Knife and cuts one of the other two. The dead know everything. | Better at the small end, because three people up is every round. Worse at the big end: one lot of people at every size. | Less. No jury, no sworn promises, no powers. | Two to twenty, and no more. |
 | Favors back, December 24 | The same, with seven favors that only work on somebody else. | The law was back. The size problem wasn’t touched. | More. People owe each other. | Two to twenty. |
-| Sides, now | The same, and with nine or more it’s three sides. | Yes, up to twenty-four. | A lot more. See below. | Two to twenty-four. |
+| Sides, December 25 | The same, and with nine or more it’s three sides. | Yes, up to twenty-four. | A lot more. See below. | Two to twenty-four. |
+| The dead pick again, December 25 | The same, and when there are two left the dead save one of them. That one wins. | Yes. The end’s a round like the rest. | The most it’s been. Everybody you cut gets a say. | Two to twenty-four. |
 
 So I kept one half of what fractal meant and dropped the other. The law came through, in the end: you can’t save yourself, and you can’t do yourself a favor. The sizes didn’t. I took the old tables out because they never touched each other, and I put nothing in their place.
 
@@ -52,8 +53,8 @@ It’s the same round, one size up. Nine or more of you and the raccoon picks si
 
 And the sizes line up, each one inside the next:
 
-- **Two:** the Knife’s on the floor.
-- **Three:** all three are up. That’s the last round of every game.
+- **Two:** the dead pick one. If they’re split, or it’s only ever been the two of you, the Knife’s on the floor.
+- **Three:** all three are up.
 - **Four to eight:** three names out of the trash.
 - **Nine to twenty-four:** three sides, and when a side’s cut, it’s a round of three names inside it.
 
@@ -66,7 +67,7 @@ The rules for somebody to say out loud went from eight lines to nine.
 - **A side’s word is made of people.** Dots can promise Checks anything. Then each Dot taps in secret, and everybody sees “2 taps to 1.” Nobody sees who the one was.
 - **There’s an inside and an outside.** You need your side to not get cut, and you need to not be the one your side cuts. Those pull against each other. You can sell your side out to win inside it.
 - **The raccoon makes people switch.** A side needs three. Keep cutting the same side and one of your own gets moved onto it.
-- **The dead aren’t on anybody’s side.** They save in everything. Every cut makes one more of them, and each one knows everything and has somebody to blame.
+- **The dead aren’t on anybody’s side.** They save in everything. Every cut makes one more of them, and each one knows everything and has somebody to blame. And at the end it’s all up to them.
 
 ## Why that’s louder, and sneakier
 
@@ -80,7 +81,7 @@ A phone’s good cover for the third one. Everybody’s looking at a phone anywa
 
 ## What I played
 
-[Eleven people in a living room](stories/eleven-two-taps-to-nothing.md): the seven friends and four more. The raccoon split all three couples. It took forty-four minutes, and the two quietest people in the room won it together.
+[Eleven people in a living room](stories/eleven-two-taps-to-nothing.md): the seven friends and four more. The raccoon split all three couples. It took forty-seven minutes, and the one nobody knew won it.
 
 One thing in it changed a rule. Dots cut Stripes “2 taps to nothing,” Ren decided Tasha was one of the two, and Tasha, who hadn’t tapped at all, had no way to show it. So a flashlight shows who tapped what now. I played it again from there.
 
@@ -92,8 +93,14 @@ It was all one mind, which is the weak way. What it’s good for is hearing how 
 - **More than twenty-four.** The next size up is the same idea again: three kitchens, each playing its own game at the same time, and when a kitchen’s down to eight they’re one side, and three sides make a kitchen. That isn’t built and it isn’t played. It’s next.
 - **Anybody real.** Still nobody.
 
+## The other half of it
+
+There was a second thing missing, and I found it by going back to [the first page I wrote](what-this-game-is.md): “The people you throw out don’t leave. They pick who wins.”
+
+The first rulebook had that. Mine didn’t. At the end of my eleven-person game, eight people who knew everything about everybody sat in a doorway while two people decided it between them.
+
+So the dead pick who wins now, [and there’s a list of why](what-changed-and-why.md#the-end). It’s good for the political half of the goal, because every cut makes a judge and everybody knows it from the first round. And it’s good for the other half, because it isn’t a new rule. It’s the same round: somebody’s up, everybody who gets a say saves one, most saves wins, and a tie’s on the floor.
+
 ## What’s still out
 
-Two things from the first rulebook: the dead choosing the winner, and promises that cost you something to break.
-
-Sides don’t change my mind about the second. They make me less sure about the first. In the eleven-person game the dead spent fifteen minutes trying to fix the ending and got nothing for it, and I don’t know yet if that’s a good joke or a hole.
+One thing from the first rulebook: promises that cost you something to break. A lie’s free here, and the only price is somebody finding out. I think that’s right for a living room.

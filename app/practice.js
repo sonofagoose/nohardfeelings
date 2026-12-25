@@ -3,7 +3,7 @@
 // and their phones only do what phones are for: a note, a save, a favor, the Knife.
 // They talk plainly. Nobody's handing them jokes. They're there so you can see how a round goes, not to be your friends.
 import * as G from '../game/rules.js'
-import { notes, SIDE } from '../game/words.js'
+import { notes, SIDE, has } from '../game/words.js'
 import { HOUR } from '../game/clock.js'
 import { newCode, plainCode } from '../game/codes.js'
 
@@ -20,7 +20,7 @@ const SAY = {
   beg: ['Not me. Cut {a}.', 'I saved you. Don’t do this.', 'You told me you wouldn’t.', 'Cut {a}. {a} didn’t even save you.', 'Please. I’ll owe you one.', 'If you cut me, I’m showing everybody what you did.'],
   stir: ['Cut {a}.', 'It’s got to be {a}.', 'Don’t listen to {a}.', 'One of those two lied to you.', 'I’d cut {a}. That’s just me.'],
   ghost: ['I know who saved you, {h}.', 'Cut {a}. Trust me. I can see everything.', '{a} lied to you. Or I’m lying. I’m dead.', 'Ask {a} who they really saved.'],
-  bribe: ['Not me. Tell him {a}.', 'I was nice to all of you.', 'Say {a} and I’ll grab it at the end. Then you win.'],
+  bribe: ['Not me. Tell him {a}.', 'I was nice to all of you.', 'Say {a}, and I’ll have your back at the end.'],
   leave: ['I’m leaving it. I swear.', 'We both leave it. Deal?', 'I’m not grabbing it. Are you?'],
   grab: ['{a}’s going to grab it.', 'Grab it before {a} does.', 'Don’t trust {a}.'],
   explain: ['Okay. I can explain.', 'I meant it when I said it.', 'That’s not how it looks.', 'Yes. Fine. I did that.'],
@@ -35,8 +35,13 @@ const SAY = {
   sideLeave: ['Leave it. All of us leave it.', 'Nobody grab it.', 'We leave it and they leave it. That’s the deal.'], sideGrab: ['Grab it. They’re going to.', 'We grab it. Everybody.'],
   heckle: ['Cut {a}.', 'It’s {a}. Everybody knows it’s {a}.', 'Don’t you dare cut {a}.', 'This is the best part.', 'One of you three is lying.'],
   wantUs: { mitt: ['Who’s got the oven mitt? Put it on us.', 'Somebody put a mitt on {s}.'], butter: ['Somebody butter {h}. Now.', 'Who’s got the butter?'] },
+  // two left. {a} is the other one.
+  lastSorry: ['I’m sorry I cut you. Pick me.', 'It was you or me. You’d have done it too.', 'I didn’t want to cut you.', 'Okay, I cut you. {a} did worse.'],
+  lastSaved: ['I saved you. Remember that.', 'I had your back. Pick me.'],
+  lastPick: ['Pick me. Not {a}.', '{a} lied to everybody in here.', 'Come on. {a} doesn’t even want it.', 'I never cut you. Pick me.'],
+  judge: ['Why should I pick you?', 'I haven’t decided.', 'Convince me.'], judgeCut: ['You cut me.', 'Oh, now you’re sorry?', 'Say it like you mean it.'], judgeNice: ['You did save me that one time.', 'I’m thinking about it.'],
   thanks: ['I owe you one.', 'Thank you. I mean it.', 'I’ll remember that.'],
-  dead: ['It’s warm in here.', 'I saved them and they cut me.', 'I can see everybody’s magnets.', 'Do not let that one win.', 'We could make them both grab it.'],
+  dead: ['It’s warm in here.', 'I saved them and they cut me.', 'I can see everybody’s magnets.', 'Do not let that one win.', 'They’re all going to be so nice to us.'],
   back: ['Maybe.', 'You say that to everybody.', 'Prove it.', 'Put it in writing.', 'k'],
 }
 
@@ -90,6 +95,19 @@ export function practice(name, n, { seed, days } = {}) {
     if (v.truth && b.seen !== r.n && v.stage !== 'save') { b.seen = r.n; const t = v.truth[v.truth.length - 1]; if (t) for (const [x, said] of Object.entries(t.told)) if (said.includes(id) && t.saves[x] !== (t.sat ? t.sat[id] : id)) b.like[x] = likes(x) - 1.2 }
     const long = v.pace === 'days'
     const best = (l) => l.slice().sort((x, y) => likes(y) - likes(x))[0], worst = (l) => l.slice().sort((x, y) => likes(x) - likes(y))[0]
+    // Two left. The two of them talk, to whoever they cut most of all, and the dead pick. Whoever's dead remembers who did it.
+    if (v.stage === 'save' && r.kind === 'last') {
+      const key = v.game + ':' + r.n, past = v.past || {}, other = (x) => nm(r.up.find((y) => y !== x))
+      if (v.you.alive) {
+        if (b.pleas?.k !== key) b.pleas = { k: key, n: 0 }
+        if (b.pleas.n < 3 && free() && rnd() < 0.3) { b.pleas.n++; const all = Object.keys(past), to = past[who] && rnd() < 0.5 ? who : one(all); if (!to) return; return speak(id, to, line(past[to].cut ? 'lastSorry' : past[to].saved ? 'lastSaved' : 'lastPick', { a: other(id) }), 'beg') }
+        return
+      }
+      if (b.final?.k !== key) { const score = (x) => likes(x) + (past[x]?.saved || 0) * 0.5 - (past[x]?.lied || 0) * 0.5 - (past[x]?.cut ? 1 : 0) + rnd() * 1.5, [p, q] = r.up; b.final = { k: key, who: score(p) >= score(q) ? p : q, at: now + 6000 + rnd() * (long ? 9e5 : 13000) } }
+      if (b.judged !== key && free() && rnd() < b.talk * 0.2) { b.judged = key; const to = one(r.up); return speak(id, to, line(past[to]?.cut ? 'judgeCut' : past[to]?.saved ? 'judgeNice' : 'judge'), 'stir') }
+      if (!v.mine.save && now > b.final.at) return act(id, { t: 'save', who: b.final.who })
+      return
+    }
     // somebody else's side got cut, and it's sorting it out. Nothing to do but make it worse.
     if (v.stage === 'save' && r.side && my && my !== r.side) {
       if (b.heckled !== v.game + ':' + r.n && free() && now > r0(r) + 3000 && rnd() < b.talk * 0.2) { b.heckled = v.game + ':' + r.n; return speak(id, one(r.up), line('heckle', about(r.up)), 'stir') }
@@ -103,7 +121,7 @@ export function practice(name, n, { seed, days } = {}) {
       if (mine && now > r0(r) + 4000 && rnd() < 0.12) {
         const others = v.people.filter((p) => p.id !== id && !p.left).map((p) => p.id)
         if (mine === 'magnet') return favor(id, best(others))
-        if (mine === 'glue' && rnd() < 0.5) return favor(id, one(others.filter((x) => !Object.hasOwn(r.glued, x))))
+        if (mine === 'glue' && rnd() < 0.5) return favor(id, one(others.filter((x) => !has(r.glued, x))))
         if (mine === 'tape' && rnd() < 0.3) return favor(id, worst(others))
         if (mine === 'light' && v.rounds.some((x) => x.tally) && rnd() < 0.5) return favor(id, best(others.filter((x) => v.people.find((p) => p.id === x).alive)))
       }

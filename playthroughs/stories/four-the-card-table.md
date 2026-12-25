@@ -1,6 +1,6 @@
 # The card table
 
-*Four people and no phones. The sun room at Larkspur Court, a Tuesday in January, 1:10 to 1:20 PM.*
+*Four people and no phones. The sun room at Larkspur Court, a Tuesday in January, 1:10 to 1:22 PM.*
 
 Tuesdays are cards, but Birdie’s niece has sent four pages from a printer at the school where she works, with a note on top that says THIS IS A GOOD ONE AND I DO NOT LOSE AT IT.
 
@@ -24,7 +24,7 @@ There’s a line near the end that says everybody’s got one favor to do, and y
 
 “Well, that’s how it ought to be,” says Walt. He tuned pianos for forty years. He’s seventy-seven, he can’t always tell you what happened ten minutes ago, and he’s the best company at the table.
 
-The last line says that when you cut somebody, it’s polite to say “No hard feelings.” They all approve of that one. Walt tries it out on each of them, one at a time, like he’s shaking hands.
+The last two lines say that when there’s two of you left, the dead pick who wins, so when you cut somebody, it’s smart to say “No hard feelings.” They all approve of that. Walt tries it out on each of them, one at a time, like he’s shaking hands.
 
 They’ve got a mug for the trash, an envelope that a birthday card came in, and a soup spoon for the Knife. For the favors, Birdie’s written out seven index cards in a hand you could read from the hall. She shuffles them and deals four, face up, and the other three go in the box.
 
@@ -208,7 +208,51 @@ Then there’s Cilla’s.
 
 ## The last two, 1:18 PM
 
-Walt and Cilla. Birdie reads out what’s what. They both leave it, they both win. One of them grabs it, that one wins. They both grab it, and the dead win, all of them.
+Walt and Cilla. Birdie finds the place on the page with her finger.
+
+“‘Two left. The dead pick who wins,’” she reads. Then she reads it again, to herself, and sits up very straight.
+
+“Thirty-eight years,” says Birdie, “I sat in front of the jury and took down what everybody said. Nobody ever once asked *me.*”
+
+“Asked you what?” says Walt.
+
+“What I thought, dear.”
+
+So it’s Birdie and Opal, by the window, with a slip each. One dot for Walt and two dots for Cilla, and your own name on the inside. But Walt and Cilla get to talk first.
+
+“Well, I’d like to win,” says Walt. “I don’t know that I’ve earned it. I’ve had a very nice time.” He thinks about it. “I believe I told everybody I’d got them.”
+
+“You did, dear,” says Opal. “All of us. Twice.”
+
+Then it’s Cilla’s turn, and she gets her hand up onto her chest.
+
+“Birdie Nakamura,” says Cilla. “I looked you right in the face and I said I got you. And I saved Opal. I’ve felt just sick about it.”
+
+“You have not,” says Opal.
+
+“I have a *little*,” says Cilla.
+
+Birdie takes a long time over it, for somebody who’s only making dots.
+
+This time you open them, and you read out both sides. The page says so. Birdie does it, because nobody else at the table’s got the voice.
+
+“Opal Whitlock,” says Birdie. “One dot. Walter.”
+
+“Well, thank you,” says Walt. It’s news to him.
+
+“I’m not going to stop now for a *raccoon*,” says Opal.
+
+“Birdie Nakamura,” says Birdie. “Two dots. Cilla.”
+
+Nobody says anything. Cilla’s hand is still on her chest, and it looks like she’s forgotten it’s there.
+
+“She LIED to you,” says Opal. “It’s in the envelope!”
+
+“So did you, dear. So did Walter. I had all three of you by a quarter past one.” Birdie squares her slip up with the edge of the table. “I’ve saved Cilla every time. Nobody asked.”
+
+“*Birdie*,” says Cilla. It’s the first thing she’s said all day that she hadn’t planned.
+
+That’s one each. One each is a tie, and at this table a tie goes on the table. Birdie reads out what’s what, and lays the spoon down between them. They both leave it, they both win. One of them grabs it, that one wins. They both grab it, and the dead win, all of them.
 
 There’s a pause.
 
@@ -217,6 +261,8 @@ There’s a pause.
 “Both of us,” says Birdie.
 
 They hitch their chairs a little closer together.
+
+“I did mean it,” Birdie tells Cilla. “That was before I got to the next line.”
 
 “Walter,” says Opal. “Make a fist, dear.”
 
@@ -264,6 +310,10 @@ At supper somebody stops by their table and asks Walt how his day was.
 
 This is the second time I’ve played these four. [The first time](../before-the-favors/four-the-card-table.md) there weren’t any favors, because [I’d taken them out](../what-i-got-wrong.md).
 
+- **“Nobody ever once asked me.”** The dead pick who wins now. When I first played this one out they didn’t: the spoon went straight on the table, and Birdie and Opal could only lean in and be wicked about it. They still get to do that. But first somebody asks Birdie what she thinks, and it turns out she’s been on Cilla’s side since ten past one.
+- **One each.** With two people dead, a tie’s likely. So the table gets both endings, the slips and then the fists, and the second one’s the same tie they’d had three minutes ago. Birdie didn’t have to look anything up.
+- **You read out both sides.** Every other time, nobody opens a slip. The last time, you do. It’s the only part of the envelope everybody gets to see, and it took Birdie about four seconds to make it sound like a verdict.
+
 - **Favors work on index cards.** Three of the four got done in ten minutes, by people who’d heard the rule once. Handing somebody a card is a thing they already knew how to do, and “you can’t do yourself a favor” was the one line Walt wanted to hear again.
 - **Birdie gave hers to the wrong person.** She couldn’t have known. That’s what a second magnet is: a bet on who’s telling you the truth. It got her cut, and the first time I played this round it had been a tie.
 - **“Not a word.”** I’d written the duct tape as the mean one. Opal used it to look after her husband.
@@ -273,6 +323,6 @@ This is the second time I’ve played these four. [The first time](../before-the
 - **One more slip than people.** A second magnet is a second slip, so the count is five. It says so in the rulebook now, because they were looking for a fifth one and it was in his pocket.
 - **Nobody handed them a line.** There’s no phone here coming up with things for anybody to say, and they never stopped talking. When Birdie’s dead she moves her chair over by the window, and nobody told her to do that either.
 - **Dots, and counting the slips first,** are from the first time I played it. So is the table being fine, because nobody here’s getting a spoon off the floor.
-- It took ten minutes, and it’s the same game as on the phones.
+- It took twelve minutes, and it’s the same game as on the phones.
 
 *[I played all four](../README.md). Who’d say what, who they’d save, and which way their hands would go was written down before the slips were counted. [The plan](../by-hand/four.json).*

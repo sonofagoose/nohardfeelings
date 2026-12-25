@@ -19,14 +19,14 @@ const SLOW = { 13: 20, 14: 25, 15: 35, 16: 45, 17: 60, 18: 75, 19: 90, 20: 105, 
 // living is how many people it's up to: everybody, or one side. inside means a side that's been cut is sorting it out.
 export function spans(pace, living, inside) {
   // Thirteen or more of you are all over the house, but one side can get itself into one room for ten minutes.
-  if (pace === 'slow' && inside) return { save: 10 * MIN, floor: 3 * MIN, knife: 5 * MIN, raccoon: 5 * MIN, after: 3 * MIN, afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
+  if (pace === 'slow' && inside) return { save: 10 * MIN, floor: 3 * MIN, knife: 5 * MIN, raccoon: 5 * MIN, after: 3 * MIN, afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, pick: 5 * MIN, fixed: true }
   if (pace === 'slow') {
     const s = SLOW[Math.min(24, Math.max(13, living))] * MIN
-    return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
+    return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, pick: 5 * MIN, fixed: true }
   }
   const k = pace === 'finale' ? 1.5 : 1 // typing is slower than talking
   // afterWords: somebody reads their last words out loud, somebody else has to explain themselves, everybody yells
-  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 24 * SEC, slowDead: 20 * SEC, beg: 30 * k * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, fixed: false }
+  return { save: FAST[Math.min(12, Math.max(2, living))] * k * MIN, floor: 100 * k * SEC, knife: (living <= 5 ? 2 : 3) * k * MIN, raccoon: 60 * k * SEC, after: 80 * k * SEC, afterWords: 24 * SEC, slowDead: 20 * SEC, beg: 30 * k * SEC, lock: 15 * SEC, last: 4 * k * MIN, lastLock: 40 * SEC, pick: 5 * k * MIN, fixed: false }
 }
 
 // ---------- days ----------

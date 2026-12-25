@@ -22,9 +22,9 @@ Somebody tells everybody this, in these words or their own:
 >
 > Everybody’s got one favor to do. You can’t do yourself a favor.
 >
-> Get to the last two and you could win. That part gets weird.
+> Get to the last two, and the dead pick who wins.
 >
-> And when you cut somebody, it’s polite to say “No hard feelings.”
+> So when you cut somebody, it’s smart to say “No hard feelings.”
 
 That’s enough to play. The rest can wait until it happens to you.
 
@@ -44,7 +44,7 @@ Once everybody’s saved somebody, you’ve got ten more seconds, and then it’
 
 **3. Count the saves.** Whoever got the most is safe, and gets the Knife.
 
-**4. Whoever has the Knife cuts one of the other two.** They get half a minute first, to talk their way out of it, and everybody else gets half a minute to make it worse. This is when most favors get done. The phone with the Knife ticks for the last ten seconds, so nobody has to watch a clock. Then one of them’s dead. It’s polite to say “No hard feelings.”
+**4. Whoever has the Knife cuts one of the other two.** They get half a minute first, to talk their way out of it, and everybody else gets half a minute to make it worse. This is when most favors get done. The phone with the Knife ticks for the last ten seconds, so nobody has to watch a clock. Then one of them’s dead. Say “No hard feelings.” You’re going to need them later.
 
 If you can’t do it, give the Knife to the raccoon. Then it’s not up to you any more, and it could be you.
 
@@ -89,7 +89,7 @@ Everybody gets one before the first three names, and everybody can see whose is 
 - A favor’s the only thing in this game that gets paid on the spot. A promise can come later, or never.
 - If you’re cut with it still in your pocket, it’s gone.
 - The dead can’t do one. You can still do one for them.
-- No favors once it’s down to the last two, and none in a game for two.
+- With two left there’s nobody to cut, so only three of them still work: a second magnet and the superglue, on somebody dead, and the duct tape, on anybody. In a game for two there aren’t any.
 
 | Favor | What it does for somebody else | When |
 | --- | --- | --- |
@@ -138,7 +138,7 @@ When you’re cut, you know everything. You see who everybody really saved, and 
 - **You pick who’s up.** Every round, the dead choose one of the three. Whoever the most of you pick is up, and a split is luck. Not the same person twice in a row. The raccoon pulls the other two out of the trash.
 - **The raccoon works for you.** When he has the Knife, the dead tell him who to cut. Most of you decides it, and a split is luck.
 - **You can’t do favors, but people can do them for you.** A second magnet makes your save count twice. Duct tape means you know too much.
-- **You can still win.** Keep reading.
+- **You pick who wins.** Everybody left is going to need you, and they know it.
 
 You can tell the living anything you like. It doesn’t have to be true: only last words are proven. Just don’t show anybody your phone, or what’s in the envelope.
 
@@ -154,19 +154,25 @@ When three people are left, all three are up.
 
 ## The end
 
-Two left. The Knife’s on the floor between them. Everybody can say whatever they like to them. Then:
+Two left. **The dead pick who wins.**
+
+It’s the thing they’ve been doing all along: everybody dead saves one of the two, in secret, and can change it until the count. The last two don’t save anybody. They get at least a minute to talk, and they’re talking to people they cut.
+
+Then count the saves, out loud, one at a time, and this once say whose is whose. **Most saves wins.**
+
+**If it’s a tie,** the Knife’s on the floor between them, the same as any tie. They talk, they each choose in secret, and they show at the same time.
 
 - **They both leave it?** They both win.
 - **One of them grabs it?** That one wins.
-- **They both grab it?** The dead win. All of them.
+- **They both grab it?** The dead win. All of them. So if you’re dead, and you can all keep a secret, you might want a tie.
 
-No favors now. It’s just the two of them and the Knife.
+If nobody dead’s still around to ask, it goes straight to the floor.
 
 No hard feelings.
 
 ## Just two of you
 
-You start at the end. The Knife’s on the floor, again and again.
+There’s nobody to save and nobody dead to ask, so the Knife’s just on the floor, again and again.
 
 - **You both leave it?** A point each.
 - **One of you grabs it?** That one gets a point.
@@ -228,6 +234,7 @@ If a lot of people wander off over the days, the raccoon gets the wrong trash, o
 - **The Knife:** a spoon. Whoever’s got it is going to point it at people.
 - **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.
+- **The dead picking who wins:** slips again. One dot for whoever’s name comes first, two for the other. Whoever counts opens them this time, and reads out both sides.
 - **Sides:** three patterns on scraps of paper, as many of each as you need, shuffled and dealt. Checks, stripes and dots, because anybody can draw those.
 - **Saving a side:** the same slips. One dot for Checks, two for Stripes, three for Dots.
 - **A side with the Knife, or on the floor:** slips again, so nobody sees who. Somebody dead counts them out loud. If nobody’s dead yet, somebody from the third side does.

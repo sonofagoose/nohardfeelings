@@ -246,7 +246,7 @@ button { touch-action: manipulation; }
 /* Phones that stopped updating around 2020 don't put gaps between things, so this does. */
 @supports not (inset: 0) {
   .scene > * + *, .foot > * + *, .rows > * + *, .acts > * + *, .counting > * + * { margin-top: .8rem; }
-  .bar > * + *, .tools > * + *, .did > * + *, .own > * + *, .who > * + *, .inbox li > * + *, .toast > * + *, .truth li > * + *, .people button > * + *, .peekbar > * + *, .letin > * + *, .score > * + *, .howmany > * + * { margin-left: .6rem; }
+  .bar > * + *, .tools > * + *, .did > * + *, .own > * + *, .who > * + *, .inbox li > * + *, .toast > * + *, .truth li > * + *, .people button > * + *, .peekbar > * + *, .letin > * + *, .score > * + *, .howmany > * + *, .jury button > * + *, .sidecard > .cloth + *, .favdid > * + *, .hasfavor > * + *, .favhead > * + *, .sidehead > * + *, .stuck > * + * { margin-left: .6rem; }
   .door > *, .opts > *, .ask > *, .lineacts > *, .under > *, .slip > * { margin: .3rem; } .word + .word { margin-left: .3em; }
 }
 
@@ -323,3 +323,13 @@ button { touch-action: manipulation; }
 /* nine lines to tell everybody, when there are sides */
 .scene .loud.nine { font-size: 1.02rem; line-height: 1.24; gap: .36rem; }
 @media (max-height: 760px) { .scene .loud.nine { font-size: .9rem; line-height: 1.16; gap: .24rem; padding-top: .55rem; padding-bottom: .6rem; } .flag { min-height: 5.2rem; --s: 2.2rem; gap: .3rem; } .flag b { font-size: 2.3rem; } .sidelist { gap: .5rem; margin-top: .6rem; } .sidelist .sidecard { padding: .35rem .7rem; } .sidelist .cloth { width: 2.1rem; height: 2.1rem; } .sidelist .nm { font-size: 1.45rem; } }
+
+/* ---------- the last two ----------
+   Everybody who's picking, and what you did to them. Or the two of them, and what they did to you. */
+.jury { display: grid; gap: .7rem; } .jury button { display: flex; gap: .8rem; align-items: center; width: 100%; text-align: left; background: var(--paper); color: var(--ink); border: 3px solid var(--ink); border-radius: .9rem; padding: .55rem .8rem; box-shadow: 0 4px 0 rgb(27 20 38 / .38); cursor: pointer; }
+.jury button > span { display: grid; gap: .1rem; min-width: 0; } .jury b { font: 400 1.55rem/1 var(--hand); } .jury small { font-size: 1rem; line-height: 1.2; } .jury .magnet { width: 2.2rem; height: 2.2rem; flex: none; } .jury .favor.inline { width: 1.3rem; height: 1.3rem; margin-left: .4rem; vertical-align: -.15rem; }
+.lastrows { gap: 1.4rem; } .deeds { display: block; font-size: 1.05rem; font-weight: 700; line-height: 1.2; padding-left: .3rem; }
+/* whoever's reading it out gets all of it on one screen, because the last two lines are the ones that matter most */
+.spot.reading .wall { padding-bottom: .6rem; } .spot.reading .scene { padding-top: .8rem; padding-bottom: .8rem; }
+@media (max-height: 760px) { .spot.reading .loud { font-size: 1rem; line-height: 1.2; gap: .3rem; padding: .7rem .95rem .75rem; } .spot.reading .loud.nine { font-size: .92rem; line-height: 1.17; gap: .22rem; } .spot.reading .foot { gap: .3rem; } }
+@media (max-height: 760px) { .home .lead { margin-top: .95rem; } } /* the g hangs down */

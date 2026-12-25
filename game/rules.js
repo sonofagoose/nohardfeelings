@@ -41,12 +41,25 @@ export const isSide = (id) => SIDES.includes(id)
 export const sitting = (room, t) => room.seats.filter((s) => s.alive && s.side === t).map((s) => s.id)
 // everybody a name stands for: a side's whoever's on it, and a person's just them
 export const folks = (room, ids) => ids.flatMap((x) => (isSide(x) ? sitting(room, x) : [x]))
-// whose business a round is: the side that's been cut, or everybody. The dead always count.
-const voters = (room, r = cur(room)) => (r.side ? sitting(room, r.side) : living(room))
-const mayVote = (r, s) => !r.side || !s.alive || s.side === r.side
+// Whose business a round is: the side that's been cut, or everybody. The dead always count, and nobody waits for them.
+// Except at the very end. The last two don't get a say, and it's all up to the dead.
+const voters = (room, r = cur(room)) => (r.kind === 'last' ? room.seats.filter((s) => !s.alive && !s.left).map((s) => s.id) : r.side ? sitting(room, r.side) : living(room))
+const mayVote = (r, s) => (r.kind === 'last' ? !s.alive : !r.side || !s.alive || s.side === r.side)
 const crowd = (room) => { const r = cur(room); return r?.side ? sitting(room, r.side).length : living(room).length }
 // Did they do what they put in writing? With sides up, "I got you" is about the side you're on.
 const kept = (r, id, to) => r.saves[id] === (r.kind === 'sides' ? r.sat[to] : to)
+// What one of you did to another, all game. When there are two of you left and somebody's got to pick, this is what it comes down to.
+// cut: with the Knife, by leaving it on the floor, or by handing it to the raccoon. lied: in writing. saved: when they were up.
+export function between(room, a, b) {
+  const d = { cut: null, lied: 0, saved: 0 }
+  for (const r of room.rounds) {
+    if (r.cut === b) d.cut = (r.by === a ? 'knife' : r.how === 'floor' && r.tie?.who.includes(a) ? 'floor' : r.how === 'raccoon' && r.handed === a ? 'handed' : null) || d.cut
+    if (!r.counted || r.kind === 'last') continue
+    if ((r.told[a] || []).includes(b) && !kept(r, a, b)) d.lied++
+    if (r.saves[a] === b) d.saved++
+  }
+  return d
+}
 
 // ---------- before the game ----------
 
@@ -161,6 +174,7 @@ function start(room, ctx) {
 // Everybody gets one, and everybody can see whose is whose. You can't do yourself a favor: it only works on somebody else.
 // One a game. If you're cut with it still in your pocket, it's gone.
 export const FAVORS = ['mitt', 'light', 'magnet', 'glue', 'pantry', 'butter', 'tape']
+export const LATE = ['magnet', 'glue', 'tape'] // the ones that still work when there are only two of you left
 // They're dealt from a shuffle of their own, made from the code, the game and the minute. So the names the raccoon pulls
 // come out the same with favors as they did without.
 const dice = (seed) => { let a = 2166136261; for (const c of seed) a = Math.imul(a ^ c.charCodeAt(0), 16777619); return () => { a = (a + 0x6d2b79f5) >>> 0; let x = Math.imul(a ^ (a >>> 15), a | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296 } }
@@ -293,7 +307,15 @@ function begin(room, ctx, into) {
   const tonight = room.days && !early && !!prev?.times
   if (tonight) for (const s of room.seats) { s.far = null; s.ask = true }
   if (early) r.times = dayTimes(room.tz, ctx.now, r.n === 1, room.finale, next === 'sides' ? 'outer' : into ? 'inner' : null)
-  if (r.kind === 'duel' || r.kind === 'last') { feed(room, ctx, r.kind === 'last' ? 'last' : 'duel', { up: r.up }); return toFloor(room, r.up, ctx) }
+  if (r.kind === 'duel') { feed(room, ctx, 'duel', { up: r.up }); return toFloor(room, r.up, ctx) }
+  // The last two. It's a round like any other, except that it's the dead who save somebody, and whoever gets the most saves wins the whole thing.
+  // Nobody dead's still here to ask? Then it's just the two of them and the Knife. (So is a game from before the dead got to pick, room.oldEnd.)
+  if (r.kind === 'last') {
+    feed(room, ctx, 'last', { up: r.up })
+    if (room.oldEnd || !voters(room).length) return toFloor(room, r.up, ctx)
+    room.stage = 'save'; room.opens = null; room.warn = null; room.due = ctx.now + spans(paceOf(room, ctx.now), 2).pick
+    return tell(room, 'last', room.seats.filter((s) => !s.left).map((s) => s.id), { who: r.up })
+  }
   room.stage = 'save'; room.opens = null
   room.due = r.times ? r.times.count : until(room, ctx, 'save')
   // the first live round of a last night waits a little longer, because somebody's always parking
@@ -304,13 +326,19 @@ function begin(room, ctx, into) {
 }
 
 // The dead count, but nobody waits for them. Somebody always goes off to watch TV.
-function savedAll(room) {
+// At the end it's only them, so it waits for whoever's looking at their phone, and whoever saved somebody last time.
+function savedAll(room, ctx) {
   const r = cur(room)
-  return voters(room).every((id) => r.saves[id] || seatOf(room, id).left)
+  if (r.kind !== 'last') return voters(room).every((id) => r.saves[id] || seatOf(room, id).left)
+  const wait = asked(room, ctx)
+  return wait.length > 0 && wait.every((id) => r.saves[id])
 }
+// Everybody dead who's still about, even if they haven't saved anybody since the second round. Whoever it's waiting for, everybody's phone says so.
+const asked = (room, ctx) => voters(room).filter((id) => online(ctx, id) || !seatOf(room, id).missed)
 // Everybody's in: ten more seconds, out loud, to change somebody's mind. And never before there's been time to talk.
 function allIn(room, ctx) {
-  if (quick(room, ctx) && savedAll(room)) soon(room, room.brisk ? ctx.now + 3 * SEC : Math.max(ctx.now + 10 * SEC, cur(room).at + 45 * SEC))
+  const last = cur(room).kind === 'last' // two people have to talk seven people round, so that gets a minute at least
+  if (quick(room, ctx) && savedAll(room, ctx)) soon(room, room.brisk ? Math.max(ctx.now + 3 * SEC, last ? cur(room).at + 20 * SEC : 0) : Math.max(ctx.now + 10 * SEC, cur(room).at + (last ? 60 : 45) * SEC))
 }
 
 // Everybody's yelling and nobody's looking at their phone. The raccoon gives them one more minute, once a round.
@@ -326,6 +354,8 @@ function count(room, ctx) {
   for (const s of room.seats) if (mayVote(r, s)) s.missed = r.saves[s.id] ? 0 : s.missed + 1
   const top = Math.max(...Object.values(r.tally)), lead = r.up.filter((x) => r.tally[x] === top)
   r.lead = lead; r.counted = ctx.now; room.warn = null
+  // The dead have picked. If they're split, or nobody said, it's a tie, and a tie goes on the floor like it always does.
+  if (r.kind === 'last') return lead.length > 1 ? toFloor(room, lead, ctx) : over(room, ctx, { how: 'saved', who: lead, saves: [r.tally[lead[0]], r.tally[r.up.find((x) => x !== lead[0])]] })
   if (r.kind === 'back') {
     const id = one(lead, ctx), s = seatOf(room, id)
     s.alive = true; s.back = r.n; s.knows = r.n - 1; s.missed = 0; delete r.picks[id]; if (room.back && room.back.n === r.n) room.back.who = id
@@ -348,7 +378,8 @@ function toFloor(room, who, ctx, dropped) {
   room.opens = ctx.now + (r.kind === 'last' ? s.lastLock : s.lock) + (r.counted === ctx.now ? SHOW : 0)
   // over days, a Knife somebody dropped stays down for at least an hour, so nobody loses it for being at work
   room.due = r.times ? Math.max(ctx.now + (dropped ? HOUR : 20 * MIN), r.times.floor) : ctx.now + (r.kind === 'last' ? s.last : s.floor); nudge(room, ctx)
-  if (!end) { if (!dropped) feed(room, ctx, 'tie', { who }); tell(room, 'tie', folks(room, r.up), { who, dropped: dropped || null }) } else if (r.kind === 'last') tell(room, 'last', room.seats.filter((x) => !x.left).map((x) => x.id), { who })
+  if (!end) { if (!dropped) feed(room, ctx, 'tie', { who }); tell(room, 'tie', folks(room, r.up), { who, dropped: dropped || null }) }
+  else if (r.kind === 'last') { const all = room.seats.filter((x) => !x.left).map((x) => x.id); if (r.counted) { feed(room, ctx, 'tie', { who }); tell(room, 'tie', all, { who }) } else tell(room, 'last', all, { who }) }
   for (const id of folks(room, who)) if (seatOf(room, id).left) r.tie.taps[id] = 'leave'
 }
 
@@ -550,7 +581,7 @@ const acts = {
     // with three sides up, it goes to somebody on another side, and it's about their side
     const to = seatOf(room, a.to)
     if (r.kind === 'sides' ? !to || !to.alive || a.to === me.id || (me.alive && to.side === me.side) : !r.up.includes(a.to) || a.to === me.id) nope('odd')
-    if (!mayVote(r, me)) nope('theirs')
+    if (!mayVote(r, me)) nope(r.kind === 'last' ? 'nosave' : 'theirs')
     quiet(room, me, a.to, ctx)
     const mine = (r.told[me.id] ||= [])
     if (!mine.includes(a.to)) mine.push(a.to)
@@ -560,7 +591,7 @@ const acts = {
   // Also free, also not always true.
   deal(room, me, a, ctx) {
     const r = cur(room)
-    if (room.stage !== 'save') nope('late')
+    if (room.stage !== 'save' || r.kind === 'last') nope('late')
     if (r.kind === 'sides') { const to = seatOf(room, a.to); if (!me.alive || !to || !to.alive || to.side === me.side) nope('odd') }
     else {
       if (!r.up.includes(me.id) || a.to === me.id || !seatOf(room, a.to)) nope('odd')
@@ -587,7 +618,7 @@ const acts = {
     if (a.who === me.id) nope('yourself')
     if (me.alive && isSide(a.who) && a.who === me.side) nope('yourside')
     // a side that's been cut sorts it out itself. The dead still get a say.
-    if (!mayVote(r, me)) nope('theirs')
+    if (!mayVote(r, me)) nope(r.kind === 'last' ? 'nosave' : 'theirs')
     if (r.glued[me.id] && r.saves[me.id]) nope('glued')
     r.saves[me.id] = a.who
     allIn(room, ctx)
@@ -631,7 +662,9 @@ const acts = {
   favor(room, me, a, ctx) {
     const r = cur(room), f = me.favor, st = room.stage
     if (!f || f.used || f.lost || !me.alive) nope('nofavor')
-    if (!r || !['cut', 'back', 'sides'].includes(r.kind) || !['save', 'knife', 'floor', 'raccoon', 'after'].includes(st)) nope('notnow')
+    // With two left there's nobody to cut, so it's only the ones that work on the dead while they pick, and tape. That works on anybody.
+    const last = r?.kind === 'last' && st === 'save' && LATE.includes(f.k)
+    if (!r || !(last || ['cut', 'back', 'sides'].includes(r.kind)) || !['save', 'knife', 'floor', 'raccoon', 'after'].includes(st)) nope('notnow')
     const k = f.k, holder = st === 'knife' && r.knife !== 'raccoon' ? r.knife : null, sided = r.kind === 'sides'
     // butter's always for whoever's holding the Knife, so there's nobody to choose
     const to = k === 'butter' ? holder : a.to, t = to && !isSide(to) ? seatOf(room, to) : null
@@ -639,6 +672,7 @@ const acts = {
     // A favor works on whatever's up. With three sides up, the oven mitt goes on a side, and the butter on a side's fingers.
     if (isSide(to) ? !(sided && (k === 'mitt' || k === 'butter')) : !t || t.left) nope('odd')
     if (to === me.id || (isSide(to) && to === me.side)) nope('selfish')
+    if (last && k !== 'tape' && t.alive) nope('odd') // the other one hasn't got a save to do anything to
     if (k === 'mitt') {
       if (sided ? !isSide(to) || to === r.knife : st === 'after' || !t.alive || to === r.knife || (r.kind === 'cut' && !r.up.includes(to))) nope('nomitt')
       if (r.mitts.includes(to)) nope('twice')
@@ -747,6 +781,8 @@ const acts = {
     me.left = true
     const r = cur(room)
     if (room.duel) return over(room, ctx, { how: 'alone', who: r.up.filter((x) => x !== me.id) })
+    // one of the last two goes home while the dead are still making up their minds
+    if (r.kind === 'last' && room.stage === 'save' && me.alive) { die(room, me.id, { how: 'bye' }, ctx); feed(room, ctx, 'bye', { who: me.id }); return over(room, ctx, { how: 'alone', who: living(room) }) }
     if (room.stage === 'knife' && r.knife === me.id) return toRaccoon(room, ctx)
     if (room.stage === 'knife' && isSide(r.knife) && me.side === r.knife && me.alive) return chop(room, ctx)
     if (room.stage === 'floor' && folks(room, r.tie.who).includes(me.id) && !r.tie.taps[me.id]) { r.tie.taps[me.id] = 'leave'; if (folks(room, r.tie.who).every((x) => r.tie.taps[x])) floor(room, ctx) }
@@ -861,7 +897,9 @@ export function view(room, id, ctx) {
   if (st === 'knife' && isSide(r.knife)) v.tapped = { [r.knife]: sitting(room, r.knife).filter((x) => r.chops[x]).length }
   if (st === 'floor' && isSide(r.tie.who[0])) v.tapped = Object.fromEntries(r.tie.who.map((x) => [x, sitting(room, x).filter((y) => r.tie.taps[y]).length]))
   if (st === 'save') {
-    v.waiting = room.seats.filter((s) => !r.saves[s.id] && !s.left && s.alive && mayVote(r, s)).map((s) => s.id)
+    v.waiting = r.kind === 'last' ? asked(room, ctx).filter((x) => !r.saves[x]) : room.seats.filter((s) => !r.saves[s.id] && !s.left && s.alive && mayVote(r, s)).map((s) => s.id)
+    // Two left. What's between you and each of the people picking, or what each of the two did to you. The dead can see everything anyway, and the last two know what they did.
+    if (r.kind === 'last') v.past = Object.fromEntries((me.alive ? voters(room) : r.up).map((x) => [x, me.alive ? between(room, id, x) : between(room, x, id)]))
     v.closing = v.waiting.length === 0
     if (room.days && !r.times && room.rounds[r.n - 2]?.times) v.tonight = true // the first live round of the last night
   }

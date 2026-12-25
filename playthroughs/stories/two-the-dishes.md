@@ -172,6 +172,6 @@ Odell drives and thinks about it.
 - **You could see which way a thumb went.** When I first played this, “Grab it” was red and always on the left, and these two were sitting across a kitchen table from each other. Imani didn’t need it, she’s got his face. Anybody else would’ve cheated. Now the two buttons look the same, and every phone puts them in its own order, a new one every time.
 - **The dishes only came up at the end.** The whole last go is about the sink, and nothing on either phone said so until it was over. What the loser has to do sits under the score now, the whole game, along with what happens if the raccoon wins.
 - **There aren’t any favors with two.** Everybody else gets one now, and it only works on somebody else. With two of you there’s nobody to do one for except the person you’re trying to beat. So these two played exactly what they played before.
-- **Nobody asked what anything meant.** It’s the same three lines that end every bigger game, so this is also how somebody learns the ending in seven minutes.
+- **Nobody asked what anything meant.** It’s the same three lines as any tie in a bigger game, so this is also how somebody learns the floor in seven minutes.
 
 *[I played both of them](../README.md), so they’re probably a bit quicker than two tired people would be. What each of them was going to do on each go was written down before the rules said what it got them. [The plan](../by-hand/two.json), which `node tests/hand.mjs playthroughs/by-hand/two.json` plays again.*

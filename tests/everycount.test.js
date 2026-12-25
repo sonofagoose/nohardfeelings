@@ -8,8 +8,11 @@ import { table, playOut, T0 } from './table.js'
 for (const apart of [false, true]) for (const [lo, hi] of [[2, 9], [10, 15], [16, 20]]) test(`${lo} to ${hi} people ${apart ? 'apart' : 'in one place'}: every game finishes and nobody is sent a secret`, () => {
   for (let n = lo; n <= hi; n++) for (let seed = 1; seed <= 4; seed++) {
     const g = playOut(n, { seed, apart, heard: seed > 2, lazy: seed % 2 === 0 ? 0.6 : 0 }), res = g.room.result
-    assert.ok(['one', 'both', 'dead', 'alone', 'nobody'].includes(res.how))
-    if (n > 2 && res.how === 'one') assert.ok(G.living(g.room).includes(res.who[0]))
+    assert.ok(['saved', 'one', 'both', 'dead', 'alone', 'nobody'].includes(res.how))
+    // the dead picked: somebody still alive, by more saves than the other one. If they didn't, it was a tie, and it went on the floor.
+    const end = g.room.rounds.at(-1); if (res.how === 'saved') { assert.equal(end.kind, 'last'); assert.ok(res.saves[0] > res.saves[1]); assert.ok(Object.keys(end.saves).every((id) => !G.seatOf(g.room, id).alive)); assert.equal(end.tie, null) }
+    if (n > 2 && ['one', 'both', 'dead'].includes(res.how)) assert.ok(!end.counted || end.lead.length === 2, 'on the floor only if the dead were split, or there was nobody to ask')
+    if (n > 2 && ['one', 'saved'].includes(res.how)) assert.ok(G.living(g.room).includes(res.who[0]))
     if (res.how === 'dead' && n > 2) assert.equal(res.who.length, G.dead(g.room).length)
     const backs = g.room.rounds.filter((r) => r.kind === 'back').length
     if (!apart) assert.ok(backs <= 1); if (n <= 5) assert.equal(backs, 0)

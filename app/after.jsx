@@ -35,7 +35,7 @@ export function After(g) {
 
   const quick = v.pace === 'fast' || v.pace === 'finale', company = v.people.filter((p) => !p.alive && p.id !== me && !p.left).map((p) => p.name), chat = morgue(g), promise = kept(g)
   // what's next: three more names, three sides again, or eight of you left and no more sides
-  const next = v.push ? W.sides.after.push : v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next(company), sides: dead ? W.sides.after.again : company.length ? W.after.next(company) : W.sides.after.again }[v.next]
+  const next = v.push ? W.sides.after.push : v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: dead ? W.dead.last : W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next(company), sides: dead ? W.sides.after.again : company.length ? W.after.next(company) : W.sides.after.again }[v.next]
   const verdict = { guilt: () => W.after.guilt(name(spot), name(r.cut)), bad: () => W.after.explain(name(spot)), nice: () => W.after.bow(name(spot)), odd: () => W.after.what(name(spot)) }[what]?.()
   // in one room everybody saw who got cut, so once there's something better to say, it says that instead
   const big = mine ? W.dead.welcome : about ? { guilt: W.after.youGuilt(name(r.cut)), nice: W.after.youNice }[what] || W.after.you : (room && verdict) || cutLine(r, me, name, N)
@@ -61,7 +61,7 @@ export const Rest = ({ v, name, offset, TapMe }) => <Spot k="table" top={<><Big>
 export function End(g) {
   const { v, act, name, N, me, open, rings, site } = g
   const res = v.result, won = res.who.includes(me), duel = !!v.duel, two = v.round.up, rac = duel && res.how === 'dead', loser = two.find((x) => !res.who.includes(x)), bin = res.how === 'dead' || rac || res.how === 'nobody', [sent, setSent] = useState(false)
-  const how = res.how === 'both' ? (won ? W.end.bothYou : W.end.bothSmall) : res.how === 'dead' && !duel ? `${W.end.bothGrab} ${W.end.losers(two.map(name))}` : res.how === 'one' && !duel ? W.end.oneSmall(N(res.who[0], true), N(loser, true)) : ''
+  const how = res.how === 'both' ? (won ? W.end.bothYou : W.end.bothSmall) : res.how === 'dead' && !duel ? `${W.end.bothGrab} ${W.end.losers(two.map(name))}` : res.how === 'saved' ? W.end.saved(N(res.who[0]), res.saves) : res.how === 'one' && !duel ? W.end.oneSmall(N(res.who[0], true), N(loser, true)) : ''
   const stake = duel && v.stake ? (rac ? W.end.stakeRaccoon(v.stake) : res.how === 'both' ? W.end.stakeBoth(v.stake) : W.end.stakeOne(name(loser), v.stake)) : null
   const lied = {}; for (const t of v.truth || []) for (const [w, told] of Object.entries(t.told || {})) if (told.includes(me) && t.saves[w] !== (t.sat ? t.sat[me] : me) && w !== me) lied[w] = (lied[w] || 0) + 1
   const toldMe = (v.truth || []).some((t) => Object.values(t.told || {}).some((x) => x.includes(me)))

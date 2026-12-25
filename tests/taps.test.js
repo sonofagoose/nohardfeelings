@@ -50,7 +50,7 @@ test('every tap is short, finished, and safe on a lock screen', () => {
       assert.ok(x.title && x.body && !/undefined|null|\{|\[object|NaN/.test(s), s); assert.ok(x.title.length <= 60 && x.body.length <= 300, s); assert.ok(x.ttl >= 60 && x.ttl <= 86400, s)
       if (!apart) assert.ok(!/secret/.test(s) || !x.alive, 'in one room, what somebody wrote you never shows: ' + s) // the pretend notes all say "secret"
     }
-    if (people === 7 && !apart) assert.ok(all.every((x) => /Knife|raccoon|floor/i.test(x.title + x.body)), 'playing fast in one room, only when it\'s about you')
+    if (people === 7 && !apart) assert.ok(all.every((x) => /Knife|raccoon|floor|who wins/i.test(x.title + x.body)), 'playing fast in one room, only when it\'s about you')
     assert.ok(all.length > 0); void t
   }
   assert.ok(n > 500)

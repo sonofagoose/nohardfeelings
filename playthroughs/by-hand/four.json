@@ -99,6 +99,11 @@
    }
   },
   {
+   "talk": 70,
+   "save": {
+    "Opal": "Walt",
+    "Birdie": "Cilla"
+   },
    "tap": {
     "Walt": "grab",
     "Cilla": "leave"

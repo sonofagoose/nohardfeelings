@@ -23,6 +23,7 @@ export const buzz = (p) => { try { navigator.vibrate?.(p) } catch {} }
 export function Clock({ v, offset = 0, stage, whose }) {
   const now = useNow() + offset, left = Math.max(0, (v.due || 0) - now), t = left > 20 * 60e3 ? dayTime(v.due, now) : null
   if (!v.due || v.hold) return null
+  if (v.stage === 'knife' && v.opens > now && v.opens - now <= 126e3) return null // they're still begging, and that clock's in the middle of the page. One at a time.
   return <span class="clock" role="timer"><small>{W.clock(stage, whose, t)}</small>{t ? <b class="long">{t}</b> : <b class={left < 21e3 ? 'hurry' : ''}>{mmss(left)}</b>}</span>
 }
 

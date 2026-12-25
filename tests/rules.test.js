@@ -1,7 +1,7 @@
 // One rule at a time.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import * as G from '../game/rules.js'
 import * as W from '../game/words.js'
 import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, clockTime, spans, HOUR, MIN, SEC, SHOW } from '../game/clock.js'
@@ -62,15 +62,54 @@ test('handing the Knife to the raccoon: the dead say who, and it can be you', ()
 })
 test('never using the Knife hands it to the raccoon', () => { const t = table(4); t.go(); const [a, b, c, d] = t.ids; set3(t, [a, b, c]); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a }); t.due(); const r = G.now3(t.room); assert.equal(r.unused, a); assert.equal(r.how, 'raccoon') })
 
-function lastTwo() {
-  const t = table(3); t.go(); const [a, b, c] = t.ids; saveAll(t, { [a]: b, [b]: a, [c]: a }); t.act(a, { t: 'cut', who: c }); t.act(c, { t: 'words', fact: 'none' }); t.later(15 * SEC)
-  assert.equal(G.now3(t.room).kind, 'last'); assert.equal(t.room.stage, 'floor'); t.later(41 * SEC); return t
+// Down to the last two. Every round, whoever's first out of the trash gets the Knife and cuts whoever's last.
+function lastTwo(n = 4, opt) {
+  const t = table(n, opt); t.go()
+  while (G.living(t.room).length > 2) {
+    const r = G.now3(t.room), [x, , y] = r.up
+    for (const id of t.ids) t.act(id, { t: 'save', who: id === x ? y : x }); t.due(); t.later(SHOW + 30 * SEC); t.act(x, { t: 'cut', who: y }); t.act(y, { t: 'words', fact: 'none' }); t.later(MIN)
+  }
+  const r = G.now3(t.room); assert.equal(r.kind, 'last'); return { t, r, two: r.up, dead: G.dead(t.room) }
 }
-test('the end: both leave it and both win, one grabs and wins alone, both grab and the dead win', () => {
-  for (const [x, y, how, who] of [['leave', 'leave', 'both', [0, 1]], ['grab', 'leave', 'one', [0]], ['leave', 'grab', 'one', [1]], ['grab', 'grab', 'dead', [2]]]) {
-    const t = lastTwo(); t.act(t.ids[0], { t: 'tap', v: x }); t.act(t.ids[1], { t: 'tap', v: y }); assert.equal(t.room.result.how, how); assert.deepEqual(t.room.result.who, who.map((i) => t.ids[i]))
+test('the end: the dead pick who wins, by most saves, and the last two don\'t get a say', () => {
+  const { t, r, two: [a, b], dead: [x, y, z] } = lastTwo(5)
+  assert.equal(t.room.stage, 'save'); assert.deepEqual(G.view(t.room, a, t.ctx).waiting.sort(), [x, y, z].sort())
+  assert.throws(() => t.act(a, { t: 'save', who: b }), /nosave/); assert.throws(() => t.act(a, { t: 'save', who: a }), /yourself/); assert.throws(() => t.act(a, { t: 'got', to: b, text: '' }), /nosave/); assert.throws(() => t.act(a, { t: 'deal', to: b, text: '' }), /late/)
+  t.act(x, { t: 'got', to: a, text: '' }); t.act(x, { t: 'save', who: b }); t.act(y, { t: 'save', who: a }); t.act(z, { t: 'save', who: a }); t.act(z, { t: 'save', who: b }) // changed their mind
+  assert.equal(t.room.stage, 'save'); t.later(30 * SEC); assert.equal(t.room.stage, 'save', 'the last two get a minute to talk, however fast everybody picks'); assert.ok(!JSON.stringify(G.view(t.room, a, t.ctx)).includes('"saves"'))
+  t.later(31 * SEC); assert.equal(t.room.stage, 'over'); assert.deepEqual([t.room.result.how, t.room.result.who, t.room.result.saves], ['saved', [b], [2, 1]])
+  // and then everybody sees whose was whose, and who said something else
+  const v = G.view(t.room, a, t.ctx), last = v.truth.at(-1); assert.deepEqual(last.saves, { [x]: b, [y]: a, [z]: b }); assert.deepEqual(last.told[x], [a]); assert.equal(r.tie, null)
+})
+test('three people: whoever got cut decides it alone', () => {
+  const { t, two: [a, b], dead } = lastTwo(3); assert.equal(dead.length, 1); t.act(dead[0], { t: 'save', who: a }); t.later(61 * SEC); assert.deepEqual([t.room.result.how, t.room.result.who, t.room.result.saves], ['saved', [a], [1, 0]]); void b
+})
+test('the end: the dead are split, so it\'s a tie, and the Knife\'s on the floor with the same three lines', () => {
+  for (const [x, y, how, who] of [['leave', 'leave', 'both', [0, 1]], ['grab', 'leave', 'one', [0]], ['leave', 'grab', 'one', [1]], ['grab', 'grab', 'dead', null]]) {
+    const { t, r, two, dead } = lastTwo(4); t.act(dead[0], { t: 'save', who: two[0] }); t.act(dead[1], { t: 'save', who: two[1] }); t.later(61 * SEC)
+    assert.equal(t.room.stage, 'floor'); assert.deepEqual(r.tie.who, two); assert.equal(r.tie.third, null); assert.throws(() => t.act(two[0], { t: 'tap', v: 'leave' }), /talk/); assert.equal(G.view(t.room, two[0], t.ctx).truth, undefined, 'it isn\'t over, so who picked who is still a secret')
+    t.later(SHOW + 41 * SEC); t.act(two[0], { t: 'tap', v: x }); t.act(two[1], { t: 'tap', v: y }); assert.equal(t.room.result.how, how); assert.deepEqual(t.room.result.who, who ? who.map((i) => two[i]) : dead)
   }
 })
+test('the end: nobody picks anybody, and that\'s a tie too. Nobody dead to ask, and it\'s straight to the floor', () => {
+  const { t, r } = lastTwo(4); t.due(); assert.equal(t.room.stage, 'save', 'one more minute first'); t.due(); assert.equal(t.room.stage, 'floor'); assert.deepEqual(Object.values(r.tally), [0, 0])
+  const q = table(3); q.go(); const [a, b, c] = q.ids; saveAll(q, { [a]: b, [b]: a, [c]: a }); q.act(a, { t: 'cut', who: c }); q.act(c, { t: 'words', fact: 'none' }); q.act(c, { t: 'bye' }); q.later(MIN); assert.equal(G.now3(q.room).kind, 'last'); assert.equal(q.room.stage, 'floor')
+  const o = table(3); o.room.oldEnd = true; o.go(); const [d, e, f] = o.ids; saveAll(o, { [d]: e, [e]: d, [f]: d }); o.act(d, { t: 'cut', who: f }); o.act(f, { t: 'words', fact: 'none' }); o.later(MIN); assert.equal(o.room.stage, 'floor', 'a game from before the dead got to pick still ends the way it did')
+})
+test('the end: it waits for the dead who are there, and not for the ones who went to bed', () => {
+  const { t, two: [a], dead: [x, y, z] } = lastTwo(5); t.ctx.online = new Set([x]); G.seatOf(t.room, y).missed = 0; G.seatOf(t.room, z).missed = 1
+  assert.deepEqual(G.view(t.room, a, t.ctx).waiting.sort(), [x, y].sort(), 'and everybody\'s phone says who it\'s waiting for')
+  t.act(x, { t: 'save', who: a }); t.later(2 * MIN); assert.equal(t.room.stage, 'save', 'y saved somebody last time, so their phone\'s only in their pocket'); t.act(y, { t: 'save', who: a }); t.later(11 * SEC); assert.equal(t.room.result.how, 'saved')
+})
+test('the end: what\'s between the two of you, on both your phones', () => {
+  const t = table(4); t.go(); const [a, b, c, d] = t.ids; set3(t, [a, b, c]); t.act(a, { t: 'got', to: c, text: '' }); saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a }); t.act(a, { t: 'cut', who: c }); t.act(c, { t: 'words', fact: 'none' }); t.later(MIN)
+  const r = G.now3(t.room); assert.deepEqual([...r.up].sort(), [a, b, d].sort()); saveAll(t, { [a]: d, [b]: a, [d]: b, [c]: a }) // a gets two, d and b one each
+  assert.equal(r.knife, a); t.act(a, { t: 'hand' }); t.act(c, { t: 'order', who: d }); t.act(d, { t: 'words', fact: 'none' }); t.later(MIN); assert.equal(G.now3(t.room).kind, 'last')
+  assert.deepEqual(G.view(t.room, a, t.ctx).past, { [c]: { cut: 'knife', lied: 1, saved: 0 }, [d]: { cut: 'handed', lied: 0, saved: 1 } })
+  assert.deepEqual(G.view(t.room, c, t.ctx).past, { [a]: { cut: 'knife', lied: 1, saved: 0 }, [b]: { cut: null, lied: 0, saved: 0 } })
+  assert.equal(W.save.last.did({ cut: 'knife', lied: 2, saved: 1 }), 'You cut them. You lied to them in writing, twice. You saved them once.'); assert.equal(W.save.last.done({}), 'Never did a thing for you.')
+})
+test('one of the last two goes home while the dead are making up their minds', () => { const { t, two: [a, b] } = lastTwo(4); t.act(a, { t: 'bye' }); assert.equal(t.room.stage, 'over'); assert.deepEqual([t.room.result.how, t.room.result.who], ['alone', [b]]) })
 test('two people: same three lines, first to three', () => {
   const t = table(2); t.go(); const [a, b] = t.ids
   const round = (x, y) => { t.later(SHOW + 16 * SEC); t.act(a, { t: 'tap', v: x }); t.act(b, { t: 'tap', v: y }); if (t.room.stage === 'after') { t.act(a, { t: 'next' }); t.act(b, { t: 'next' }) } }
@@ -282,7 +321,7 @@ test('wander off over the days and the wrong trash comes round again, with whoev
     const r = G.now3(t.room), rounds = t.room.rounds.length
     if (rounds === 8) lazy ||= G.sitting(t.room, G.SIDES[2])[0] // somebody stops answering in the middle of the first week
     if (t.room.stage === 'knife' && G.isSide(r.knife)) for (const id of G.sitting(t.room, r.knife)) if (!r.cut && G.options(t.room).includes(G.SIDES[1])) t.act(id, { t: 'cut', who: G.SIDES[1] })
-    if (t.room.stage === 'save') for (const id of t.ids) if (id !== lazy && !r.saves[id] && anyUp(t, id)) t.act(id, { t: 'save', who: anyUp(t, id) })
+    if (t.room.stage === 'save') for (const id of t.ids) if (id !== lazy && !r.saves[id] && anyUp(t, id) && !(r.kind === 'last' && r.up.includes(id))) t.act(id, { t: 'save', who: anyUp(t, id) })
     if (t.room.stage === 'after' && !r.words) t.act(r.cut, { t: 'words', fact: 'none' })
     if (t.room.stage === 'after' && G.picking(t.room)) for (const id of G.dead(t.room)) t.act(id, { t: 'pick', who: G.canPick(t.room)[0] })
     const want = t.room.stage === 'after' ? { ...r.picks } : null
@@ -436,12 +475,14 @@ test('butter: whoever\'s holding the Knife drops it, and it\'s on the floor betw
   assert.equal(r.cut, b, 'they both left it, so the one who dropped it is cut'); assert.equal(r.how, 'floor')
 })
 
-test('no favors once it\'s down to two, and none for the dead', () => {
-  const t = table(3); t.go(); const [a, b, c] = t.ids; for (const id of t.ids) hand(t, id, 'tape')
-  for (const id of t.ids) t.act(id, { t: 'save', who: G.now3(t.room).up.find((x) => x !== id && x !== (id === a ? null : a)) || a }); t.due()
-  if (t.room.stage === 'floor') { t.later(SHOW + 16 * SEC); for (const id of G.now3(t.room).tie.who) t.act(id, { t: 'tap', v: 'leave' }) } else { t.later(SHOW + 30 * SEC); t.act(G.now3(t.room).knife, { t: 'cut', who: G.options(t.room)[0] }) }
-  const gone = G.dead(t.room)[0], left = G.living(t.room); assert.throws(() => t.act(gone, { t: 'favor', to: left[0] }), /nofavor/)
-  t.act(gone, { t: 'words', fact: 'none' }); t.later(40 * SEC); assert.equal(G.now3(t.room).kind, 'last'); assert.throws(() => t.act(left[0], { t: 'favor', to: left[1] }), /notnow/)
+test('with two left, a favor only works on the dead while they pick, or it\'s duct tape. The dead can\'t do any', () => {
+  const { t, two: [a, b], dead: [x, y] } = lastTwo(4); for (const id of [a, b]) assert.ok(!G.seatOf(t.room, id).favor.lost)
+  G.seatOf(t.room, x).favor.lost = true; assert.throws(() => t.act(x, { t: 'favor', to: a }), /nofavor/)
+  for (const k of ['mitt', 'light', 'pantry', 'butter']) { hand(t, a, k); assert.throws(() => t.act(a, { t: 'favor', to: x }), /notnow/) }
+  hand(t, a, 'magnet'); assert.throws(() => t.act(a, { t: 'favor', to: b }), /odd/); t.act(a, { t: 'favor', to: x }) // a bribe, in front of everybody
+  hand(t, b, 'glue'); t.act(b, { t: 'favor', to: y }); t.act(y, { t: 'save', who: b }); assert.equal(G.view(t.room, a, t.ctx).round.glued[y], b); assert.throws(() => t.act(y, { t: 'save', who: a }), /glued/)
+  t.act(x, { t: 'save', who: a }); t.later(61 * SEC); assert.deepEqual([t.room.result.how, t.room.result.who, t.room.result.saves], ['saved', [a], [2, 1]])
+  const u = lastTwo(4); hand(u.t, u.two[0], 'tape'); u.t.act(u.two[0], { t: 'favor', to: u.two[1] }); assert.throws(() => u.t.act(u.two[1], { t: 'note', to: u.dead[0], text: 'please' }), /tape/)
 })
 
 test('over days: a dropped Knife stays on the floor at least an hour, and the pantry is an hour with nobody else writing in', () => {
@@ -599,4 +640,13 @@ test('over days with sides there are two counts a day: three sides at nine, the 
   for (const id of at(t, S)) t.act(id, { t: 'save', who: id === a ? b : a }); while (t.room.stage === 'save') t.due(); assert.equal(r.knife, a); assert.equal(clockIn(tz, t.ctx.now).h, 17)
   t.act(a, { t: 'cut', who: b }); t.act(b, { t: 'words', fact: 'none' }); while (t.room.stage === 'after') t.due()
   const n = G.now3(t.room); assert.equal(n.kind, 'sides'); assert.deepEqual([clockIn(tz, t.ctx.now).h, clockIn(tz, t.room.due).h], [20, 9]); assert.equal((t.ctx.now - T0) / (24 * HOUR), 1)
+})
+
+// The build makes new ways of writing things old again, but it doesn't add what an old phone hasn't got. One of these on the save screen, and somebody's iPhone dies in round one.
+test('nothing on the phones that an iPhone from 2019 hasn\'t got', () => {
+  for (const dir of ['app', 'game']) for (const f of readdirSync(new URL(`../${dir}/`, import.meta.url)).filter((x) => /\.jsx?$/.test(x))) {
+    const code = readFileSync(new URL(`../${dir}/${f}`, import.meta.url), 'utf8').replace(/\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '')
+    const m = code.match(/Object\.hasOwn|structuredClone|\.at\(|\.replaceAll\(|\.findLast|\.to(Sorted|Reversed|Spliced)\(|randomUUID|AbortSignal\.(any|timeout)|withResolvers|\.groupBy|Promise\.any|allSettled|\(\?<[=!]|Intl\.(ListFormat|Segmenter)/)
+    assert.equal(m?.[0], undefined, `${dir}/${f} uses ${m?.[0]}`)
+  }
 })

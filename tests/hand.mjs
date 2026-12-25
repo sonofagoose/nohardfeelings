@@ -28,6 +28,7 @@ function next() {
   for (const e of S.room.feed.slice(S.fed)) if (e.k === 'moved') say(`${at()}  THE RACCOON MOVES ${nm(e.who)} from ${nm(e.from)} to ${nm(e.to)}: a side needs three`); else if (e.k === 'push') say(`${at()}  EIGHT LEFT: no more sides`)
   S.fed = S.room.feed.length
   if (x.kind === 'sides') return say(`${at()}  round ${x.n}, ${G.living(S.room).length} alive${lost}. THREE SIDES ARE UP. ${x.up.map((s) => `${nm(s)}: ${G.sitting(S.room, s).map(nm).join(', ')}`).join('. ')}. Counts by ${S.room.days ? dayTime(S.room.due, S.now, TZ) : clockTime(S.room.due, TZ)}`)
+  if (x.kind === 'last' && S.room.stage === 'save') return say(`${at()}  THE LAST TWO: ${names(x.up)}${lost}. The dead pick: ${names(G.dead(S.room).filter((id) => !G.seatOf(S.room, id).left))}. Counts by ${clockTime(S.room.due, TZ)}`)
   if (x.kind === 'duel' || x.kind === 'last') return say(`${at()}  ${x.kind === 'last' ? 'THE LAST TWO' : `go ${x.n}`}: ${names(x.up)}, the Knife's on the floor${lost}`)
   say(`${at()}  round ${x.n}, ${G.living(S.room).length} alive${lost}. ${x.side ? `${nm(x.side).toUpperCase()} HAS TO CUT ONE OF ITS OWN. ` : ''}${x.kind === 'back' ? 'WRONG TRASH: ' : 'Up: '}${names(x.up)}${x.pick ? ` (the dead picked ${nm(x.pick)})` : ''}. Counts by ${S.room.days ? dayTime(S.room.due, S.now, TZ) : clockTime(S.room.due, TZ)}${x.kind === 'cut' ? `. Still in the trash: ${S.room.trash.map(nm).join(', ') || 'nobody'}` : ''}`)
 }
@@ -36,6 +37,8 @@ function next() {
   S.now = momentIn(TZ, y, m, dd, h, mi); S.dice = game.seed; S.room = G.create({ code: 'SOUPTAXI', now: S.now, tz: TZ })
   // a game from before there were sides plays the way it was played: everybody in one lot, whatever the head count
   if (game.flat) S.room.flat = true
+  // and one from before the dead got to pick who wins ends with the last two and the Knife on the floor
+  if (game.oldEnd) S.room.oldEnd = true
   for (const n of game.people) G.arrive(S.room, { name: n, tz: TZ }, ctx())
   const host = game.people[0]; if (game.apart) act(host, { t: 'where', apart: true })
   if (game.finale) { const [e, f] = game.finale.split('T'), [y, m, dd] = e.split('-').map(Number); act(host, { t: 'finale', at: momentIn(TZ, y, m, dd, Number(f.split(':')[0])) }) }
@@ -67,7 +70,9 @@ for (const p of game.rounds) {
     if (!x.times) later(ends)
     stop('talk'); favors('talk')
     // not yourself, not your own side, and nothing at all if it's another side sorting itself out
-    for (const s of S.room.seats) { if (!awake(s.name) || s.left || (x.side && s.alive && s.side !== x.side)) continue; const n = s.name, ok = up.filter((y) => y !== s.id && !(s.alive && y === s.side)), want = first(p.save?.[n] ?? game.like?.[n] ?? [], ok) || nm(ok[Math.floor(rnd() * ok.length)]); act(n, { t: 'save', who: ID(want) }) }
+    // the last count gets read out in the order they picked, so at the end the plan's order matters
+    const order = x.kind === 'last' ? [...Object.keys(p.save || {}).map((n) => S.room.seats.find((s) => s.name === n)), ...S.room.seats.filter((s) => !(s.name in (p.save || {})))] : S.room.seats
+    for (const s of order) { if (!awake(s.name) || s.left || (x.side && s.alive && s.side !== x.side) || (x.kind === 'last' && s.alive)) continue; const n = s.name, ok = up.filter((y) => y !== s.id && !(s.alive && y === s.side)), want = first(p.save?.[n] ?? game.like?.[n] ?? [], ok) || nm(ok[Math.floor(rnd() * ok.length)]); act(n, { t: 'save', who: ID(want) }) }
     const say1 = Object.entries(x.told).filter(([, l]) => l.length).map(([a, l]) => `${nm(a)} to ${names(l)}`).join('; '), say2 = Object.entries(x.deals).map(([a, d]) => `${nm(a)} to ${names(Object.keys(d))}`).join('; ')
     if (say1) say(`   “I got you”: ${say1}`); if (say2) say(`   “I won’t cut you”: ${say2}`)
     favors('saved'); stop('saved'); while (S.room.stage === 'save') due()
@@ -79,7 +84,7 @@ for (const p of game.rounds) {
   // The floor and the Knife can each come round more than once now, if somebody butters somebody's fingers.
   for (let go = 0; go < 6 && ['floor', 'knife'].includes(S.room.stage); go++) {
     if (S.room.stage === 'floor') {
-      const x = r(), t = x.tie; if (x.kind === 'cut' || x.kind === 'sides') say(`   the Knife's on the floor: ${names(t.who)}${t.third ? `. If they both leave it, ${nm(t.third)}'s cut` : ''}`)
+      const x = r(), t = x.tie; if (x.kind === 'cut' || x.kind === 'sides' || x.counted) say(`   the Knife's on the floor: ${names(t.who)}${t.third ? `. If they both leave it, ${nm(t.third)}'s cut` : ''}`)
       S.now = Math.max(S.now, S.room.opens) + (p.floorTalk || 20) * SEC; G.tick(S.room, ctx()); favors('floor'); stop(t.i > 1 ? 'floor again' : 'floor')
       const taps = (t.i > 1 && p.tap2) || p.tap
       // with sides on the floor, everybody on them taps: the plan can say it for one person, or for a whole side

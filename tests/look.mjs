@@ -34,6 +34,7 @@ const r = (room) => G.now3(room), not = (room, l, f = () => true) => room.seats.
 const at = (stage, f = () => true) => (room, t) => room.stage === stage && f(r(room), room, t)
 const all = ['count', 'floor', 'wrong', 'deal', 'tcut']
 const S = (x) => x.kind === 'sides', on = (room, s) => G.sitting(room, s)
+const P = (room, f = () => true) => room.seats.find((s) => !s.alive && !s.left && f(s))?.id
 // for the favor pictures: hand somebody a particular favor, and find somebody alive who isn't in the middle of it
 const give = (t, id, k) => { G.seatOf(t.room, id).favor = { k, used: null, lost: false } }
 const other = (t, but = []) => t.room.seats.find((s) => s.alive && s.id !== t.who && !but.includes(s.id)).id
@@ -90,11 +91,21 @@ const scenes = {
   'the wrong trash': () => ({ ...until(7, at('save', (x, room) => x.kind === 'back' && [...room.seats].filter((s) => !s.alive).sort((a, b) => b.died.at - a.died.at)[0].id)), no: ['wrong'] }),
   'wrong trash, saving': () => until(7, at('save', (x, room) => x.kind === 'back' && not(room, x.up, (s) => s.alive))),
   'back from the dead': () => wait(until(7, at('knife', (x) => x.kind === 'back' && x.knife)), 20 * SEC),
-  'the last two, you': () => wait(until(7, at('floor', (x) => x.kind === 'last' && !x.tie.taps[x.up[0]] && x.up[0])), 45 * SEC),
-  'the last two, dead': () => until(7, at('floor', (x, room) => x.kind === 'last' && [...room.seats].filter((s) => !s.alive).sort((a, b) => a.died.at - b.died.at)[0].id)),
-  'you win': () => until(7, (room) => room.stage === 'over' && room.result.how === 'one' && room.result.who[0]),
-  'somebody else wins': () => until(7, (room) => room.stage === 'over' && room.result.how === 'one' && not(room, room.result.who)),
-  'the dead win': () => until(7, (room) => room.stage === 'over' && room.result.how === 'dead' && room.result.who[0]),
+  // the last two, and the dead picking. P is somebody who's dead.
+  'the last two, you': () => wait(until(7, at('save', (x) => x.kind === 'last' && x.up[0])), 9 * SEC),
+  'the last two, dead': () => wait(until(7, at('save', (x, room) => x.kind === 'last' && P(room, (s) => !x.saves[s.id]))), 6 * SEC),
+  'the last two, dead, and you’ve picked': () => wait(until(7, at('save', (x, room) => x.kind === 'last' && P(room, (s) => x.saves[s.id]))), 12 * SEC),
+  'the last two, and there’s only you to ask': () => wait(until(3, at('save', (x, room) => x.kind === 'last' && P(room, (s) => !x.saves[s.id]))), 6 * SEC),
+  'the last two, and you’ve got a second magnet to give': () => { const t = wait(until(7, at('save', (x) => x.kind === 'last' && x.up[0])), 9 * SEC); give(t, t.who, 'magnet'); return { ...t, tap: ['.tools .chip.fav'] } },
+  'the last count, halfway': () => ({ ...until(7, (room) => room.stage === 'over' && room.result.how === 'saved' && room.result.saves[1] > 0 && P(room)), no: ['count'], ms: 3300 }),
+  'the last count, all in': () => ({ ...until(7, (room) => room.stage === 'over' && room.result.how === 'saved' && room.result.saves[1] > 0 && room.result.who[0]), no: ['count'], ms: 10200 }),
+  'the dead are split, and it’s you': () => wait(until(6, at('floor', (x) => x.kind === 'last' && x.counted && !x.tie.taps[x.up[0]] && x.up[0])), 48 * SEC),
+  'the dead are split, and you’re one of them': () => wait(until(6, at('floor', (x, room) => x.kind === 'last' && x.counted && P(room))), 9 * SEC),
+  'the dead picked you': () => until(7, (room) => room.stage === 'over' && room.result.how === 'saved' && room.result.who[0]),
+  'the dead picked the other one': () => until(7, (room) => room.stage === 'over' && room.result.how === 'saved' && r(room).up.find((x) => x !== room.result.who[0])),
+  'you win': () => until(6, (room) => room.stage === 'over' && room.result.how === 'one' && room.result.who[0]),
+  'somebody else wins': () => until(6, (room) => room.stage === 'over' && room.result.how === 'one' && not(room, room.result.who)),
+  'the dead win': () => until(6, (room) => room.stage === 'over' && room.result.how === 'dead' && room.result.who[0]),
   'two people': () => wait(until(2, at('floor', (x) => x.n === 3 && !x.tie.taps[x.up[0]] && x.up[0])), 20 * SEC),
   'days, reading it yourself': () => ({ ...until(12, at('save', (x, room) => not(room, x.up)), { apart: true }), rules: false }),
   'days, up': () => until(12, at('save', (x) => x.n === 4 && x.kind === 'cut' && x.up[0]), { apart: true }),
@@ -125,7 +136,7 @@ const scenes = {
   'the flashlight, pick a round': () => { const t = until(7, at('save', (x, room) => x.n === 3 && not(room, x.up, (s) => s.alive))), d = other(t); give(t, d, 'light'); t.act(d, { t: 'favor', to: t.who }); return { ...t, tap: ['.ask .btn'] } },
   'by flashlight': () => { const t = until(7, at('save', (x, room) => x.n === 3 && not(room, x.up, (s) => s.alive))), d = other(t); give(t, d, 'light'); t.act(d, { t: 'favor', to: t.who }); return { ...t, tap: ['.ask .btn', '.sheet .menu .btn:last-child'] } },
   'a second magnet lands': () => { const t = until(7, at('save', (x, room) => x.n === 2 && not(room, x.up, (s) => s.alive))), d = other(t), up = r(t.room).up; give(t, d, 'magnet'); t.act(d, { t: 'favor', to: t.who }); for (const id of G.living(t.room)) { try { t.act(id, { t: 'save', who: up.find((y) => y !== id) }) } catch {} } t.due(); return { ...t, no: ['count'], ms: 5200 } },
-  'the end, with favors nobody did': () => until(7, (room) => room.stage === 'over' && room.result.how === 'one' && G.awards(room).grave.length && room.result.who[0]),
+  'the end, with favors nobody did': () => until(6, (room) => room.stage === 'over' && room.result.how === 'saved' && G.awards(room).grave.length && room.result.who[0]),
   // ---- sides: eleven people in a living room
   'lobby, eleven': () => until(11, null, { lobby: 1 }),
   'sides: nine lines to tell everybody': () => until(11, at('read', (_, room) => room.reader), { heard: false }),

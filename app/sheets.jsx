@@ -36,8 +36,8 @@ export function Sheets(g) {
 function FavorSheet({ v, me, name, act, close, person }) {
   const f = person[me]?.favor, r = v.round, st = v.stage, [to, pick] = useState(null)
   if (!f || f.used || f.lost || !r) return null
-  const k = f.k, holder = st === 'knife' && r.knife !== 'raccoon' ? r.knife : null, counted = v.rounds.some((x) => x.tally), S = r.kind === 'sides', my = v.you.side
-  const ok = { mitt: (p) => !S && p.alive && st !== 'after' && p.id !== r.knife && (r.kind === 'back' || r.up.includes(p.id)) && !r.mitts.includes(p.id), light: (p) => p.alive && counted, magnet: () => true, glue: (p) => st === 'save' && !Object.hasOwn(r.glued, p.id), pantry: (p) => holder && p.id !== holder && !(p.alive && p.side === holder), butter: (p) => p.id === holder && r.kind === 'cut', tape: (p) => !p.tape }[k]
+  const k = f.k, holder = st === 'knife' && r.knife !== 'raccoon' ? r.knife : null, counted = v.rounds.some((x) => x.tally), S = r.kind === 'sides', my = v.you.side, last = r.kind === 'last'
+  const ok = { mitt: (p) => !S && p.alive && st !== 'after' && p.id !== r.knife && (r.kind === 'back' || r.up.includes(p.id)) && !r.mitts.includes(p.id), light: (p) => p.alive && counted, magnet: (p) => !(last && p.alive), glue: (p) => st === 'save' && !W.has(r.glued, p.id) && !(last && p.alive), pantry: (p) => holder && p.id !== holder && !(p.alive && p.side === holder), butter: (p) => p.id === holder && r.kind === 'cut', tape: (p) => !p.tape }[k]
   // With three sides up, the oven mitt and the butter are for a side. Never your own.
   const sides = !S ? [] : k === 'mitt' ? r.up.filter((x) => x !== my && x !== r.knife && !r.mitts.includes(x)) : k === 'butter' && holder && holder !== my ? [holder] : []
   const can = [...sides.map((id) => ({ id, side: true })), ...v.people.filter((p) => p.id !== me && !p.left && ok(p))]
@@ -110,8 +110,8 @@ function Talk(g) {
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }) }, [all.length])
   const saving = p && r && v.stage === 'save', taped = person[me]?.tape, S = r?.kind === 'sides', my = v.you.alive ? v.you.side : null
   // With sides up, "I got you" goes to somebody on another side and it's about their side. And a side that's been cut sorts it out itself.
-  const elsewhere = S && p?.alive && !(my && p.side === my), mayVote = !r?.side || !v.you.alive || my === r.side
-  const canGot = saving && mayVote && (S ? elsewhere : r.up.includes(to)) && !v.mine.told.includes(to), canSpare = saving && (S ? !!my && elsewhere : r.up.includes(me) && (r.kind === 'back' ? p.alive : r.up.includes(to))) && !v.mine.deals?.[to]
+  const elsewhere = S && p?.alive && !(my && p.side === my), last = r?.kind === 'last', mayVote = last ? !v.you.alive : !r?.side || !v.you.alive || my === r.side
+  const canGot = saving && mayVote && (S ? elsewhere : r.up.includes(to)) && !v.mine.told.includes(to), canSpare = saving && !last && (S ? !!my && elsewhere : r.up.includes(me) && (r.kind === 'back' ? p.alive : r.up.includes(to))) && !v.mine.deals?.[to]
   const f = p?.favor
   return <Sheet title={title} onClose={close} class="talk">{to === 'dead' && v.you.alive && <p class="tiny">{W.notes.deadRead}</p>}
     {p && <><p class="tiny">{state(p, g)}{p.tape ? ', taped shut' : ''}</p>

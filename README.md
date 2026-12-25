@@ -2,7 +2,7 @@
 
 A game for 2 to 24 people who think they know each other.
 
-Three names come out of the trash. Everybody secretly saves one of them, and tells them all “I got you.” Whoever gets the most saves gets the Knife, and has to cut one of the other two. It’s polite to say “No hard feelings.”
+Three names come out of the trash. Everybody secretly saves one of them, and tells them all “I got you.” Whoever gets the most saves gets the Knife, and has to cut one of the other two. When there are two left, everybody who got cut picks who wins. So it’s smart to say “No hard feelings.”
 
 Everybody’s got one favor to do, and you can’t do yourself a favor. So whatever you need, you’re going to have to get it out of somebody else.
 

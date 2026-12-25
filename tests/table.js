@@ -26,6 +26,8 @@ export function maybe(v, rnd) {
   if (v.you.light && rnd() < 0.5) return { t: 'shine', n: pick(rnd, v.rounds.filter((x) => x.tally)).n }
   // a favor, now and then, for whoever comes to hand. Some of them get told no, and that's fine.
   if (mine && !mine.used && !mine.lost && v.you.alive && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) && r && ['cut', 'back', 'sides'].includes(r.kind) && rnd() < 0.06) return { t: 'favor', to: pick(rnd, mine.k === 'mitt' && r.kind !== 'back' ? r.up : v.people.map((p) => p.id)) }
+  // the last two don't get a say. It's up to the dead.
+  if (v.stage === 'save' && r.kind === 'last' && v.you.alive) return rnd() < 0.1 ? { t: 'note', to: 'dead', text: 'secret ' + me } : undefined
   // a side that's been cut sorts it out itself, with the dead
   if (v.stage === 'save' && !(r.side && at && at !== r.side)) {
     const three = r.up.filter((x) => !ours(x))

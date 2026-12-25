@@ -2,7 +2,7 @@
 
 The rules, the words and the screens, and the moment each one came from. The numbers are [the forty-one games](README.md#the-forty-one), and I’ve put the time in so you can go and read what happened around it. The titles are the stories. Four of those are from [before the favors came back](before-the-favors), and they’re kept because a lot of the game still comes from them.
 
-The biggest change of all was one I got wrong the first time, and [that’s got a page of its own](what-i-got-wrong.md). The second biggest is sides, and that’s got one too: [the first goal](the-first-goal.md).
+The biggest change of all was one I got wrong the first time, and [that’s got a page of its own](what-i-got-wrong.md). The second biggest is sides, and that’s got one too: [the first goal](the-first-goal.md). The third is [the end](#the-end), and that’s the one that gives the game its name.
 
 Some of it didn’t come from a moment at all. Those parts say so, and [they’re all together near the end](#nobody-made-me-do-these).
 
@@ -78,11 +78,31 @@ Some of it didn’t come from a moment at all. Those parts say so, and [they’r
 
 **You see all three things that could happen before you tap.** Theo and Ren tied at the very end of [21](earlier/21-twenty-people-eleven-days.md), after eleven days, and eighteen of the twenty never understood how Ren won. Then Priya, the day after [30](earlier/30-twenty-people-thirteen-days.md): “nobody ever explained what happens on a tie.” So it’s on everybody’s screen, every time.
 
-**Every game ends on it.** That was an accident. The dead used to pick who won, and in [40](earlier/40-seven-friends-and-a-raccoon-with-a-job.md) they tied, so the Knife ended up on the floor between Theo and Tasha with everybody else standing round them. Theo, at 8:21 PM: “okay okay okay. Tash. I’m leaving it. No wait, I promise, I’m leaving it, leave it with me.” He grabbed it. All seven of them could tell me how the floor works on the way out. The next game, [41](earlier/41-a-birthday-dinner-again.md), ended the old way, and hardly anybody followed it. So the old way’s gone.
-
 **You can both win.** Theo and Ren lost to a raccoon twice in [23](earlier/23-two-people-and-the-floor.md), because leaving it never got anybody anything. Theo’s worst bit: “Nobody scoring at all. Felt a bit dumb ending on the raccoon.” So now if you both leave it that’s a point each, and at the end of a big game it means you both win. There was a TV show that ended this way, and [about half of them left it](what-real-people-do.md#in-a-room).
 
 **If you both grab it, the dead win.** It used to be the raccoon, all by himself. Dom, on the way out of [29](earlier/29-nine-friends-and-the-floor.md): “How is a raccoon winning.” Now there’s a room full of dead people with a very good reason to get you both to grab it.
+
+## The end
+
+**The dead pick who wins.** The first page I ever wrote about this game says so: [“The people you throw out don’t leave. They pick who wins.”](what-this-game-is.md) It’s why it’s called No Hard Feelings. Then I took it out, and for two days every game ended with the last two and the Knife on the floor, and nobody else had a say.
+
+**I took it out for a bad reason.** In [41](earlier/41-a-birthday-dinner-again.md) the dead could save one of the last two, or they could save the raccoon, and then something else happened. Hardly anybody followed it. Marcus, on the way out: “The raccoon, and how the dead people were going to win.” So I threw away the vote, and it was the raccoon they didn’t get. The vote was fine. Bernie, who’d just cut her own son, at 7:34 PM: “Excuse me, dead people! It is my FIFTIETH, I am wearing the crown, and I cut my own Dash. Save me, hon, and then everybody eats.” Her best bit of the night was her own name coming up with a three next to it.
+
+**It’s the best thing that happens to somebody dead.** Jun, after [35](earlier/35-a-birthday-dinner.md): “Being one of the people who decided who won.” Jun again, after [36](earlier/36-twelve-at-a-cabin.md): “Being one of the deciders between Nell and Izzy at the end.” Mina, after [29](earlier/29-nine-friends-and-the-floor.md): “Getting to help Kelsey at the end, like my vote counted.” Stan, who’s played the whole of [34](earlier/34-five-at-four-in-the-morning.md) on somebody else’s phone: “When they left it to me.” And after [40](earlier/40-seven-friends-and-a-raccoon-with-a-job.md), where it came down to two people and a floor, Priya’s worst bit was “only able to watch Theo and Tasha decide it.”
+
+**It’s in the back of your mind the whole way through.** You can’t get to the end without cutting somebody, and everybody you cut gets a say. Izzy’s worst bit in [37](earlier/37-three-kids-and-his-raccoon.md): “Waiting for Mateo to decide after I cut him.” That isn’t a complaint. It’s the game.
+
+**A tie goes on the floor, like any tie.** In [40](earlier/40-seven-friends-and-a-raccoon-with-a-job.md) the dead tied, so the Knife ended up between Theo and Tasha with everybody else standing round them. Theo, at 8:21 PM: “okay okay okay. Tash. I’m leaving it. No wait, I promise, I’m leaving it, leave it with me.” He grabbed it. It’s still the best ending in the first forty-one, and it started with a vote. So if the dead are split, that’s what happens, and if they both grab it the dead win. Four dead people who can keep a secret could split on purpose.
+
+**There’s no new rule for it.** It’s a round. Somebody’s up, everybody who gets a say saves one, most saves wins, and a tie’s on the floor. The last two just don’t get to save each other.
+
+**Your phone says what’s between you.** If you’re one of the last two, there’s a list of everybody who’s picking, and what you did to each of them. If you’re picking, it’s what each of the two did to you. Ren’s, in [I always save Ren](stories/seven-i-always-save-ren.md): “Cut you. Saved you twice.” It’s everything the game’s got in writing, and then somebody says the one thing it hasn’t. “I said Priya.”
+
+**Everybody sees who you picked.** The last count’s out loud, one save at a time, and it says whose. It tells you that before you pick, because in [I always save Ren](stories/seven-i-always-save-ren.md) Kelsey would’ve wanted to know. “Oh no,” says Kelsey.
+
+**It says who it’s waiting for.** Wes hadn’t saved anybody for twenty minutes. “I thought I was dead,” says Wes. “You ARE dead,” says Priya.
+
+**A favor still works, if there’s anybody to do it for.** With two left there’s nobody to cut, so mitts and butter are no use. But you can give one of the people picking a second magnet, in front of all the others. Nobody’s done that yet. I’d like to see it.
 
 ## Being dead
 
@@ -223,7 +243,7 @@ All of it’s from [The card table, the first time](before-the-favors/four-the-c
 - **Somebody in charge.** Theo spent the first five minutes of [01](earlier/01-seven-friends-the-old-rules.md) reading out rules, and then took questions.
 - **Putting your hand up to say who you voted for.** That was [05](earlier/05-seven-friends-hands-up.md). Hardly anybody lied, and when they did it didn’t matter.
 - **Notes with no name on them.** In thirteen days of [30](earlier/30-twenty-people-thirteen-days.md), one person used them.
-- **The dead picking the winner.** That’s the ending nobody followed in [41](earlier/41-a-birthday-dinner-again.md).
+- **Saving the raccoon.** For two games the dead could pick him at the end, instead of one of the last two. That’s the part nobody followed in [41](earlier/41-a-birthday-dinner-again.md).
 
 ## Nobody made me do these
 
@@ -233,7 +253,7 @@ They came from thinking about it. If real people trip over one of them, it shoul
 - **You can watch the Knife.** While somebody’s deciding, everybody’s phone shows whose name it’s over.
 - **It never counts in the first forty-five seconds,** however fast you all tap. And once the last person’s in, there’s ten more, so somebody can panic.
 - **You can prove it, and it proves nothing.** If somebody wants to see, save them right in front of them. Then change it.
-- **“No hard feelings” is polite.** The phones used to order you to say it, at the start, at the end, and every time somebody got cut. Now it’s in the rules as good manners, and what you do about that is up to you. Kelsey, in [You know I got you](before-the-favors/twenty-you-know-i-got-you.md): “No. I’m not, actually.”
+- **It’s smart to say “No hard feelings.”** The phones used to order you to say it, at the start, at the end, and every time somebody got cut. Then it was good manners. Now it’s the line straight after “the dead pick who wins,” and what you do about that is up to you. Kelsey, in [You know I got you](before-the-favors/twenty-you-know-i-got-you.md): “No. I’m not, actually.”
 - **The kitchen.** There’s a raccoon, so there’s a trash can. There’s a trash can, so it’s a kitchen, and it’s late. You’re at the table when you’re safe, you’re inside the trash when you’re dead, and everybody’s got their own magnet for the fridge.
 - **It only asks if you’re all in one place when there’s nine or more of you.** Eight people are in a kitchen. Twenty could be anywhere.
 - **The dead can’t pick the same person twice running.** They’d do it, too.
@@ -256,6 +276,7 @@ When somebody real finally plays it:
 5. Listen for “put it in writing.” If nobody says it, the notes aren’t earning their place.
 6. With nine or more: see if they go and sit with their side. And watch the two sides that aren’t cutting anybody. If they get their phones out, that part’s too long.
 7. See if anybody puts an oven mitt on a side.
-8. Write down when it started and when it finished.
+8. At the end, watch the ones who are picking. If they pick in five seconds, nobody asked them anything, and it needs something.
+9. Write down when it started and when it finished.
 
 Then change it, and put the reason here.

@@ -132,7 +132,7 @@ It held up. What didn’t was being dead, and nobody knew what the raccoon was f
 [the bakery](earlier/39-a-bakery-with-staff.md),
 [seven](earlier/40-seven-friends-and-a-raccoon-with-a-job.md),
 [the birthday dinner](earlier/41-a-birthday-dinner-again.md).
-He works for the dead now, and 40 ended so well by accident that it’s how every game ends.
+He works for the dead now, and 40 ended so well by accident that for a while it’s how every game ended. That was a mistake, and [it’s been put right](what-changed-and-why.md#the-end): the dead pick, and it’s only on the floor if they tie.
 
 ## Playing them again
 

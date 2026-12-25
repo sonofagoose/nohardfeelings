@@ -4,7 +4,7 @@ import * as W from '../game/words.js'
 import { Raccoon, Magnet, Favor } from './art.jsx'
 import { Big, Btn, Clock, Cloth, Spot, buzz, holding, useLeft } from './bits.jsx'
 import { Lobby, Read, Intro } from './before.jsx'
-import { Boss, Count, Deal, Floor, FloorShow, Hold, Outside, Point, Risk, Save, SideCut, SideHold, Watch, Wrong } from './round.jsx'
+import { Boss, Count, Deal, Floor, FloorShow, Hold, Last, Outside, Point, Risk, Save, SideCut, SideHold, Watch, Wrong } from './round.jsx'
 import { After, Dying, End, Rest } from './after.jsx'
 import { Happened, Sheets } from './sheets.jsx'
 import { knowsRules, seenIn, keepSeen } from './net.js'
@@ -13,7 +13,7 @@ import { TapMe, useTaps } from './taps.jsx'
 
 // Is there something this person hasn't done yet?
 // With sides up, "you" is you or the side you're on. And a side that's been cut sorts it out itself: it's nobody else's turn.
-export const owes = (v) => { const r = v?.round, me = v?.you.id, side = v?.you.alive ? v.you.side : null, ours = (x) => x === me || (!!side && x === side); return !!r && ((v.stage === 'save' && !v.mine.save && !(r.side && side && side !== r.side)) || (v.stage === 'floor' && r.tie.who.some(ours) && !v.mine.tap) || (v.stage === 'knife' && ours(r.knife) && !v.mine.chop) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
+export const owes = (v) => { const r = v?.round, me = v?.you.id, side = v?.you.alive ? v.you.side : null, ours = (x) => x === me || (!!side && x === side); return !!r && ((v.stage === 'save' && !v.mine.save && !(r.side && side && side !== r.side) && !(r.kind === 'last' && v.you.alive)) || (v.stage === 'floor' && r.tie.who.some(ours) && !v.mine.tap) || (v.stage === 'knife' && ours(r.knife) && !v.mine.chop) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
 
 export function Play({ conn, onLeave, site, friend }) {
   const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null), [did, setDid] = useState(null)
@@ -43,8 +43,9 @@ export function Play({ conn, onLeave, site, friend }) {
     if (!v) return
     const n = v.feed.length, was = fed.current; fed.current = { game: v.game, n }
     if (!was || was.game !== v.game || n <= was.n) return
-    const e = v.feed.slice(was.n).filter((x) => x.k === 'favor' || x.k === 'shine').pop(); if (e) setDid({ ...e, key: v.game + ':' + n })
+    const e = v.feed.slice(was.n).filter((x) => x.k === 'favor' || x.k === 'shine').pop(); if (e) setDid({ ...e, key: v.game + ':' + n, until: Date.now() + 8000 })
   }, [v?.feed.length, v?.game])
+  useEffect(() => setDid(null), [v?.game, v?.round?.n]) // it was news. Now it's last round.
 
   // Phone in your pocket for a minute or more? Then it knows where you stopped looking.
   useEffect(() => {
@@ -113,7 +114,7 @@ export function Play({ conn, onLeave, site, friend }) {
   const g = { v, st, act, open, name, N, person, me: mine, ours, on, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
   const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
   // your favor's in your pocket until you do it for somebody, or you're cut
-  const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && ['cut', 'back', 'sides'].includes(r.kind) && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage)
+  const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && (['cut', 'back', 'sides'].includes(r.kind) ? ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) : r.kind === 'last' && v.stage === 'save' && ['magnet', 'glue', 'tape'].includes(fav.k))
   const whose = v.stage === 'knife' ? (holder ? 'You’ve' : W.isT(r.knife) ? `${name(r.knife)} has` : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.some(ours) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
   const slow = v.pace === 'days' || v.pace === 'slow'
   return (
@@ -167,7 +168,7 @@ function Asks({ v, act, name, me, conn, open, person }) {
 // Somebody did somebody a favor: who, what, and what comes of it. It comes out of the phone of whoever did it.
 function Did({ e, g, done }) {
   const { N, name, v, me, rings } = g, a = v.round?.aside
-  useEffect(() => { if (e.k === 'favor' && rings(e.who)) play(e.f === 'butter' ? 'drop' : 'favor'); if (e.to === me) buzz([40, 40, 120]); const t = setTimeout(done, 8000); return () => clearTimeout(t) }, [])
+  useEffect(() => { if (e.k === 'favor' && rings(e.who)) play(e.f === 'butter' ? 'drop' : 'favor'); if (e.to === me) buzz([40, 40, 120]); const t = setTimeout(done, Math.max(0, e.until - Date.now())); return () => clearTimeout(t) }, [])
   const mine = e.f === 'pantry' && a && [a.who, a.with].includes(me)
   const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? (a.with === e.who ? N(e.who, true) : N(a.with)) : null)
   return <button type="button" class="favdid" role="status" onClick={done}><Favor k={e.k === 'shine' ? 'light' : e.f} /><span><b>{line}</b>{e.k === 'favor' && !mine && ' ' + W.favor.then(e.f, N(e.to))}</span></button>
@@ -205,6 +206,7 @@ function Screen(g) {
   if (show) { const It = show.k.startsWith('floor') ? FloorShow : { wrong: Wrong, count: Count, deal: Deal, tcut: SideCut }[show.k]; return <It {...g} round={show.round || r} key={k(show.k, show.n)} done={() => mark(k(show.k, show.n))} /> }
   if (v.stage === 'over') return <End {...g} />
   // a side that's been cut sorts it out itself, with the dead. Everybody else watches, and makes it worse.
+  if (v.stage === 'save' && r.kind === 'last') return <Last {...g} key={k('last')} />
   if (v.stage === 'save') return r.side && v.you.alive && v.you.side !== r.side ? <Outside {...g} key={k('outside')} /> : <Save {...g} key={k('save')} />
   if (v.stage === 'floor') return <Floor {...g} key={k('floorplay')} />
   if (v.stage === 'knife' && W.isT(r.knife)) return g.ours(r.knife) ? <SideHold {...g} key={k('hold')} /> : v.risk.some(g.ours) ? <Risk {...g} key={k('risk')} /> : <Watch {...g} key={k('watch')} />
