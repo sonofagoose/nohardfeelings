@@ -1,0 +1,22 @@
+# Plays a short two-person game on the real site, live connection and all, and then leaves. It doesn't put anything up.
+name: Check the real game
+
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths: ["tests/live.mjs", ".github/workflows/check.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/live.mjs https://nohardfeelings.ampactor.dev

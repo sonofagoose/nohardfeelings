@@ -41,4 +41,4 @@ Then open the address it gives you. If you need a second phone, open a private w
 
 ## Putting it online
 
-It’s live at [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev). When something that’s part of the game changes on `main` or on a `claude/` branch, the tests run and then the new version goes up by itself. The Cloudflare key it uses is saved in this repo’s settings under **Secrets and variables → Actions**, with the name `CLOUDFLARE_API_TOKEN`. If that key is missing, it runs the tests and stops.
+It’s live at [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev). When something that’s part of the game changes on `main` or on a `claude/` branch, the tests run and then the new version goes up by itself. After that, two made-up people play a short game on the real site to make sure it works. The Cloudflare key it uses is saved in this repo’s settings under **Secrets and variables → Actions**, with the name `CLOUDFLARE_API_TOKEN`. If that key is missing, it runs the tests and stops.

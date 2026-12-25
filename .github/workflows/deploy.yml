@@ -4,8 +4,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main, "claude/**"]
-    # The stories and the notes aren't part of the game, so changing only those doesn't put a new copy up.
-    paths-ignore: ["playthroughs/**", "README.md", "HANDOFF.md"]
+    # The stories, the notes and the checks aren't part of the game, so changing only those doesn't put a new copy up.
+    paths-ignore: ["playthroughs/**", "README.md", "HANDOFF.md", "tests/live.mjs", ".github/**"]
   workflow_dispatch:
 
 permissions:
@@ -70,3 +70,6 @@ jobs:
       - if: env.CLOUDFLARE_API_TOKEN != ''
         shell: bash
         run: npx wrangler deploy 2>&1 | sed -uE 's/[[:alnum:]._%+-]+@[[:alnum:].-]+/(hidden)/g; s/[0-9a-f]{32}/(hidden)/g'
+      # then two made-up people play a short game on it, live connection and all, to see that it really works
+      - if: env.CLOUDFLARE_API_TOKEN != ''
+        run: sleep 10; node tests/live.mjs https://nohardfeelings.ampactor.dev
