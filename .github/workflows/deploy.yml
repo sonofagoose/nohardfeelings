@@ -4,6 +4,8 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main, "claude/**"]
+    # The stories and the notes aren't part of the game, so changing only those doesn't put a new copy up.
+    paths-ignore: ["playthroughs/**", "README.md", "HANDOFF.md"]
   workflow_dispatch:
 
 permissions:

@@ -1,7 +1,7 @@
 {
   "name": "No Hard Feelings",
   "short_name": "No Hard Feelings",
-  "description": "A party game for 2 to 20 people. Everybody's about to tell you “I got you.” Most of them are lying.",
+  "description": "A party game for 2 to 24 people. Everyone plays on their own phone.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

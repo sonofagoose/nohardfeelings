@@ -33,7 +33,7 @@ const code = (await A.getAttribute('.codeletters', 'aria-label')).replace(/\W/g,
 const B = await phone(); await B.goto(`${at}/${(await A.getAttribute('.codeletters', 'aria-label')).trim().replace(/\s+/g, '-').toUpperCase()}`); await B.waitForSelector('#name'); await shot(B, 'scanned'); await B.fill('#name', 'Ray'); await B.locator('button[type=submit]').click(); await B.waitForFunction(() => /You’re in/.test(document.querySelector('h1.big')?.textContent || '')); await shot(B, 'in')
 const seats = []; for (const name of ['Bea', 'Jonah', 'Hollis', 'Theo', 'Ren', 'Dom', 'Priya', 'Wes'].slice(0, N - 2)) seats.push(await call(`r/${code}/in`, { name, tz: 'America/Chicago' }))
 assert.ok(seats.every((s) => s.key), 'everybody got in'); await A.waitForFunction((k) => document.querySelectorAll('.door li').length === k, N); await shot(A, 'everybody')
-await btn(A, 'Start').click(); await A.waitForFunction(() => /Tell everybody/.test(document.querySelector('h1.big')?.textContent || '')); await shot(A, 'rules'); await shot(B, 'got-the-rules'); await btn(A, 'Done. Pull three names').click()
+await btn(A, 'Start').click(); await A.waitForFunction(() => /Read this out loud/.test(document.querySelector('h1.big')?.textContent || '')); await shot(A, 'rules'); await shot(B, 'got-the-rules'); await btn(A, 'Okay, let’s start').click()
 
 const heads = { A: [], B: [] }, t0 = Date.now(); let v, idle = 0
 for (let i = 0; i < 2000; i++) {

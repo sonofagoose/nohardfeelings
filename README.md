@@ -1,19 +1,19 @@
 # No Hard Feelings
 
-A game for 2 to 24 people who think they know each other.
+A party game for 2 to 24 people. You can play it at [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev).
 
-Three names come out of the trash. Everybody secretly saves one of them, and tells them all “I got you.” Whoever gets the most saves gets the Knife, and has to cut one of the other two. When there are two left, everybody who got cut picks who wins. So it’s smart to say “No hard feelings.”
+Everyone’s name is in the trash, and each round a raccoon pulls out three. Everyone secretly saves one of those three and tells people “I got you,” which might not be true. Whoever gets the most saves gets the Knife and has to cut one of the other two. When there are two people left, everyone who got cut votes for who wins, so it helps to be nice when you cut someone. That’s where the name comes from.
 
-Everybody’s got one favor to do, and you can’t do yourself a favor. So whatever you need, you’re going to have to get it out of somebody else.
+Everyone also gets one favor for the whole game, like an oven mitt or a roll of duct tape, and you can only use it on someone else.
 
-Nine or more of you, and the raccoon picks sides. Then it’s the same thing one size up: three sides are up, you save one that isn’t yours, and the side that gets cut has to cut one of its own.
+With nine or more people you start out on three sides. It works the same way, except you save a side that isn’t yours, and the side that gets cut has to cut one of its own people.
 
-You play it in one room. Your phones keep the secrets and the time, and the rest is you talking. Or play it with pen and paper, and a spoon.
+It’s made for people who are in the same room. The phones keep track of the secrets and the time, and you do the talking. You can also play it with pen and paper and a spoon.
 
-- **[The rules](RULEBOOK.md).** Eight lines to tell everybody, nine if there are sides, and then everything else.
-- **[The games it came from](playthroughs/README.md).** Written out like stories, with who was playing, and where every rule, word and screen came from. They’re all made-up people. Nobody real has played it yet.
-- **[What I got wrong](playthroughs/what-i-got-wrong.md).** I took the favors out, and I had the phones doing people’s talking. They’re back, and they’ve stopped.
-- **[The first goal](playthroughs/the-first-goal.md).** The same game at every size. What I’d built was one big lot of people that got slower as it grew, and this is how sides fixed that.
+- **[The rules](RULEBOOK.md).** The short version takes about a minute to read out loud, and you can look up the rest when you need it.
+- **[The practice games](playthroughs/README.md).** These are written out like stories, and they show where the rules, the words and the screens came from. The people in them are made up. Nobody real has played it yet.
+- **[What I got wrong](playthroughs/what-i-got-wrong.md).** For a while I’d taken the favors out and had the phones doing people’s talking for them. This is how that got fixed.
+- **[The first goal](playthroughs/the-first-goal.md).** The game was supposed to work the same way at any size, and for a while it didn’t. This is how the sides fixed it.
 
 ## Running it
 
@@ -22,23 +22,23 @@ npm install
 npm run dev
 ```
 
-Then open the address it gives you. A private window counts as somebody else’s phone.
+Then open the address it gives you. If you need a second phone, open a private window.
 
-`npm run build:practice` makes a copy that doesn’t need a server. It’s you and up to twenty-three pretend people, and it goes in `dist/`.
+`npm run build:practice` makes a copy that doesn’t need a server, where you play with up to twenty-three pretend people. It goes in `dist/`.
 
-`npm test` plays a few hundred games and checks that nobody’s phone ever got told something it shouldn’t have.
+`npm test` plays a few hundred games and checks that nobody’s phone was ever sent something it shouldn’t have been.
 
 ## What’s where
 
 | | |
 | --- | --- |
-| `game/` | The rules, the clocks, and every word. No screens in here. |
-| `server/` | Looks after the games, and only sends each phone what that phone’s allowed to know. |
-| `app/` | What’s on your phone. |
-| `tests/` | The checks, and a few ways to look at every screen without finding seven friends. |
-| `playthroughs/` | How it got this way. |
-| `raw-material/` | The old game. This one replaced it. |
+| `game/` | The rules, the clocks and nearly all the words. There aren’t any screens in here. |
+| `server/` | Runs the games, and only sends each phone what that phone is allowed to know. |
+| `app/` | Everything you see on your phone. |
+| `tests/` | The checks, and some tools for looking at every screen without needing seven friends. |
+| `playthroughs/` | How the game got to where it is now. |
+| `raw-material/` | The old game that this one replaced. |
 
 ## Putting it online
 
-It goes to [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev) by itself, every time something’s pushed here and the tests pass. It needs one thing first: a Cloudflare key, saved in this repo’s settings under **Secrets and variables → Actions** with the name `CLOUDFLARE_API_TOKEN`. Until that’s there, it runs the tests and stops.
+It’s live at [nohardfeelings.ampactor.dev](https://nohardfeelings.ampactor.dev). When something that’s part of the game changes on `main` or on a `claude/` branch, the tests run and then the new version goes up by itself. The Cloudflare key it uses is saved in this repo’s settings under **Secrets and variables → Actions**, with the name `CLOUDFLARE_API_TOKEN`. If that key is missing, it runs the tests and stops.

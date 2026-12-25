@@ -13,7 +13,7 @@ export const move = (page) => page.evaluate(() => {
   // your side's got the Knife: tap one, once
   const side = all('.sidepick:not(.safe)'); if (side.length && !document.querySelector('.sidepick.picked')) return say(any(side), 'tapped for the side')
   const chop = all('.cutme:not(.safe)'); if (chop.length) return document.querySelector('.cutting') ? null : say(any(chop), 'the Knife')
-  const ok = all('.foot > .btn').find((b) => /^(Okay|Fine|Go again|Done\. Pull three names|Okay, I’m caught up)$/.test(b.textContent)); if (ok) return say(ok, 'okay')
+  const ok = all('.foot > .btn').find((b) => /^(Okay|Next round|Okay, let’s start|Okay, I’m caught up)$/.test(b.textContent)); if (ok) return say(ok, 'okay')
   const fav = all('.chip.fav'); if (fav.length && Math.random() < 0.04) return say(fav[0], 'looked at the favor')
   const saves = all('.row .btn.go'); if (saves.length) return say(any(saves), 'saved')
   const floor = all('.floor .pair:not(.small) .btn, .floorish .pair:not(.small) .btn').filter((b) => /^(Grab it|Leave it)$/.test(b.textContent)); if (floor.length) return say(any(floor), 'tapped')

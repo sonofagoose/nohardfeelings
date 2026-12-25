@@ -1,7 +1,7 @@
 // Practice: the same rules, run on this phone, with pretend people in every other seat.
 // Each of them only ever looks at what their own phone would show them. In one room they talk, like people do,
 // and their phones only do what phones are for: a note, a save, a favor, the Knife.
-// They talk plainly. Nobody's handing them jokes. They're there so you can see how a round goes, not to be your friends.
+// They talk the way ordinary people talk at a party. They're only here so you can see how a round goes.
 import * as G from '../game/rules.js'
 import { notes, SIDE, has } from '../game/words.js'
 import { HOUR } from '../game/clock.js'
@@ -13,36 +13,36 @@ const PEOPLE = [
   ['Tasha', 0.1, 0.1, 0.3, 0.7], ['Theo', 0.55, 0.05, 0.6, 0.7], ['Ren', 0.6, 0.05, 0.6, 0.8], ['Wes', 0.4, 0.2, 0.5, 0.35], ['Bea', 0.55, 0.02, 0.75, 0.6], ['Ray', 0.2, 0.25, 0.4, 0.3], ['Simone', 0.65, 0.02, 0.8, 0.9], ['Greg', 0.4, 0.15, 0.4, 0.6], ['Imani', 0.35, 0.1, 0.5, 0.5], ['Fern', 0.4, 0.3, 0.45, 0.55], ['Sam', 0.25, 0.2, 0.4, 0.4], ['Lorna', 0.35, 0.1, 0.55, 0.6],
   ['Caleb', 0.6, 0.15, 0.55, 0.85], ['Jonah', 0.8, 0.03, 0.85, 0.95], ['Nadia', 0.45, 0.05, 0.5, 0.5], ['Marisol', 0.5, 0.02, 0.7, 0.55], ['Ty', 0.3, 0.3, 0.45, 0.2],
 ]
-// What they say, out loud. {a} and {b} are whoever else is in trouble, {h} has the Knife, {f} is a favor.
+// What they say, out loud. {a} and {b} are whoever else is in trouble, {h} has the Knife, {s} is their own side.
 const SAY = {
-  got: ['I got you.', 'I’ve got you. Promise.', 'You’re fine. I got you.', 'It’s you. I’m saving you.', 'I got you. Don’t tell the other two.'],
-  plea: ['Somebody save me.', 'Save me and I’ll save you next time.', 'I haven’t done anything to anybody. Save me.', 'Come on. One of you. Save me.', 'If I get the Knife, I’m not cutting anybody here. Probably.'],
-  beg: ['Not me. Cut {a}.', 'I saved you. Don’t do this.', 'You told me you wouldn’t.', 'Cut {a}. {a} didn’t even save you.', 'Please. I’ll owe you one.', 'If you cut me, I’m showing everybody what you did.'],
-  stir: ['Cut {a}.', 'It’s got to be {a}.', 'Don’t listen to {a}.', 'One of those two lied to you.', 'I’d cut {a}. That’s just me.'],
-  ghost: ['I know who saved you, {h}.', 'Cut {a}. Trust me. I can see everything.', '{a} lied to you. Or I’m lying. I’m dead.', 'Ask {a} who they really saved.'],
-  bribe: ['Not me. Tell him {a}.', 'I was nice to all of you.', 'Say {a}, and I’ll have your back at the end.'],
-  leave: ['I’m leaving it. I swear.', 'We both leave it. Deal?', 'I’m not grabbing it. Are you?'],
-  grab: ['{a}’s going to grab it.', 'Grab it before {a} does.', 'Don’t trust {a}.'],
-  explain: ['Okay. I can explain.', 'I meant it when I said it.', 'That’s not how it looks.', 'Yes. Fine. I did that.'],
-  sorry: ['You saved me? I didn’t know.', 'Oh. Now I feel bad.', 'You could have said.'],
-  bow: ['See? I’m nice.', 'Don’t tell everybody.'],
-  shrug: ['I only get one save.', 'And? There were three of you.', 'I never said it was you.'],
-  want: { mitt: ['Who’s got the oven mitt? Put it on me.', 'Somebody put a mitt on me.'], butter: ['Somebody butter {h}. Now.', 'Who’s got the butter?'], pantry: ['Somebody get me into the pantry with {h}.'], magnet: ['Who’s got a second magnet? Give it to somebody who’s saving me.'] },
+  got: ['I got you, don’t worry.', 'I’m saving you, I promise.', 'You’re good, I already picked you.', 'I’m going with you this round.', 'I got you, just don’t tell the other two.'],
+  plea: ['Can someone please save me?', 'Save me this time and I’ll save you next time.', 'I haven’t even done anything yet, come on.', 'If I get the Knife I’ll cut {a}, okay?', 'Please don’t let {a} get the Knife.'],
+  beg: ['Please don’t, cut {a} instead.', 'I saved you though, you can’t cut me.', 'You said you wouldn’t cut me.', '{a} didn’t even save you.', 'I’ll owe you one if you don’t cut me.', 'If you cut me I’m telling everyone what you did.'],
+  stir: ['I’d cut {a} if I were you.', 'It should be {a}.', 'Don’t listen to {a}.', 'I’m pretty sure one of them lied to you.', 'I think {a} would’ve cut you.'],
+  ghost: ['{h}, I can see who saved you.', 'Cut {a}, trust me.', '{a} lied to you, I can see it from here.', 'Ask {a} who they really saved.'],
+  bribe: ['Can you tell him to cut {a}?', 'Please not me, I’ve been nice to all of you.', 'If you say {a}, I’ll remember that at the end.'],
+  leave: ['Let’s both leave it, okay?', 'I’m leaving it, I swear.', 'I’m not going to grab it. Are you?'],
+  grab: ['{a} is going to grab it.', 'You should grab it before {a} does.', 'I wouldn’t trust {a}.'],
+  explain: ['Okay wait, I can explain.', 'I meant it when I said it!', 'It’s not as bad as it looks.', 'Yeah, okay, I did do that.'],
+  sorry: ['Wait, you saved me? I didn’t know that.', 'Oh no, now I feel bad.', 'You should have told me!'],
+  bow: ['See, I told you.', 'Okay, don’t make a big deal out of it.'],
+  shrug: ['I only get one save.', 'Well, I had to pick someone.', 'I never said it was you.'],
+  want: { mitt: ['Who has the oven mitt? Can you put it on me?', 'Can someone give me the oven mitt?'], butter: ['Can someone butter {h}’s fingers?', 'Who has the butter? Please use it.'], pantry: ['Can someone send me into the pantry with {h}?'] },
   // with sides up: {s} is their own side, {a} another one
-  sidePlea: ['Save {s}. We’ll owe you.', 'Somebody save {s}.', 'Save us and we cut {a}.', '{s} never did anything to anybody. Save {s}.', 'If {s} gets the Knife, it’s not going near you. Probably.'],
-  sideBeg: ['Not us. Cut {a}.', 'We saved you. Cut {a}.', '{a} was never going to save you.', 'Cut {a} and we all save you next time.', 'You cut us and we remember it.'],
-  huddle: ['{a}. We all tap {a}.', 'I say {a}.', 'It’s got to be {a}.', 'Everybody tap {a}. Now.'],
-  sideLeave: ['Leave it. All of us leave it.', 'Nobody grab it.', 'We leave it and they leave it. That’s the deal.'], sideGrab: ['Grab it. They’re going to.', 'We grab it. Everybody.'],
-  heckle: ['Cut {a}.', 'It’s {a}. Everybody knows it’s {a}.', 'Don’t you dare cut {a}.', 'This is the best part.', 'One of you three is lying.'],
-  wantUs: { mitt: ['Who’s got the oven mitt? Put it on us.', 'Somebody put a mitt on {s}.'], butter: ['Somebody butter {h}. Now.', 'Who’s got the butter?'] },
+  sidePlea: ['Can someone save {s}?', 'Save {s} and we’ll save you next time.', 'If we get the Knife we’ll cut {a}.', 'Come on, save {s}.', 'Please don’t let {a} get the Knife.'],
+  sideBeg: ['Cut {a}, not us.', 'We saved you, come on.', '{a} wasn’t going to save you.', 'If you cut {a} we’ll all save you next time.', 'If you cut us we’re going to remember it.'],
+  huddle: ['I think we should cut {a}.', 'I’m voting to cut {a}.', 'It should be {a}, right?', 'Let’s all vote for {a}.'],
+  sideLeave: ['I think we should leave it.', 'Nobody grab it, okay?', 'If they leave it too, we’re both safe.'], sideGrab: ['We should grab it, they’re going to.', 'I’m voting to grab it.'],
+  heckle: ['I’d cut {a}.', 'I think it’s going to be {a}.', 'Don’t cut {a}!', 'I’m so glad that’s not us.', 'I think one of you is lying.'],
+  wantUs: { mitt: ['Who has the oven mitt? Can you put it on us?', 'Can someone put the oven mitt on {s}?'], butter: ['Can someone butter their fingers?', 'Who has the butter? Please use it.'] },
   // two left. {a} is the other one.
-  lastSorry: ['I’m sorry I cut you. Pick me.', 'It was you or me. You’d have done it too.', 'I didn’t want to cut you.', 'Okay, I cut you. {a} did worse.'],
-  lastSaved: ['I saved you. Remember that.', 'I had your back. Pick me.'],
-  lastPick: ['Pick me. Not {a}.', '{a} lied to everybody in here.', 'Come on. {a} doesn’t even want it.', 'I never cut you. Pick me.'],
-  judge: ['Why should I pick you?', 'I haven’t decided.', 'Convince me.'], judgeCut: ['You cut me.', 'Oh, now you’re sorry?', 'Say it like you mean it.'], judgeNice: ['You did save me that one time.', 'I’m thinking about it.'],
-  thanks: ['I owe you one.', 'Thank you. I mean it.', 'I’ll remember that.'],
-  dead: ['It’s warm in here.', 'I saved them and they cut me.', 'I can see everybody’s magnets.', 'Do not let that one win.', 'They’re all going to be so nice to us.'],
-  back: ['Maybe.', 'You say that to everybody.', 'Prove it.', 'Put it in writing.', 'k'],
+  lastSorry: ['I’m sorry I cut you. Please pick me?', 'It was you or me, you would’ve done the same thing.', 'I really didn’t want to cut you.', 'Okay, I cut you, but {a} did worse.'],
+  lastSaved: ['I saved you, remember?', 'I saved you, so can you pick me?'],
+  lastPick: ['Can you pick me?', '{a} lied to everyone in here.', 'I never cut you, so pick me.', 'I don’t think {a} should win.'],
+  judge: ['Why should I pick you?', 'I haven’t decided yet.', 'I’m still thinking about it.'], judgeCut: ['You cut me though.', 'Oh, now you’re sorry?', 'Why’d you cut me?'], judgeNice: ['You did save me that one time.', 'I might pick you.'],
+  thanks: ['Thank you! I owe you one.', 'Oh, thanks.', 'I’ll remember that, thank you.'],
+  dead: ['I can see who everyone saved.', 'I saved them and they cut me anyway.', 'I don’t want that one to win.', 'They’re all going to be so nice to us at the end.', 'It’s not so bad in here.'],
+  back: ['Maybe.', 'You say that to everyone.', 'Are you sure?', 'Can you put that in writing?', 'Okay.'],
 }
 
 export function practice(name, n, { seed, days } = {}) {
@@ -125,7 +125,6 @@ export function practice(name, n, { seed, days } = {}) {
         if (mine === 'tape' && rnd() < 0.3) return favor(id, worst(others))
         if (mine === 'light' && v.rounds.some((x) => x.tally) && rnd() < 0.5) return favor(id, best(others.filter((x) => v.people.find((p) => p.id === x).alive)))
       }
-      // some of it to your face, where nobody's writing it down
       // mostly to your face, where nobody's writing it down. Sometimes in a note, so the other two don't hear.
       // with sides up, "I got you" goes to one of the people on that side
       if (b.plan.say.length && rnd() < 0.5) { const x = b.plan.say.shift(), to = isS(x) ? one(on(x)) : x; if (!to) return; return room1() && free() && rnd() < 0.6 ? speak(id, to, line('got'), 'got') : act(id, { t: 'got', to, text: '' }) }

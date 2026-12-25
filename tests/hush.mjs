@@ -17,6 +17,6 @@ let x = await phone(); assert.match(x.says, /probably/); assert.equal(x.top, 'vi
 for (const [w, who] of [[a, b], [b, a], [c, a], [others[0], a], [others[1], b], [others[2], a], [others[3], c]]) t.act(w, { t: 'save', who }); if (t.room.stage === 'save') t.due()
 await send('next'); await page.waitForTimeout(700); note('Please don’t cut me.'); await send('next'); await page.waitForTimeout(500)
 x = await phone(); assert.match(x.big, /counting/); assert.equal(x.top, 'hidden'); assert.equal(x.says, ''); assert.equal(x.buzzes, before)
-await page.waitForFunction(() => /Here’s the Knife/.test(document.querySelector('.big').textContent), null, { timeout: 12000 }); await page.waitForTimeout(300)
+await page.waitForFunction(() => /You have the Knife/.test(document.querySelector('.big').textContent), null, { timeout: 12000 }); await page.waitForTimeout(300)
 x = await phone(); assert.equal(x.top, 'visible'); assert.equal(x.says.split('don’t cut me').length, 2, 'it says it once: ' + x.says); assert.equal(x.buzzes, before + 2); assert.deepEqual(bad, [])
 console.log('ok  he counts, and nothing gives it away'); await close()

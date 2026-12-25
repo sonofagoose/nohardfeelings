@@ -107,7 +107,7 @@ test('the end: what\'s between the two of you, on both your phones', () => {
   assert.equal(r.knife, a); t.act(a, { t: 'hand' }); t.act(c, { t: 'order', who: d }); t.act(d, { t: 'words', fact: 'none' }); t.later(MIN); assert.equal(G.now3(t.room).kind, 'last')
   assert.deepEqual(G.view(t.room, a, t.ctx).past, { [c]: { cut: 'knife', lied: 1, saved: 0 }, [d]: { cut: 'handed', lied: 0, saved: 1 } })
   assert.deepEqual(G.view(t.room, c, t.ctx).past, { [a]: { cut: 'knife', lied: 1, saved: 0 }, [b]: { cut: null, lied: 0, saved: 0 } })
-  assert.equal(W.save.last.did({ cut: 'knife', lied: 2, saved: 1 }), 'You cut them. You lied to them in writing, twice. You saved them once.'); assert.equal(W.save.last.done({}), 'Never did a thing for you.')
+  assert.equal(W.save.last.did({ cut: 'knife', lied: 2, saved: 1 }), 'You cut them, lied to them in writing twice and saved them once.'); assert.equal(W.save.last.toYou({ cut: 'floor', lied: 0, saved: 2 }), 'Left the Knife on the floor, so you got cut. Also saved you twice.'); assert.equal(W.save.last.toYou({}), 'Never saved you.')
 })
 test('one of the last two goes home while the dead are making up their minds', () => { const { t, two: [a, b] } = lastTwo(4); t.act(a, { t: 'bye' }); assert.equal(t.room.stage, 'over'); assert.deepEqual([t.room.result.how, t.room.result.who], ['alone', [b]]) })
 test('two people: same three lines, first to three', () => {
@@ -190,7 +190,7 @@ test('"I won\'t cut you": only the three who are up can put it in writing, only 
   assert.throws(() => t.act(d, { t: 'deal', to: a }), /odd/, 'you\'re not up'); assert.throws(() => t.act(a, { t: 'deal', to: d }), /odd/, 'you couldn\'t cut them anyway')
   t.act(a, { t: 'deal', to: b }); t.later(SEC); t.act(a, { t: 'deal', to: c }); t.later(SEC)
   const see = (x) => G.view(t.room, x, t.ctx); assert.deepEqual(see(b).offers, { [a]: 'spare' }); assert.deepEqual(see(e).offers, {}); assert.ok(!JSON.stringify(see(e)).includes('spare')); assert.deepEqual(see(a).mine.deals, { [b]: 'spare', [c]: 'spare' })
-  assert.deepEqual(W.deal.yours(see(a).mine.deals, (x) => x.toUpperCase()), [`You told ${b.toUpperCase()} and ${c.toUpperCase()} “I won’t cut you.”`, 'Somebody’s about to be disappointed.'])
+  assert.deepEqual(W.deal.yours(see(a).mine.deals, (x) => x.toUpperCase()), `You told both ${b.toUpperCase()} and ${c.toUpperCase()} “I won’t cut you.”`)
   saveAll(t, { [a]: b, [b]: a, [c]: a, [d]: a, [e]: a, [t.ids[5]]: a }); t.act(a, { t: 'cut', who: b }); assert.equal(see(b).offers[a], 'spare'); assert.equal(see(b).truth[0].dealt[a][c], 'spare')
 })
 
@@ -216,10 +216,10 @@ test('proving you saved somebody who had nothing to do with it puts nobody on th
 
 test('whoever’s phone it is comes first when it lists people', () => {
   const N = (x, cap) => (x === 'me' ? (cap ? 'You' : 'you') : x)
-  assert.equal(W.winLine({ how: 'both', who: ['Ray', 'me'] }, false, N, 'me'), 'You and Ray both win.')
-  assert.equal(W.fact({ who: 'Theo', saved: 'Ray', broke: ['Kelsey', 'me'] }, N), 'Theo tried to save Ray, after telling you and Kelsey “I got you.”')
-  assert.equal(W.story({ k: 'wrong', up: ['Theo', 'me', 'Ren'] }, N), 'The raccoon got the wrong trash. You, Theo and Ren were in it.')
-  assert.equal(W.story({ k: 'knife', who: 'Theo', most: 1 }, N), 'Theo got the most saves, so Theo got the Knife.'); assert.equal(W.story({ k: 'knife', who: 'me', most: 1 }, N), 'You got the most saves, so you got the Knife.')
+  assert.equal(W.winLine({ how: 'both', who: ['Ray', 'me'] }, false, N, 'me'), 'You and Ray both win!')
+  assert.equal(W.fact({ who: 'Theo', saved: 'Ray', broke: ['Kelsey', 'me'] }, N), 'Theo told you and Kelsey “I got you,” but tried to save Ray.')
+  assert.equal(W.story({ k: 'wrong', up: ['Theo', 'me', 'Ren'] }, N), 'The raccoon opened the wrong trash can, and you, Theo and Ren were in it.')
+  assert.equal(W.story({ k: 'knife', who: 'Theo', most: 1 }, N), 'Theo got the most saves and got the Knife.'); assert.equal(W.story({ k: 'knife', who: 'me', most: 1 }, N), 'You got the most saves and got the Knife.')
 })
 
 test('whoever cut the most people is only named when it isn’t half the room', () => {
@@ -236,7 +236,7 @@ test('at the end it names whoever saved somebody every time: cut for it first, t
   assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['ae', 'b', false], ['c', 'e', false]])
   room.rounds[1].cut = 'a'; room.rounds[1].by = 'b'
   assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['a', 'b', true], ['cd', 'e', false]])
-  assert.equal(W.end.loyal(['Ann'], 'Bo', true), 'Ann saved Bo every single time. Bo cut Ann.'); assert.equal(W.end.loyal(['Ann'], 'Bo'), 'Ann saved Bo every single time. Nobody noticed.')
+  assert.equal(W.end.loyal(['Ann'], 'Bo', true), 'Ann saved Bo every single time, and Bo cut them anyway.'); assert.equal(W.end.loyal(['Ann'], 'Bo'), 'Ann saved Bo every single time.')
 })
 
 test('in one place, one person reads the rules out loud first, and can make somebody else do it', () => {
@@ -277,10 +277,9 @@ test('the rulebook says what the phones say', () => {
   // with sides, which is every game over days, there are two counts: nine and five
   const o = dayTimes('America/Chicago', T0, false, null, 'outer'), i = dayTimes('America/Chicago', o.knife, false, null, 'inner')
   assert.deepEqual([o.count, o.knife, i.count, i.knife, i.names].map(at), ['9 AM', 'noon', '5 PM', '7 PM', '8 PM'].map((x) => x.replace(' ', '\u00a0')))
-  assert.match(book, /Three sides are up at 8 at night, and that count’s at 9 in the morning\. The side with the Knife has until noon\. Then the side that got cut has the afternoon: its count’s at 5, its Knife by 7, and three sides are up again at 8/)
+  assert.match(book, /The three sides are up at 8 at night, and those saves get counted at 9 in the morning\. The side with the Knife has until noon to use it\. The side that got cut does its own round that afternoon, with the count at 5 and the cut by 7, and then all three sides are up again at 8/)
   assert.equal(spans('fast', 7).beg, 30 * SEC); assert.match(book, /half a minute first, to talk their way out of it/); assert.equal(spans('slow', 14).beg, 2 * MIN); assert.match(book, /two minutes to beg/)
   assert.equal(G.TO, 3); assert.match(book, /First to three/); assert.equal(G.MOST, 24); assert.match(book, /2 to 24 people/)
-  assert.ok(!/\bvot(e|ing)\b/i.test(book), 'you save somebody, you never vote')
 })
 
 test('nobody comes out of the trash twice before everybody has come out once', () => {
@@ -363,7 +362,7 @@ test('a friend\'s phone puts you wherever your friend is', () => {
 test('if you weren’t looking, you still get told how somebody got the Knife', () => {
   const read = (t) => t.room.feed.map((e) => W.story(e, (x) => G.seatOf(t.room, x).name, null)).filter(Boolean), name = (t, x) => G.seatOf(t.room, x).name
   const t = table(6); t.go(); const [a, b, c, ...rest] = t.ids; set3(t, [a, b, c]); saveAll(t, Object.fromEntries([[a, b], [b, a], [c, a], ...rest.map((x) => [x, a])]))
-  assert.ok(read(t).includes(`${name(t, a)} got the most saves, so ${name(t, a)} got the Knife.`))
+  assert.ok(read(t).includes(`${name(t, a)} got the most saves and got the Knife.`))
   const f = tieUp(), [x, y] = f.ids; f.later(SHOW + 16 * SEC); f.act(x, { t: 'tap', v: 'grab' }); f.act(y, { t: 'tap', v: 'leave' })
   assert.ok(read(f).includes(`${name(f, x)} got the Knife.`)); assert.ok(!read(f).some((l) => l.includes('most saves')))
 })

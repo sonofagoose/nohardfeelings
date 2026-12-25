@@ -9,21 +9,21 @@ import { play } from './sound.js'
 const rest = (ids, me) => ids.filter((x) => x !== me)
 // over days, or behind the rest of the day, things happen at a time and not in a minute
 // what's been done to somebody this round, where everybody can see it: an oven mitt, duct tape
-export const Worn = ({ v, id, person }) => <>{v.round.mitts?.includes(id) && <Favor k="mitt" class="worn" label="in an oven mitt" />}{person[id]?.tape && <Favor k="tape" class="worn" label="taped shut" />}</>
+export const Worn = ({ v, id, person }) => <>{v.round.mitts?.includes(id) && <Favor k="mitt" class="worn" label="wearing an oven mitt" />}{person[id]?.tape && <Favor k="tape" class="worn" label="has duct tape on" />}</>
 const when = ({ v, offset }) => (['days', 'slow'].includes(v.pace) && v.due ? dayTime(v.due, Date.now() + offset) : null)
 
 // ---------- the wrong trash ----------
 export function Wrong(g) {
   const { v, N, me, done } = g, up = v.round.up.includes(me)
   useEffect(() => { play('shake'); const t = setTimeout(done, 5200); return () => clearTimeout(t) }, [])
-  return <Spot k="back" top={<><Big>{W.save.back.raccoon}</Big><p class="lead">{up ? W.save.back.up : `${W.row(v.round.up, N)} are in there.`}</p></>} foot={<Btn k="go wide" onClick={done}>Okay</Btn>}><div class="mid"><Can eyes class="shake" /></div></Spot>
+  return <Spot k="back" top={<><Big>{W.save.back.raccoon}</Big><p class="lead">{up ? W.save.back.up : W.save.back.in(W.row(v.round.up, N))}</p></>} foot={<Btn k="go wide" onClick={done}>Okay</Btn>}><div class="mid"><Can eyes class="shake" /></div></Spot>
 }
 
 // ---------- save one ----------
 // You've saved somebody. Nobody can tell who by looking at your phone, unless you hold it down.
-function Saved({ mine, stuck, name, change }) {
+function Saved({ mine, stuck, name, change, words = W.save }) {
   const [peek, setPeek] = useState(false)
-  return <div class="did"><div><b>{W.save.done}</b><button type="button" class="peek" onPointerDown={() => setPeek(true)} onPointerUp={() => setPeek(false)} onPointerLeave={() => setPeek(false)} onContextMenu={(e) => e.preventDefault()} onKeyDown={(e) => (e.key === ' ' || e.key === 'Enter') && setPeek(true)} onKeyUp={() => setPeek(false)}>{peek ? W.save.saved(name(mine)) : W.save.peek}</button></div>{!stuck && <Btn k="small" onClick={change}>{W.save.change}</Btn>}</div>
+  return <div class="did"><div><b>{words.done}</b><button type="button" class="peek" onPointerDown={() => setPeek(true)} onPointerUp={() => setPeek(false)} onPointerLeave={() => setPeek(false)} onContextMenu={(e) => e.preventDefault()} onKeyDown={(e) => (e.key === ' ' || e.key === 'Enter') && setPeek(true)} onKeyUp={() => setPeek(false)}>{peek ? words.saved(name(mine)) : W.save.peek}</button></div>{!stuck && <Btn k="small" onClick={change}>{W.save.change}</Btn>}</div>
 }
 export function Save(g) {
   const { v, act, open, me, N, name, person, near, TapMe, ours } = g
@@ -34,9 +34,9 @@ export function Save(g) {
   // superglue: whoever you save, everybody sees, and it stays there
   const glued = W.has(r.glued, me), stuck = glued && !!mine, stuckOn = (id) => Object.keys(r.glued || {}).filter((x) => r.glued[x] === id)
   const wait = v.waiting || [], done = mine && (!edit || stuck), allIn = wait.length === 0, twice = v.people.filter((p) => p.extra > 0 && !p.left)
-  const big = S ? W.sides.save.big(others.map(name)) : back ? (up ? W.save.back.up : W.save.back.big(others.map(name))) : up ? W.save.up.big : W.save.not.big(others.map(name))
+  const big = S ? W.sides.save.big : back ? (up ? W.save.back.up : W.save.back.big) : up ? W.save.up.big : W.save.not.big
   // how you get the Knife: said out loud before the first round, and in small words for the first two. After that every count says it in big ones.
-  const rule = r.n <= 2 || (S && r.n <= 3), small = S ? (dead ? W.sides.save.dead : W.sides.save.small) : back ? W.save.back.small + (dead || up ? '' : ' ' + W.save.back.dead) : up ? W.save.up.small(others.map(name), rule) : rule ? W.save.not.small : ''
+  const rule = r.n <= 2 || (S && r.n <= 3), small = S ? W.sides.save.small : back ? W.save.back.small + (dead || up ? '' : ' ' + W.save.back.dead) : up ? W.save.up.small(others.map(name), rule) : rule ? W.save.not.small : ''
   // What's new, the things that'd change your mind first. Two at most: any more and the names are off the bottom of the screen.
   const notices = [
     r.sigh && wait.length > 0 && W.save.sigh,
@@ -55,19 +55,19 @@ export function Save(g) {
       <Big>{big}</Big>{small && <p class="lead">{small}</p>}</>}
       foot={<>
         {done ? <Saved mine={mine} stuck={stuck} name={name} change={() => setEdit(true)} />
-          : <p class="tiny">{S ? (dead ? W.save.dead + ' ' : '') + W.sides.save.one : up ? W.save.up.one : (dead && !back ? W.save.dead + ' ' : '') + W.save.not.one}</p>}
+          : <p class="tiny">{S ? (dead ? W.save.dead + ' ' : '') + W.sides.save.one : up ? W.save.up.one : dead && !back ? W.save.dead : W.save.not.one}</p>}
         <p class="waiting">{allIn && dead && !mine ? W.save.nowait : allIn ? (up && live ? W.save.lastcall : W.save.waiting([])) : wait.includes(me) && wait.length === 1 ? W.save.onyou : done || !dead ? W.save.waiting(rest(wait, me).map(name)) : ''}</p>
         {glued && <p class="tiny"><b>{stuck ? W.save.glued : W.save.glue}</b></p>}
         {r.n === 1 && v.you.alive && person[me]?.favor && !person[me].favor.used && <p class="tiny"><b>{W.favor.top(W.favor.name[person[me].favor.k])}</b></p>}
       </>}>
       <div class={'rows' + (S ? ' siderows' : '')}>{mixed(others, 'save' + v.game + r.n).map((id, i) => <div class="row" key={id}>
         {/* a name's a button: tap it to pass them a note. Saving them is the big green one. A side opens everybody, so you can pick who. */}
-        <button type="button" class="rowname" onClick={() => open(S ? { k: 'people' } : { k: 'talk', to: id })} aria-label={S ? `${name(id)}. Pass one of them a note.` : `${name(id)}. Pass a note.`}>{S ? <SideCard g={g} id={id}><Worn v={v} id={id} person={person} /></SideCard> : <Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly"><Worn v={v} id={id} person={person} /></Slip>}
+        <button type="button" class="rowname" onClick={() => open(S ? { k: 'people' } : { k: 'talk', to: id })} aria-label={S ? `${name(id)}. Send one of them a note.` : `${name(id)}. Send a note.`}>{S ? <SideCard g={g} id={id}><Worn v={v} id={id} person={person} /></SideCard> : <Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly"><Worn v={v} id={id} person={person} /></Slip>}
           {(S ? Object.keys(v.offers || {}).some((x) => person[x]?.alive && person[x].side === id) : v.offers?.[id]) && <p class="offer">“{W.deal.spare}”</p>}
-          {stuckOn(id).length > 0 && <p class="stuck">{stuckOn(id).map((x) => <span key={x}><Magnet m={person[x]?.magnet} />{N(x, true)}</span>)}</p>}</button>
+          {stuckOn(id).length > 0 && <p class="gluedto">{stuckOn(id).map((x) => <span key={x}><Magnet m={person[x]?.magnet} />{W.save.stuck(x === me ? null : name(x))}</span>)}</p>}</button>
         <div class="acts">{!done && <Btn k="go" onClick={async () => { const x = await act({ t: 'save', who: id }); if (!x?.no) { setEdit(false); buzz(20) } }}>{W.save.save}<span class="sr"> {name(id)}</span></Btn>}</div></div>)}
         {S && !dead && <div class="ownside"><button type="button" class="rowname" onClick={() => open({ k: 'people' })}><SideCard g={g} id={v.you.side} mine><Worn v={v} id={v.you.side} person={person} /></SideCard></button><p class="tiny">{W.sides.save.own}</p></div>}</div>
-      {done && tip && <p class="lead center">{tip}</p>}
+      {done && tip && !stuck && <p class="lead center">{tip}</p>}
       {done && TapMe}
       {last?.words?.fact && <LastWords r={last} name={name} N={N} small />}
     </Spot>
@@ -83,19 +83,19 @@ export function Last(g) {
   useEffect(() => { if (v.you.alive) play('pop') }, [])
   if (v.you.alive) return <Spot k="up" top={<>{extra}<Big>{W.save.last.you(name(r.up.find((x) => x !== me)))}</Big><p class="lead">{W.save.last.cut(jury.filter((p) => past[p.id]?.cut === 'knife').map((p) => p.name))}</p></>}
     foot={<><p class="tiny">{W.save.last.one}</p><p class="waiting">{W.save.last.wait(wait.map(name))}</p></>}>
-    <ul class="jury">{jury.map((p) => <li key={p.id}><button type="button" onClick={() => open({ k: 'talk', to: p.id })} aria-label={`${p.name}. Pass a note.`}><Magnet m={p.magnet} /><span><b>{p.name}{person[p.id].tape && <Favor k="tape" class="inline" label="taped shut" />}</b><small>{W.save.last.did(past[p.id] || {})}</small></span></button></li>)}</ul>
+    <ul class="jury">{jury.map((p) => <li key={p.id}><button type="button" onClick={() => open({ k: 'talk', to: p.id })} aria-label={`${p.name}. Send a note.`}><Magnet m={p.magnet} /><span><b>{p.name}{person[p.id].tape && <Favor k="tape" class="inline" label="has duct tape on" />}</b><small>{W.save.last.did(past[p.id] || {})}</small></span></button></li>)}</ul>
     <Write g={g} to="dead" />
   </Spot>
   return <Spot k="trash" top={<>{extra}<Big>{W.save.last.big(r.up.map(name))}</Big><p class="lead">{W.save.last.small}{jury.length === 1 ? ' ' + W.save.last.alone : ''}</p></>}
     foot={<>
-      {done ? <Saved mine={mine} stuck={stuck} name={name} change={() => setEdit(true)} /> : jury.length > 1 && <p class="tiny">{W.save.last.tie}</p>}
+      {done ? <Saved mine={mine} stuck={stuck} name={name} change={() => setEdit(true)} words={W.save.last} /> : jury.length > 1 && <p class="tiny">{W.save.last.tie}</p>}
       <p class="waiting">{wait.length === 1 && wait[0] === me ? W.save.onyou : W.save.waiting(rest(wait, me).map(name))}</p>
       {glued && <p class="tiny"><b>{stuck ? W.save.glued : W.save.glue}</b></p>}</>}>
     <div class="rows lastrows">{mixed(r.up, 'last' + v.game + r.n).map((id, i) => <div class="row" key={id}>
-      <button type="button" class="rowname" onClick={() => open({ k: 'talk', to: id })} aria-label={`${name(id)}. Pass a note.`}><Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly"><Worn v={v} id={id} person={person} /></Slip>
-        <span class="deeds">{W.save.last.done(past[id] || {})}</span>
-        {stuckOn(id).length > 0 && <p class="stuck">{stuckOn(id).map((x) => <span key={x}><Magnet m={person[x]?.magnet} />{N(x, true)}</span>)}</p>}</button>
-      <div class="acts">{!done && <Btn k="go" onClick={async () => { const x = await act({ t: 'save', who: id }); if (!x?.no) { setEdit(false); buzz(20) } }}>{W.save.save}<span class="sr"> {name(id)}</span></Btn>}</div></div>)}</div>
+      <button type="button" class="rowname" onClick={() => open({ k: 'talk', to: id })} aria-label={`${name(id)}. Send a note.`}><Slip name={name(id)} tilt={tilts[i]} style={{ '--i': i, '--t': `${tilts[i]}deg` }} class="fly"><Worn v={v} id={id} person={person} /></Slip>
+        <span class="deeds">{W.save.last.toYou(past[id] || {})}</span>
+        {stuckOn(id).length > 0 && <p class="gluedto">{stuckOn(id).map((x) => <span key={x}><Magnet m={person[x]?.magnet} />{W.save.stuck(x === me ? null : name(x))}</span>)}</p>}</button>
+      <div class="acts">{!done && <Btn k="go" onClick={async () => { const x = await act({ t: 'save', who: id }); if (!x?.no) { setEdit(false); buzz(20) } }}>{W.save.last.save}<span class="sr"> for {name(id)}</span></Btn>}</div></div>)}</div>
     {done && jury.length > 1 && <p class="lead center">{W.save.last.tie}</p>}
   </Spot>
 }
@@ -104,7 +104,7 @@ export function Outside(g) {
   const { v, open, name, person } = g, r = v.round, o = v.rounds.find((x) => x.n === r.outer), n = (v.waiting || []).length
   return <Spot k="table" top={<>{o && <p class="tiny"><b>{W.sides.cut.theirs(o.how === 'knife' ? name(o.by) : null, name(r.side))}</b></p>}<Big>{W.sides.inner.big(name(r.side))}</Big><p class="lead">{W.sides.inner.small(r.up.map(name), name(r.side))}</p></>}
     foot={<><p class="tiny">{W.sides.inner.one}</p><p class="waiting">{W.sides.inner.waiting(n)}</p></>}>
-    <div class="rows theirs">{r.up.map((id, i) => <div class="row" key={id}><button type="button" class="rowname" onClick={() => open({ k: 'talk', to: id })} aria-label={`${name(id)}. Pass a note.`}><Slip name={name(id)} tilt={tilts[i]}><Worn v={v} id={id} person={person} /></Slip></button><Cloth t={r.side} class="tag" /></div>)}</div>
+    <div class="rows theirs">{r.up.map((id, i) => <div class="row" key={id}><button type="button" class="rowname" onClick={() => open({ k: 'talk', to: id })} aria-label={`${name(id)}. Send a note.`}><Slip name={name(id)} tilt={tilts[i]}><Worn v={v} id={id} person={person} /></Slip></button><Cloth t={r.side} class="tag" /></div>)}</div>
   </Spot>
 }
 // The raccoon picked sides. Your phone's your flag: same pattern, same side.
@@ -126,7 +126,7 @@ export function SideCut(g) {
     <div class="hanging"><div class="swing"><Knife /></div><SideCard g={g} id={o.cut} mine={mine} big /></div>
   </Spot>
 }
-export const LastWords = ({ r, name, N, small, plain }) => <figure class={'note' + (small ? ' smallnote' : '')}>{!plain && <figcaption>{W.after.words(name(r.words.by))}</figcaption>}<blockquote>{W.fact(r.words, N)}</blockquote>{!plain && <b>{W.after.real}</b>}{r.words.reply && <p class="reply">{W.after.says(N(r.words.about, true) === 'You' ? 'You' : name(r.words.who)).replace('You says', 'You said')} “{r.words.reply}”</p>}</figure>
+export const LastWords = ({ r, name, N, small, plain }) => <figure class={'note' + (small ? ' smallnote' : '')}>{!plain && <figcaption>{W.after.words(name(r.words.by))}</figcaption>}<blockquote>{W.fact(r.words, N)}</blockquote>{!plain && <b>{W.after.real}</b>}{r.words.reply && <p class="reply">{W.after.says(N(r.words.about, true))} “{r.words.reply}”</p>}</figure>
 
 // ---------- the count ----------
 // The saves land out loud, on the phones of the three people they're for. Whoever got the Knife, theirs rings.
@@ -144,10 +144,10 @@ export function Count(g) {
     const i = setTimeout(() => (all ? done() : set(n + 1)), n < total || (named && n === total) ? gap : all ? 2700 : 420); return () => clearTimeout(i)
   }, [n])
   const k = Math.min(n, total), at = order[k - 1], by = named && k && !all ? real[at]?.[order.slice(0, k).filter((y) => y === at).length - 1] : null
-  const big = by ? W.count.each(N(by, true), N(at)) : !all ? W.count.big : named ? (lead[0] === me ? W.count.winsYou : W.count.wins(name(lead[0]))) : r.kind === 'back' ? (back === me ? 'You’re back from the dead.' : `${name(back)}’s back from the dead.`) : lead.length > 1 ? (S && lead.some(ours) && lead.length === 2 ? W.sides.count.tieYou(lead.filter((x) => !ours(x)).map(name)) : W.count.tie(W.row(lead, N, true))) : ours(lead[0]) ? (S ? W.sides.count.you : W.count.you) : W.count.most(name(lead[0]))
+  const big = by ? W.count.each(N(by, true), N(at)) : !all ? (final ? W.count.votes : W.count.big) : named ? (lead[0] === me ? W.count.winsYou : W.count.wins(name(lead[0]))) : r.kind === 'back' ? W.count.back(back === me ? null : name(back)) : lead.length > 1 ? (S && lead.some(ours) && lead.length === 2 ? W.sides.count.tieYou(lead.filter((x) => !ours(x)).map(name)) : W.count.tie(W.row(lead, N, true))) : ours(lead[0]) ? (S ? W.sides.count.you : W.count.you) : W.count.most(name(lead[0]))
   const got = {}; for (const x of order.slice(0, n)) got[x] = (got[x] || 0) + 1
-  const told = v.gotYou?.said.length, small = named ? (all ? '' : W.count.open) : !all ? (told && r.kind !== 'back' ? W.count.told(told) : W.count.small) : t ? (near && !v.you.alive ? W.count.deadNear : W.count.dead) : lead.length > 1 && r.kind === 'back' ? W.count.coin(lead.map(name)) : ours(lead[0]) && lead.length === 1 && v.gotYou ? W.knife.said(told, v.gotYou.meant) : ''
-  return <Spot k={r.kind === 'back' ? 'back' : !v.you.alive ? 'trash' : r.up.includes(me) ? 'up' : 'table'} top={<><Big>{big}</Big><p class="lead">{small}</p>{all && r.twice && <p class="lead">{W.count.twice(W.row(Object.keys(r.twice), N, true))}</p>}</>} foot={<Btn k="wide" disabled={!all} onClick={done}>Okay</Btn>}>
+  const told = v.gotYou?.said.length, small = named ? (all ? '' : W.count.open) : !all ? (told && r.kind !== 'back' ? W.count.told(told) : final ? '' : W.count.small) : t ? (near && !v.you.alive ? W.count.deadNear : W.count.dead) : lead.length > 1 && r.kind === 'back' ? W.count.coin(lead.map(name)) : ours(lead[0]) && lead.length === 1 && v.gotYou ? W.knife.said(told, v.gotYou.meant) : ''
+  return <Spot k={r.kind === 'back' ? 'back' : !v.you.alive ? 'trash' : r.up.includes(me) ? 'up' : 'table'} top={<><Big>{big}</Big><p class="lead">{small}</p>{all && r.twice && <p class="lead">{W.count.twice(W.row(Object.keys(r.twice), N, true), Object.keys(r.twice).length, final)}</p>}</>} foot={<Btn k="wide" disabled={!all} onClick={done}>Okay</Btn>}>
     <div class="counting">{r.up.map((id, i) => <Slip name={name(id)} you={ours(id)} tilt={tilts[i]} class={(S ? 'ofside ' : '') + (all && lead.includes(id) ? 'won' : all ? 'lost' : '')} magnets={Array.from({ length: got[id] || 0 }, (_, j) => <Magnet key={j} plain={!t} m={t && person[real[id]?.[j]]?.magnet} label={t ? name(real[id]?.[j]) : 'a save'} class="land" />)}>{S && <Cloth t={id} class="corner" />}</Slip>)}</div>
   </Spot>
 }
@@ -160,6 +160,9 @@ function useEgg({ v, rings }, left) {
   useEffect(() => { if (left !== was.current && rings(v.round.knife)) { if (!left) play('egg'); else if (left <= 10) play('tock', left) } was.current = left }, [left])
 }
 const Ten = ({ left }) => <span class="ten" role="timer" key={left}>{left > 59 ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : left}</span>
+
+// the number and the rest of its sentence. Over days, two people can be in the pantry for an hour, and then there's nothing to count down.
+const Beg = ({ left, say }) => (left > 125 ? W.favor.pantry.nocut : <><Ten left={left} />{say(left)}</>)
 
 export function Hold(g) {
   const { v, act, name, me, mail, person, hover, offset } = g
@@ -188,16 +191,16 @@ export function Hold(g) {
     <Spot k="board" top={<><Big>{back ? W.knife.backBig : W.knife.big(v.can.map(name))}</Big>
       {safe.length > 0 && <p class="lead">{W.knife.mitt(safe.map(name))}</p>}
       {v.gotYou && !back && <p class="lead">{W.knife.said(v.gotYou.said.length, v.gotYou.meant)}</p>}
-      {yours.length > 0 && <p class="lead">{yours.join(' ')}</p>}
+      {yours && <p class="lead">{yours}</p>}
       {at && <p class="lead">{W.slow.cutBy(at)}</p>}</>}
-      foot={ask === 'hand' ? <div class="sure"><p>{W.knife.handWarn(name(me), nobody)}</p><Btn k="ink" onClick={() => act({ t: 'hand' })}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(null)}>{W.knife.no}</Btn></div>
+      foot={ask === 'hand' ? <div class="sure"><p>{W.knife.handWarn(nobody)}</p><Btn k="ink" onClick={() => act({ t: 'hand' })}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(null)}>{W.knife.no}</Btn></div>
         : ask ? <div class="sure"><p>{W.knife.sure(name(ask))}</p><Btn k="red" onClick={() => doCut(ask)}>{W.knife.cut(name(ask))}</Btn><Btn onClick={() => { setAsk(null); above(null) }}>{W.knife.no}</Btn></div>
           : <Btn k="wide quiet" disabled={wait} onClick={() => setAsk('hand')}>{W.knife.hand}</Btn>}>
       <Inbox mail={mail} r={r} me={me} name={name} person={person} most={v.pace === 'days' ? 3 : 1} />
       <div class={'chop n' + Math.min(4, opts.length)} ref={box}>
         {opts.map((id, i) => safe.includes(id) ? <div class="cutme safe" key={id}><Slip name={name(id)} tilt={tilts[i % 6]}><Worn v={v} id={id} person={person} /></Slip></div> : <button type="button" class={'cutme' + (cut === id ? ' cutting' : '')} disabled={wait} data-cut={id} key={id} onClick={() => { setAsk(id); above(id) }} aria-label={W.knife.cut(name(id))}><Slip name={name(id)} tilt={tilts[i % 6]}><Worn v={v} id={id} person={person} /></Slip><span class="half" aria-hidden="true"><Slip name={name(id)} tilt={tilts[i % 6]} /></span></button>)}
       </div>
-      <div class="grip">{wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(W.BEG[v.pace])}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
+      <div class="grip">{wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(left)}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
       {opts.length <= 4 && <div class={'blade' + (wait ? ' wait' : '')} ref={blade} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}><Knife /></div>}</div>
     </Spot>
   )
@@ -211,11 +214,11 @@ export function SideHold(g) {
   useEgg(g, left)
   return <Spot k="board" top={<><Big>{W.sides.knife.big(v.can.map(name))}</Big>
     {safe.length > 0 && <p class="lead">{W.knife.mitt(safe.map(name))}</p>}
-    <p class="lead">{wait ? <><Ten left={left} />{W.knife.let(W.BEG[v.pace])}</> : at ? W.sides.knife.by(at) : W.sides.knife.small}</p></>}
+    <p class="lead">{wait ? <><Ten left={left} />{W.knife.let(left)}</> : at ? W.sides.knife.by(at) : W.sides.knife.small}</p></>}
     foot={<>
       <p class="waiting">{mine ? W.sides.knife.tapped(mine === 'raccoon' ? 'raccoon' : name(mine)) + ' ' : ''}{W.sides.knife.of(n, of)}</p>
       {mine ? <p class="tiny">{W.sides.knife.change}</p> : !wait && <p class="tiny">{W.sides.knife.small}</p>}
-      {ask ? <div class="sure"><p>{W.knife.handWarn('', nobody)}</p><Btn k="ink" onClick={() => { act({ t: 'hand' }); setAsk(false) }}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(false)}>{W.knife.no}</Btn></div>
+      {ask ? <div class="sure"><p>{W.knife.handWarn(nobody)}</p><Btn k="ink" onClick={() => { act({ t: 'hand' }); setAsk(false) }}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(false)}>{W.knife.no}</Btn></div>
         : <Btn k={'wide quiet' + (mine === 'raccoon' ? ' picked' : '')} disabled={wait} aria-pressed={mine === 'raccoon'} onClick={() => setAsk(true)}>{W.sides.knife.hand}</Btn>}</>}>
     <div class="sidechop">{opts.map((id) => safe.includes(id)
       ? <div class="sidepick safe" key={id}><SideCard g={g} id={id}><Worn v={v} id={id} person={g.person} /></SideCard></div>
@@ -232,13 +235,13 @@ export function Risk(g) {
   useEffect(() => { if (mine) buzz([40, 30, 40]) }, [mine])
   useEgg(g, left)
   if (S) return <Spot k="risk" top={<><Big>{safeMe ? W.sides.risk.mitt(h, W.list(v.can.map(name), 'or')) : bare ? W.sides.risk.bare(h, name(other[0])) : other.length === 1 ? W.sides.risk.big(h, name(other[0])) : W.sides.risk.any(h)}</Big>
-    <p class="lead">{safeMe ? W.risk.mittSmall : <>{left > 0 && left <= 125 ? <><Ten left={left} />{W.risk.ten(W.BEG[v.pace])}</> : W.risk.now(h)} {bare ? W.risk.bareSmall : W.sides.risk.small}</>}</p></>}>
+    <p class="lead">{safeMe ? W.risk.mittSmall : <>{left > 0 ? <Beg left={left} say={W.risk.ten} /> : W.risk.now(h)} {bare ? W.risk.bareSmall : W.sides.risk.small}</>}</p></>}>
     <div class="hanging">{!safeMe && <div class="swing"><Knife /></div>}<SideCard g={g} id={my} mine big><Worn v={v} id={my} person={person} /></SideCard></div>
     <p class="lead center">{W.sides.risk.tapped(v.tapped?.[r.knife] || 0, g.on(r.knife).length)}</p>
     {v.gotYou && <p class="lead center">{W.knife.said(v.gotYou.said.length, v.gotYou.meant)}</p>}
   </Spot>
   return <Spot k={'risk' + (mine ? ' hot' : '')} top={<><Big>{mine ? W.risk.over : safeMe ? W.risk.mitt(h, W.list(v.can.map(name), 'or')) : bare ? W.risk.bare(h, name(other[0])) : W.risk.big(h, other.length === 1 ? other.map(name) : [])}</Big>
-    <p class="lead">{safeMe ? W.risk.mittSmall : <>{left > 0 && left <= 125 ? <><Ten left={left} />{W.risk.ten(W.BEG[v.pace])}</> : over && !mine ? W.risk.overOther(name(over)) : W.risk.now(h)} {bare ? W.risk.bareSmall : ''} {told ? `${h} told you “${W.deal.spare}”` : ''}</>}</p></>}>
+    <p class="lead">{safeMe ? W.risk.mittSmall : <>{left > 0 ? <Beg left={left} say={W.risk.ten} /> : over && !mine ? W.risk.overOther(name(over)) : W.risk.now(h)} {bare ? W.risk.bareSmall : ''} {told ? `${h} told you “${W.deal.spare}”` : ''}</>}</p></>}>
     <div class="hanging">{!safeMe && <div class="swing"><Knife /></div>}<Slip name={name(me)} you tilt={-2}><Worn v={v} id={me} person={person} /></Slip></div>
     <Write g={g} to={r.knife} />
     {v.gotYou && r.kind !== 'back' && <p class="lead center">{W.knife.said(v.gotYou.said.length, v.gotYou.meant)}</p>}
@@ -250,7 +253,7 @@ export function Watch(g) {
   const r = v.round, two = v.risk.length <= 3, left = useLeft(v.opens, offset), dead = !v.you.alive, told = v.offers?.[r.knife], h = name(r.knife), safe = v.risk.filter((x) => !v.can.includes(x))
   useEgg(g, left)
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{W.watch.big(h, v.can.map(name))}</Big>
-    <p class="lead">{safe.length > 0 && W.knife.mitt(safe.map(name)) + ' '}{left > 0 && left <= 125 ? <><Ten left={left} />{W.watch.ten(W.BEG[v.pace])}</> : over ? W.risk.overOther(name(over)) : dead ? W.watch.dead : W.watch.small} {told ? `${h} told you “${W.deal.spare}”` : ''}</p></>}
+    <p class="lead">{safe.length > 0 && W.knife.mitt(safe.map(name)) + ' '}{left > 0 ? <Beg left={left} say={W.watch.ten} /> : over ? W.risk.overOther(name(over)) : dead ? W.watch.dead : W.watch.small} {told ? `${h} told you “${W.deal.spare}”` : ''}</p></>}
     foot={dead && <Btn k="wide quiet" onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn>}>
     {two ? <div class="onboard">{v.risk.map((id, i) => <div class={'spotted' + (over === id ? ' hot' : '')}><Slip name={name(id)} tilt={tilts[i]}><Worn v={v} id={id} person={person} /></Slip>{over === id && <Knife class="over" />}</div>)}{!over && <Knife class="lying" />}</div> : over ? <div class="onboard"><div class="spotted hot"><Slip name={name(over)} tilt={-3} /><Knife class="over" /></div></div> : <div class="mid"><Knife class="lying" /></div>}
     {W.isT(r.knife) ? <p class="lead center">{W.sides.risk.tapped(v.tapped?.[r.knife] || 0, g.on(r.knife).length)}</p> : <Write g={g} to={r.knife} />}
@@ -280,7 +283,7 @@ export function Floor(g) {
       foot={in_ ? (v.mine.tap ? <p class="waiting big2">{W.floor.done} {S ? W.sides.floor.tapped(...mineOf) : W.floor.waiting(others.map(name))}</p> : <>
         <p class="tiny">{W.floor.talk} {S ? W.sides.floor.tap + ' ' : ''}{W.floor.noTap}</p>
         <div class="pair">{mixed(['grab', 'leave'], 'tap' + v.game + r.n).map((x) => <Btn k="ink" key={x} disabled={wait > 0} onClick={() => act({ t: 'tap', v: x })}>{W.floor[x]}</Btn>)}</div>
-        {wait > 0 && <p class="waiting">{W.floor.wait}. 0:{String(wait).padStart(2, '0')}</p>}</>)
+        {wait > 0 && <p class="waiting">{W.floor.wait} 0:{String(wait).padStart(2, '0')}</p>}</>)
         : ours(t.third) && <p class="tiny">{S ? W.sides.floor.third : W.floor.third}</p>}>
       <div class={'tiles' + (card ? ' tight' : ' short') + (S ? ' ofsides' : '')}><div class="lino" /><Slip name={name(t.who[0])} you={ours(t.who[0])} tilt={-5} class="left">{S && <Cloth t={t.who[0]} class="corner" />}</Slip><Knife class="onfloor" /><Slip name={name(t.who[1])} you={ours(t.who[1])} tilt={4} class="right">{S && <Cloth t={t.who[1]} class="corner" />}</Slip>{three && <Slip name={name(t.who[2])} you={ours(t.who[2])} tilt={-2} class="mid3">{S && <Cloth t={t.who[2]} class="corner" />}</Slip>}</div>
       <div class="under2">
@@ -294,18 +297,18 @@ export const Score = ({ v, N }) => <p class="score">{Object.entries(v.duel.score
 // Who grabbed it and who left it, in a line. With sides it's each side as one, and the tags say how it split.
 export function tieLine(r, me, name, ours = (x) => x === me) {
   const t = r.tie, g = t.grab || t.who.filter((x) => t.taps?.[x] === 'grab'), l = t.who.filter((x) => !g.includes(x)), S = W.isT(t.who[0]), n = (x) => (!S && ours(x) ? 'You' : name(x)), you = t.who.some(ours)
-  return t.who.length === 3 && g.length !== 1 ? W.floor.result.three([...g.filter(ours), ...g.filter((x) => !ours(x))].map(n)) : g.length === 1 ? W.floor.result.one(n(g[0]), l.map((x) => (!S && ours(x) ? 'you' : name(x)))).replace(/\. (.)/g, (_, c) => '. ' + c.toUpperCase()) : g.length ? (you ? W.floor.result.allYou : W.floor.result.all) : you ? W.floor.result.bothYou : W.floor.result.both
+  return t.who.length === 3 && g.length !== 1 ? W.floor.result.three([...g.filter(ours), ...g.filter((x) => !ours(x))].map(n)) : g.length === 1 ? W.floor.result.one(n(g[0]), l.map((x) => (!S && ours(x) ? 'you' : name(x)))) : g.length ? (you ? W.floor.result.allYou : W.floor.result.all) : you ? W.floor.result.bothYou : W.floor.result.both
 }
 export function FloorShow({ v, round: r = v.round, name, me, done, rings, ours = (x) => x === me }) {
   const t = r.tie, S = W.isT(t.who[0]), last = r.kind === 'last', [on, set] = useState(false), grab = t.grab || t.who.filter((x) => t.taps?.[x] === 'grab'), it = grab[0], shown = t.how === 'one', you = t.who.some(ours)
   useEffect(() => { const a = setTimeout(() => { set(true); buzz([30, 40, 90]); if (!last && shown && rings(it)) play('shing') }, 1500), b = setTimeout(done, last ? 5200 : 4600); return () => { clearTimeout(a); clearTimeout(b) } }, [])
-  const what = last ? '' : shown ? (S ? W.sides.floor.gets(name(it), ours(it)) : `${it === me ? 'You get' : name(it) + ' gets'} the Knife.`) : t.how === 'both' ? (S ? W.sides.floor.safe(name(t.third), you, ours(t.third)) : `${you ? 'You’re' : 'They’re'} both safe. ${t.third === me ? 'You’re' : name(t.third) + '’s'} cut.`) : 'The raccoon’s got it now.'
-  return <Spot k="floor" top={<><Big>{on ? tieLine(r, me, name, ours) : 'Hands up.'}</Big><p class="lead">{on ? what : 'Three. Two. One.'}</p></>} foot={<Btn k="wide" disabled={!on} onClick={done}>Okay</Btn>}>
+  const what = last ? '' : shown ? (S ? W.sides.floor.gets(name(it), ours(it)) : W.floor.gets(it === me ? null : name(it))) : t.how === 'both' ? (S ? W.sides.floor.safe(name(t.third), you, ours(t.third)) : W.floor.safe(t.third === me ? null : name(t.third), you)) : W.floor.his
+  return <Spot k="floor" top={<><Big>{on ? tieLine(r, me, name, ours) : W.floor.show}</Big><p class="lead">{on ? what : '\u00a0'}</p></>} foot={<Btn k="wide" disabled={!on} onClick={done}>Okay</Btn>}>
     <div class="tiles"><div class="lino" />{t.who.map((id, i) => <Slip name={name(id)} you={ours(id)} tilt={[-5, 4, -2][i]} class={['left', 'right', 'mid3'][i]}>{S && <Cloth t={id} class="corner" />}{on && <span class={'tag ' + (grab.includes(id) ? 'grab' : 'leave')}>{S ? W.sides.floor.tag(grab.includes(id), t.grabs?.[id] || 0, t.of?.[id] || 0) : grab.includes(id) ? 'grabbed it' : 'left it'}</span>}</Slip>)}<Knife class="onfloor" /></div></Spot>
 }
 export function Point({ v, act, name, N, me }) {
   const r = v.round, ok = v.ready?.includes(me)
-  return <Spot k="floor" top={<><Big>{tieLine(r, me, name)}</Big><p class="lead">{r.tie.how === 'one' ? 'One point.' : r.tie.how === 'both' ? 'A point each. Sweet. Suspicious.' : 'The raccoon gets a point. He’s not even trying.'}</p><Score v={v} N={N} /></>} foot={<Btn k="go wide" disabled={ok} onClick={() => act({ t: 'next' })}>{ok ? 'Waiting on ' + name(r.up.find((x) => x !== me)) : 'Go again'}</Btn>}><div class="mid"><Raccoon mood={r.tie.how === 'raccoon' ? 'grin' : 'oops'} /></div></Spot>
+  return <Spot k="floor" top={<><Big>{tieLine(r, me, name)}</Big><p class="lead">{r.tie.how === 'one' ? W.floor.point.one(N(r.tie.grab[0])) : W.floor.point[r.tie.how]}</p><Score v={v} N={N} /></>} foot={<Btn k="go wide" disabled={ok} onClick={() => act({ t: 'next' })}>{ok ? W.floor.waiting([name(r.up.find((x) => x !== me))]) : W.floor.next}</Btn>}><div class="mid"><Raccoon mood={r.tie.how === 'raccoon' ? 'grin' : 'oops'} /></div></Spot>
 }
 
 // ---------- the raccoon has the Knife ----------
@@ -315,10 +318,10 @@ export function Boss(g) {
   useEffect(() => { if (dead) play('chitter') }, [])
   if (dead) for (const x of Object.values(v.orders || {})) n[x] = (n[x] || 0) + 1
   const up = v.can.some(ours), others = v.can.filter((x) => !ours(x))
-  if (dead) return <Spot k="trash" top={<><Big>{W.raccoon.dead}</Big><p class="lead">{why} {W.raccoon.deadSmall}</p></>} foot={morgue(g) && <Btn k="wide" onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}>
+  if (dead) return <Spot k="trash" top={<><Big>{W.raccoon.dead}</Big><p class="lead">{W.raccoon.deadSmall(why)}</p></>} foot={morgue(g) && <Btn k="wide" onClick={() => open({ k: 'talk', to: 'dead' })}>Talk to the dead</Btn>}>
     <div class="bossrow"><Raccoon mood="boss" vest paws={false} /><Knife class="his" /></div>
     <div class="picks">{mixed(v.can, 'boss' + v.game + r.n).map((id) => <Btn k={v.mine.order === id ? 'red' : ''} aria-pressed={v.mine.order === id} onClick={() => act({ t: 'order', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></Spot>
-  return <Spot k={up ? 'risk' : 'table'} top={<><Big>{up ? (v.can.length > 3 ? W.raccoon.youAll : S ? W.sides.raccoon.you(others.map(name)) : W.raccoon.you(others.map(name))) : W.raccoon.living}</Big><p class="lead">{why} {up ? (S ? W.sides.raccoon.small : W.raccoon.youSmall) : W.raccoon.livingSmall(v.can.map(name))}</p></>}>
+  return <Spot k={up ? 'risk' : 'table'} top={<><Big>{up ? (v.can.length > 3 ? W.raccoon.youAll : S ? W.sides.raccoon.you(others.map(name)) : W.raccoon.you(others.map(name))) : W.raccoon.living}</Big><p class="lead">{(S ? W.sides.raccoon : W.raccoon).small(why)}{up ? '' : ' ' + W.raccoon.livingSmall(v.can.map(name))}</p></>}>
     <div class="bossrow"><Raccoon mood="boss" paws={false} /><Knife class="his" /></div>
     <Write g={g} to="dead" /></Spot>
 }

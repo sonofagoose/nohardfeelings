@@ -14,6 +14,6 @@ const parts = text.trim().split(/^## /m).map((p, i) => { const [head, ...rest] =
 const loud = parts.find((p) => p.blocks.some((b) => b[0] === '>'))
 
 // In the middle of a game: what somebody would read out, and the rest folded up until you want it.
-export const How = () => <div class="how book">{block(loud.blocks.find((b) => b[0] === '>'))}<h3>And then it gets worse</h3>{parts.slice(1).filter((p) => p !== loud).map((p) => <details><summary>{p.head}</summary>{p.blocks.map(block)}</details>)}</div>
+export const How = () => <div class="how book">{block(loud.blocks.find((b) => b[0] === '>'))}<h3>The details</h3>{parts.slice(1).filter((p) => p !== loud).map((p) => <details><summary>{p.head}</summary>{p.blocks.map(block)}</details>)}</div>
 // The whole thing on one page, for reading or printing.
 export const Book = () => <article class="book whole"><h1>No Hard Feelings</h1>{parts.map((p) => <section>{p.head && <h2>{p.head}</h2>}{p.blocks.map(block)}</section>)}</article>

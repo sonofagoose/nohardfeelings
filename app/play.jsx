@@ -90,11 +90,11 @@ export function Play({ conn, onLeave, site, friend }) {
   if (!st) return <Plain>…</Plain>
   if (st.no) return <Plain big={W.nopes[st.no] || W.nopes.gone} mood="oops"><Btn k="ink" onClick={onLeave}>Okay</Btn></Plain>
   if (st.waiting) return <Plain big={st.waiting === 'door' ? W.late.waiting : W.phone.waiting} mood="idle" />
-  if (!v) return <Plain big={st.status === 'off' ? W.nopes.net : 'Finding your seat.'} />
+  if (!v) return <Plain big={st.status === 'off' ? W.nopes.net : 'Getting you back into the game.'} />
   holding(v.you.id)
 
   // a side's name is its name, and it's whoever's still alive on it
-  const person = Object.fromEntries(v.people.map((p) => [p.id, p])), name = (id) => W.SIDE[id] || person[id]?.name || 'Somebody'
+  const person = Object.fromEntries(v.people.map((p) => [p.id, p])), name = (id) => W.SIDE[id] || person[id]?.name || 'Someone'
   const N = (id, cap) => (id === mine ? (cap ? 'You' : 'you') : name(id)), on = (id) => (W.isT(id) ? v.people.filter((p) => p.alive && p.side === id).map((p) => p.id) : [id])
   const k = (w, n = r?.n) => `${v.game}:${n}:${w}`
   const last = mail[mail.length - 1]?.i ?? -1, readTo = seen.mail?.game === v.game ? seen.mail.i : 0, unread = mail.filter((m) => m.from !== mine && m.i >= readTo).length
@@ -112,10 +112,10 @@ export function Play({ conn, onLeave, site, friend }) {
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
   const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor', 'floor2', 'floor3', 'tcut', 'deal'].map((w) => k(w, x.n)))) }
   const g = { v, st, act, open, name, N, person, me: mine, ours, on, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
-  const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
+  const stage = v.stage === 'save' && r.kind === 'last' ? 'votes' : v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
   // your favor's in your pocket until you do it for somebody, or you're cut
   const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && (['cut', 'back', 'sides'].includes(r.kind) ? ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) : r.kind === 'last' && v.stage === 'save' && ['magnet', 'glue', 'tape'].includes(fav.k))
-  const whose = v.stage === 'knife' ? (holder ? 'You’ve' : W.isT(r.knife) ? `${name(r.knife)} has` : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.some(ours) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
+  const whose = v.stage === 'knife' ? (holder ? 'You have' : `${name(r.knife)} has`) : v.stage === 'floor' ? (r.tie.who.some(ours) ? 'You have' : 'They have') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You have') : r?.cut === mine ? 'You have' : `${name(r?.cut)} has`
   const slow = v.pace === 'days' || v.pace === 'slow'
   return (
     <div class={'app' + (v.people.length > 9 ? ' many' : '')}>
@@ -158,7 +158,7 @@ function useWake(on) {
 function Asks({ v, act, name, me, conn, open, person }) {
   return <>
     {v.you.light && <div class="ask one" role="alert"><Favor k="light" /><p><b>{W.favor.light.big}</b></p><Btn k="ink" onClick={() => open({ k: 'light' })}>{W.favor.light.pick}</Btn></div>}
-    {person[me]?.tape && <div class="ask taped" role="status"><Favor k="tape" /><p><b>{W.favor.taped}</b> {W.favor.tapedSmall}</p></div>}
+    {person[me]?.tape && <div class="ask taped" role="status"><Favor k="tape" /><p><b>{W.favor.taped}</b> {W.favor.tapedSmall(v.round?.kind === 'last')}</p></div>}
     {v.you.ask && !conn.pretend && <div class="ask" role="alert"><p>{W.room.ask}</p><Btn k="ink" onClick={() => act({ t: 'far', v: false })}>{W.room.yes}</Btn><Btn onClick={() => act({ t: 'far', v: true })}>{W.room.no}</Btn></div>}
     {v.doors.map((d) => <div class="ask" role="alert"><p>{W.late.door(d.name)}</p><Btn k="ink" onClick={() => act({ t: 'door', id: d.id, ok: true })}>{W.late.yes}</Btn><Btn onClick={() => act({ t: 'door', id: d.id, ok: false })}>{W.late.no}</Btn></div>)}
     {v.claims.filter((c) => c.by !== me).map((c) => <div class="ask" role="alert"><p>{c.seat === me ? W.phone.askYou : c.by ? W.friend.ask(name(c.by), name(c.seat)) : W.phone.ask(name(c.seat))}{c.mine && ' ' + W.phone.more}</p>{!c.mine && <Btn k="ink" onClick={() => act({ t: 'claim', id: c.id, ok: true })}>{c.seat === me ? W.phone.yesYou : W.phone.yes}</Btn>}<Btn onClick={() => act({ t: 'claim', id: c.id, ok: false })}>{c.seat === me ? W.phone.noYou : W.phone.no}</Btn></div>)}
@@ -170,14 +170,14 @@ function Did({ e, g, done }) {
   const { N, name, v, me, rings } = g, a = v.round?.aside
   useEffect(() => { if (e.k === 'favor' && rings(e.who)) play(e.f === 'butter' ? 'drop' : 'favor'); if (e.to === me) buzz([40, 40, 120]); const t = setTimeout(done, Math.max(0, e.until - Date.now())); return () => clearTimeout(t) }, [])
   const mine = e.f === 'pantry' && a && [a.who, a.with].includes(me)
-  const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? (a.with === e.who ? N(e.who, true) : N(a.with)) : null)
-  return <button type="button" class="favdid" role="status" onClick={done}><Favor k={e.k === 'shine' ? 'light' : e.f} /><span><b>{line}</b>{e.k === 'favor' && !mine && ' ' + W.favor.then(e.f, N(e.to))}</span></button>
+  const line = e.k === 'shine' ? W.favor.light.looking(N(e.who, true), e.round) : mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who), v.pace === 'days') : W.favor.did(e.f, N(e.who, true), N(e.to), e.f === 'pantry' && a ? (a.with === e.who ? N(e.who, true) : N(a.with)) : null)
+  return <button type="button" class="favdid" role="status" onClick={done}><Favor k={e.k === 'shine' ? 'light' : e.f} /><span><b>{line}</b>{e.k === 'favor' && !mine && ' ' + W.favor.then(e.f, N(e.to), v.round?.kind === 'last', v.pace === 'days')}</span></button>
 }
 // Two people are in the pantry. Everybody else waits.
 function Aside({ g }) {
   const { v, name, me, offset } = g, a = v.round.aside, left = useLeft(a.until, offset), mine = [a.who, a.with].includes(me)
   if (!left) return null
-  return <p class="strip aside" role="status"><Favor k="pantry" /><b>{mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.pantry.them(name(a.who), name(a.with))}</b> {!mine && W.favor.pantry.small} <span class="count">{left > 99 ? '' : left}</span></p>
+  return <p class="strip aside" role="status"><Favor k="pantry" /><b>{mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who), v.pace === 'days') : W.favor.pantry.them(name(a.who), name(a.with))}</b> {!mine && (left > 99 ? W.favor.pantry.long : W.favor.pantry.small)} <span class="count">{left > 99 ? '' : left}</span></p>
 }
 
 // Some things play out by themselves, once each, before you're shown what to do about them.

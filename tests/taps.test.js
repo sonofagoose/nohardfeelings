@@ -65,7 +65,7 @@ test('over days, nobody\'s phone goes off at night, and they hear about it in th
 test('everybody hears about the last night, the evening before and an hour before', () => {
   const { all, t } = everyTap(12, 3, true), soon = all.filter((x) => x.title === W.push.soon('')[0]); void t
   assert.equal(new Set(soon.map((x) => x.id)).size, 12); assert.equal(soon.length, 24)
-  assert.ok(soon.some((x) => /tomorrow at 8/.test(x.body)) && soon.some((x) => /: 8\sPM\./.test(x.body)), soon.map((x) => x.body).join(' '))
+  assert.ok(soon.some((x) => /tomorrow at 8/.test(x.body)) && soon.some((x) => /^It’s at 8\sPM/.test(x.body)), soon.map((x) => x.body).join(' '))
 })
 test('behind the rest of the day, there\'s a nudge five minutes before the count', () => {
   const t = table(15, {}); t.go(); t.act(t.ids[0], { t: 'save', who: G.now3(t.room).up.find((x) => x !== G.seatOf(t.room, t.ids[0]).side) }); t.room.out = []; t.ctx.now = t.room.due - 5 * MIN; G.tick(t.room, t.ctx)

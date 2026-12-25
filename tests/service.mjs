@@ -41,7 +41,7 @@ const tasha = await phone('tasha'), theo = await phone('theo')
 assert.deepEqual(await call(`r/${code}/tap`, { to: { ...tasha.to, endpoint: 'https://example.com/x' } }, seats[1].key), { no: 'cant' })
 assert.deepEqual(await call(`r/${code}/tap`, { to: tasha.to }), { no: 'nobody' })
 assert.deepEqual(await call(`r/${code}/tap`, { to: tasha.to, first: 1 }, seats[1].key), { ok: 1 })
-await until(() => got.length === 1, 'the first tap'); const hi = await tasha.read(got[0]); assert.equal(hi.web_push, 8030); assert.match(hi.notification.body, /Like this/); assert.match(hi.notification.navigate, /^https?:\/\/[^/]+\/[a-z]+-[a-z]+$/)
+await until(() => got.length === 1, 'the first tap'); const hi = await tasha.read(got[0]); assert.equal(hi.web_push, 8030); assert.match(hi.notification.body, /look like this/); assert.match(hi.notification.navigate, /^https?:\/\/[^/]+\/[a-z]+-[a-z]+$/)
 const [t, k] = got[0].h.authorization.replace('vapid t=', '').split(', k='); assert.equal(k, stamp); assert.equal(JSON.parse(new TextDecoder().decode(un64(t.split('.')[1]))).aud, 'http://127.0.0.1:8791'); assert.ok(got[0].h.ttl && got[0].h.topic && got[0].h['content-encoding'] === 'aes128gcm')
 console.log('ok  the first tap:', hi.notification.title, '/', hi.notification.body)
 
@@ -51,7 +51,7 @@ const clock = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'A
 // on to five past eight, and no further: with sides the first count's at nine
 if (night) { await call(`r/${code}/skip`, { ms: ((8 * 60 + 5 - clock.hour * 60 - clock.minute + 1440) % 1440) * 60e3 }, first.key); console.log('ok  it’s the middle of the night in Chicago, so it waited until 8') }
 await until(() => got.some((x, i) => i && x.to === 'tasha') && got.some((x) => x.to === 'theo'), 'three names')
-const names = await tasha.read(got.filter((x) => x.to === 'tasha')[1]); assert.match(names.notification.title, /^(Three sides are up|The Knife’s on the floor|Save one|You’re up|You haven’t saved anybody)\.$/); console.log('ok  three sides:', names.notification.title, '/', names.notification.body)
+const names = await tasha.read(got.filter((x) => x.to === 'tasha')[1]); assert.match(names.notification.title, /^(Which side are you saving\?|The Knife’s on the floor\.|Who are you saving\?|You’re up!|You haven’t saved anyone yet\.)$/); console.log('ok  three sides:', names.notification.title, '/', names.notification.body)
 const n = got.length; await wait(300); await call(`r/${code}/do`, { a: { t: 'note', to: seats.length && (await call(`r/${code}/do`, { a: { t: 'wave' } }, first.key)).view.people[2].id, text: 'hi', k: 'note' } }, first.key); await wait(700)
 assert.equal(got.slice(n).filter((x) => x.to === 'theo').length, 0); console.log('ok  a phone that’s gone doesn’t get knocked on again')
 
@@ -59,8 +59,8 @@ assert.equal(got.slice(n).filter((x) => x.to === 'theo').length, 0); console.log
 const link = at + new URL(hi.notification.navigate).pathname, man = await (await fetch(`${at}/api/r/${code}/app.webmanifest?me=${seats[1].key}`)).json()
 assert.equal(new URL(man.start_url, at).href, `${link}?me=${seats[1].key}`); assert.equal((await fetch(`${at}/api/r/${code}/app.webmanifest?me=nope`)).status, 404)
 browser = await chromium.launch(); const ctx = await browser.newContext({ viewport: { width: 390, height: 780 } }), page = await ctx.newPage(), bad = []; page.on('pageerror', (e) => bad.push(e.message))
-await page.goto(at + man.start_url); await page.waitForFunction(() => /./.test(document.querySelector('h1.big')?.textContent || '') && !/seat/.test(document.querySelector('h1.big').textContent)); assert.equal(page.url(), link)
-await page.getByRole('button', { name: 'Got it' }).click().catch(() => {}); console.log('ok  opened from the Home Screen, straight into the seat:', await page.textContent('h1.big'))
+await page.goto(at + man.start_url); await page.waitForFunction(() => /./.test(document.querySelector('h1.big')?.textContent || '') && !/Getting you back/.test(document.querySelector('h1.big').textContent)); assert.equal(page.url(), link)
+console.log('ok  opened from the Home Screen, straight into the seat:', await page.textContent('h1.big'))
 // nine people is three sides: after how it works, the next thing on a phone is which side you're on
 const okay = async (p) => { for (let i = 0; i < 2; i++) { await p.getByRole('button', { name: 'Okay', exact: true }).click({ timeout: 2500 }).catch(() => {}); await p.waitForTimeout(400) } }
 await okay(page)
@@ -70,8 +70,8 @@ await ctx.setOffline(false); await page.waitForSelector('.bar', { timeout: 12000
 
 // Theo's battery died, so Theo plays on Tasha's phone. Tasha can't just say so: two other people have to.
 const shots = process.argv[2], shot = async (name) => { if (shots) { await page.waitForTimeout(700); await page.screenshot({ path: join(shots, name + '.png') }) } }, btn = (name) => page.getByRole('button', { name, exact: false }).first()
-await shot('1-save'); await btn('Menu').click(); await shot('2-menu'); await btn('How it works').click(); await page.locator('summary').first().click(); await shot('3-how'); await page.keyboard.press('Escape'); await btn('Menu').click()
-await btn('Somebody’s phone died').click(); await shot('4-whose'); await page.locator('.sheet .picks').getByRole('button', { name: 'Theo' }).click(); await page.waitForSelector('.asking'); await shot('5-asking')
+await shot('1-save'); await btn('Menu').click(); await shot('2-menu'); await btn('How to play').click(); await page.locator('summary').first().click(); await shot('3-how'); await page.keyboard.press('Escape'); await btn('Menu').click()
+await btn('Someone’s phone died').click(); await shot('4-whose'); await page.locator('.sheet .picks').getByRole('button', { name: 'Theo' }).click(); await page.waitForSelector('.asking'); await shot('5-asking')
 const view = async (i) => (await call(`r/${code}/do`, { a: { t: 'wave' } }, seats[i].key)).view, c = (await view(3)).claims[0]; assert.ok(c.by && c.need === 2)
 assert.deepEqual(await call(`r/${code}/do`, { a: { t: 'claim', id: c.id, ok: true } }, seats[1].key), { no: 'odd' })
 for (const i of [3, 4]) await call(`r/${code}/do`, { a: { t: 'claim', id: c.id, ok: true } }, seats[i].key)
@@ -82,10 +82,10 @@ const again = await call(`r/${code}/me`, { name: 'Theo' }); for (const i of [3, 
 await page.waitForFunction(() => !document.querySelector('.peekbar')); await shot('8-back'); assert.ok((await call(`r/${code}/do`, { a: { t: 'wave' } }, again.key)).ok); console.log('ok  Theo’s phone came back, and Tasha’s let go of the seat')
 await page.goto(at + '/rules'); await page.waitForSelector('.rulespage'); await shot('9-rules')
 
-// "Tap me when it's my turn," once you've saved somebody. On an iPhone that means the Home Screen first.
+// "Notify me when it's my turn," once you've saved somebody. On an iPhone that means the Home Screen first.
 const saveOne = async (p) => { await okay(p); await p.locator('.row .btn.go').first().click(); await p.waitForSelector('.tapme') }
 await ctx.addInitScript(() => Object.defineProperty(Notification, 'permission', { get: () => 'default' })) // a browser with no window says no to everything
-await page.goto(link); await page.waitForSelector('.bar'); await saveOne(page); await shot('a-tapme'); assert.match(await page.textContent('.tapme .btn'), /Tap me/)
+await page.goto(link); await page.waitForSelector('.bar'); await saveOne(page); await shot('a-tapme'); assert.match(await page.textContent('.tapme .btn'), /Notify me/)
 const ios = await browser.newContext({ viewport: { width: 390, height: 780 }, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' }); await ios.addInitScript(() => { delete window.PushManager })
 const ip = await ios.newPage(); ip.on('pageerror', (e) => bad.push(e.message)); await ip.goto(`${link}?me=${seats[4].key}`); await ip.waitForSelector('.bar', { state: 'attached' }); await saveOne(ip); if (shots) await ip.screenshot({ path: join(shots, 'b-iphone.png') })
 await ip.getByRole('button', { name: 'Home Screen' }).click(); await ip.waitForSelector('.steps'); await ip.waitForFunction(() => location.search.includes('me=')); if (shots) { await ip.waitForTimeout(500); await ip.screenshot({ path: join(shots, 'c-steps.png') }) }

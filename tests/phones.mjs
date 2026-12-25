@@ -27,7 +27,7 @@ async function phone(name) {
   return p
 }
 const tap = (p, text) => p.page.getByRole('button', { name: text, exact: false }).first().click({ timeout: 8000 })
-async function join_(p, code) { await p.page.goto(at + '/' + (Math.random() < 0.5 ? code : '')); if (await p.page.getByRole('button', { name: 'I’ve got a code' }).count()) { await tap(p, 'I’ve got a code'); await p.page.fill('#code', code.replace('-', ' ')); await tap(p, 'Next') } await p.page.fill('#name', p.name); await tap(p, 'I’m in') }
+async function join_(p, code) { await p.page.goto(at + '/' + (Math.random() < 0.5 ? code : '')); if (await p.page.getByRole('button', { name: 'Join a game' }).count()) { await tap(p, 'Join a game'); await p.page.fill('#code', code.replace('-', ' ')); await tap(p, 'Next') } await p.page.fill('#name', p.name); await tap(p, 'Join') }
 
 const seen = new Set()
 async function shoot(p) {
@@ -59,7 +59,7 @@ for (;;) {
     const what = extra[tried++]
     if (what === 'reload') { await all[1].page.reload(); await all[1].page.waitForSelector('.bar', { timeout: 8000 }); console.log('  reloaded a phone: still in') }
     if (what === 'late') { const p = await phone('Marcus'); await join_(p, code); all.push(p); await wait(300); for (const q of all.slice(1, 3)) await move(q.page); await p.page.waitForSelector('.bar', { timeout: 15000 }).then(() => console.log('  somebody came late: they’re in')).catch(() => problems.push('the latecomer never got in')) }
-    if (what === 'newphone') { const old = all[2], p = await phone(old.name); await p.page.goto(at + '/' + code); await p.page.fill('#name', old.name); await tap(p, 'I’m in'); await tap(p, 'Yes, that’s me'); await wait(600); for (const q of [all[3], all[4], all[5]]) await move(q.page); await p.page.waitForSelector('.bar', { timeout: 15000 }).then(() => console.log('  a new phone took over a seat')).catch(() => problems.push('the new phone never got in')); all[2] = p; await wait(300); if (!(await old.page.textContent('body')).includes('another phone')) problems.push('the old phone is still in') ; await old.ctx.close() }
+    if (what === 'newphone') { const old = all[2], p = await phone(old.name); await p.page.goto(at + '/' + code); await p.page.fill('#name', old.name); await tap(p, 'Join'); await tap(p, 'Yes, that’s me'); await wait(600); for (const q of [all[3], all[4], all[5]]) await move(q.page); await p.page.waitForSelector('.bar', { timeout: 15000 }).then(() => console.log('  a new phone took over a seat')).catch(() => problems.push('the new phone never got in')); all[2] = p; await wait(300); if (!(await old.page.textContent('body')).includes('another phone')) problems.push('the old phone is still in') ; await old.ctx.close() }
     if (what === 'offline') { await all[4].ctx.setOffline(true); await wait(3500); const s = await all[4].page.locator('.strip').count(); await all[4].ctx.setOffline(false); await wait(5000); console.log(`  no signal for a bit: ${s ? 'said so' : 'said nothing'}, ${(await all[4].page.locator('.strip').count()) ? 'still out' : 'back in'}`) }
   }
   await wait(120)
@@ -69,7 +69,7 @@ for (const p of all) await shoot(p)
 const ends = await Promise.all(all.map((p) => p.page.evaluate(() => document.querySelector('.end')?.textContent || document.body.innerText.slice(0, 60))))
 console.log('ended:', [...new Set(ends)].join(' | '), `in ${Math.round((Date.now() - t0) / 1000)}s of real time`)
 console.log('each phone was sent', Math.round(all.reduce((a, p) => a + p.bytes, 0) / all.length / 1024), 'KB; biggest single message', Math.round(Math.max(...all.map((p) => p.most)) / 1024), 'KB; whole-game sends per phone', Math.max(...all.map((p) => p.full)))
-await tap(host, 'Again'); for (const p of all.slice(1)) await p.page.getByRole('button', { name: 'Again', exact: true }).click({ timeout: 1500 }).catch(() => {})
+await tap(host, 'Play again'); for (const p of all.slice(1)) await p.page.getByRole('button', { name: 'Play again', exact: true }).click({ timeout: 1500 }).catch(() => {})
 await host.page.waitForSelector('.door', { timeout: 8000 }).then(() => console.log('again: back on the fridge together')).catch(() => problems.push('Again went nowhere'))
 const errs = noise.split('\n').filter((l) => /error|exception/i.test(l)).slice(0, 5)
 console.log(problems.length || errs.length ? 'PROBLEMS:\n' + [...new Set(problems)].slice(0, 12).join('\n') + '\n' + errs.join('\n') : 'no errors on any phone or in the service')

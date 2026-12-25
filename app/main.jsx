@@ -46,7 +46,7 @@ function App() {
   if (r.at === 'game') return <Game key={r.code + r.k} code={r.code} k={r.k} home={home} go={go} />
   if (r.at === 'rules') return <Rules home={home} />
   if (r.at === 'practice') return <Practice {...r} home={home} />
-  if (r.at === 'new') return <Name title="What do they call you?" button="Make the room" back={home} send={async (name) => { const x = await call('new', { name, tz: tz() }); if (x.no) return x; remember(x.code, { key: x.key, name }); path(x.code); go({ at: 'game', code: x.code, k: x.key }) }} />
+  if (r.at === 'new') return <Name title="What’s your name?" button="Next" back={home} send={async (name) => { const x = await call('new', { name, tz: tz() }); if (x.no) return x; remember(x.code, { key: x.key, name }); path(x.code); go({ at: 'game', code: x.code, k: x.key }) }} />
   if (r.at === 'join') return <Join code={r.code} sent={r.sent} home={home} inn={(code, k, name) => { if (k) remember(code, { key: k, name }); path(code); go({ at: 'game', code, k }) }} />
   if (r.at === 'pretend') return <Pretend home={home} start={(name, n, days) => go({ at: 'practice', name, n, days })} />
   return <Home go={go} />
@@ -74,8 +74,8 @@ function Join({ code: given, sent, home, inn }) {
   const [code, set] = useState(given ? prettyCode(given) : ''), [ok, setOk] = useState(null), [no, setNo] = useState(null), [busy, setBusy] = useState(false)
   const look = async (c) => { const p = plainCode(c); if (!p) return setNo('nocode'); setBusy(true); const x = await call('r/' + p, null, keyFor(p)); setBusy(false); if (x.no) return setNo(x.no); if (x.you) return inn(p, keyFor(p), undefined); setOk({ code: p, ...x }) }
   useEffect(() => { document.body.dataset.spot = 'fridge'; if (given) look(given) }, [])
-  if (ok) return <Name title="And you are?" button="I’m in" back={home} extra={<Letters text={prettyCode(ok.code)} class="codeletters" />} send={async (name, me) => { const x = await call(`r/${ok.code}/${me ? 'me' : 'in'}`, { name, tz: tz(), sent: !!sent && ok.code === given }); if (x.no) return x; inn(ok.code, x.key, name) }} />
-  return <main class="spot fridge form"><form onSubmit={(e) => { e.preventDefault(); if (!busy) look(code) }}><div class="wall"><label class="big" for="code">What’s the code?</label><p class="lead">Two silly words. They’re on the phone of whoever started it.</p>
+  if (ok) return <Name title="What’s your name?" button="Join" back={home} extra={<Letters text={prettyCode(ok.code)} class="codeletters" />} send={async (name, me) => { const x = await call(`r/${ok.code}/${me ? 'me' : 'in'}`, { name, tz: tz(), sent: !!sent && ok.code === given }); if (x.no) return x; inn(ok.code, x.key, name) }} />
+  return <main class="spot fridge form"><form onSubmit={(e) => { e.preventDefault(); if (!busy) look(code) }}><div class="wall"><label class="big" for="code">What’s the code?</label><p class="lead">It’s two words, and it’s on the phone of whoever started the game.</p>
     <input id="code" class="field" value={code} onInput={(e) => { set(e.target.value); setNo(null) }} autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck={false} enterKeyHint="next" placeholder="LIKE THIS" />{no && <p class="err" role="alert">{W.nopes[no] || W.nopes.odd}</p>}
     <Btn k="go wide" type="submit" disabled={busy || !code.trim()}>{busy ? 'Looking' : 'Next'}</Btn><Btn k="wide quiet" onClick={home}>Back</Btn></div></form></main>
 }
@@ -112,13 +112,13 @@ function Game({ code, k, home, go }) {
 // The rulebook on its own page, for paper.
 function Rules({ home }) {
   useEffect(() => { document.body.dataset.spot = 'fridge'; document.documentElement.classList.add('reading'); return () => document.documentElement.classList.remove('reading') }, [])
-  return <main class="rulespage"><Book /><div class="noprint"><Btn k="ink wide" onClick={() => print()}>Print it</Btn><Btn k="go wide" onClick={home}>Play it on phones</Btn></div></main>
+  return <main class="rulespage"><Book /><div class="noprint"><Btn k="ink wide" onClick={() => print()}>Print this</Btn><Btn k="go wide" onClick={home}>Play on your phones</Btn></div></main>
 }
 
 function Pretend({ home, start }) {
   const [n, set] = useState(7), [days, setDays] = useState(false)
   useEffect(() => { document.body.dataset.spot = 'fridge' }, [])
-  return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(24, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
+  return <Name title="What’s your name?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many people?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(24, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
 }
 function Practice({ name, n, days, home }) {
   const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me), [st, setSt] = useState(null), a = st?.aloud, pace = st?.view.pace
@@ -127,7 +127,7 @@ function Practice({ name, n, days, home }) {
   const seats = conn.seats(), call = (id, cap) => (id === who ? (cap ? 'You' : 'you') : id === 'dead' ? 'the dead' : seats.find((s) => s.id === id)?.name)
   // The room's on top and the phone's underneath, because that's where people look when they talk to each other.
   return <><div class="around">
-    <nav class="peekbar" aria-label="Look at somebody else’s phone"><span>Whose phone?</span>{seats.map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'Yours' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav>
+    <nav class="peekbar" aria-label="Look at someone else’s phone"><span>Whose phone?</span>{seats.map((s) => <button type="button" aria-pressed={who === s.id} onClick={() => { conn.look(s.id); set(s.id) }}>{s.id === conn.me ? 'Yours' : s.name}</button>)}<button type="button" class="skip" onClick={() => (conn.showing ? conn.showing() : conn.skip())}>Skip ahead</button></nav>
     <p class="heard" key={a?.at || 0} aria-live="polite">{a ? <span class={a.text.length > 74 ? 'long' : ''}><b>{W.pretend.says(call(a.by, true), a.to && call(a.to), a.dead)}</b> “{a.text}”</span> : <span class="who">{W.pretend[pace === 'days' ? 'apart' : pace === 'slow' ? 'house' : 'room']}</span>}</p>
   </div><Play key={who} conn={conn} site={site()} onLeave={home} /></>
 }

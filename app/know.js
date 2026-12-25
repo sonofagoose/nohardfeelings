@@ -12,7 +12,7 @@ export function know(v, mail, id, N) {
     if (!t && r.words?.who === id) add(W.fact(r.words, N) + ' ' + W.know.proof(N(r.words.by), r.words.by === me))
     if (r.tie?.how && r.tie.who.includes(id)) add((r.tie.grab || []).includes(id) ? W.know.grab : W.know.leave)
     if (t?.taps?.[id]) add(t.taps[id] === 'grab' ? W.know.grab : W.know.leave)
-    if (t?.chops?.[id]) add(W.know.chop(t.chops[id] === 'raccoon' ? 'the raccoon' : W.SIDE[t.chops[id]]))
+    if (t?.chops?.[id]) add(W.know.chop(W.SIDE[t.chops[id]]))
     if (r.by === id) add(W.know.knife(N(r.cut)))
     if (r.handed === id) add(W.know.handed)
     if (r.unused === id) add(W.know.unused)

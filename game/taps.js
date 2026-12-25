@@ -13,7 +13,7 @@ export function tapFor(room, id, e, now) {
   if (!long && !far && !e.tonight && !['tie', 'last', 'knife', 'risk', 'raccoon', 'moved'].includes(e.k) && !(e.k === 'tcut' && me.alive && e.who === me.side)) return null
   if (me.missed >= 4 && !['mail', 'claim', 'soon', 'sooner', 'last', 'over'].includes(e.k)) return null
   // a side's name is its name. Mine is whatever's me, or the side I'm sitting at.
-  const name = (x) => W.SIDE[x] || seatOf(room, x)?.name || 'Somebody', N = (x, cap) => (x === id ? (cap ? 'You' : 'you') : name(x)), mine = (x) => x === id || (me.alive && x === me.side), others = (l) => l.filter((x) => !mine(x)).map(name), at = (t) => dayTime(t, now, me.tz)
+  const name = (x) => W.SIDE[x] || seatOf(room, x)?.name || 'Someone', N = (x, cap) => (x === id ? (cap ? 'You' : 'you') : name(x)), mine = (x) => x === id || (me.alive && x === me.side), others = (l) => l.filter((x) => !mine(x)).map(name), at = (t) => dayTime(t, now, me.tz)
   const when = long && room.due ? at(room.due) : null, T = !!r && (r.kind === 'sides')
   // by the time a tap goes out, the round can have moved on. Then there's nothing left to say about it.
   if ((e.k === 'tie' && !r?.tie) || (e.k === 'last' && r?.kind !== 'last')) return null
@@ -25,7 +25,7 @@ export function tapFor(room, id, e, now) {
     wrong: () => W.push.wrong(r.up.includes(id), others(r.up)),
     hurry: () => (e.at === 'floor' ? W.push.hurryFloor(others(r.tie.who), when) : e.at === 'knife' ? W.push.hurryKnife(options(room).map(name), when) : W.push.hurry(when)),
     tie: () => (r.kind === 'last' && me.id !== r.up[0] && me.id !== r.up[1] ? W.push.lastTie(r.tie.who.map(name)) : T ? (r.tie.who.some(mine) ? W.push.tieT(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.thirdT(r.tie.who.map(name))) : r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.third(r.tie.who.map(name))),
-    favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? (r.aside.with === e.by ? N(e.by, true) : N(r.aside.with)) : null), W.favor.then(e.f, N(e.to))),
+    favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? (r.aside.with === e.by ? N(e.by, true) : N(r.aside.with)) : null), W.favor.then(e.f, N(e.to), r?.kind === 'last', !!r?.times)),
     shine: () => W.push.shine(W.favor.light.saw(name(e.who), e.round)),
     last: () => W.push.last(r.up.map(name), r.up.includes(id) && others(r.up)[0], !!r.tie),
     back: () => W.push.back(name(e.who), e.who === id),
