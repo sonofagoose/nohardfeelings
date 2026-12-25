@@ -2,9 +2,9 @@
 import { useState, useEffect, useRef } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { Raccoon, Magnet, Favor } from './art.jsx'
-import { Big, Btn, Clock, Spot, buzz, holding, useLeft } from './bits.jsx'
+import { Big, Btn, Clock, Cloth, Spot, buzz, holding, useLeft } from './bits.jsx'
 import { Lobby, Read, Intro } from './before.jsx'
-import { Boss, Count, Floor, FloorShow, Hold, Point, Risk, Save, Watch, Wrong } from './round.jsx'
+import { Boss, Count, Deal, Floor, FloorShow, Hold, Outside, Point, Risk, Save, SideCut, SideHold, Watch, Wrong } from './round.jsx'
 import { After, Dying, End, Rest } from './after.jsx'
 import { Happened, Sheets } from './sheets.jsx'
 import { knowsRules, seenIn, keepSeen } from './net.js'
@@ -12,7 +12,8 @@ import { play } from './sound.js'
 import { TapMe, useTaps } from './taps.jsx'
 
 // Is there something this person hasn't done yet?
-export const owes = (v) => { const r = v?.round, me = v?.you.id; return !!r && ((v.stage === 'save' && !v.mine.save) || (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap) || (v.stage === 'knife' && r.knife === me) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
+// With sides up, "you" is you or the side you're on. And a side that's been cut sorts it out itself: it's nobody else's turn.
+export const owes = (v) => { const r = v?.round, me = v?.you.id, side = v?.you.alive ? v.you.side : null, ours = (x) => x === me || (!!side && x === side); return !!r && ((v.stage === 'save' && !v.mine.save && !(r.side && side && side !== r.side)) || (v.stage === 'floor' && r.tie.who.some(ours) && !v.mine.tap) || (v.stage === 'knife' && ours(r.knife) && !v.mine.chop) || (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) || (v.stage === 'after' && ((r.cut === me && !r.words) || (!!v.canPick && !v.mine.pick)))) }
 
 export function Play({ conn, onLeave, site, friend }) {
   const [st, setSt] = useState(null), [sheet, open] = useState(null), [toast, setToast] = useState(null), [oops, setOops] = useState(null), [gap, setGap] = useState(null), [did, setDid] = useState(null)
@@ -62,7 +63,8 @@ export function Play({ conn, onLeave, site, friend }) {
   }, [])
 
   useWake(v && v.pace !== 'days' && !['lobby', 'over'].includes(v?.stage))
-  const mine = v?.you.id, r = v?.round, holder = r?.knife === mine && v?.stage === 'knife', risky = v?.stage === 'knife' && v.risk?.includes(mine)
+  const mine = v?.you.id, r = v?.round, side = v?.you.alive ? v.you.side : null, ours = (x) => x === mine || (!!side && W.isT(x) && x === side)
+  const holder = v?.stage === 'knife' && ours(r?.knife), risky = v?.stage === 'knife' && !!v.risk?.some(ours)
   // while he's counting, nothing else on this phone gets to give it away: not the clock, not the list of people, not the buzz, not a message
   const hush = v && !['lobby', 'read', 'rest'].includes(v.stage) ? playing(v, seen) : null
   useEffect(() => { if (hush) setToast(null) }, [!!hush])
@@ -77,6 +79,9 @@ export function Play({ conn, onLeave, site, friend }) {
   }, [late])
   // The count's the count, so whatever you had open gets out of the way. What you were typing keeps.
   useEffect(() => { if (sheetRef.current && !['menu', 'how', 'book', 'keep', 'kick', 'magnet'].includes(sheetRef.current.k)) open(null) }, [v?.game, r?.n, !!r?.tally, !!r?.tie?.how, v?.stage === 'over'])
+  // the raccoon made you switch sides: your phone says so, out loud
+  const where = useRef(null)
+  useEffect(() => { const was = where.current; where.current = side ? { game: v.game, side } : null; if (was && side && was.game === v.game && was.side !== side) { setOops(W.sides.movedYou(W.SIDE[side])); buzz([60, 60, 200]); const t = setTimeout(() => setOops(null), 6000); return () => clearTimeout(t) } }, [side, v?.game])
   // back from wandering off, or from saying bye
   const strayed = v?.people.find((p) => p.id === mine), stray = strayed && (strayed.away || strayed.left) && !['lobby', 'over'].includes(v.stage)
   useEffect(() => { if (stray && !conn.pretend) conn.act({ t: 'wave' }) }, [stray])
@@ -87,8 +92,9 @@ export function Play({ conn, onLeave, site, friend }) {
   if (!v) return <Plain big={st.status === 'off' ? W.nopes.net : 'Finding your seat.'} />
   holding(v.you.id)
 
-  const person = Object.fromEntries(v.people.map((p) => [p.id, p])), name = (id) => person[id]?.name || 'Somebody'
-  const N = (id, cap) => (id === mine ? (cap ? 'You' : 'you') : name(id))
+  // a side's name is its name, and it's whoever's still alive on it
+  const person = Object.fromEntries(v.people.map((p) => [p.id, p])), name = (id) => W.SIDE[id] || person[id]?.name || 'Somebody'
+  const N = (id, cap) => (id === mine ? (cap ? 'You' : 'you') : name(id)), on = (id) => (W.isT(id) ? v.people.filter((p) => p.alive && p.side === id).map((p) => p.id) : [id])
   const k = (w, n = r?.n) => `${v.game}:${n}:${w}`
   const last = mail[mail.length - 1]?.i ?? -1, readTo = seen.mail?.game === v.game ? seen.mail.i : 0, unread = mail.filter((m) => m.from !== mine && m.i >= readTo).length
   const allRead = () => setSeen((s) => { const n = { ...s, mail: { game: v.game, i: last + 1 }, eyes: eyes.current }; keepSeen(conn, who, n); return n })
@@ -98,22 +104,24 @@ export function Play({ conn, onLeave, site, friend }) {
   const spread = near && v.pace === 'slow' // more than twelve still in, so they're all over the house
   // A sound comes out of the phone it's about. If that phone isn't in the room, one that is makes it instead. Practice only has the one.
   const here = v.people.filter((p) => p.here && !p.left && inRoom(p.id)), speaker = (here.find((p) => p.host) || here[0])?.id
-  const rings = (...ids) => conn.pretend || !near || ids.includes(mine) || (speaker === mine && !ids.some((x) => here.some((p) => p.id === x)))
+  // When it's about a side, it comes out of every phone on that side, so the whole room hears which couch it is.
+  const rings = (...ids) => { const all = ids.flatMap(on); return conn.pretend || !near || all.includes(mine) || (speaker === mine && !all.some((x) => here.some((p) => p.id === x))) }
   // with the Knife in your hand, or yours on the floor, what they're saying to you is already on the page
-  const heardIt = toast?.to === mine && !['got', 'deal', 'ask'].includes(toast.k) && (holder || (v.stage === 'floor' && r.kind !== 'duel' && r.tie.who.includes(mine)))
+  const heardIt = toast?.to === mine && !['got', 'deal', 'ask'].includes(toast.k) && (holder || (v.stage === 'floor' && r.kind !== 'duel' && r.tie.who.some(ours)))
   const over = v.stage === 'knife' ? st.over || null : null, hover = (id) => conn.hover?.(id)
-  const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor'].map((w) => k(w, x.n)))) }
-  const g = { v, st, act, open, name, N, person, me: mine, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
+  const caughtUp = () => { setGap(null); mark(...v.rounds.flatMap((x) => ['wrong', 'count', 'floor', 'floor2', 'floor3', 'tcut', 'deal'].map((w) => k(w, x.n)))) }
+  const g = { v, st, act, open, name, N, person, me: mine, ours, on, mail, conn, mark, seen, k, near, by, spread, rings, over, hover, gap, setGap, caughtUp, site, offset: st.offset, friend, taps, TapMe: taps.is ? <TapMe taps={taps} open={open} /> : null }
   const stage = v.stage !== 'after' ? v.stage : v.duel ? 'again' : !r.words ? 'dying' : v.next === 'last' ? 'end' : 'after'
   // your favor's in your pocket until you do it for somebody, or you're cut
-  const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && ['cut', 'back'].includes(r.kind) && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage)
-  const whose = v.stage === 'knife' ? (holder ? 'You’ve' : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.includes(mine) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
+  const fav = person[mine]?.favor, pocket = fav && !fav.used && !fav.lost && v.you.alive && r && ['cut', 'back', 'sides'].includes(r.kind) && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage)
+  const whose = v.stage === 'knife' ? (holder ? 'You’ve' : W.isT(r.knife) ? `${name(r.knife)} has` : `${name(r.knife)}’s`) : v.stage === 'floor' ? (r.tie.who.some(ours) ? 'You’ve' : 'They’ve') : v.stage === 'raccoon' ? (v.you.alive ? 'The dead have' : 'You’ve') : r?.cut === mine ? 'You’ve' : `${name(r?.cut)}’s`
   const slow = v.pace === 'days' || v.pace === 'slow'
   return (
     <div class={'app' + (v.people.length > 9 ? ' many' : '')}>
       {v.stage !== 'lobby' && <header class={'bar' + (hush ? ' hush' : '')}>
         {!['over', 'read'].includes(v.stage) && <Clock v={v} offset={st.offset} stage={stage} whose={whose} />}
         <span class="tools">
+          {v.sides && side && v.stage !== 'read' && <button type="button" class="chip mycloth" onClick={() => { open({ k: 'people' }); allRead() }} aria-label={W.sides.deal.chip(name(side))}><Cloth t={side} /></button>}
           {pocket && <button type="button" class="chip fav" onClick={() => open({ k: 'favor' })} aria-label={`${W.favor.chip}: ${W.favor.short[fav.k]}`}><Favor k={fav.k} /></button>}
           <button type="button" class="chip" onClick={() => { open({ k: 'people' }); allRead() }} aria-label={`${W.notes.chip}${unread ? `, ${unread} new` : ''}`}>{W.notes.chip}{unread > 0 && <b class="dot">{unread}</b>}</button>
           <button type="button" class="chip" onClick={() => open({ k: 'menu' })} aria-label="Menu">•••</button>
@@ -171,26 +179,35 @@ function Aside({ g }) {
   return <p class="strip aside" role="status"><Favor k="pantry" /><b>{mine ? W.favor.pantry.you(name(a.who === me ? a.with : a.who)) : W.favor.pantry.them(name(a.who), name(a.with))}</b> {!mine && W.favor.pantry.small} <span class="count">{left > 99 ? '' : left}</span></p>
 }
 
-// Three things play out by themselves, once each, before you're shown what to do about them.
+// Some things play out by themselves, once each, before you're shown what to do about them.
 // The Knife can end up on the floor more than once in a round, if somebody butters somebody's fingers.
+// When a side's been cut and the Knife's gone inside, what happened between the three sides plays first: the floor, if that's where it was, and then the cut.
 function playing(v, seen) {
-  const r = v.round, saw = (w) => seen[`${v.game}:${r.n}:${w}`], fl = 'floor' + (r?.tie?.i > 1 ? r.tie.i : '')
-  return !r ? null : r.kind === 'back' && v.stage === 'save' && !saw('wrong') ? 'wrong' : r.tally && !saw('count') ? 'count' : r.tie?.how && r.kind !== 'duel' && !saw(fl) ? fl : null
+  const r = v.round; if (!r) return null
+  const saw = (w, n = r.n) => seen[`${v.game}:${n}:${w}`], fl = (x) => 'floor' + (x.tie?.i > 1 ? x.tie.i : '')
+  if (r.kind === 'sides' && r.n === 1 && v.stage === 'save' && !saw('deal')) return { k: 'deal', n: r.n }
+  const o = r.side ? v.rounds.find((x) => x.n === r.outer) : null
+  if (o?.tie?.how && !saw(fl(o), o.n)) return { k: fl(o), n: o.n, round: o }
+  if (o && !saw('tcut', o.n)) return { k: 'tcut', n: o.n, round: o }
+  const k = r.kind === 'back' && v.stage === 'save' && !saw('wrong') ? 'wrong' : r.tally && !saw('count') ? 'count' : r.tie?.how && r.kind !== 'duel' && !saw(fl(r)) ? fl(r) : null
+  return k && { k, n: r.n, round: r }
 }
 function Screen(g) {
   const { v, me, seen, mark, k, gap, caughtUp, slow } = g, r = v.round, once = (w) => !seen[`${v.game}:${w}`], did = (w) => () => mark(`${v.game}:${w}`)
   if (v.stage === 'lobby') return <Lobby {...g} />
   if (v.stage === 'read') return <Read {...g} />
   if (!v.you.alive && v.stage !== 'over' && (v.you.late || v.you.died?.how === 'wander') && once('late')) return <Spot k="trash" top={<><Big>{v.you.late ? W.late.big : W.late.wandered}</Big><p class="lead">{W.late.small}</p></>} foot={<Btn k="go wide" onClick={did('late')}>{W.late.ok}</Btn>}><div class="mid"><Raccoon mood="grin" vest /></div></Spot>
-  if (!v.duel && v.stage !== 'over' && !knowsRules()) return <Intro done={() => { knowsRules(true); did('intro')() }} />
+  if (!v.duel && v.stage !== 'over' && !knowsRules()) return <Intro n={v.people.length} done={() => { knowsRules(true); did('intro')() }} />
   if (gap !== null && slow && v.stage !== 'over') return <Spot k={v.you.alive ? 'table' : 'trash'} top={<Big>{W.slow.gone}</Big>} foot={<Btn k="go wide" onClick={caughtUp}>{W.slow.ok}</Btn>}><Happened {...g} feed={v.feed.slice(gap)} /></Spot>
   if (v.stage === 'rest') return <Rest {...g} />
   const show = playing(v, seen)
-  g.conn.showing = show && (() => mark(k(show)))
-  if (show) { const It = show.startsWith('floor') ? FloorShow : { wrong: Wrong, count: Count }[show]; return <It {...g} key={k(show)} done={() => mark(k(show))} /> }
+  g.conn.showing = show && (() => mark(k(show.k, show.n)))
+  if (show) { const It = show.k.startsWith('floor') ? FloorShow : { wrong: Wrong, count: Count, deal: Deal, tcut: SideCut }[show.k]; return <It {...g} round={show.round || r} key={k(show.k, show.n)} done={() => mark(k(show.k, show.n))} /> }
   if (v.stage === 'over') return <End {...g} />
-  if (v.stage === 'save') return <Save {...g} key={k('save')} />
+  // a side that's been cut sorts it out itself, with the dead. Everybody else watches, and makes it worse.
+  if (v.stage === 'save') return r.side && v.you.alive && v.you.side !== r.side ? <Outside {...g} key={k('outside')} /> : <Save {...g} key={k('save')} />
   if (v.stage === 'floor') return <Floor {...g} key={k('floorplay')} />
+  if (v.stage === 'knife' && W.isT(r.knife)) return g.ours(r.knife) ? <SideHold {...g} key={k('hold')} /> : v.risk.some(g.ours) ? <Risk {...g} key={k('risk')} /> : <Watch {...g} key={k('watch')} />
   if (v.stage === 'knife') return r.knife === me ? <Hold {...g} key={k('hold')} /> : v.risk.includes(me) ? <Risk {...g} key={k('risk')} /> : <Watch {...g} key={k('watch')} />
   if (v.stage === 'raccoon') return <Boss {...g} key={k('boss')} />
   if (v.stage === 'after') return v.duel ? <Point {...g} /> : r.cut === me && !r.words ? <Dying {...g} key={k('dying')} /> : <After {...g} key={k('after')} />

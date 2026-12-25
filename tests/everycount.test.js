@@ -37,7 +37,7 @@ test('twenty people apart take about two weeks and end on the night everybody wa
     assert.ok(g.ctx.now > g.room.finale && g.ctx.now < g.room.finale + 4 * HOUR)
     const c = clockIn('America/Chicago', g.room.finale); assert.equal(c.h, 20)
     const at = g.room.rounds.find((r) => !r.times), before = g.room.rounds.filter((r) => r.n < at.n)
-    const left = 20 - before.filter((r) => r.cut).length + before.filter((r) => r.kind === 'back').length - before.concat(at).reduce((k, r) => k + r.lost.length, 0)
+    const left = 20 - before.filter((r) => r.cut && !G.isSide(r.cut)).length + before.filter((r) => r.kind === 'back').length - before.concat(at).reduce((k, r) => k + r.lost.length, 0)
     assert.ok(left >= 5 && left <= 10, `${left} left on the last night`)
   }
 })

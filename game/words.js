@@ -23,8 +23,8 @@ export const home = {
 export const pretend = { room: 'Up here’s the room. Down there’s your phone.', house: 'They’re all over the house, so it’s mostly on your phone.', apart: 'They’re all somewhere else, so it’s all on your phone.', says: (who, to, dead) => `${who}${dead ? ', from the trash' : ''}${to ? `, to ${to}` : ''}:` }
 export const nopes = {
   charger: 'There’s only two of you. Go find a charger.', noname: 'You need a name. Any name. We’re not the bank.', taken: 'Somebody’s already called that. Is it you, on a new phone?', raccoon: 'That’s the raccoon’s name. He was here first.', oddname: 'That’s going to get confusing. Pick another name.',
-  full: 'It’s full. Twenty’s the most.', crowd: 'There’s a crowd at the door already. Try again in a minute.', alone: 'You need at least one other person. A dog doesn’t count.', nocode: 'There’s no game called that. Look again.', slow: 'That’s a lot of wrong guesses. Wait ten minutes.',
-  late: 'Too late. It moved on without you.', counted: 'Too late. The raccoon already counted.', yourself: 'Nice try. Not yourself.', talk: 'Talk first. The Knife’s not going anywhere.', beg: 'Let them beg first.', onlyyou: 'Everybody else already said no. It’s you.', once: 'You only get one last thing.', alive: 'You have to be dead for that.', again: 'You picked them last time. Pick on somebody else.',
+  full: 'It’s full. Twenty-four’s the most.', crowd: 'There’s a crowd at the door already. Try again in a minute.', alone: 'You need at least one other person. A dog doesn’t count.', nocode: 'There’s no game called that. Look again.', slow: 'That’s a lot of wrong guesses. Wait ten minutes.',
+  late: 'Too late. It moved on without you.', counted: 'Too late. The raccoon already counted.', yourself: 'Nice try. Not yourself.', yourside: 'Nice try. Not your own side.', theirs: 'Not your side, so not your call.', talk: 'Talk first. The Knife’s not going anywhere.', beg: 'Let them beg first.', onlyyou: 'Everybody else already said no. It’s you.', once: 'You only get one last thing.', alive: 'You have to be dead for that.', again: 'You picked them last time. Pick on somebody else.',
   host: 'Only the person who started it can do that.', hold: 'Everything’s on hold. Somebody has to tap “Keep going.”', fast: 'Slow down.', empty: 'Say something first.', magnet: 'Somebody already has that one.', finale: 'Pick a night that’s at least a day away and not a month away.', kicked: 'You’ve been taken off the list. No hard feelings.', gone: 'That game’s over and swept up.', nodoor: 'They didn’t open the door. Text one of them.', noclaim: 'They said that’s not you. Text one of them.', signedout: 'You’re playing on another phone now. This one’s out.', net: 'No signal. Trying again.', odd: 'That didn’t work. Try again.', early: 'Not yet.', nobody: 'That phone isn’t in this game.', fullmail: 'The mail’s full. All of it.',
   selfish: 'You can’t do yourself a favor.', nofavor: 'You’ve only got the one, and it’s gone.', notnow: 'Not right now.', noknife: 'Wait till somebody’s holding the Knife.', nomitt: 'It only works on somebody who could get cut.', twice: 'They’ve already got one of those.', dark: 'There’s nothing to look at yet. Wait for a count.', seesall: 'They’re dead. They can see everything already.',
   tape: 'You’ve got duct tape on. Not a word till somebody’s cut.', glued: 'Your magnet’s glued down. It’s not going anywhere.', pantry: 'They’re in the pantry. Give them a second.',
@@ -36,8 +36,8 @@ export const lobby = {
   alone: 'Just you so far. It’s a hard game to win alone. Also a hard one to lose.',
   waiting: (host) => `Waiting on ${host} to start.`,
   where: 'Are you all in one place?', yes: 'Yes', no: 'No', call: 'All on one call counts.',
-  about: (n, m) => `${s(n, 'person', 'people')}. ${howLong(m)}${n >= 13 ? ' It runs behind the rest of your day.' : ''}`,
-  days: (n, when) => `${n} people. One round a day, and the last night’s ${when}. Everybody has to be there for that one.`,
+  about: (n, m) => `${s(n, 'person', 'people')}${n >= 9 ? ', so there are sides' : ''}. ${howLong(m)}${n >= 13 ? ' It runs behind the rest of your day.' : ''}`,
+  days: (n, when) => `${n} people on three sides. Somebody’s cut every day, and the last night’s ${when}. Everybody has to be there for that one.`,
   start: 'Start', startSub: 'All your names go in the trash.', send: 'Send the link', magnet: 'Tap your magnet to change it',
   stake: 'Loser has to', stakes: ['do the dishes', 'make the coffee', 'get up and get it', 'say something nice, out loud'], pride: 'Nothing. Just pride.',
   two: 'Just the two of you? Then the Knife’s already on the floor.',
@@ -60,9 +60,12 @@ export const reading = [
   'Get to the last two and you could win. That part gets weird.',
   'And when you cut somebody, it’s polite to say “No hard feelings.”',
 ]
+// Nine or more of you and there are sides, so there's one more line, straight after the one it's a bigger version of.
+const SIDES_LINE = 'There’s nine or more of us, so the raccoon picks sides. Three sides are up, same thing: save a side that isn’t yours. The side that gets cut has to cut one of its own.'
+export const readingFor = (n) => (n >= 9 ? [...reading.slice(0, 3), SIDES_LINE, ...reading.slice(3)] : reading)
 export const read = {
   big: 'Tell everybody how this works.', done: 'Done. Pull three names', pass: 'Somebody else do it', pretend: 'They’re pretend, so they already know. This one’s for you.', fresh: (n) => `Tell ${list(n)} how this works.`,
-  got: (n) => `${n}’s got the rules.`, small: 'It’s eight lines. You’ll live.', here: 'Can’t hear? Read it here.', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
+  got: (n) => `${n}’s got the rules.`, small: (n) => (n >= 9 ? 'It’s nine lines. You’ll live.' : 'It’s eight lines. You’ll live.'), here: 'Can’t hear? Read it here.', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} heard this yet. Act surprised.`, foryou: 'This one’s for you.',
   alone: { big: 'Here’s how this works.', ok: 'Okay' }, same: (n) => `${n}’s telling everybody else. This is yours.`,
 }
 // Notes. The one thing a phone's better at than a mouth: nobody else hears it.
@@ -75,7 +78,7 @@ export const notes = {
 }
 
 // What the clock at the top is counting down to. Long ones say a time of day (t) instead.
-export const clock = (stage, whose, t) => { const on = !t ? ' in' : at(t) === t ? '' : ' at'; return { save: 'The raccoon counts' + on, after: 'More names' + on, end: 'The last two' + on, again: 'Again' + on, rest: 'The last night’s' }[stage] ?? `${whose} got${t ? ' until' : ''}` }
+export const clock = (stage, whose, t) => { const on = !t ? ' in' : at(t) === t ? '' : ' at'; return { save: 'The raccoon counts' + on, after: 'More names' + on, end: 'The last two' + on, again: 'Again' + on, rest: 'The last night’s' }[stage] ?? `${whose}${/ has$/.test(whose) ? '' : ' got'}${t ? ' until' : ''}` }
 // how long anybody gets to beg before the Knife can move
 export const BEG = { fast: 'half a minute', finale: 'forty-five seconds', slow: 'two minutes', days: 'a while' }
 
@@ -115,14 +118,14 @@ export const deal = {
 export const know = {
   title: (n) => `What you know about ${n}`, dead: (n) => `What ${n} really did`, nothing: 'Nothing yet. Either honest or careful.',
   got: (h) => `Told you “I got you.”${h ? ` ${h.said.length === 1 ? (h.meant ? 'Meant it.' : 'Didn’t mean it.') : `${NUM[h.said.length] || h.said.length + ' people'} did. ${h.meant === h.said.length ? 'They all meant it.' : `${FEW[h.meant] || h.meant} of them meant it.`}`}` : ''}`,
-  spare: 'Told you “I won’t cut you.”', knife: (n) => `Had the Knife. Cut ${n}.`, handed: 'Had the Knife. Gave it to the raccoon.', unused: 'Had the Knife. Never used it.', grab: 'Grabbed the Knife off the floor.', leave: 'Left the Knife on the floor.', back: 'Came back from the dead.', proof: (n, you) => (you ? 'You told everybody that.' : `That’s from ${n}’s last words.`), more: 'All of it', round: (n) => `Round ${n}`,
+  spare: 'Told you “I won’t cut you.”', knife: (n) => `Had the Knife. Cut ${n}.`, handed: 'Had the Knife. Gave it to the raccoon.', unused: 'Had the Knife. Never used it.', chop: (n) => `Their side had the Knife. Tapped ${n}.`, grab: 'Grabbed the Knife off the floor.', leave: 'Left the Knife on the floor.', back: 'Came back from the dead.', proof: (n, you) => (you ? 'You told everybody that.' : `That’s from ${n}’s last words.`), more: 'All of it', round: (n) => `Round ${n}`,
 }
 export const risk = { big: (h, o) => (o.length === 1 ? `${h} has to cut you or ${o[0]}.` : `${h} has the Knife, and can cut anybody.`), ten: (t) => `You’ve got ${t} to talk your way out of it.`, now: (h) => `${h} can do it any second now.`, over: 'It’s over you.', overOther: (n) => `It’s over ${n}.`,
   mitt: (h, o) => `${h} has to cut ${o}. You’ve got an oven mitt on.`, mittSmall: 'Try not to look pleased.', bare: (h, o) => `${h} has to cut you. ${o}’s got an oven mitt on.`, bareSmall: 'Unless somebody finds you one too. Then they don’t count.' }
 export const watch = { big: (h, o) => (o.length === 2 ? `${h} has to cut ${list(o, 'or')}.` : o.length === 1 ? `${h} has to cut ${o[0]}.` : `${h} has the Knife, and can cut anybody.`), ten: (t) => `They’ve got ${t} to talk their way out of it.`, small: 'You’re safe. Make it worse.', dead: 'You know what really happened. Tell them. Or lie.' }
 
 // One favor each. Everybody can see whose is whose, and it only works on somebody else.
-const yours = (x) => (x === 'you' ? 'your' : `${x}’s`), cap = (x) => x[0].toUpperCase() + x.slice(1)
+const yours = (x) => (x === 'you' ? 'your' : /^(Checks|Stripes|Dots)$/.test(x) ? `${x}’` : `${x}’s`), cap = (x) => x[0].toUpperCase() + x.slice(1)
 export const favor = {
   law: 'You can’t do yourself a favor.', chip: 'Your favor', top: (n) => `${n} is up top. That’s your favor. It only works on somebody else.`, one: 'You get one a game. If you’re cut with it in your pocket, it’s gone.', who: 'Who for?', sure: 'Do it', wait: 'Not yet', gone: 'done', lost: 'took it to the trash',
   short: { mitt: 'Oven mitt', light: 'Flashlight', magnet: 'Second magnet', glue: 'Superglue', pantry: 'Pantry', butter: 'Butter', tape: 'Duct tape' },
@@ -130,7 +133,7 @@ export const favor = {
   // what it does, on the phone of whoever's got it
   does: {
     mitt: 'Put it on somebody who’s up. They can’t be cut this round.',
-    light: 'Hand it to somebody. They get to look at one round and see who everybody really saved.',
+    light: 'Hand it to somebody. They get to look at one round and see what everybody really did: who they saved, and who tapped what.',
     magnet: 'Give it to somebody. Their next save counts twice.',
     glue: 'Glue somebody’s magnet down. Everybody sees who they’re saving, and they can’t change it.',
     pantry: 'Send somebody into the pantry with whoever’s got the Knife. Twenty seconds, just the two of them.',
@@ -144,11 +147,54 @@ export const favor = {
   did: (f, by, to, h) => ({ mitt: `${by} put the oven mitt on ${to}.`, light: `${by} handed ${to} the flashlight.`, magnet: `${by} gave ${to} a second magnet.`, glue: `${by} glued ${yours(to)} magnet down.`, pantry: h === by || (by === 'You' && h === 'you') ? `${by} took ${to} into the pantry.` : `${by} sent ${to} into the pantry${h ? ` with ${h}` : ''}.`, butter: `${by} buttered ${yours(to)} fingers.`, tape: `${by} put duct tape on ${to}.` })[f],
   then: (f, to) => ({ mitt: to === 'you' ? 'You can’t be cut this round.' : `${to} can’t be cut this round.`, light: to === 'you' ? 'Pick a round.' : `${to} gets to look at one round.`, magnet: `${cap(yours(to))} next save counts twice.`, glue: to === 'you' ? 'Everybody can see who you’re saving.' : `Everybody can see who ${to}’s saving.`, pantry: 'Twenty seconds, just the two of them.', butter: 'The Knife’s on the floor.', tape: to === 'you' ? 'Not a word out of you until somebody’s cut.' : `Not a word out of ${to} until somebody’s cut.` })[f],
   // the flashlight
-  light: { big: 'You’ve got the flashlight.', small: 'Pick a round. You’ll see who everybody really saved. Nobody else will.', keep: 'It keeps. Pick now, or wait for a better round.', round: (n, up, cut) => `Round ${n}: ${list(up)}.${cut ? ` ${cut} got cut.` : ''}`, title: (n) => `Round ${n}, by flashlight`, saw: (who, n) => `${who} looked at round ${n} with the flashlight.`, looking: (who, n) => (who === 'You' ? `You’re looking at round ${n}.` : `${who}’s looking at round ${n}.`), pick: 'Pick a round', saved: (a, b) => `${a} saved ${b}.`, hush: 'Say whatever you like about it. Just don’t show anybody.', again: 'What the flashlight showed you' },
+  light: { big: 'You’ve got the flashlight.', small: 'Pick a round. You’ll see who everybody really saved, and who tapped what. Nobody else will.', keep: 'It keeps. Pick now, or wait for a better round.', round: (n, up, cut) => `Round ${n}: ${list(up)}.${cut ? ` ${cut} got cut.` : ''}`, title: (n) => `Round ${n}, by flashlight`, saw: (who, n) => `${who} looked at round ${n} with the flashlight.`, looking: (who, n) => (who === 'You' ? `You’re looking at round ${n}.` : `${who}’s looking at round ${n}.`), pick: 'Pick a round', saved: (a, b) => `${a} saved ${b}.`, hush: 'Say whatever you like about it. Just don’t show anybody.', again: 'What the flashlight showed you' },
   // the pantry
   pantry: { you: (o) => `You and ${o}. Twenty seconds. Go.`, them: (a, b) => `${a} and ${b} are in the pantry.`, small: 'Talk amongst yourselves.' },
   taped: 'You’ve got duct tape on.', tapedSmall: 'Not a word until somebody’s cut. Pointing’s fine.',
   dropped: (n) => `${n} dropped it.`, grave: (l) => `Still in somebody’s pocket: ${list(l)}.`, has: (n, f) => `${n}’s ${f}`,
+}
+
+// ---------- sides ----------
+// Nine or more of you and the raccoon picks sides: three of them. Then it's the same thing one size up: three sides are up where three people were.
+export const SIDE = { T0: 'Checks', T1: 'Stripes', T2: 'Dots' }
+export const isT = (id) => Object.hasOwn(SIDE, id)
+const TRULE = 'The side with the most saves gets the Knife, and cuts one of the other two.'
+const NUMBER = { 9: 'Nine', 10: 'Ten', 11: 'Eleven', 12: 'Twelve', 13: 'Thirteen', 14: 'Fourteen', 15: 'Fifteen', 16: 'Sixteen', 17: 'Seventeen', 18: 'Eighteen', 19: 'Nineteen', 20: 'Twenty', 21: 'Twenty-one', 22: 'Twenty-two', 23: 'Twenty-three', 24: 'Twenty-four' }
+export const sides = {
+  deal: { big: (n) => `${NUMBER[n] || n} of you, so the raccoon picked sides.`, you: (t, w) => `You’re ${t}, with ${list(w)}.`, same: 'Same pattern, same side.', small: 'Three sides are up, the same way three people are. Save one that isn’t yours. The side that gets cut has to cut one of its own.', dead: 'You’re dead, so you’re not on anybody’s side. You still save one.', ok: 'Okay', chip: (t) => `Your side: ${t}` },
+  save: { big: (o) => `Save a side: ${list(o, 'or')}.`, small: `Not your own. ${TRULE}`, dead: TRULE, one: 'A side that gets cut has to cut one of its own.', own: 'Your side. You can’t save it. Somebody else has to.', with: (w) => (w.length ? list(['You', ...w]) : 'Just you') },
+  count: { you: 'Your side got the most saves, so you’ve got the Knife.', tieYou: (o) => `${list(['Your side', ...o])} tied, so the Knife’s on the floor.` },
+  knife: {
+    big: (o) => (o.length === 2 ? `Your side’s got the Knife. Cut ${list(o, 'or')}.` : o.length === 1 ? `Your side’s got the Knife. It’s ${o[0]}.` : 'Your side’s got the Knife.'),
+    small: 'Most taps does it. If you’re split, the raccoon gets it, and then it could be you.', cut: (n) => `Cut ${n}`, tapped: (n) => (n === 'raccoon' ? 'You tapped the raccoon.' : `You tapped ${n}.`), of: (n, of) => `${n} of ${of} of you have tapped.`, change: 'You can change it until your side’s decided.', hand: 'Give it to the raccoon', by: (t) => `Your side’s got until ${t}.`,
+  },
+  risk: { big: (h, o) => `${h} has to cut you or ${o}.`, small: 'That’s your whole side. One of you would have to go.', mitt: (h, o) => `${h} has to cut ${o}. Your side’s got an oven mitt on.`, bare: (h, o) => `${h} has to cut you. ${o} has an oven mitt on.`, any: (h) => `${h} has the Knife, and it could be your side.`, tapped: (n, of) => `${n} of ${of} of them have tapped.` },
+  cut: {
+    knife: (b, c) => `${b} cut ${c}.`, floor: (c, you) => `${you ? 'You' : 'They'} both left it. ${c} is cut.`, raccoon: (c, chance) => (chance ? `The raccoon cut ${c}. He didn’t ask anybody.` : `The raccoon asked the dead. They said ${c}.`),
+    split: (n) => { const v = Object.values(n || {}).sort((a, b) => b - a); return v.length ? `${v[0]} ${v[0] === 1 ? 'tap' : 'taps'} to ${v[1] || 0}.` : '' },
+    then: (c) => `${c} has to cut one of its own.`, you: 'That’s your side. You have to cut one of your own.', mine: (b) => (b ? `${b} cut your side. One of you has to go.` : 'Your side got cut. One of you has to go.'), theirs: (b, c) => (b ? `${b} cut ${c}.` : `${c} got cut.`),
+  },
+  inner: { big: (n) => `${n} has to cut one of its own.`, small: (u, n) => `It’s ${list(u, 'or')}. That’s up to ${n}, and the dead.`, one: 'Not your side, so not your call. You can still make it worse.', waiting: (n) => (n ? `Waiting on ${n} of them.` : 'They’re all in.') },
+  floor: {
+    tieYou: (o) => `${list(['Your side', ...o])} tied. The Knife’s on the floor.`, dropYou: (n, o) => `${n} dropped the Knife. It’s on the floor between your side and ${o}.`, dropMe: (o) => `Your side dropped the Knife. It’s on the floor between ${o}.`,
+    tap: 'Your side grabs it if more of you grab it than leave it.', tapShort: 'More grabs than leaves, and your side’s grabbed it.', tapped: (n, of) => `${n} of ${of} of you have tapped.`, third: 'If they both leave it, your side’s cut. So talk.',
+    rules({ you, three, third, nobody }) {
+      const B = you ? 'You both' : 'They both', O = you ? 'One of you' : 'One of them'
+      if (three) return [['Only one side grabs it?', 'That side gets the Knife.'], ['Anything else?', nobody ? 'The raccoon gets it, and cuts whichever side he likes.' : 'The raccoon gets it, and the dead say which side’s cut.']]
+      return [[`${B} leave it?`, `${you ? 'You’re' : 'They’re'} both safe, and ${third === 'you' ? 'your side’s' : `${third} is`} cut.`], [`${O} grabs it?`, 'That side gets the Knife.'], [`${B} grab it?`, nobody ? 'The raccoon gets it, and cuts any of the three.' : 'The raccoon gets it, and the dead say which side’s cut. Any of the three.']]
+    },
+    tag: (grab, n, of) => `${grab ? 'grabbed it' : 'left it'}, ${grab ? n : of - n} to ${grab ? of - n : n}`,
+    gets: (n, you) => (you ? 'Your side gets the Knife.' : `${n} gets the Knife.`), safe: (c, you, me) => `${you ? 'You’re' : 'They’re'} both safe. ${me ? 'Your side’s' : `${c} is`} cut.`,
+    result: { one: (g, l) => `${g} grabbed it. ${list(l)} left it.`, both: 'They both left it.', bothYou: 'You both left it.', all: 'They both grabbed it.', allYou: 'You both grabbed it.' },
+  },
+  raccoon: { split: (n) => `${n} couldn’t decide.`, you: (o) => `The raccoon’s got the Knife. It’s ${list(['your side', ...o], 'or')}.`, small: 'He’s asking the dead which side. Be nice to the dead.' },
+  after: { again: 'Then it’s three sides again.', push: 'Eight left. No more sides.', pick: 'Pick anybody. If it’s their side that gets cut, they’re up.' },
+  moved: (who, from, to) => `The raccoon made ${who} switch sides: ${from} to ${to}. A side needs three.`, movedYou: (to) => `The raccoon made you switch sides. You’re ${to} now.`,
+  pushed: 'Eight left, so there aren’t any sides now. It’s everybody for themselves.',
+  yours: 'your side', was: (n) => `was ${n}`, head: (n, mine) => (mine ? `${n}, your side` : n),
+  got: 'With sides up, “I got you” means their side.',
+  mitt: 'With three sides up, it goes on a side. Not your own.',
+  tapsFor: (who, n) => `${who} tapped ${n === 'raccoon' ? 'the raccoon' : n}.`, grabbed: (who, g) => `${who} ${g ? 'grabbed it' : 'left it'}.`,
 }
 
 // The Knife on the floor. The same three lines at every size: a tie, the last two, and the whole game for two people.
@@ -232,14 +278,16 @@ export function fact(f, N) {
 export function story(e, N, when) {
   const n = (x) => N(x), c = (x) => N(x, true)
   switch (e.k) {
-    case 'names': return e.pick ? `The dead picked ${n(e.pick)}. The raccoon pulled ${row(e.up.filter((x) => x !== e.pick), N)}.` : `The raccoon pulled ${row(e.up, N)}.`
+    case 'names': return isT(e.up[0]) ? 'Three sides were up.' : (e.side ? `${sides.cut.then(SIDE[e.side])} ` : '') + (e.pick ? `The dead picked ${n(e.pick)}. The raccoon pulled ${row(e.up.filter((x) => x !== e.pick), N)}.` : `The raccoon pulled ${row(e.up, N)}.`)
     case 'wrong': return `The raccoon got the wrong trash. ${row(e.up, N, true)} were in it.`
     case 'back': return `${c(e.who)} came back from the dead.`
     case 'tie': return `${row(e.who, N, true)} tied, and the Knife went on the floor.`
     case 'floor': return e.how === 'one' ? `${c(e.grab[0])} grabbed it.` : e.how === 'both' ? 'They both left it.' : e.grab.length > 1 ? 'More than one of them grabbed it.' : 'Nobody grabbed it.'
     case 'knife': return e.most ? `${c(e.who)} got the most saves, so ${n(e.who)} got the Knife.` : `${c(e.who)} got the Knife.`
     case 'handed': return `${c(e.who)} couldn’t do it, and gave the Knife to the raccoon.`
-    case 'unused': return `${c(e.who)} never used the Knife, so the raccoon did.`
+    case 'unused': return isT(e.who) ? `${c(e.who)} couldn’t decide, so the raccoon did.` : `${c(e.who)} never used the Knife, so the raccoon did.`
+    case 'moved': return sides.moved(c(e.who), SIDE[e.from], SIDE[e.to])
+    case 'push': return sides.pushed
     case 'cut': return e.how === 'knife' ? `${c(e.by)} cut ${n(e.who)}.` : e.how === 'floor' ? `So ${n(e.who)} got cut.` : e.chance ? `The raccoon cut ${n(e.who)}.` : `The dead told the raccoon to cut ${n(e.who)}.`
     case 'favor': return favor.did(e.f, c(e.who), n(e.to))
     case 'shine': return favor.light.saw(c(e.who), e.round)
@@ -259,6 +307,12 @@ export function story(e, N, when) {
 // What a tap on the shoulder says. Short, because it's on a lock screen, and never a secret.
 export const push = {
   names: (up, others, when) => (up ? ['You’re up.', `It’s you, ${list(others, 'or')}. Get saved or get cut.`] : ['Save one.', `${list(others, 'or')}. ${when ? `The raccoon counts ${at(when)}.` : 'The raccoon’s waiting.'}`]),
+  sides: (o, when) => ['Three sides are up.', `Save ${list(o, 'or')}. ${when ? `The raccoon counts ${at(when)}.` : 'The raccoon’s waiting.'}`],
+  tcut: (line, mine) => (mine ? ['Your side got cut.', `${line} One of you has to go.`] : [line, 'They have to cut one of their own.']),
+  tieT: (o, when, dropped) => ['The Knife’s on the floor.', `${dropped ? `${dropped} dropped it. It’s between your side and ${list(o)}` : `Your side and ${list(o)} tied`}. Grab it or leave it${when ? ` by ${when}` : ''}. Most taps.`], thirdT: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, your side’s cut.`],
+  knifeT: (o, when, grabbed) => ['Your side’s got the Knife.', `${grabbed ? 'You grabbed it.' : 'You got the most saves.'} Cut ${list(o, 'or')}${when ? ` by ${when}` : ''}. Most taps.`],
+  riskT: (h, o, grabbed) => [`${h} has the Knife.`, `${h} ${grabbed ? 'grabbed it.' : 'got the most saves.'} ${o.length === 1 ? `It’s your side or ${o[0]}. Beg.` : 'It could be your side. Beg.'}`],
+  moved: (to) => ['The raccoon made you switch sides.', `You’re ${to} now. A side needs three.`],
   tonight: (up) => ['It’s the last night.', up ? 'It’s starting, and you’re up.' : 'It’s starting. Where are you?'],
   wrong: (up, others) => (up ? ['You might come back from the dead.', 'Get saved.'] : ['The raccoon got the wrong trash.', `${list(others, 'or')} might come back from the dead. Save one.`]),
   hurry: (when) => ['You haven’t saved anybody.', `The raccoon counts ${when ? at(when) : 'any second'}.`],

@@ -1,0 +1,573 @@
+{
+ "what": "Eleven people in Theo and Ren's living room, Presidents' Day. The seven friends and four more.",
+ "when": "2027-02-15T19:55",
+ "seed": 11,
+ "people": [
+  "Theo",
+  "Ren",
+  "Dom",
+  "Imani",
+  "Priya",
+  "Wes",
+  "Kelsey",
+  "Mina",
+  "Caleb",
+  "Tasha",
+  "Jonah"
+ ],
+ "sides": {
+  "Checks": [
+   "Theo",
+   "Kelsey",
+   "Caleb",
+   "Mina"
+  ],
+  "Stripes": [
+   "Ren",
+   "Dom",
+   "Wes",
+   "Jonah"
+  ],
+  "Dots": [
+   "Tasha",
+   "Priya",
+   "Imani"
+  ]
+ },
+ "favors": {
+  "Theo": "light",
+  "Kelsey": "mitt",
+  "Caleb": "magnet",
+  "Mina": "butter",
+  "Ren": "glue",
+  "Dom": "pantry",
+  "Wes": "light",
+  "Jonah": "mitt",
+  "Tasha": "magnet",
+  "Priya": "glue",
+  "Imani": "tape"
+ },
+ "rounds": [
+  {
+   "talk": 100,
+   "got": {
+    "Jonah": [
+     "Priya",
+     "Tasha",
+     "Kelsey"
+    ],
+    "Priya": [
+     "Ren"
+    ],
+    "Caleb": [
+     "Ren"
+    ]
+   },
+   "save": {
+    "Theo": "Stripes",
+    "Kelsey": "Dots",
+    "Caleb": "Stripes",
+    "Mina": "Dots",
+    "Ren": "Dots",
+    "Dom": "Checks",
+    "Wes": "Dots",
+    "Jonah": "Checks",
+    "Tasha": "Stripes",
+    "Priya": "Stripes",
+    "Imani": "Checks"
+   },
+   "tap": {
+    "Jonah": "grab",
+    "Ren": "leave",
+    "Dom": "leave",
+    "Wes": "leave",
+    "Tasha": "leave",
+    "Priya": "leave",
+    "Imani": "leave"
+   }
+  },
+  {
+   "talk": 70,
+   "favors": [
+    {
+     "by": "Caleb",
+     "to": "Kelsey",
+     "at": "names"
+    }
+   ],
+   "got": {
+    "Caleb": [
+     "Kelsey"
+    ],
+    "Theo": [
+     "Mina"
+    ]
+   },
+   "save": {
+    "Theo": "Mina",
+    "Kelsey": "Mina",
+    "Caleb": "Kelsey",
+    "Mina": "Kelsey"
+   },
+   "knife": {
+    "Mina": [
+     "Caleb"
+    ]
+   },
+   "holdTalk": 16,
+   "words": {
+    "Caleb": "Caleb"
+   },
+   "pick": {
+    "Caleb": [
+     "Tasha"
+    ]
+   }
+  },
+  {
+   "talk": 105,
+   "favors": [
+    {
+     "by": "Imani",
+     "to": "Dom",
+     "at": "names"
+    },
+    {
+     "by": "Dom",
+     "to": "Ren",
+     "at": "knife"
+    }
+   ],
+   "got": {
+    "Jonah": [
+     "Tasha",
+     "Imani"
+    ],
+    "Tasha": [
+     "Ren"
+    ]
+   },
+   "save": {
+    "Theo": "Stripes",
+    "Kelsey": "Dots",
+    "Mina": "Dots",
+    "Ren": "Dots",
+    "Dom": "Checks",
+    "Wes": "Dots",
+    "Jonah": "Dots",
+    "Tasha": "Stripes",
+    "Priya": "Checks",
+    "Imani": "Checks",
+    "Caleb": "Checks"
+   },
+   "knife": {
+    "Dots": {
+     "Imani": "Stripes",
+     "Priya": "Stripes",
+     "Tasha": "Checks"
+    }
+   },
+   "holdTalk": 10
+  },
+  {
+   "talk": 75,
+   "got": {
+    "Jonah": [
+     "Dom"
+    ]
+   },
+   "save": {
+    "Ren": "Wes",
+    "Dom": "Jonah",
+    "Jonah": "Dom",
+    "Wes": "Dom",
+    "Caleb": "Dom"
+   },
+   "knife": {
+    "Dom": [
+     "Jonah"
+    ]
+   },
+   "holdTalk": 22,
+   "words": {
+    "Jonah": "Jonah"
+   },
+   "more": "Theo",
+   "pick": {
+    "Jonah": [
+     "Dom"
+    ],
+    "Caleb": [
+     "Tasha"
+    ]
+   }
+  },
+  {
+   "talk": 110,
+   "favors": [
+    {
+     "by": "Theo",
+     "to": "Ren",
+     "at": "names"
+    }
+   ],
+   "shine": {
+    "Ren": 3
+   },
+   "got": {
+    "Theo": [
+     "Ren",
+     "Tasha"
+    ],
+    "Priya": [
+     "Theo"
+    ],
+    "Imani": [
+     "Kelsey"
+    ],
+    "Tasha": [
+     "Ren"
+    ]
+   },
+   "save": {
+    "Theo": "Stripes",
+    "Kelsey": "Stripes",
+    "Mina": "Stripes",
+    "Ren": "Checks",
+    "Dom": "Checks",
+    "Wes": "Dots",
+    "Tasha": "Stripes",
+    "Priya": "Checks",
+    "Imani": "Checks",
+    "Caleb": "Checks",
+    "Jonah": "Checks"
+   },
+   "knife": {
+    "Checks": {
+     "Theo": "Dots",
+     "Kelsey": "hand",
+     "Mina": "Dots"
+    }
+   },
+   "holdTalk": 14
+  },
+  {
+   "talk": 75,
+   "deal": {
+    "Priya": {
+     "Imani": null,
+     "Tasha": null
+    },
+    "Tasha": {
+     "Imani": null
+    }
+   },
+   "save": {
+    "Tasha": "Imani",
+    "Priya": "Imani",
+    "Imani": "Tasha",
+    "Caleb": "Imani",
+    "Jonah": "Tasha"
+   },
+   "knife": {
+    "Imani": [
+     "Priya"
+    ]
+   },
+   "holdTalk": 12,
+   "words": {
+    "Priya": {
+     "who": "Theo",
+     "n": 5
+    }
+   },
+   "pick": {
+    "Priya": [
+     "Theo"
+    ],
+    "Jonah": [
+     "Dom"
+    ],
+    "Caleb": [
+     "Kelsey"
+    ]
+   }
+  },
+  {
+   "talk": 95,
+   "favors": [
+    {
+     "by": "Tasha",
+     "to": "Kelsey",
+     "at": "names"
+    },
+    {
+     "by": "Kelsey",
+     "to": "Mina",
+     "at": "knife"
+    }
+   ],
+   "save": {
+    "Theo": "Ren",
+    "Ren": "Theo",
+    "Mina": "Theo",
+    "Dom": "Theo",
+    "Wes": "Mina",
+    "Kelsey": "Mina",
+    "Tasha": "Ren",
+    "Imani": "Ren",
+    "Caleb": "Theo",
+    "Jonah": "Theo",
+    "Priya": "Mina"
+   },
+   "knife": {
+    "Theo": "hand"
+   },
+   "holdTalk": 20,
+   "order": {
+    "Priya": [
+     "Theo"
+    ],
+    "Jonah": [
+     "Ren"
+    ],
+    "Caleb": [
+     "Ren"
+    ]
+   },
+   "words": {
+    "Ren": {
+     "who": "Ren",
+     "n": 7
+    }
+   },
+   "more": "Tasha",
+   "pick": {
+    "Priya": [
+     "Imani"
+    ],
+    "Jonah": [
+     "Dom"
+    ],
+    "Caleb": [
+     "Tasha"
+    ],
+    "Ren": [
+     "Theo"
+    ]
+   }
+  },
+  {
+   "talk": 90,
+   "got": {
+    "Dom": [
+     "Imani"
+    ],
+    "Theo": [
+     "Tasha"
+    ]
+   },
+   "save": {
+    "Imani": "Tasha",
+    "Tasha": "Imani",
+    "Wes": "Tasha",
+    "Theo": "Tasha",
+    "Dom": "Imani",
+    "Kelsey": "Tasha",
+    "Mina": "Tasha",
+    "Ren": "Tasha",
+    "Priya": "Wes",
+    "Jonah": "Wes",
+    "Caleb": "Imani"
+   },
+   "knife": {
+    "Tasha": [
+     "Wes"
+    ]
+   },
+   "holdTalk": 15,
+   "words": {
+    "Wes": "none"
+   },
+   "pick": {
+    "Ren": [
+     "Kelsey"
+    ],
+    "Priya": [
+     "Imani"
+    ],
+    "Jonah": [
+     "Dom"
+    ],
+    "Caleb": [
+     "Kelsey"
+    ]
+   }
+  },
+  {
+   "talk": 100,
+   "save": {
+    "Theo": "Ren",
+    "Tasha": "Ren",
+    "Imani": "Ren",
+    "Kelsey": "Ren",
+    "Mina": "Ren",
+    "Dom": "Jonah",
+    "Caleb": "Jonah",
+    "Priya": "Jonah",
+    "Ren": "Jonah",
+    "Wes": "Priya",
+    "Jonah": "Priya"
+   },
+   "knife": {
+    "Ren": [
+     "Dom"
+    ]
+   },
+   "holdTalk": 16,
+   "words": {
+    "Dom": {
+     "who": "Jonah",
+     "n": 1
+    }
+   },
+   "pick": {
+    "Priya": [
+     "Ren"
+    ],
+    "Jonah": [
+     "Ren"
+    ],
+    "Caleb": [
+     "Tasha"
+    ],
+    "Dom": [
+     "Ren"
+    ]
+   }
+  },
+  {
+   "bye": [
+    "Imani"
+   ],
+   "talk": 95,
+   "favors": [
+    {
+     "by": "Mina",
+     "at": "knife"
+    }
+   ],
+   "save": {
+    "Ren": "Kelsey",
+    "Mina": "Kelsey",
+    "Kelsey": "Mina",
+    "Theo": "Ren",
+    "Tasha": "Ren",
+    "Priya": "Ren",
+    "Wes": "Ren",
+    "Dom": "Ren",
+    "Jonah": "Mina",
+    "Caleb": "Kelsey"
+   },
+   "tap": {
+    "Mina": "leave",
+    "Kelsey": "leave"
+   },
+   "floorTalk": 35,
+   "words": {
+    "Ren": "none"
+   },
+   "pick": {
+    "Priya": [
+     "Kelsey"
+    ],
+    "Ren": [
+     "Mina"
+    ],
+    "Jonah": [
+     "Kelsey"
+    ],
+    "Dom": [
+     "Theo"
+    ],
+    "Caleb": [
+     "Tasha"
+    ],
+    "Wes": [
+     "Kelsey"
+    ]
+   }
+  },
+  {
+   "talk": 100,
+   "asleep": [
+    "Imani"
+   ],
+   "save": {
+    "Tasha": "Kelsey",
+    "Theo": "Kelsey",
+    "Kelsey": "Tasha",
+    "Mina": "Kelsey",
+    "Ren": "Theo",
+    "Priya": "Theo",
+    "Dom": "Theo",
+    "Jonah": "Theo",
+    "Wes": "Theo",
+    "Caleb": "Kelsey"
+   },
+   "knife": {
+    "Theo": [
+     "Tasha"
+    ]
+   },
+   "holdTalk": 27,
+   "words": {
+    "Tasha": {
+     "who": "Ren",
+     "n": 11
+    }
+   },
+   "more": "Kelsey"
+  },
+  {
+   "talk": 95,
+   "asleep": [
+    "Imani"
+   ],
+   "save": {
+    "Theo": "Kelsey",
+    "Kelsey": "Mina",
+    "Mina": "Kelsey",
+    "Ren": "Kelsey",
+    "Priya": "Kelsey",
+    "Wes": "Kelsey",
+    "Jonah": "Kelsey",
+    "Dom": "Kelsey",
+    "Caleb": "Kelsey",
+    "Tasha": "Kelsey"
+   },
+   "knife": {
+    "Kelsey": [
+     "Theo"
+    ]
+   },
+   "holdTalk": 25,
+   "words": {
+    "Theo": {
+     "who": "Kelsey",
+     "n": 12
+    }
+   }
+  },
+  {
+   "asleep": [
+    "Imani"
+   ],
+   "floorTalk": 75,
+   "tap": {
+    "Kelsey": "leave",
+    "Mina": "leave"
+   }
+  }
+ ]
+}

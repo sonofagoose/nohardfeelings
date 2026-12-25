@@ -45,6 +45,10 @@ export const Slip = ({ name, magnets, you, tilt = 0, class: c = '', children, ..
   <div class={'slip ' + c + (you ? ' mine' : '')} style={{ '--t': `${tilt}deg` }} {...p}><span class={'nm' + ([...name].length > 9 ? ' long' : '')}>{name}</span>{you && <span class="thats">That’s you</span>}{magnets && <span class="mags">{magnets}</span>}{children}</div>
 )
 export const Btn = ({ k = '', class: c = '', ...p }) => <button type="button" class={'btn ' + k + ' ' + c} {...p} />
+// Three sides, three cloths: checks, stripes and dots. You can tell them apart from across the room, and without the colours.
+export const Cloth = ({ t, class: c = '' }) => <span class={'cloth ' + (t || '') + ' ' + c} aria-hidden="true" />
+// A side: its cloth, its name, and who's still on it.
+export const SideCard = ({ g, id, mine, big, children }) => { const who = g.on(id), me = who.includes(g.me); return <div class={'sidecard' + (big ? ' big' : '') + (mine ? ' mine' : '')}><Cloth t={id} /><span class="sidewho"><b class="nm">{g.name(id)}</b><small>{me ? W.sides.save.with(who.filter((x) => x !== g.me).map(g.name)) : W.list(who.map(g.name))}</small></span>{children}</div> }
 export const Who = ({ p, children }) => <span class="who"><Magnet m={p.magnet} /><span>{children || p.name}</span></span>
 
 export function Sheet({ title, onClose, children, class: c = '' }) {

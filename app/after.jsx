@@ -21,7 +21,7 @@ export function Dying(g) {
   </Spot>
 }
 
-const Picks = ({ v, act, name, me }) => { const n = {}; for (const x of Object.values(v.picks || {})) n[x] = (n[x] || 0) + 1; return <section class="pickup"><h2>{W.dead.pick}</h2><p>{W.dead.pickSmall}</p><div class="picks">{v.canPick.map((id) => <Btn k={v.mine.pick === id ? 'go' : ''} aria-pressed={v.mine.pick === id} onClick={() => act({ t: 'pick', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></section> }
+const Picks = ({ v, act, name, me }) => { const n = {}; for (const x of Object.values(v.picks || {})) n[x] = (n[x] || 0) + 1; return <section class="pickup"><h2>{W.dead.pick}</h2><p>{v.next === 'sides' ? W.sides.after.pick : W.dead.pickSmall}</p><div class="picks">{v.canPick.map((id) => <Btn k={v.mine.pick === id ? 'go' : ''} aria-pressed={v.mine.pick === id} onClick={() => act({ t: 'pick', who: id })}>{name(id)}{n[id] ? <b class="dot">{n[id]}</b> : null}</Btn>)}</div></section> }
 
 export function After(g) {
   const { v, act, name, N, me, open, near, by, spread, rings, offset, conn } = g
@@ -34,7 +34,8 @@ export function After(g) {
   useEffect(() => { if (!w && !mine && (!room || conn.pretend)) play('chop') }, [])
 
   const quick = v.pace === 'fast' || v.pace === 'finale', company = v.people.filter((p) => !p.alive && p.id !== me && !p.left).map((p) => p.name), chat = morgue(g), promise = kept(g)
-  const next = v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next(company) }[v.next]
+  // what's next: three more names, three sides again, or eight of you left and no more sides
+  const next = v.push ? W.sides.after.push : v.pace === 'days' ? W.after.names(dayTime(v.due, Date.now() + offset)) : { last: W.after.last, three: W.after.three, back: dead ? W.dead.back : W.after.back, pick: dead ? '' : W.after.next(company), sides: dead ? W.sides.after.again : company.length ? W.after.next(company) : W.sides.after.again }[v.next]
   const verdict = { guilt: () => W.after.guilt(name(spot), name(r.cut)), bad: () => W.after.explain(name(spot)), nice: () => W.after.bow(name(spot)), odd: () => W.after.what(name(spot)) }[what]?.()
   // in one room everybody saw who got cut, so once there's something better to say, it says that instead
   const big = mine ? W.dead.welcome : about ? { guilt: W.after.youGuilt(name(r.cut)), nice: W.after.youNice }[what] || W.after.you : (room && verdict) || cutLine(r, me, name, N)

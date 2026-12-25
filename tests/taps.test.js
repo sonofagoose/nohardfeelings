@@ -68,7 +68,7 @@ test('everybody hears about the last night, the evening before and an hour befor
   assert.ok(soon.some((x) => /tomorrow at 8/.test(x.body)) && soon.some((x) => /: 8\sPM\./.test(x.body)), soon.map((x) => x.body).join(' '))
 })
 test('behind the rest of the day, there\'s a nudge five minutes before the count', () => {
-  const t = table(15, {}); t.go(); t.act(t.ids[0], { t: 'save', who: G.now3(t.room).up.find((x) => x !== t.ids[0]) }); t.room.out = []; t.ctx.now = t.room.due - 5 * MIN; G.tick(t.room, t.ctx)
+  const t = table(15, {}); t.go(); t.act(t.ids[0], { t: 'save', who: G.now3(t.room).up.find((x) => x !== G.seatOf(t.room, t.ids[0]).side) }); t.room.out = []; t.ctx.now = t.room.due - 5 * MIN; G.tick(t.room, t.ctx)
   const by = taps(t.room, t.room.out, new Set(), t.ctx.now, {}); assert.ok(!by[t.ids[0]]); assert.equal(by[t.ids[1]].game.title, W.push.hurry('x')[0])
 })
 test('one of you isn\'t in the room: their phone says what everybody wrote and what they\'re missing, and nobody else\'s does', () => {

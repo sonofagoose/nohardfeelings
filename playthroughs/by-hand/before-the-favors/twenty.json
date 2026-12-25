@@ -1,21 +1,2441 @@
-{"people": ["Theo", "Ren", "Dom", "Priya", "Wes", "Kelsey", "Tasha", "Caleb", "Nadia", "Jonah", "Gloria", "Ray", "Bea", "Hollis", "Marisol", "Greg", "Simone", "Ty", "Lorna"], "when": "2027-02-01T19:30", "finale": "2027-02-15T20:00", "apart": true, "seed": 41, "like": {"Theo": ["Ren", "Dom", "Gloria", "Bea", "Jonah", "Ray", "Hollis", "Kelsey", "Tasha", "Marisol", "Simone", "Lorna", "Priya", "Nadia", "Wes", "Ty", "Greg", "Caleb"], "Ren": ["Theo", "Tasha", "Marisol", "Nadia", "Kelsey", "Bea", "Dom", "Simone", "Gloria", "Priya", "Ray", "Hollis", "Lorna", "Wes", "Jonah", "Ty", "Greg", "Caleb"], "Dom": ["Theo", "Tasha", "Nadia", "Ty", "Jonah", "Hollis", "Wes", "Ren", "Kelsey", "Bea", "Gloria", "Ray", "Simone", "Lorna", "Marisol", "Priya", "Greg", "Caleb"], "Priya": ["Wes", "Kelsey", "Ren", "Theo", "Simone", "Nadia", "Bea", "Tasha", "Gloria", "Ray", "Marisol", "Lorna", "Hollis", "Dom", "Jonah", "Ty", "Greg", "Caleb"], "Wes": ["Priya", "Dom", "Theo", "Ray", "Hollis", "Kelsey", "Lorna", "Ty", "Tasha", "Ren", "Nadia", "Gloria", "Marisol", "Jonah", "Bea", "Simone", "Greg", "Caleb"], "Kelsey": ["Tasha", "Ren", "Theo", "Priya", "Nadia", "Dom", "Gloria", "Ray", "Hollis", "Bea", "Marisol", "Wes", "Simone", "Jonah", "Ty", "Lorna", "Greg", "Caleb"], "Tasha": ["Ren", "Kelsey", "Dom", "Theo", "Marisol", "Gloria", "Nadia", "Bea", "Simone", "Hollis", "Ray", "Lorna", "Wes", "Ty", "Jonah", "Greg", "Priya", "Caleb"], "Caleb": ["Kelsey", "Theo", "Jonah", "Greg", "Simone", "Dom", "Ren", "Bea", "Ty", "Hollis", "Ray", "Gloria", "Lorna", "Marisol", "Nadia", "Wes", "Priya", "Tasha"], "Nadia": ["Ren", "Dom", "Fern", "Tasha", "Kelsey", "Theo", "Lorna", "Bea", "Simone", "Hollis", "Wes", "Marisol", "Gloria", "Ray", "Priya", "Ty", "Jonah", "Greg", "Caleb"], "Jonah": ["Dom", "Gloria", "Ray", "Hollis", "Theo", "Caleb", "Simone", "Ren", "Bea", "Ty", "Lorna", "Tasha", "Nadia", "Marisol", "Kelsey", "Wes", "Priya", "Greg"], "Gloria": ["Bea", "Jonah", "Theo", "Ray", "Hollis", "Lorna", "Ren", "Marisol", "Kelsey", "Tasha", "Dom", "Nadia", "Priya", "Wes", "Ty", "Simone", "Greg", "Caleb"], "Ray": ["Bea", "Gloria", "Jonah", "Theo", "Hollis", "Lorna", "Ren", "Marisol", "Dom", "Kelsey", "Tasha", "Wes", "Nadia", "Priya", "Ty", "Simone", "Greg", "Caleb"], "Bea": ["Ray", "Gloria", "Hollis", "Ren", "Theo", "Marisol", "Simone", "Dom", "Lorna", "Nadia", "Tasha", "Kelsey", "Jonah", "Priya", "Ty", "Wes", "Caleb", "Greg"], "Hollis": ["Bea", "Ray", "Jonah", "Gloria", "Theo", "Lorna", "Marisol", "Dom", "Kelsey", "Tasha", "Ren", "Nadia", "Wes", "Ty", "Priya", "Simone", "Greg", "Caleb"], "Marisol": ["Ren", "Gloria", "Bea", "Theo", "Hollis", "Tasha", "Ray", "Lorna", "Dom", "Kelsey", "Nadia", "Simone", "Jonah", "Priya", "Wes", "Ty", "Greg", "Caleb"], "Greg": ["Simone", "Theo", "Dom", "Caleb", "Ty", "Ren", "Gloria", "Tasha", "Jonah", "Wes", "Marisol", "Ray", "Bea", "Kelsey", "Nadia", "Lorna", "Hollis", "Priya"], "Simone": ["Ren", "Theo", "Bea", "Ty", "Nadia", "Tasha", "Marisol", "Dom", "Kelsey", "Gloria", "Hollis", "Lorna", "Ray", "Priya", "Wes", "Jonah", "Caleb", "Greg"], "Ty": ["Simone", "Theo", "Dom", "Greg", "Ren", "Tasha", "Jonah", "Nadia", "Kelsey", "Bea", "Hollis", "Ray", "Gloria", "Lorna", "Marisol", "Wes", "Priya", "Caleb"], "Lorna": ["Gloria", "Bea", "Theo", "Jonah", "Ray", "Hollis", "Marisol", "Dom", "Ren", "Tasha", "Nadia", "Kelsey", "Wes", "Simone", "Ty", "Priya", "Greg", "Caleb"], "Fern": ["Ren", "Nadia", "Theo", "Dom", "Tasha", "Kelsey", "Bea", "Marisol", "Hollis", "Simone", "Gloria", "Lorna", "Ray", "Wes", "Ty", "Jonah", "Priya", "Greg", "Caleb"]}, "rounds": [
-  {"asleep": ["Ty"], "got": {"Theo": ["Ray", "Kelsey", "Wes"], "Caleb": ["Kelsey", "Wes", "Ray"], "Dom": ["Wes"], "Ren": ["Kelsey"], "Tasha": ["Kelsey"], "Simone": ["Kelsey", "Wes", "Ray"], "Jonah": ["Ray", "Wes"], "Bea": ["Wes", "Ray"], "Gloria": ["Ray", "Kelsey", "Wes"], "Marisol": ["Ray"], "Priya": ["Wes"], "Greg": ["Wes", "Kelsey", "Ray"], "Hollis": ["Ray"], "Lorna": ["Ray"]}, "knife": {"Ray": "Wes", "Kelsey": "hand"}, "holdTalk": 17400, "words": {"Wes": "Theo"}, "pick": {"Wes": ["Gloria"]}},
-  {"asleep": ["Ty", "Wes"], "got": {"Ren": ["Theo", "Tasha"], "Theo": ["Gloria", "Tasha"], "Gloria": ["Theo", "Tasha"], "Dom": ["Theo", "Tasha"], "Caleb": ["Theo", "Gloria", "Tasha"], "Simone": ["Theo", "Gloria", "Tasha"], "Greg": ["Theo"], "Jonah": ["Gloria", "Theo"], "Bea": ["Gloria", "Theo"], "Priya": ["Tasha"], "Kelsey": ["Tasha"], "Nadia": ["Tasha", "Theo"], "Marisol": ["Gloria"], "Tasha": ["Theo", "Gloria"]}, "save": {"Ren": "Theo"}, "floorTalk": 4200, "tap": {"Theo": "leave", "Gloria": "leave"}, "words": {"Tasha": {"who": "Ren", "n": 2}}, "pick": {"Tasha": ["Ren"], "Wes": ["Ren"]}, "holdTalk": 5400},
-  {"late": ["Fern"], "asleep": ["Wes"], "got": {"Theo": ["Ren", "Greg", "Bea"], "Ren": ["Bea", "Greg"], "Simone": ["Ren", "Greg"], "Caleb": ["Greg", "Ren", "Bea"], "Dom": ["Ren", "Bea"], "Jonah": ["Bea", "Ren"], "Greg": ["Ren", "Bea"], "Bea": ["Ren"], "Gloria": ["Bea"], "Marisol": ["Ren"], "Kelsey": ["Ren"], "Nadia": ["Ren"], "Hollis": ["Bea"], "Fern": ["Ren", "Bea", "Greg"]}, "save": {"Tasha": "Bea"}, "holdTalk": 1300, "knife": {"Ren": "Greg"}, "words": {"Greg": "Greg"}, "pick": {"Tasha": ["Theo"], "Greg": ["Theo"], "Fern": ["Theo"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Dom": ["Tasha"], "Kelsey": ["Tasha"], "Theo": ["Tasha", "Fern"], "Ren": ["Tasha", "Fern"], "Caleb": ["Greg", "Tasha", "Fern"], "Nadia": ["Fern"], "Simone": ["Greg", "Tasha", "Fern"], "Gloria": ["Greg"], "Bea": ["Tasha"], "Jonah": ["Tasha", "Fern"], "Priya": ["Fern"], "Marisol": ["Fern"], "Greg": ["Tasha"], "Tasha": ["Fern"]}, "save": {"Theo": "Fern", "Ren": "Fern", "Dom": "Tasha", "Priya": "Fern", "Kelsey": "Tasha", "Caleb": "Greg", "Nadia": "Fern", "Jonah": "Tasha", "Gloria": "Fern", "Ray": "Fern", "Bea": "Tasha", "Hollis": "Tasha", "Marisol": "Fern", "Simone": "Fern", "Lorna": "Fern", "Wes": "Tasha", "Greg": "Tasha", "Tasha": "Fern"}, "order": {"Tasha": ["Theo"], "Greg": ["Ren"], "Wes": ["Theo"]}, "pick": {"all": ["Caleb"], "Theo": ["Ren"], "Tasha": ["Ren"], "Wes": ["Caleb"], "Greg": ["Ren"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Kelsey": ["Priya", "Ren"], "Ren": ["Priya", "Marisol"], "Caleb": ["Ren", "Marisol", "Priya"], "Simone": ["Ren", "Priya"], "Dom": ["Ren", "Priya"], "Gloria": ["Ren", "Marisol"], "Theo": ["Ren"], "Tasha": ["Ren", "Priya"], "Nadia": ["Ren"], "Bea": ["Ren"], "Jonah": ["Marisol", "Ren"], "Marisol": ["Ren"], "Wes": ["Priya"], "Hollis": ["Marisol"]}, "deal": {"Priya": {"Ren": null, "Tasha": "Ren"}}, "save": {"Theo": "Ren", "Dom": "Ren", "Nadia": "Ren", "Gloria": "Ren", "Ray": "Ren", "Bea": "Ren", "Simone": "Ren", "Marisol": "Ren", "Jonah": "Marisol", "Hollis": "Marisol", "Lorna": "Marisol", "Ren": "Marisol", "Priya": "Marisol", "Wes": "Priya", "Tasha": "Priya", "Greg": "Priya", "Caleb": "Priya", "Kelsey": "Priya"}, "knife": {"Ren": "Priya"}, "holdTalk": 9300, "words": {"Priya": {"who": "Simone", "n": 5}}, "pick": {"Tasha": ["Gloria"], "Greg": ["Gloria"], "Priya": ["Gloria"], "Wes": ["Caleb"], "Theo": ["Caleb"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Caleb": ["Gloria", "Hollis"], "Kelsey": ["Caleb", "Hollis"], "Jonah": ["Caleb", "Gloria"], "Simone": ["Caleb", "Gloria", "Hollis"], "Ren": ["Gloria"], "Marisol": ["Gloria"], "Lorna": ["Gloria"], "Bea": ["Hollis"], "Gloria": ["Hollis"], "Hollis": ["Gloria"], "Dom": ["Hollis"], "Theo": ["Gloria"], "Greg": ["Caleb"]}, "save": {"Kelsey": "Hollis", "Ren": "Gloria", "Dom": "Hollis", "Nadia": "Caleb", "Simone": "Caleb", "Jonah": "Gloria", "Ray": "Hollis", "Bea": "Gloria", "Lorna": "Gloria", "Marisol": "Gloria", "Gloria": "Hollis", "Hollis": "Gloria", "Caleb": "Hollis", "Theo": "Gloria", "Tasha": "Caleb", "Greg": "Caleb", "Priya": "Caleb", "Wes": "Hollis"}, "knife": {"Gloria": "Caleb"}, "holdTalk": 660, "words": {"Caleb": {"who": "Kelsey", "n": 6}}, "pick": {"Tasha": ["Ren"], "Greg": ["Ren"], "Theo": ["Simone"], "Priya": ["Simone"], "Wes": ["Simone"], "Caleb": ["Simone"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Ren": ["Wes"], "Gloria": ["Wes", "Caleb"], "Bea": ["Wes"], "Kelsey": ["Wes", "Priya"], "Jonah": ["Caleb", "Wes"], "Simone": ["Wes", "Priya", "Caleb"], "Dom": ["Wes"], "Nadia": ["Priya"], "Greg": ["Caleb"], "Tasha": ["Priya"], "Caleb": ["Priya"], "Priya": ["Wes"], "Wes": ["Priya"], "Hollis": ["Wes"], "Lorna": ["Wes"]}, "deal": {"Wes": {"Ren": null, "Gloria": null, "Bea": null, "Kelsey": null, "Dom": null, "Hollis": null, "Simone": null, "Lorna": null}, "Caleb": {"Gloria": null, "Kelsey": null}}, "save": {"Ren": "Wes", "Dom": "Wes", "Kelsey": "Wes", "Nadia": "Priya", "Jonah": "Caleb", "Gloria": "Wes", "Ray": "Wes", "Bea": "Wes", "Hollis": "Wes", "Marisol": "Wes", "Simone": "Wes", "Lorna": "Wes", "Theo": "Wes", "Tasha": "Priya", "Greg": "Caleb", "Caleb": "Priya", "Priya": "Wes", "Wes": "Priya"}, "knife": {"Wes": "Ren"}, "holdTalk": 540, "words": {"Ren": {"who": "Kelsey", "n": 5}}, "pick": {"Ren": ["Simone"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Simone": ["Jonah", "Lorna"], "Jonah": ["Lorna", "Simone"], "Lorna": ["Jonah"], "Gloria": ["Jonah", "Lorna"], "Bea": ["Jonah", "Simone"], "Marisol": ["Lorna", "Jonah", "Simone"], "Kelsey": ["Simone"], "Nadia": ["Simone"], "Wes": ["Lorna", "Jonah", "Simone"], "Dom": ["Jonah"], "Hollis": ["Jonah"], "Theo": ["Jonah"], "Tasha": ["Simone"], "Greg": ["Simone"], "Ren": ["Simone"], "Caleb": ["Jonah"]}, "deal": {"Simone": {"Nadia": "Jonah", "Marisol": "Jonah", "Kelsey": "Lorna", "Bea": "Jonah"}, "Jonah": {"Lorna": "Simone", "Dom": "Simone"}}, "save": {"Dom": "Jonah", "Kelsey": "Simone", "Nadia": "Simone", "Wes": "Jonah", "Marisol": "Simone", "Gloria": "Jonah", "Ray": "Jonah", "Bea": "Simone", "Hollis": "Jonah", "Lorna": "Jonah", "Jonah": "Lorna", "Simone": "Lorna", "Theo": "Jonah", "Priya": "Jonah", "Tasha": "Simone", "Caleb": "Jonah", "Greg": "Jonah", "Ren": "Jonah"}, "knife": {"Jonah": "Simone"}, "holdTalk": 300, "words": {"Simone": {"who": "Bea", "n": 8}}, "pick": {"Ren": ["Wes"], "Theo": ["Wes"], "Simone": ["Bea"], "Tasha": ["Bea"], "Caleb": ["Bea"], "Greg": ["Bea"], "Priya": ["Bea"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Theo": ["Ren"], "Ren": ["Theo"], "Simone": ["Ren", "Theo"], "Gloria": ["Theo", "Ren"], "Jonah": ["Theo"], "Bea": ["Theo", "Ren"], "Dom": ["Theo", "Ren"], "Kelsey": ["Ren", "Theo"], "Nadia": ["Ren"], "Marisol": ["Ren", "Theo"], "Wes": ["Ren", "Theo"], "Caleb": ["Theo", "Ren"], "Greg": ["Theo", "Simone"], "Tasha": ["Ren"], "Hollis": ["Theo"], "Lorna": ["Theo"], "Priya": ["Ren"]}, "deal": {"Theo": {"Dom": null, "Gloria": null, "Kelsey": null, "Marisol": null}, "Ren": {"Nadia": null, "Bea": null}}, "save": {"Theo": "Ren", "Ren": "Simone", "Simone": "Ren", "Gloria": "Theo", "Ray": "Theo", "Hollis": "Theo", "Lorna": "Theo", "Jonah": "Theo", "Bea": "Ren", "Dom": "Theo", "Kelsey": "Theo", "Wes": "Theo", "Nadia": "Ren", "Marisol": "Ren", "Priya": "Theo", "Tasha": "Simone", "Caleb": "Theo", "Greg": "Theo"}, "knife": {"Theo": "Wes"}, "holdTalk": 7000, "pick": {"Ren": ["Dom"], "Tasha": ["Theo"], "Priya": ["Theo"], "Wes": ["Theo"], "Simone": ["Jonah"], "Caleb": ["Gloria"], "Greg": ["Gloria"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Marisol": ["Theo", "Nadia"], "Kelsey": ["Nadia", "Dom"], "Dom": ["Theo", "Nadia"], "Gloria": ["Theo", "Dom"], "Jonah": ["Theo", "Dom"], "Bea": ["Theo"], "Ren": ["Theo", "Nadia"], "Theo": ["Dom", "Nadia"], "Nadia": ["Dom", "Theo"], "Lorna": ["Theo"], "Greg": ["Theo"], "Tasha": ["Nadia"], "Simone": ["Nadia", "Dom"], "Caleb": ["Theo"], "Hollis": ["Theo"]}, "deal": {"Theo": {"Dom": "Nadia"}, "Nadia": {"Dom": null}}, "save": {"Theo": "Dom", "Nadia": "Dom", "Jonah": "Dom", "Dom": "Theo", "Lorna": "Theo", "Gloria": "Theo", "Ray": "Theo", "Hollis": "Theo", "Bea": "Theo", "Ren": "Theo", "Kelsey": "Nadia", "Marisol": "Nadia", "Priya": "Nadia", "Wes": "Nadia", "Tasha": "Nadia", "Caleb": "Nadia", "Greg": "Nadia", "Simone": "Nadia"}, "knife": {"Nadia": "Theo"}, "holdTalk": 12000, "words": {"Theo": {"who": "Jonah", "n": 10}}, "pick": {"Simone": ["Gloria"], "Priya": ["Gloria"], "Tasha": ["Gloria"], "Caleb": ["Gloria"], "Greg": ["Gloria"], "Wes": ["Gloria"], "Ren": ["Jonah"], "Theo": ["Jonah"]}},
-  {"asleep": ["Ty", "Fern", "Ray"], "got": {"Gloria": ["Hollis", "Jonah"], "Jonah": ["Gloria", "Hollis"], "Hollis": ["Gloria", "Jonah"], "Bea": ["Jonah", "Hollis", "Gloria"], "Marisol": ["Gloria", "Hollis"], "Lorna": ["Gloria"], "Dom": ["Jonah"], "Kelsey": ["Hollis"], "Nadia": ["Hollis"], "Theo": ["Gloria"], "Simone": ["Hollis"]}, "save": {"Gloria": "Jonah", "Jonah": "Hollis", "Hollis": "Gloria", "Bea": "Hollis", "Lorna": "Gloria", "Marisol": "Hollis", "Dom": "Jonah", "Kelsey": "Hollis", "Nadia": "Hollis", "Theo": "Gloria", "Ren": "Hollis", "Simone": "Hollis", "Priya": "Hollis", "Tasha": "Hollis", "Wes": "Hollis", "Caleb": "Hollis", "Greg": "Hollis"}, "knife": {"Hollis": "hand"}, "holdTalk": 2400, "order": {"Simone": ["Gloria"], "Priya": ["Gloria"], "Tasha": ["Gloria"], "Wes": ["Gloria"], "Caleb": ["Gloria"], "Greg": ["Gloria"], "Theo": ["Jonah"], "Ren": ["Jonah"]}, "words": {"Gloria": {"who": "Marisol", "n": 11}}, "pick": {"Gloria": ["Marisol"], "Theo": ["Marisol"], "Ren": ["Jonah"], "Simone": ["Jonah"], "Priya": ["Jonah"], "Tasha": ["Jonah"], "Caleb": ["Jonah"], "Greg": ["Jonah"], "Wes": ["Jonah"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Ray": ["Jonah", "Bea"], "Jonah": ["Ray", "Bea"], "Bea": ["Ray", "Jonah"], "Hollis": ["Ray", "Bea"], "Lorna": ["Ray", "Bea"], "Marisol": ["Bea", "Jonah"], "Dom": ["Jonah"], "Kelsey": ["Ray"], "Nadia": ["Ray"], "Gloria": ["Bea", "Ray", "Jonah"], "Simone": ["Ray"], "Theo": ["Ray"], "Ren": ["Bea"]}, "deal": {"Ray": {"Jonah": null, "Bea": null}}, "save": {"Ray": "Jonah", "Jonah": "Ray", "Bea": "Ray", "Hollis": "Bea", "Lorna": "Ray", "Marisol": "Jonah", "Dom": "Jonah", "Kelsey": "Ray", "Nadia": "Ray", "Gloria": "Bea", "Theo": "Ray", "Ren": "Bea", "Simone": "Ray", "Priya": "Ray", "Tasha": "Ray", "Greg": "Ray", "Wes": "Ray", "Caleb": "Ray"}, "knife": {"Ray": "hand"}, "holdTalk": 7500, "order": {"Simone": ["Jonah"], "Priya": ["Jonah"], "Tasha": ["Jonah"], "Wes": ["Jonah"], "Caleb": ["Jonah"], "Greg": ["Jonah"], "Theo": ["Jonah"], "Ren": ["Jonah"], "Gloria": ["Ray"]}, "words": {"Jonah": {"who": "Ray", "n": 12}}, "pick": {"Simone": ["Bea"], "Priya": ["Bea"], "Greg": ["Bea"], "Wes": ["Bea"], "Jonah": ["Bea"], "Tasha": ["Marisol"], "Caleb": ["Marisol"], "Gloria": ["Marisol"], "Theo": ["Nadia"], "Ren": ["Dom"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Dom": ["Bea", "Lorna"], "Bea": ["Dom", "Lorna"], "Lorna": ["Bea"], "Ray": ["Bea", "Lorna"], "Hollis": ["Bea", "Lorna"], "Kelsey": ["Dom"], "Nadia": ["Dom"], "Marisol": ["Dom", "Bea"], "Theo": ["Dom", "Bea"], "Jonah": ["Dom"], "Gloria": ["Bea", "Lorna"], "Ren": ["Bea"], "Simone": ["Dom"], "Tasha": ["Dom"]}, "save": {"Dom": "Bea", "Bea": "Lorna", "Lorna": "Dom", "Ray": "Bea", "Hollis": "Bea", "Kelsey": "Dom", "Nadia": "Dom", "Marisol": "Dom", "Theo": "Dom", "Jonah": "Dom", "Ren": "Bea", "Gloria": "Bea", "Simone": "Dom", "Priya": "Dom", "Tasha": "Dom", "Wes": "Dom", "Caleb": "Dom", "Greg": "Dom"}, "knife": {"Dom": "Lorna"}, "holdTalk": 4800, "words": {"Lorna": {"who": "Kelsey", "n": 10}}, "pick": {"Gloria": ["Marisol"], "Simone": ["Marisol"], "Priya": ["Marisol"], "Greg": ["Marisol"], "Lorna": ["Kelsey"], "Caleb": ["Kelsey"], "Theo": ["Nadia"], "Jonah": ["Nadia"], "Tasha": ["Hollis"], "Wes": ["Hollis"], "Ren": ["Dom"]}},
-  {"asleep": ["Ty", "Fern"], "got": {"Bea": ["Marisol", "Kelsey", "Nadia"], "Hollis": ["Marisol"], "Dom": ["Nadia", "Marisol"], "Kelsey": ["Nadia", "Marisol"], "Marisol": ["Kelsey", "Nadia"], "Nadia": ["Kelsey"], "Ray": ["Kelsey"], "Caleb": ["Kelsey"], "Tasha": ["Kelsey"], "Ren": ["Marisol", "Nadia"], "Theo": ["Kelsey"], "Simone": ["Nadia"], "Gloria": ["Kelsey"]}, "deal": {"Kelsey": {"Nadia": null}}, "save": {"Dom": "Nadia", "Ray": "Kelsey", "Bea": "Kelsey", "Hollis": "Marisol", "Kelsey": "Nadia", "Nadia": "Kelsey", "Marisol": "Kelsey", "Theo": "Kelsey", "Ren": "Marisol", "Priya": "Kelsey", "Wes": "Kelsey", "Tasha": "Kelsey", "Caleb": "Kelsey", "Greg": "Nadia", "Simone": "Nadia", "Gloria": "Kelsey", "Jonah": "Kelsey", "Lorna": "Nadia"}, "knife": {"Kelsey": "Marisol"}, "holdTalk": 8400, "words": {"Marisol": {"who": "Bea", "n": 14}}, "pick": {"Marisol": ["Bea"], "Simone": ["Bea"], "Priya": ["Bea"], "Greg": ["Bea"], "Caleb": ["Bea"], "Jonah": ["Bea"], "Theo": ["Nadia"], "Gloria": ["Nadia"], "Lorna": ["Kelsey"], "Ren": ["Dom"], "Tasha": ["Dom"], "Wes": ["Hollis"]}},
-  {"here": ["Theo", "Ren", "Dom", "Priya", "Wes", "Kelsey", "Tasha", "Caleb", "Jonah", "Gloria", "Ray", "Bea", "Hollis", "Marisol", "Greg", "Simone", "Fern"], "asleep": ["Ty", "Fern"], "talk": 420, "got": {"Dom": ["Bea", "Hollis"], "Bea": ["Dom", "Hollis"], "Hollis": ["Bea"], "Kelsey": ["Dom"], "Nadia": ["Dom", "Bea"], "Ray": ["Bea", "Hollis"], "Gloria": ["Bea", "Hollis"], "Theo": ["Dom", "Bea", "Hollis"], "Jonah": ["Bea", "Dom"], "Simone": ["Dom"], "Ren": ["Bea"], "Lorna": ["Bea"], "Marisol": ["Bea", "Dom"]}, "save": {"Dom": "Hollis", "Hollis": "Bea", "Bea": "Hollis", "Kelsey": "Dom", "Nadia": "Dom", "Ray": "Bea", "Theo": "Dom", "Ren": "Bea", "Tasha": "Dom", "Simone": "Dom", "Priya": "Dom", "Greg": "Dom", "Caleb": "Dom", "Wes": "Dom", "Marisol": "Dom", "Jonah": "Dom", "Gloria": "Bea", "Lorna": "Bea"}, "knife": {"Dom": "Bea"}, "holdTalk": 85, "words": {"Bea": {"who": "Nadia", "n": 15}}, "pick": {"Bea": ["Nadia"], "Theo": ["Nadia"], "Jonah": ["Nadia"], "Caleb": ["Nadia"], "Tasha": ["Nadia"], "Wes": ["Nadia"], "Gloria": ["Dom"], "Simone": ["Dom"], "Priya": ["Dom"], "Ren": ["Dom"], "Greg": ["Dom"], "Marisol": ["Kelsey"], "Lorna": ["Kelsey"]}},
-  {"asleep": ["Ty"], "talk": 170, "got": {"Dom": ["Nadia", "Kelsey"], "Hollis": ["Ray"], "Kelsey": ["Nadia"], "Nadia": ["Kelsey", "Ray"], "Ray": ["Kelsey"], "Theo": ["Ray"], "Gloria": ["Ray"], "Ren": ["Nadia"], "Fern": ["Nadia", "Kelsey", "Ray"], "Tasha": ["Kelsey"], "Bea": ["Ray"], "Simone": ["Nadia", "Kelsey"]}, "save": {"Dom": "Nadia", "Hollis": "Ray", "Kelsey": "Nadia", "Nadia": "Kelsey", "Ray": "Kelsey", "Theo": "Ray", "Gloria": "Ray", "Bea": "Ray", "Jonah": "Ray", "Lorna": "Ray", "Marisol": "Ray", "Ren": "Nadia", "Simone": "Nadia", "Greg": "Nadia", "Fern": "Nadia", "Priya": "Kelsey", "Wes": "Kelsey", "Tasha": "Kelsey", "Caleb": "Kelsey"}, "knife": {"Ray": "Nadia"}, "holdTalk": 40, "pick": {"Simone": ["Dom"], "Ren": ["Dom"], "Priya": ["Dom"], "Bea": ["Dom"], "Lorna": ["Dom"], "Caleb": ["Dom"], "Greg": ["Dom"], "Theo": ["Kelsey"], "Gloria": ["Kelsey"], "Jonah": ["Kelsey"], "Marisol": ["Kelsey"], "Nadia": ["Ray"], "Tasha": ["Ray"], "Wes": ["Ray"], "Fern": ["Hollis"]}},
-  {"asleep": ["Ty"], "talk": 120, "got": {"Dom": ["Ray", "Kelsey"], "Kelsey": ["Ray"], "Ray": ["Kelsey", "Dom"], "Hollis": ["Ray"], "Theo": ["Ray", "Dom"], "Gloria": ["Ray"], "Bea": ["Ray", "Dom"], "Jonah": ["Dom"], "Simone": ["Kelsey"], "Tasha": ["Kelsey"], "Fern": ["Kelsey"]}, "save": {"Dom": "Ray", "Kelsey": "Ray", "Hollis": "Ray", "Ray": "Kelsey", "Theo": "Dom", "Jonah": "Dom", "Greg": "Dom", "Gloria": "Ray", "Bea": "Ray", "Lorna": "Ray", "Ren": "Ray", "Marisol": "Kelsey", "Simone": "Kelsey", "Priya": "Kelsey", "Tasha": "Kelsey", "Wes": "Kelsey", "Caleb": "Kelsey", "Nadia": "Kelsey", "Fern": "Kelsey"}, "knife": {"Kelsey": "Dom"}, "holdTalk": 70, "words": {"Dom": {"who": "Theo", "n": 17}}},
-  {"asleep": ["Ty"], "talk": 95, "got": {"Kelsey": ["Hollis"], "Ray": ["Hollis"], "Hollis": ["Ray", "Kelsey"], "Theo": ["Ray"], "Gloria": ["Ray"], "Bea": ["Hollis", "Ray"], "Dom": ["Hollis"], "Tasha": ["Kelsey"], "Fern": ["Hollis"], "Nadia": ["Hollis"]}, "save": {"Kelsey": "Hollis", "Ray": "Hollis", "Hollis": "Ray", "Dom": "Hollis", "Bea": "Hollis", "Lorna": "Hollis", "Nadia": "Hollis", "Marisol": "Hollis", "Fern": "Hollis", "Theo": "Ray", "Gloria": "Ray", "Jonah": "Ray", "Wes": "Ray", "Ren": "Kelsey", "Simone": "Kelsey", "Priya": "Kelsey", "Tasha": "Kelsey", "Caleb": "Kelsey", "Greg": "Kelsey"}, "knife": {"Hollis": "Kelsey"}, "holdTalk": 60, "words": {"Kelsey": {"who": "Caleb", "n": 18}}},
-  {"tap": {"Hollis": "leave", "Ray": "leave"}, "floorTalk": 110}
-]}
+{
+ "flat": true,
+ "people": [
+  "Theo",
+  "Ren",
+  "Dom",
+  "Priya",
+  "Wes",
+  "Kelsey",
+  "Tasha",
+  "Caleb",
+  "Nadia",
+  "Jonah",
+  "Gloria",
+  "Ray",
+  "Bea",
+  "Hollis",
+  "Marisol",
+  "Greg",
+  "Simone",
+  "Ty",
+  "Lorna"
+ ],
+ "when": "2027-02-01T19:30",
+ "finale": "2027-02-15T20:00",
+ "apart": true,
+ "seed": 41,
+ "like": {
+  "Theo": [
+   "Ren",
+   "Dom",
+   "Gloria",
+   "Bea",
+   "Jonah",
+   "Ray",
+   "Hollis",
+   "Kelsey",
+   "Tasha",
+   "Marisol",
+   "Simone",
+   "Lorna",
+   "Priya",
+   "Nadia",
+   "Wes",
+   "Ty",
+   "Greg",
+   "Caleb"
+  ],
+  "Ren": [
+   "Theo",
+   "Tasha",
+   "Marisol",
+   "Nadia",
+   "Kelsey",
+   "Bea",
+   "Dom",
+   "Simone",
+   "Gloria",
+   "Priya",
+   "Ray",
+   "Hollis",
+   "Lorna",
+   "Wes",
+   "Jonah",
+   "Ty",
+   "Greg",
+   "Caleb"
+  ],
+  "Dom": [
+   "Theo",
+   "Tasha",
+   "Nadia",
+   "Ty",
+   "Jonah",
+   "Hollis",
+   "Wes",
+   "Ren",
+   "Kelsey",
+   "Bea",
+   "Gloria",
+   "Ray",
+   "Simone",
+   "Lorna",
+   "Marisol",
+   "Priya",
+   "Greg",
+   "Caleb"
+  ],
+  "Priya": [
+   "Wes",
+   "Kelsey",
+   "Ren",
+   "Theo",
+   "Simone",
+   "Nadia",
+   "Bea",
+   "Tasha",
+   "Gloria",
+   "Ray",
+   "Marisol",
+   "Lorna",
+   "Hollis",
+   "Dom",
+   "Jonah",
+   "Ty",
+   "Greg",
+   "Caleb"
+  ],
+  "Wes": [
+   "Priya",
+   "Dom",
+   "Theo",
+   "Ray",
+   "Hollis",
+   "Kelsey",
+   "Lorna",
+   "Ty",
+   "Tasha",
+   "Ren",
+   "Nadia",
+   "Gloria",
+   "Marisol",
+   "Jonah",
+   "Bea",
+   "Simone",
+   "Greg",
+   "Caleb"
+  ],
+  "Kelsey": [
+   "Tasha",
+   "Ren",
+   "Theo",
+   "Priya",
+   "Nadia",
+   "Dom",
+   "Gloria",
+   "Ray",
+   "Hollis",
+   "Bea",
+   "Marisol",
+   "Wes",
+   "Simone",
+   "Jonah",
+   "Ty",
+   "Lorna",
+   "Greg",
+   "Caleb"
+  ],
+  "Tasha": [
+   "Ren",
+   "Kelsey",
+   "Dom",
+   "Theo",
+   "Marisol",
+   "Gloria",
+   "Nadia",
+   "Bea",
+   "Simone",
+   "Hollis",
+   "Ray",
+   "Lorna",
+   "Wes",
+   "Ty",
+   "Jonah",
+   "Greg",
+   "Priya",
+   "Caleb"
+  ],
+  "Caleb": [
+   "Kelsey",
+   "Theo",
+   "Jonah",
+   "Greg",
+   "Simone",
+   "Dom",
+   "Ren",
+   "Bea",
+   "Ty",
+   "Hollis",
+   "Ray",
+   "Gloria",
+   "Lorna",
+   "Marisol",
+   "Nadia",
+   "Wes",
+   "Priya",
+   "Tasha"
+  ],
+  "Nadia": [
+   "Ren",
+   "Dom",
+   "Fern",
+   "Tasha",
+   "Kelsey",
+   "Theo",
+   "Lorna",
+   "Bea",
+   "Simone",
+   "Hollis",
+   "Wes",
+   "Marisol",
+   "Gloria",
+   "Ray",
+   "Priya",
+   "Ty",
+   "Jonah",
+   "Greg",
+   "Caleb"
+  ],
+  "Jonah": [
+   "Dom",
+   "Gloria",
+   "Ray",
+   "Hollis",
+   "Theo",
+   "Caleb",
+   "Simone",
+   "Ren",
+   "Bea",
+   "Ty",
+   "Lorna",
+   "Tasha",
+   "Nadia",
+   "Marisol",
+   "Kelsey",
+   "Wes",
+   "Priya",
+   "Greg"
+  ],
+  "Gloria": [
+   "Bea",
+   "Jonah",
+   "Theo",
+   "Ray",
+   "Hollis",
+   "Lorna",
+   "Ren",
+   "Marisol",
+   "Kelsey",
+   "Tasha",
+   "Dom",
+   "Nadia",
+   "Priya",
+   "Wes",
+   "Ty",
+   "Simone",
+   "Greg",
+   "Caleb"
+  ],
+  "Ray": [
+   "Bea",
+   "Gloria",
+   "Jonah",
+   "Theo",
+   "Hollis",
+   "Lorna",
+   "Ren",
+   "Marisol",
+   "Dom",
+   "Kelsey",
+   "Tasha",
+   "Wes",
+   "Nadia",
+   "Priya",
+   "Ty",
+   "Simone",
+   "Greg",
+   "Caleb"
+  ],
+  "Bea": [
+   "Ray",
+   "Gloria",
+   "Hollis",
+   "Ren",
+   "Theo",
+   "Marisol",
+   "Simone",
+   "Dom",
+   "Lorna",
+   "Nadia",
+   "Tasha",
+   "Kelsey",
+   "Jonah",
+   "Priya",
+   "Ty",
+   "Wes",
+   "Caleb",
+   "Greg"
+  ],
+  "Hollis": [
+   "Bea",
+   "Ray",
+   "Jonah",
+   "Gloria",
+   "Theo",
+   "Lorna",
+   "Marisol",
+   "Dom",
+   "Kelsey",
+   "Tasha",
+   "Ren",
+   "Nadia",
+   "Wes",
+   "Ty",
+   "Priya",
+   "Simone",
+   "Greg",
+   "Caleb"
+  ],
+  "Marisol": [
+   "Ren",
+   "Gloria",
+   "Bea",
+   "Theo",
+   "Hollis",
+   "Tasha",
+   "Ray",
+   "Lorna",
+   "Dom",
+   "Kelsey",
+   "Nadia",
+   "Simone",
+   "Jonah",
+   "Priya",
+   "Wes",
+   "Ty",
+   "Greg",
+   "Caleb"
+  ],
+  "Greg": [
+   "Simone",
+   "Theo",
+   "Dom",
+   "Caleb",
+   "Ty",
+   "Ren",
+   "Gloria",
+   "Tasha",
+   "Jonah",
+   "Wes",
+   "Marisol",
+   "Ray",
+   "Bea",
+   "Kelsey",
+   "Nadia",
+   "Lorna",
+   "Hollis",
+   "Priya"
+  ],
+  "Simone": [
+   "Ren",
+   "Theo",
+   "Bea",
+   "Ty",
+   "Nadia",
+   "Tasha",
+   "Marisol",
+   "Dom",
+   "Kelsey",
+   "Gloria",
+   "Hollis",
+   "Lorna",
+   "Ray",
+   "Priya",
+   "Wes",
+   "Jonah",
+   "Caleb",
+   "Greg"
+  ],
+  "Ty": [
+   "Simone",
+   "Theo",
+   "Dom",
+   "Greg",
+   "Ren",
+   "Tasha",
+   "Jonah",
+   "Nadia",
+   "Kelsey",
+   "Bea",
+   "Hollis",
+   "Ray",
+   "Gloria",
+   "Lorna",
+   "Marisol",
+   "Wes",
+   "Priya",
+   "Caleb"
+  ],
+  "Lorna": [
+   "Gloria",
+   "Bea",
+   "Theo",
+   "Jonah",
+   "Ray",
+   "Hollis",
+   "Marisol",
+   "Dom",
+   "Ren",
+   "Tasha",
+   "Nadia",
+   "Kelsey",
+   "Wes",
+   "Simone",
+   "Ty",
+   "Priya",
+   "Greg",
+   "Caleb"
+  ],
+  "Fern": [
+   "Ren",
+   "Nadia",
+   "Theo",
+   "Dom",
+   "Tasha",
+   "Kelsey",
+   "Bea",
+   "Marisol",
+   "Hollis",
+   "Simone",
+   "Gloria",
+   "Lorna",
+   "Ray",
+   "Wes",
+   "Ty",
+   "Jonah",
+   "Priya",
+   "Greg",
+   "Caleb"
+  ]
+ },
+ "rounds": [
+  {
+   "asleep": [
+    "Ty"
+   ],
+   "got": {
+    "Theo": [
+     "Ray",
+     "Kelsey",
+     "Wes"
+    ],
+    "Caleb": [
+     "Kelsey",
+     "Wes",
+     "Ray"
+    ],
+    "Dom": [
+     "Wes"
+    ],
+    "Ren": [
+     "Kelsey"
+    ],
+    "Tasha": [
+     "Kelsey"
+    ],
+    "Simone": [
+     "Kelsey",
+     "Wes",
+     "Ray"
+    ],
+    "Jonah": [
+     "Ray",
+     "Wes"
+    ],
+    "Bea": [
+     "Wes",
+     "Ray"
+    ],
+    "Gloria": [
+     "Ray",
+     "Kelsey",
+     "Wes"
+    ],
+    "Marisol": [
+     "Ray"
+    ],
+    "Priya": [
+     "Wes"
+    ],
+    "Greg": [
+     "Wes",
+     "Kelsey",
+     "Ray"
+    ],
+    "Hollis": [
+     "Ray"
+    ],
+    "Lorna": [
+     "Ray"
+    ]
+   },
+   "knife": {
+    "Ray": "Wes",
+    "Kelsey": "hand"
+   },
+   "holdTalk": 17400,
+   "words": {
+    "Wes": "Theo"
+   },
+   "pick": {
+    "Wes": [
+     "Gloria"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Wes"
+   ],
+   "got": {
+    "Ren": [
+     "Theo",
+     "Tasha"
+    ],
+    "Theo": [
+     "Gloria",
+     "Tasha"
+    ],
+    "Gloria": [
+     "Theo",
+     "Tasha"
+    ],
+    "Dom": [
+     "Theo",
+     "Tasha"
+    ],
+    "Caleb": [
+     "Theo",
+     "Gloria",
+     "Tasha"
+    ],
+    "Simone": [
+     "Theo",
+     "Gloria",
+     "Tasha"
+    ],
+    "Greg": [
+     "Theo"
+    ],
+    "Jonah": [
+     "Gloria",
+     "Theo"
+    ],
+    "Bea": [
+     "Gloria",
+     "Theo"
+    ],
+    "Priya": [
+     "Tasha"
+    ],
+    "Kelsey": [
+     "Tasha"
+    ],
+    "Nadia": [
+     "Tasha",
+     "Theo"
+    ],
+    "Marisol": [
+     "Gloria"
+    ],
+    "Tasha": [
+     "Theo",
+     "Gloria"
+    ]
+   },
+   "save": {
+    "Ren": "Theo"
+   },
+   "floorTalk": 4200,
+   "tap": {
+    "Theo": "leave",
+    "Gloria": "leave"
+   },
+   "words": {
+    "Tasha": {
+     "who": "Ren",
+     "n": 2
+    }
+   },
+   "pick": {
+    "Tasha": [
+     "Ren"
+    ],
+    "Wes": [
+     "Ren"
+    ]
+   },
+   "holdTalk": 5400
+  },
+  {
+   "late": [
+    "Fern"
+   ],
+   "asleep": [
+    "Wes"
+   ],
+   "got": {
+    "Theo": [
+     "Ren",
+     "Greg",
+     "Bea"
+    ],
+    "Ren": [
+     "Bea",
+     "Greg"
+    ],
+    "Simone": [
+     "Ren",
+     "Greg"
+    ],
+    "Caleb": [
+     "Greg",
+     "Ren",
+     "Bea"
+    ],
+    "Dom": [
+     "Ren",
+     "Bea"
+    ],
+    "Jonah": [
+     "Bea",
+     "Ren"
+    ],
+    "Greg": [
+     "Ren",
+     "Bea"
+    ],
+    "Bea": [
+     "Ren"
+    ],
+    "Gloria": [
+     "Bea"
+    ],
+    "Marisol": [
+     "Ren"
+    ],
+    "Kelsey": [
+     "Ren"
+    ],
+    "Nadia": [
+     "Ren"
+    ],
+    "Hollis": [
+     "Bea"
+    ],
+    "Fern": [
+     "Ren",
+     "Bea",
+     "Greg"
+    ]
+   },
+   "save": {
+    "Tasha": "Bea"
+   },
+   "holdTalk": 1300,
+   "knife": {
+    "Ren": "Greg"
+   },
+   "words": {
+    "Greg": "Greg"
+   },
+   "pick": {
+    "Tasha": [
+     "Theo"
+    ],
+    "Greg": [
+     "Theo"
+    ],
+    "Fern": [
+     "Theo"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Dom": [
+     "Tasha"
+    ],
+    "Kelsey": [
+     "Tasha"
+    ],
+    "Theo": [
+     "Tasha",
+     "Fern"
+    ],
+    "Ren": [
+     "Tasha",
+     "Fern"
+    ],
+    "Caleb": [
+     "Greg",
+     "Tasha",
+     "Fern"
+    ],
+    "Nadia": [
+     "Fern"
+    ],
+    "Simone": [
+     "Greg",
+     "Tasha",
+     "Fern"
+    ],
+    "Gloria": [
+     "Greg"
+    ],
+    "Bea": [
+     "Tasha"
+    ],
+    "Jonah": [
+     "Tasha",
+     "Fern"
+    ],
+    "Priya": [
+     "Fern"
+    ],
+    "Marisol": [
+     "Fern"
+    ],
+    "Greg": [
+     "Tasha"
+    ],
+    "Tasha": [
+     "Fern"
+    ]
+   },
+   "save": {
+    "Theo": "Fern",
+    "Ren": "Fern",
+    "Dom": "Tasha",
+    "Priya": "Fern",
+    "Kelsey": "Tasha",
+    "Caleb": "Greg",
+    "Nadia": "Fern",
+    "Jonah": "Tasha",
+    "Gloria": "Fern",
+    "Ray": "Fern",
+    "Bea": "Tasha",
+    "Hollis": "Tasha",
+    "Marisol": "Fern",
+    "Simone": "Fern",
+    "Lorna": "Fern",
+    "Wes": "Tasha",
+    "Greg": "Tasha",
+    "Tasha": "Fern"
+   },
+   "order": {
+    "Tasha": [
+     "Theo"
+    ],
+    "Greg": [
+     "Ren"
+    ],
+    "Wes": [
+     "Theo"
+    ]
+   },
+   "pick": {
+    "all": [
+     "Caleb"
+    ],
+    "Theo": [
+     "Ren"
+    ],
+    "Tasha": [
+     "Ren"
+    ],
+    "Wes": [
+     "Caleb"
+    ],
+    "Greg": [
+     "Ren"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Kelsey": [
+     "Priya",
+     "Ren"
+    ],
+    "Ren": [
+     "Priya",
+     "Marisol"
+    ],
+    "Caleb": [
+     "Ren",
+     "Marisol",
+     "Priya"
+    ],
+    "Simone": [
+     "Ren",
+     "Priya"
+    ],
+    "Dom": [
+     "Ren",
+     "Priya"
+    ],
+    "Gloria": [
+     "Ren",
+     "Marisol"
+    ],
+    "Theo": [
+     "Ren"
+    ],
+    "Tasha": [
+     "Ren",
+     "Priya"
+    ],
+    "Nadia": [
+     "Ren"
+    ],
+    "Bea": [
+     "Ren"
+    ],
+    "Jonah": [
+     "Marisol",
+     "Ren"
+    ],
+    "Marisol": [
+     "Ren"
+    ],
+    "Wes": [
+     "Priya"
+    ],
+    "Hollis": [
+     "Marisol"
+    ]
+   },
+   "deal": {
+    "Priya": {
+     "Ren": null,
+     "Tasha": "Ren"
+    }
+   },
+   "save": {
+    "Theo": "Ren",
+    "Dom": "Ren",
+    "Nadia": "Ren",
+    "Gloria": "Ren",
+    "Ray": "Ren",
+    "Bea": "Ren",
+    "Simone": "Ren",
+    "Marisol": "Ren",
+    "Jonah": "Marisol",
+    "Hollis": "Marisol",
+    "Lorna": "Marisol",
+    "Ren": "Marisol",
+    "Priya": "Marisol",
+    "Wes": "Priya",
+    "Tasha": "Priya",
+    "Greg": "Priya",
+    "Caleb": "Priya",
+    "Kelsey": "Priya"
+   },
+   "knife": {
+    "Ren": "Priya"
+   },
+   "holdTalk": 9300,
+   "words": {
+    "Priya": {
+     "who": "Simone",
+     "n": 5
+    }
+   },
+   "pick": {
+    "Tasha": [
+     "Gloria"
+    ],
+    "Greg": [
+     "Gloria"
+    ],
+    "Priya": [
+     "Gloria"
+    ],
+    "Wes": [
+     "Caleb"
+    ],
+    "Theo": [
+     "Caleb"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Caleb": [
+     "Gloria",
+     "Hollis"
+    ],
+    "Kelsey": [
+     "Caleb",
+     "Hollis"
+    ],
+    "Jonah": [
+     "Caleb",
+     "Gloria"
+    ],
+    "Simone": [
+     "Caleb",
+     "Gloria",
+     "Hollis"
+    ],
+    "Ren": [
+     "Gloria"
+    ],
+    "Marisol": [
+     "Gloria"
+    ],
+    "Lorna": [
+     "Gloria"
+    ],
+    "Bea": [
+     "Hollis"
+    ],
+    "Gloria": [
+     "Hollis"
+    ],
+    "Hollis": [
+     "Gloria"
+    ],
+    "Dom": [
+     "Hollis"
+    ],
+    "Theo": [
+     "Gloria"
+    ],
+    "Greg": [
+     "Caleb"
+    ]
+   },
+   "save": {
+    "Kelsey": "Hollis",
+    "Ren": "Gloria",
+    "Dom": "Hollis",
+    "Nadia": "Caleb",
+    "Simone": "Caleb",
+    "Jonah": "Gloria",
+    "Ray": "Hollis",
+    "Bea": "Gloria",
+    "Lorna": "Gloria",
+    "Marisol": "Gloria",
+    "Gloria": "Hollis",
+    "Hollis": "Gloria",
+    "Caleb": "Hollis",
+    "Theo": "Gloria",
+    "Tasha": "Caleb",
+    "Greg": "Caleb",
+    "Priya": "Caleb",
+    "Wes": "Hollis"
+   },
+   "knife": {
+    "Gloria": "Caleb"
+   },
+   "holdTalk": 660,
+   "words": {
+    "Caleb": {
+     "who": "Kelsey",
+     "n": 6
+    }
+   },
+   "pick": {
+    "Tasha": [
+     "Ren"
+    ],
+    "Greg": [
+     "Ren"
+    ],
+    "Theo": [
+     "Simone"
+    ],
+    "Priya": [
+     "Simone"
+    ],
+    "Wes": [
+     "Simone"
+    ],
+    "Caleb": [
+     "Simone"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Ren": [
+     "Wes"
+    ],
+    "Gloria": [
+     "Wes",
+     "Caleb"
+    ],
+    "Bea": [
+     "Wes"
+    ],
+    "Kelsey": [
+     "Wes",
+     "Priya"
+    ],
+    "Jonah": [
+     "Caleb",
+     "Wes"
+    ],
+    "Simone": [
+     "Wes",
+     "Priya",
+     "Caleb"
+    ],
+    "Dom": [
+     "Wes"
+    ],
+    "Nadia": [
+     "Priya"
+    ],
+    "Greg": [
+     "Caleb"
+    ],
+    "Tasha": [
+     "Priya"
+    ],
+    "Caleb": [
+     "Priya"
+    ],
+    "Priya": [
+     "Wes"
+    ],
+    "Wes": [
+     "Priya"
+    ],
+    "Hollis": [
+     "Wes"
+    ],
+    "Lorna": [
+     "Wes"
+    ]
+   },
+   "deal": {
+    "Wes": {
+     "Ren": null,
+     "Gloria": null,
+     "Bea": null,
+     "Kelsey": null,
+     "Dom": null,
+     "Hollis": null,
+     "Simone": null,
+     "Lorna": null
+    },
+    "Caleb": {
+     "Gloria": null,
+     "Kelsey": null
+    }
+   },
+   "save": {
+    "Ren": "Wes",
+    "Dom": "Wes",
+    "Kelsey": "Wes",
+    "Nadia": "Priya",
+    "Jonah": "Caleb",
+    "Gloria": "Wes",
+    "Ray": "Wes",
+    "Bea": "Wes",
+    "Hollis": "Wes",
+    "Marisol": "Wes",
+    "Simone": "Wes",
+    "Lorna": "Wes",
+    "Theo": "Wes",
+    "Tasha": "Priya",
+    "Greg": "Caleb",
+    "Caleb": "Priya",
+    "Priya": "Wes",
+    "Wes": "Priya"
+   },
+   "knife": {
+    "Wes": "Ren"
+   },
+   "holdTalk": 540,
+   "words": {
+    "Ren": {
+     "who": "Kelsey",
+     "n": 5
+    }
+   },
+   "pick": {
+    "Ren": [
+     "Simone"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Simone": [
+     "Jonah",
+     "Lorna"
+    ],
+    "Jonah": [
+     "Lorna",
+     "Simone"
+    ],
+    "Lorna": [
+     "Jonah"
+    ],
+    "Gloria": [
+     "Jonah",
+     "Lorna"
+    ],
+    "Bea": [
+     "Jonah",
+     "Simone"
+    ],
+    "Marisol": [
+     "Lorna",
+     "Jonah",
+     "Simone"
+    ],
+    "Kelsey": [
+     "Simone"
+    ],
+    "Nadia": [
+     "Simone"
+    ],
+    "Wes": [
+     "Lorna",
+     "Jonah",
+     "Simone"
+    ],
+    "Dom": [
+     "Jonah"
+    ],
+    "Hollis": [
+     "Jonah"
+    ],
+    "Theo": [
+     "Jonah"
+    ],
+    "Tasha": [
+     "Simone"
+    ],
+    "Greg": [
+     "Simone"
+    ],
+    "Ren": [
+     "Simone"
+    ],
+    "Caleb": [
+     "Jonah"
+    ]
+   },
+   "deal": {
+    "Simone": {
+     "Nadia": "Jonah",
+     "Marisol": "Jonah",
+     "Kelsey": "Lorna",
+     "Bea": "Jonah"
+    },
+    "Jonah": {
+     "Lorna": "Simone",
+     "Dom": "Simone"
+    }
+   },
+   "save": {
+    "Dom": "Jonah",
+    "Kelsey": "Simone",
+    "Nadia": "Simone",
+    "Wes": "Jonah",
+    "Marisol": "Simone",
+    "Gloria": "Jonah",
+    "Ray": "Jonah",
+    "Bea": "Simone",
+    "Hollis": "Jonah",
+    "Lorna": "Jonah",
+    "Jonah": "Lorna",
+    "Simone": "Lorna",
+    "Theo": "Jonah",
+    "Priya": "Jonah",
+    "Tasha": "Simone",
+    "Caleb": "Jonah",
+    "Greg": "Jonah",
+    "Ren": "Jonah"
+   },
+   "knife": {
+    "Jonah": "Simone"
+   },
+   "holdTalk": 300,
+   "words": {
+    "Simone": {
+     "who": "Bea",
+     "n": 8
+    }
+   },
+   "pick": {
+    "Ren": [
+     "Wes"
+    ],
+    "Theo": [
+     "Wes"
+    ],
+    "Simone": [
+     "Bea"
+    ],
+    "Tasha": [
+     "Bea"
+    ],
+    "Caleb": [
+     "Bea"
+    ],
+    "Greg": [
+     "Bea"
+    ],
+    "Priya": [
+     "Bea"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Theo": [
+     "Ren"
+    ],
+    "Ren": [
+     "Theo"
+    ],
+    "Simone": [
+     "Ren",
+     "Theo"
+    ],
+    "Gloria": [
+     "Theo",
+     "Ren"
+    ],
+    "Jonah": [
+     "Theo"
+    ],
+    "Bea": [
+     "Theo",
+     "Ren"
+    ],
+    "Dom": [
+     "Theo",
+     "Ren"
+    ],
+    "Kelsey": [
+     "Ren",
+     "Theo"
+    ],
+    "Nadia": [
+     "Ren"
+    ],
+    "Marisol": [
+     "Ren",
+     "Theo"
+    ],
+    "Wes": [
+     "Ren",
+     "Theo"
+    ],
+    "Caleb": [
+     "Theo",
+     "Ren"
+    ],
+    "Greg": [
+     "Theo",
+     "Simone"
+    ],
+    "Tasha": [
+     "Ren"
+    ],
+    "Hollis": [
+     "Theo"
+    ],
+    "Lorna": [
+     "Theo"
+    ],
+    "Priya": [
+     "Ren"
+    ]
+   },
+   "deal": {
+    "Theo": {
+     "Dom": null,
+     "Gloria": null,
+     "Kelsey": null,
+     "Marisol": null
+    },
+    "Ren": {
+     "Nadia": null,
+     "Bea": null
+    }
+   },
+   "save": {
+    "Theo": "Ren",
+    "Ren": "Simone",
+    "Simone": "Ren",
+    "Gloria": "Theo",
+    "Ray": "Theo",
+    "Hollis": "Theo",
+    "Lorna": "Theo",
+    "Jonah": "Theo",
+    "Bea": "Ren",
+    "Dom": "Theo",
+    "Kelsey": "Theo",
+    "Wes": "Theo",
+    "Nadia": "Ren",
+    "Marisol": "Ren",
+    "Priya": "Theo",
+    "Tasha": "Simone",
+    "Caleb": "Theo",
+    "Greg": "Theo"
+   },
+   "knife": {
+    "Theo": "Wes"
+   },
+   "holdTalk": 7000,
+   "pick": {
+    "Ren": [
+     "Dom"
+    ],
+    "Tasha": [
+     "Theo"
+    ],
+    "Priya": [
+     "Theo"
+    ],
+    "Wes": [
+     "Theo"
+    ],
+    "Simone": [
+     "Jonah"
+    ],
+    "Caleb": [
+     "Gloria"
+    ],
+    "Greg": [
+     "Gloria"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Marisol": [
+     "Theo",
+     "Nadia"
+    ],
+    "Kelsey": [
+     "Nadia",
+     "Dom"
+    ],
+    "Dom": [
+     "Theo",
+     "Nadia"
+    ],
+    "Gloria": [
+     "Theo",
+     "Dom"
+    ],
+    "Jonah": [
+     "Theo",
+     "Dom"
+    ],
+    "Bea": [
+     "Theo"
+    ],
+    "Ren": [
+     "Theo",
+     "Nadia"
+    ],
+    "Theo": [
+     "Dom",
+     "Nadia"
+    ],
+    "Nadia": [
+     "Dom",
+     "Theo"
+    ],
+    "Lorna": [
+     "Theo"
+    ],
+    "Greg": [
+     "Theo"
+    ],
+    "Tasha": [
+     "Nadia"
+    ],
+    "Simone": [
+     "Nadia",
+     "Dom"
+    ],
+    "Caleb": [
+     "Theo"
+    ],
+    "Hollis": [
+     "Theo"
+    ]
+   },
+   "deal": {
+    "Theo": {
+     "Dom": "Nadia"
+    },
+    "Nadia": {
+     "Dom": null
+    }
+   },
+   "save": {
+    "Theo": "Dom",
+    "Nadia": "Dom",
+    "Jonah": "Dom",
+    "Dom": "Theo",
+    "Lorna": "Theo",
+    "Gloria": "Theo",
+    "Ray": "Theo",
+    "Hollis": "Theo",
+    "Bea": "Theo",
+    "Ren": "Theo",
+    "Kelsey": "Nadia",
+    "Marisol": "Nadia",
+    "Priya": "Nadia",
+    "Wes": "Nadia",
+    "Tasha": "Nadia",
+    "Caleb": "Nadia",
+    "Greg": "Nadia",
+    "Simone": "Nadia"
+   },
+   "knife": {
+    "Nadia": "Theo"
+   },
+   "holdTalk": 12000,
+   "words": {
+    "Theo": {
+     "who": "Jonah",
+     "n": 10
+    }
+   },
+   "pick": {
+    "Simone": [
+     "Gloria"
+    ],
+    "Priya": [
+     "Gloria"
+    ],
+    "Tasha": [
+     "Gloria"
+    ],
+    "Caleb": [
+     "Gloria"
+    ],
+    "Greg": [
+     "Gloria"
+    ],
+    "Wes": [
+     "Gloria"
+    ],
+    "Ren": [
+     "Jonah"
+    ],
+    "Theo": [
+     "Jonah"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern",
+    "Ray"
+   ],
+   "got": {
+    "Gloria": [
+     "Hollis",
+     "Jonah"
+    ],
+    "Jonah": [
+     "Gloria",
+     "Hollis"
+    ],
+    "Hollis": [
+     "Gloria",
+     "Jonah"
+    ],
+    "Bea": [
+     "Jonah",
+     "Hollis",
+     "Gloria"
+    ],
+    "Marisol": [
+     "Gloria",
+     "Hollis"
+    ],
+    "Lorna": [
+     "Gloria"
+    ],
+    "Dom": [
+     "Jonah"
+    ],
+    "Kelsey": [
+     "Hollis"
+    ],
+    "Nadia": [
+     "Hollis"
+    ],
+    "Theo": [
+     "Gloria"
+    ],
+    "Simone": [
+     "Hollis"
+    ]
+   },
+   "save": {
+    "Gloria": "Jonah",
+    "Jonah": "Hollis",
+    "Hollis": "Gloria",
+    "Bea": "Hollis",
+    "Lorna": "Gloria",
+    "Marisol": "Hollis",
+    "Dom": "Jonah",
+    "Kelsey": "Hollis",
+    "Nadia": "Hollis",
+    "Theo": "Gloria",
+    "Ren": "Hollis",
+    "Simone": "Hollis",
+    "Priya": "Hollis",
+    "Tasha": "Hollis",
+    "Wes": "Hollis",
+    "Caleb": "Hollis",
+    "Greg": "Hollis"
+   },
+   "knife": {
+    "Hollis": "hand"
+   },
+   "holdTalk": 2400,
+   "order": {
+    "Simone": [
+     "Gloria"
+    ],
+    "Priya": [
+     "Gloria"
+    ],
+    "Tasha": [
+     "Gloria"
+    ],
+    "Wes": [
+     "Gloria"
+    ],
+    "Caleb": [
+     "Gloria"
+    ],
+    "Greg": [
+     "Gloria"
+    ],
+    "Theo": [
+     "Jonah"
+    ],
+    "Ren": [
+     "Jonah"
+    ]
+   },
+   "words": {
+    "Gloria": {
+     "who": "Marisol",
+     "n": 11
+    }
+   },
+   "pick": {
+    "Gloria": [
+     "Marisol"
+    ],
+    "Theo": [
+     "Marisol"
+    ],
+    "Ren": [
+     "Jonah"
+    ],
+    "Simone": [
+     "Jonah"
+    ],
+    "Priya": [
+     "Jonah"
+    ],
+    "Tasha": [
+     "Jonah"
+    ],
+    "Caleb": [
+     "Jonah"
+    ],
+    "Greg": [
+     "Jonah"
+    ],
+    "Wes": [
+     "Jonah"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Ray": [
+     "Jonah",
+     "Bea"
+    ],
+    "Jonah": [
+     "Ray",
+     "Bea"
+    ],
+    "Bea": [
+     "Ray",
+     "Jonah"
+    ],
+    "Hollis": [
+     "Ray",
+     "Bea"
+    ],
+    "Lorna": [
+     "Ray",
+     "Bea"
+    ],
+    "Marisol": [
+     "Bea",
+     "Jonah"
+    ],
+    "Dom": [
+     "Jonah"
+    ],
+    "Kelsey": [
+     "Ray"
+    ],
+    "Nadia": [
+     "Ray"
+    ],
+    "Gloria": [
+     "Bea",
+     "Ray",
+     "Jonah"
+    ],
+    "Simone": [
+     "Ray"
+    ],
+    "Theo": [
+     "Ray"
+    ],
+    "Ren": [
+     "Bea"
+    ]
+   },
+   "deal": {
+    "Ray": {
+     "Jonah": null,
+     "Bea": null
+    }
+   },
+   "save": {
+    "Ray": "Jonah",
+    "Jonah": "Ray",
+    "Bea": "Ray",
+    "Hollis": "Bea",
+    "Lorna": "Ray",
+    "Marisol": "Jonah",
+    "Dom": "Jonah",
+    "Kelsey": "Ray",
+    "Nadia": "Ray",
+    "Gloria": "Bea",
+    "Theo": "Ray",
+    "Ren": "Bea",
+    "Simone": "Ray",
+    "Priya": "Ray",
+    "Tasha": "Ray",
+    "Greg": "Ray",
+    "Wes": "Ray",
+    "Caleb": "Ray"
+   },
+   "knife": {
+    "Ray": "hand"
+   },
+   "holdTalk": 7500,
+   "order": {
+    "Simone": [
+     "Jonah"
+    ],
+    "Priya": [
+     "Jonah"
+    ],
+    "Tasha": [
+     "Jonah"
+    ],
+    "Wes": [
+     "Jonah"
+    ],
+    "Caleb": [
+     "Jonah"
+    ],
+    "Greg": [
+     "Jonah"
+    ],
+    "Theo": [
+     "Jonah"
+    ],
+    "Ren": [
+     "Jonah"
+    ],
+    "Gloria": [
+     "Ray"
+    ]
+   },
+   "words": {
+    "Jonah": {
+     "who": "Ray",
+     "n": 12
+    }
+   },
+   "pick": {
+    "Simone": [
+     "Bea"
+    ],
+    "Priya": [
+     "Bea"
+    ],
+    "Greg": [
+     "Bea"
+    ],
+    "Wes": [
+     "Bea"
+    ],
+    "Jonah": [
+     "Bea"
+    ],
+    "Tasha": [
+     "Marisol"
+    ],
+    "Caleb": [
+     "Marisol"
+    ],
+    "Gloria": [
+     "Marisol"
+    ],
+    "Theo": [
+     "Nadia"
+    ],
+    "Ren": [
+     "Dom"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Dom": [
+     "Bea",
+     "Lorna"
+    ],
+    "Bea": [
+     "Dom",
+     "Lorna"
+    ],
+    "Lorna": [
+     "Bea"
+    ],
+    "Ray": [
+     "Bea",
+     "Lorna"
+    ],
+    "Hollis": [
+     "Bea",
+     "Lorna"
+    ],
+    "Kelsey": [
+     "Dom"
+    ],
+    "Nadia": [
+     "Dom"
+    ],
+    "Marisol": [
+     "Dom",
+     "Bea"
+    ],
+    "Theo": [
+     "Dom",
+     "Bea"
+    ],
+    "Jonah": [
+     "Dom"
+    ],
+    "Gloria": [
+     "Bea",
+     "Lorna"
+    ],
+    "Ren": [
+     "Bea"
+    ],
+    "Simone": [
+     "Dom"
+    ],
+    "Tasha": [
+     "Dom"
+    ]
+   },
+   "save": {
+    "Dom": "Bea",
+    "Bea": "Lorna",
+    "Lorna": "Dom",
+    "Ray": "Bea",
+    "Hollis": "Bea",
+    "Kelsey": "Dom",
+    "Nadia": "Dom",
+    "Marisol": "Dom",
+    "Theo": "Dom",
+    "Jonah": "Dom",
+    "Ren": "Bea",
+    "Gloria": "Bea",
+    "Simone": "Dom",
+    "Priya": "Dom",
+    "Tasha": "Dom",
+    "Wes": "Dom",
+    "Caleb": "Dom",
+    "Greg": "Dom"
+   },
+   "knife": {
+    "Dom": "Lorna"
+   },
+   "holdTalk": 4800,
+   "words": {
+    "Lorna": {
+     "who": "Kelsey",
+     "n": 10
+    }
+   },
+   "pick": {
+    "Gloria": [
+     "Marisol"
+    ],
+    "Simone": [
+     "Marisol"
+    ],
+    "Priya": [
+     "Marisol"
+    ],
+    "Greg": [
+     "Marisol"
+    ],
+    "Lorna": [
+     "Kelsey"
+    ],
+    "Caleb": [
+     "Kelsey"
+    ],
+    "Theo": [
+     "Nadia"
+    ],
+    "Jonah": [
+     "Nadia"
+    ],
+    "Tasha": [
+     "Hollis"
+    ],
+    "Wes": [
+     "Hollis"
+    ],
+    "Ren": [
+     "Dom"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "got": {
+    "Bea": [
+     "Marisol",
+     "Kelsey",
+     "Nadia"
+    ],
+    "Hollis": [
+     "Marisol"
+    ],
+    "Dom": [
+     "Nadia",
+     "Marisol"
+    ],
+    "Kelsey": [
+     "Nadia",
+     "Marisol"
+    ],
+    "Marisol": [
+     "Kelsey",
+     "Nadia"
+    ],
+    "Nadia": [
+     "Kelsey"
+    ],
+    "Ray": [
+     "Kelsey"
+    ],
+    "Caleb": [
+     "Kelsey"
+    ],
+    "Tasha": [
+     "Kelsey"
+    ],
+    "Ren": [
+     "Marisol",
+     "Nadia"
+    ],
+    "Theo": [
+     "Kelsey"
+    ],
+    "Simone": [
+     "Nadia"
+    ],
+    "Gloria": [
+     "Kelsey"
+    ]
+   },
+   "deal": {
+    "Kelsey": {
+     "Nadia": null
+    }
+   },
+   "save": {
+    "Dom": "Nadia",
+    "Ray": "Kelsey",
+    "Bea": "Kelsey",
+    "Hollis": "Marisol",
+    "Kelsey": "Nadia",
+    "Nadia": "Kelsey",
+    "Marisol": "Kelsey",
+    "Theo": "Kelsey",
+    "Ren": "Marisol",
+    "Priya": "Kelsey",
+    "Wes": "Kelsey",
+    "Tasha": "Kelsey",
+    "Caleb": "Kelsey",
+    "Greg": "Nadia",
+    "Simone": "Nadia",
+    "Gloria": "Kelsey",
+    "Jonah": "Kelsey",
+    "Lorna": "Nadia"
+   },
+   "knife": {
+    "Kelsey": "Marisol"
+   },
+   "holdTalk": 8400,
+   "words": {
+    "Marisol": {
+     "who": "Bea",
+     "n": 14
+    }
+   },
+   "pick": {
+    "Marisol": [
+     "Bea"
+    ],
+    "Simone": [
+     "Bea"
+    ],
+    "Priya": [
+     "Bea"
+    ],
+    "Greg": [
+     "Bea"
+    ],
+    "Caleb": [
+     "Bea"
+    ],
+    "Jonah": [
+     "Bea"
+    ],
+    "Theo": [
+     "Nadia"
+    ],
+    "Gloria": [
+     "Nadia"
+    ],
+    "Lorna": [
+     "Kelsey"
+    ],
+    "Ren": [
+     "Dom"
+    ],
+    "Tasha": [
+     "Dom"
+    ],
+    "Wes": [
+     "Hollis"
+    ]
+   }
+  },
+  {
+   "here": [
+    "Theo",
+    "Ren",
+    "Dom",
+    "Priya",
+    "Wes",
+    "Kelsey",
+    "Tasha",
+    "Caleb",
+    "Jonah",
+    "Gloria",
+    "Ray",
+    "Bea",
+    "Hollis",
+    "Marisol",
+    "Greg",
+    "Simone",
+    "Fern"
+   ],
+   "asleep": [
+    "Ty",
+    "Fern"
+   ],
+   "talk": 420,
+   "got": {
+    "Dom": [
+     "Bea",
+     "Hollis"
+    ],
+    "Bea": [
+     "Dom",
+     "Hollis"
+    ],
+    "Hollis": [
+     "Bea"
+    ],
+    "Kelsey": [
+     "Dom"
+    ],
+    "Nadia": [
+     "Dom",
+     "Bea"
+    ],
+    "Ray": [
+     "Bea",
+     "Hollis"
+    ],
+    "Gloria": [
+     "Bea",
+     "Hollis"
+    ],
+    "Theo": [
+     "Dom",
+     "Bea",
+     "Hollis"
+    ],
+    "Jonah": [
+     "Bea",
+     "Dom"
+    ],
+    "Simone": [
+     "Dom"
+    ],
+    "Ren": [
+     "Bea"
+    ],
+    "Lorna": [
+     "Bea"
+    ],
+    "Marisol": [
+     "Bea",
+     "Dom"
+    ]
+   },
+   "save": {
+    "Dom": "Hollis",
+    "Hollis": "Bea",
+    "Bea": "Hollis",
+    "Kelsey": "Dom",
+    "Nadia": "Dom",
+    "Ray": "Bea",
+    "Theo": "Dom",
+    "Ren": "Bea",
+    "Tasha": "Dom",
+    "Simone": "Dom",
+    "Priya": "Dom",
+    "Greg": "Dom",
+    "Caleb": "Dom",
+    "Wes": "Dom",
+    "Marisol": "Dom",
+    "Jonah": "Dom",
+    "Gloria": "Bea",
+    "Lorna": "Bea"
+   },
+   "knife": {
+    "Dom": "Bea"
+   },
+   "holdTalk": 85,
+   "words": {
+    "Bea": {
+     "who": "Nadia",
+     "n": 15
+    }
+   },
+   "pick": {
+    "Bea": [
+     "Nadia"
+    ],
+    "Theo": [
+     "Nadia"
+    ],
+    "Jonah": [
+     "Nadia"
+    ],
+    "Caleb": [
+     "Nadia"
+    ],
+    "Tasha": [
+     "Nadia"
+    ],
+    "Wes": [
+     "Nadia"
+    ],
+    "Gloria": [
+     "Dom"
+    ],
+    "Simone": [
+     "Dom"
+    ],
+    "Priya": [
+     "Dom"
+    ],
+    "Ren": [
+     "Dom"
+    ],
+    "Greg": [
+     "Dom"
+    ],
+    "Marisol": [
+     "Kelsey"
+    ],
+    "Lorna": [
+     "Kelsey"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty"
+   ],
+   "talk": 170,
+   "got": {
+    "Dom": [
+     "Nadia",
+     "Kelsey"
+    ],
+    "Hollis": [
+     "Ray"
+    ],
+    "Kelsey": [
+     "Nadia"
+    ],
+    "Nadia": [
+     "Kelsey",
+     "Ray"
+    ],
+    "Ray": [
+     "Kelsey"
+    ],
+    "Theo": [
+     "Ray"
+    ],
+    "Gloria": [
+     "Ray"
+    ],
+    "Ren": [
+     "Nadia"
+    ],
+    "Fern": [
+     "Nadia",
+     "Kelsey",
+     "Ray"
+    ],
+    "Tasha": [
+     "Kelsey"
+    ],
+    "Bea": [
+     "Ray"
+    ],
+    "Simone": [
+     "Nadia",
+     "Kelsey"
+    ]
+   },
+   "save": {
+    "Dom": "Nadia",
+    "Hollis": "Ray",
+    "Kelsey": "Nadia",
+    "Nadia": "Kelsey",
+    "Ray": "Kelsey",
+    "Theo": "Ray",
+    "Gloria": "Ray",
+    "Bea": "Ray",
+    "Jonah": "Ray",
+    "Lorna": "Ray",
+    "Marisol": "Ray",
+    "Ren": "Nadia",
+    "Simone": "Nadia",
+    "Greg": "Nadia",
+    "Fern": "Nadia",
+    "Priya": "Kelsey",
+    "Wes": "Kelsey",
+    "Tasha": "Kelsey",
+    "Caleb": "Kelsey"
+   },
+   "knife": {
+    "Ray": "Nadia"
+   },
+   "holdTalk": 40,
+   "pick": {
+    "Simone": [
+     "Dom"
+    ],
+    "Ren": [
+     "Dom"
+    ],
+    "Priya": [
+     "Dom"
+    ],
+    "Bea": [
+     "Dom"
+    ],
+    "Lorna": [
+     "Dom"
+    ],
+    "Caleb": [
+     "Dom"
+    ],
+    "Greg": [
+     "Dom"
+    ],
+    "Theo": [
+     "Kelsey"
+    ],
+    "Gloria": [
+     "Kelsey"
+    ],
+    "Jonah": [
+     "Kelsey"
+    ],
+    "Marisol": [
+     "Kelsey"
+    ],
+    "Nadia": [
+     "Ray"
+    ],
+    "Tasha": [
+     "Ray"
+    ],
+    "Wes": [
+     "Ray"
+    ],
+    "Fern": [
+     "Hollis"
+    ]
+   }
+  },
+  {
+   "asleep": [
+    "Ty"
+   ],
+   "talk": 120,
+   "got": {
+    "Dom": [
+     "Ray",
+     "Kelsey"
+    ],
+    "Kelsey": [
+     "Ray"
+    ],
+    "Ray": [
+     "Kelsey",
+     "Dom"
+    ],
+    "Hollis": [
+     "Ray"
+    ],
+    "Theo": [
+     "Ray",
+     "Dom"
+    ],
+    "Gloria": [
+     "Ray"
+    ],
+    "Bea": [
+     "Ray",
+     "Dom"
+    ],
+    "Jonah": [
+     "Dom"
+    ],
+    "Simone": [
+     "Kelsey"
+    ],
+    "Tasha": [
+     "Kelsey"
+    ],
+    "Fern": [
+     "Kelsey"
+    ]
+   },
+   "save": {
+    "Dom": "Ray",
+    "Kelsey": "Ray",
+    "Hollis": "Ray",
+    "Ray": "Kelsey",
+    "Theo": "Dom",
+    "Jonah": "Dom",
+    "Greg": "Dom",
+    "Gloria": "Ray",
+    "Bea": "Ray",
+    "Lorna": "Ray",
+    "Ren": "Ray",
+    "Marisol": "Kelsey",
+    "Simone": "Kelsey",
+    "Priya": "Kelsey",
+    "Tasha": "Kelsey",
+    "Wes": "Kelsey",
+    "Caleb": "Kelsey",
+    "Nadia": "Kelsey",
+    "Fern": "Kelsey"
+   },
+   "knife": {
+    "Kelsey": "Dom"
+   },
+   "holdTalk": 70,
+   "words": {
+    "Dom": {
+     "who": "Theo",
+     "n": 17
+    }
+   }
+  },
+  {
+   "asleep": [
+    "Ty"
+   ],
+   "talk": 95,
+   "got": {
+    "Kelsey": [
+     "Hollis"
+    ],
+    "Ray": [
+     "Hollis"
+    ],
+    "Hollis": [
+     "Ray",
+     "Kelsey"
+    ],
+    "Theo": [
+     "Ray"
+    ],
+    "Gloria": [
+     "Ray"
+    ],
+    "Bea": [
+     "Hollis",
+     "Ray"
+    ],
+    "Dom": [
+     "Hollis"
+    ],
+    "Tasha": [
+     "Kelsey"
+    ],
+    "Fern": [
+     "Hollis"
+    ],
+    "Nadia": [
+     "Hollis"
+    ]
+   },
+   "save": {
+    "Kelsey": "Hollis",
+    "Ray": "Hollis",
+    "Hollis": "Ray",
+    "Dom": "Hollis",
+    "Bea": "Hollis",
+    "Lorna": "Hollis",
+    "Nadia": "Hollis",
+    "Marisol": "Hollis",
+    "Fern": "Hollis",
+    "Theo": "Ray",
+    "Gloria": "Ray",
+    "Jonah": "Ray",
+    "Wes": "Ray",
+    "Ren": "Kelsey",
+    "Simone": "Kelsey",
+    "Priya": "Kelsey",
+    "Tasha": "Kelsey",
+    "Caleb": "Kelsey",
+    "Greg": "Kelsey"
+   },
+   "knife": {
+    "Hollis": "Kelsey"
+   },
+   "holdTalk": 60,
+   "words": {
+    "Kelsey": {
+     "who": "Caleb",
+     "n": 18
+    }
+   }
+  },
+  {
+   "tap": {
+    "Hollis": "leave",
+    "Ray": "leave"
+   },
+   "floorTalk": 110
+  }
+ ]
+}

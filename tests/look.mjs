@@ -32,7 +32,8 @@ function until(n, when, opt = {}) {
 }
 const r = (room) => G.now3(room), not = (room, l, f = () => true) => room.seats.find((s) => !l.includes(s.id) && f(s))?.id
 const at = (stage, f = () => true) => (room, t) => room.stage === stage && f(r(room), room, t)
-const all = ['count', 'floor', 'wrong']
+const all = ['count', 'floor', 'wrong', 'deal', 'tcut']
+const S = (x) => x.kind === 'sides', on = (room, s) => G.sitting(room, s)
 // for the favor pictures: hand somebody a particular favor, and find somebody alive who isn't in the middle of it
 const give = (t, id, k) => { G.seatOf(t.room, id).favor = { k, used: null, lost: false } }
 const other = (t, but = []) => t.room.seats.find((s) => s.alive && s.id !== t.who && !but.includes(s.id)).id
@@ -96,9 +97,9 @@ const scenes = {
   'the dead win': () => until(7, (room) => room.stage === 'over' && room.result.how === 'dead' && room.result.who[0]),
   'two people': () => wait(until(2, at('floor', (x) => x.n === 3 && !x.tie.taps[x.up[0]] && x.up[0])), 20 * SEC),
   'days, reading it yourself': () => ({ ...until(12, at('save', (x, room) => not(room, x.up)), { apart: true }), rules: false }),
-  'days, up': () => until(12, at('save', (x) => x.n === 3 && x.up[0]), { apart: true }),
+  'days, up': () => until(12, at('save', (x) => x.n === 4 && x.kind === 'cut' && x.up[0]), { apart: true }),
   'days, while you were gone': () => { const t = until(12, at('knife', (x, room) => x.n === 3 && not(room, x.up, (s) => s.alive)), { apart: true }); return { ...t, eyes: { game: 1, at: Date.now() - 9 * HOUR, i: t.room.feed.findIndex((e) => e.n === 2 && e.k === 'words') } } },
-  'days, might be cut': () => until(12, at('knife', (x) => x.n === 3 && x.up.find((y) => y !== x.knife)), { apart: true }),
+  'days, might be cut': () => until(12, at('knife', (x) => x.n === 4 && x.kind === 'cut' && x.up.find((y) => y !== x.knife)), { apart: true }),
   'days, after': () => wait(until(12, at('after', (x, room) => x.words?.broke?.length && not(room, [x.cut, x.words.who], (s) => s.alive)), { apart: true }), 5 * SEC),
   'twenty in one place, up': () => until(20, at('save', (x) => x.n === 2 && x.up[0])),
   'everybody, one somewhere else': () => ({ ...until(7, at('save', (x, room) => x.n === 3 && not(room, [...x.up, 's4'], (s) => s.alive)), { far: [3] }), tap: ['.tools .chip:not(.fav)'] }),
@@ -125,6 +126,42 @@ const scenes = {
   'by flashlight': () => { const t = until(7, at('save', (x, room) => x.n === 3 && not(room, x.up, (s) => s.alive))), d = other(t); give(t, d, 'light'); t.act(d, { t: 'favor', to: t.who }); return { ...t, tap: ['.ask .btn', '.sheet .menu .btn:last-child'] } },
   'a second magnet lands': () => { const t = until(7, at('save', (x, room) => x.n === 2 && not(room, x.up, (s) => s.alive))), d = other(t), up = r(t.room).up; give(t, d, 'magnet'); t.act(d, { t: 'favor', to: t.who }); for (const id of G.living(t.room)) { try { t.act(id, { t: 'save', who: up.find((y) => y !== id) }) } catch {} } t.due(); return { ...t, no: ['count'], ms: 5200 } },
   'the end, with favors nobody did': () => until(7, (room) => room.stage === 'over' && room.result.how === 'one' && G.awards(room).grave.length && room.result.who[0]),
+  // ---- sides: eleven people in a living room
+  'lobby, eleven': () => until(11, null, { lobby: 1 }),
+  'sides: nine lines to tell everybody': () => until(11, at('read', (_, room) => room.reader), { heard: false }),
+  'sides: the raccoon picked sides': () => ({ ...until(11, at('save', (x) => S(x) && x.n === 1)), no: ['deal'] }),
+  'sides: save a side': () => until(11, at('save', (x) => S(x) && x.n === 1)),
+  'sides: saved a side': () => until(11, at('save', (x, room) => S(x) && x.n === 3 && room.seats.find((s) => s.alive && x.saves[s.id])?.id)),
+  'sides: dead, save a side': () => until(11, at('save', (x, room) => S(x) && x.n === 5 && room.seats.find((s) => !s.alive)?.id)),
+  'sides: counting': () => ({ ...until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife)[0])), no: ['count'], ms: 4800 }),
+  'sides: your side’s got the Knife, and they’re begging': () => wait(until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife)[0])), 12 * SEC),
+  'sides: your side’s got the Knife, and you’ve tapped': () => { const t = wait(until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife).length > 3 && on(room, x.knife)[0])), 40 * SEC); t.act(t.who, { t: 'cut', who: G.options(t.room)[0] }); return t },
+  'sides: they might cut your side': () => wait(until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, G.options(room)[0])[0])), 9 * SEC),
+  'sides: your side’s in an oven mitt': () => { const t = wait(until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, G.options(room)[0])[0])), 9 * SEC), d = on(t.room, r(t.room).knife)[0]; give(t, d, 'mitt'); t.act(d, { t: 'favor', to: G.seatOf(t.room, t.who).side }); return t },
+  'sides: watching, dead': () => wait(until(11, at('knife', (x, room) => S(x) && x.n === 5 && G.isSide(x.knife) && room.seats.find((s) => !s.alive)?.id)), 9 * SEC),
+  'sides: your favor’s an oven mitt, and it goes on a side': () => { const t = wait(until(11, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife)[0])), 9 * SEC); give(t, t.who, 'mitt'); return { ...t, tap: ['.tools .chip.fav'] } },
+  'sides: they cut your side': () => ({ ...until(11, at('save', (x, room) => x.side && x.n === 2 && room.rounds[0].how === 'knife' && x.up[0])), no: ['tcut'] }),
+  'sides: they cut somebody else’s side': () => ({ ...until(11, at('save', (x, room) => x.side && x.n === 2 && room.rounds[0].how === 'knife' && room.seats.find((s) => s.alive && s.side !== x.side)?.id)), no: ['tcut'] }),
+  'sides: your side has to cut one of its own, and you’re up': () => until(11, at('save', (x) => x.side && x.n === 2 && x.up[0])),
+  'sides: your side has to cut one of its own, and you’re not up': () => until(11, at('save', (x, room) => x.side && x.n === 2 && on(room, x.side).find((id) => !x.up.includes(id)))),
+  'sides: somebody else’s side has to cut one of its own': () => until(11, at('save', (x, room) => x.side && x.n === 2 && room.seats.find((s) => s.alive && s.side !== x.side)?.id)),
+  'sides: dead, and it’s somebody’s side': () => until(11, at('save', (x, room) => x.side && x.n === 4 && room.seats.find((s) => !s.alive)?.id)),
+  'sides: on the floor, and it’s yours': () => wait(until(11, at('floor', (x, room) => S(x) && x.tie.who.length === 2 && on(room, x.tie.who[0]).find((id) => !x.tie.taps[id]))), 25 * SEC),
+  'sides: on the floor, and you’ve tapped': () => { const t = wait(until(11, at('floor', (x, room) => S(x) && x.tie.who.length === 2 && on(room, x.tie.who[0]).length > 2 && !Object.keys(x.tie.taps).length && on(room, x.tie.who[0])[0])), 25 * SEC); t.act(t.who, { t: 'tap', v: 'leave' }); return t },
+  'sides: on the floor, and you’re the third': () => wait(until(11, at('floor', (x, room) => S(x) && x.tie.third && on(room, x.tie.third)[0])), 9 * SEC),
+  'sides: three sides on the floor': () => wait(until(12, at('floor', (x, room) => S(x) && x.tie.who.length === 3 && on(room, x.tie.who[0]).find((id) => !x.tie.taps[id]))), 25 * SEC),
+  'sides: hands up': () => ({ ...until(11, at('knife', (x, room) => S(x) && x.tie?.how === 'one' && on(room, x.tie.third)[0])), no: ['floor'], ms: 2400 }),
+  'sides: which side, boss': () => until(11, at('raccoon', (x, room) => S(x) && room.seats.find((s) => !s.alive)?.id)),
+  'sides: the raccoon’s got it, and it could be your side': () => until(11, at('raccoon', (x, room) => S(x) && room.seats.find((s) => s.alive)?.id)),
+  'sides: after, and it’s three sides again': () => wait(until(11, at('after', (x, room) => x.side && x.n === 2 && x.words && room.seats.find((s) => s.alive)?.id)), 5 * SEC),
+  'sides: dead, pick somebody': () => wait(until(11, at('after', (x) => x.side && x.n === 2 && x.words && x.cut)), 5 * SEC),
+  'sides: the raccoon made somebody switch': () => until(11, at('save', (x, room) => S(x) && room.feed.some((e) => e.k === 'moved' && e.n === x.n - 1) && room.seats.find((s) => s.alive && s.id !== room.feed.find((e) => e.k === 'moved' && e.n === x.n - 1).who)?.id)),
+  'sides: eight left, no more sides': () => until(11, at('save', (x, room) => !x.side && x.kind === 'cut' && room.feed.some((e) => e.k === 'push' && e.n === x.n - 1) && not(room, x.up, (s) => s.alive))),
+  'sides: everybody': () => ({ ...until(11, at('save', (x) => S(x) && x.n === 3)), tap: ['.tools .chip:not(.fav):not(.mycloth)'] }),
+  'sides: somebody on another side': () => { const t = until(11, at('save', (x) => S(x) && x.n === 3)); return { ...t, tap: ['.tools .chip:not(.fav):not(.mycloth)', `.people li:nth-of-type(${G.seatOf(t.room, t.who).side === 'T0' ? 9 : 5}) button`] } },
+  'sides: what everybody did': () => ({ ...wait(until(11, at('knife', (x, room) => S(x) && x.n === 5 && G.isSide(x.knife) && room.seats.find((s) => !s.alive)?.id)), 9 * SEC), tap: ['.foot .btn'] }),
+  'sides: over days, save a side by nine': () => until(12, at('save', (x) => S(x) && x.n === 3), { apart: true }),
+  'sides: over days, your side’s got till noon': () => until(12, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife)[0]), { apart: true }),
   'menu': () => ({ ...until(7, at('save', (x, room) => not(room, x.up))), tap: ['.tools .chip:last-child'] }),
   'how it works': () => ({ ...until(7, at('save', (x, room) => not(room, x.up))), tap: ['.tools .chip:last-child', '.menu > .btn:nth-of-type(2)'] }),
 }
@@ -137,7 +174,8 @@ for (const [title, make] of Object.entries(scenes)) {
   i++; if (only && !new RegExp(only).test(title)) continue
   let t; try { t = make() } catch (e) { report.push(`${title}: ${e.message}`); continue }
   const who = t.who || t.ids[0], view = G.view(t.room, who, t.ctx), seen = { eyes: t.eyes }, before = bad.length
-  for (const x of t.room.rounds) for (const k of all) if (!(t.no || []).includes(k) || x.n !== t.room.rounds.length) seen[`${t.room.game}:${x.n}:${k}`] = 1
+  // what a scene wants played is left unseen. A side getting cut belongs to the round before the one it's now inside of.
+  for (const x of t.room.rounds) for (const k of all) if (!(t.no || []).includes(k) || x.n !== t.room.rounds.length - (k === 'tcut' ? 1 : 0)) seen[`${t.room.game}:${x.n}:${k}`] = 1
   if (t.rules === false) { await page.reload(); await page.waitForFunction(() => window.show) }
   await page.evaluate((s) => window.show(s), JSON.parse(JSON.stringify({ view, mail: G.mailFor(t.room, who), over: t.over, seen, rules: t.rules })))
   await page.waitForTimeout(t.ms || 900)

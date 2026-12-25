@@ -13,12 +13,15 @@ const FAST = { 2: 4, 3: 2, 4: 2.5, 5: 3, 6: 3.5, 7: 4, 8: 5, 9: 6, 10: 7, 11: 8,
 
 // In one place, thirteen or more still in: the game runs behind the rest of the day,
 // and the count is at a set time on the clock.
-const SLOW = { 13: 20, 14: 25, 15: 35, 16: 45, 17: 60, 18: 75, 19: 90, 20: 105 }
+const SLOW = { 13: 20, 14: 25, 15: 35, 16: 45, 17: 60, 18: 75, 19: 90, 20: 105, 21: 115, 22: 125, 23: 135, 24: 150 }
 
 // Every stage of a round, in milliseconds. pace is 'fast', 'finale' or 'slow'.
-export function spans(pace, living) {
+// living is how many people it's up to: everybody, or one side. inside means a side that's been cut is sorting it out.
+export function spans(pace, living, inside) {
+  // Thirteen or more of you are all over the house, but one side can get itself into one room for ten minutes.
+  if (pace === 'slow' && inside) return { save: 10 * MIN, floor: 3 * MIN, knife: 5 * MIN, raccoon: 5 * MIN, after: 3 * MIN, afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
   if (pace === 'slow') {
-    const s = SLOW[Math.min(20, Math.max(13, living))] * MIN
+    const s = SLOW[Math.min(24, Math.max(13, living))] * MIN
     return { save: s, floor: Math.min(15 * MIN, s / 5), knife: Math.min(30 * MIN, s / 3), raccoon: Math.min(15 * MIN, s / 5), after: Math.min(10 * MIN, s / 6), afterWords: 2 * MIN, slowDead: 2 * MIN, beg: 2 * MIN, lock: 20 * SEC, last: 5 * MIN, lastLock: 45 * SEC, fixed: true }
   }
   const k = pace === 'finale' ? 1.5 : 1 // typing is slower than talking
@@ -54,7 +57,19 @@ export const daysOn = (tz, ms, n) => { const p = clockIn(tz, ms); return momentI
 
 // Today's times, once three names are out. The count's at lunch, because that's when people look at their phones.
 // The floor waits till 5, because half of everybody is at work, asleep after a night shift, or driving a truck.
-export function dayTimes(tz, now, first, finale) {
+// With sides there are two counts a day. Three sides are up at 8 at night, that count's at 9 in the morning, and the side
+// with the Knife has till noon. Then the side that got cut has the afternoon: its count's at 5, its Knife by 7.
+export function dayTimes(tz, now, first, finale, part) {
+  if (part === 'outer') {
+    const count = nextAt(tz, now + (first ? 9 : 6) * HOUR, 9)
+    return { count, floor: count + 1.5 * HOUR, knife: count + 3 * HOUR, late: count + 3.5 * HOUR, raccoon: count + 4 * HOUR, names: count + 4 * HOUR }
+  }
+  if (part === 'inner') {
+    let names = nextAt(tz, now + 3 * HOUR, 20)
+    if (finale && names > finale - 6 * HOUR) names = Math.max(finale, now + 3 * HOUR)
+    const count = Math.max(now + (names - now) / 2, names - 3 * HOUR), w = names - count
+    return { count, floor: count + w / 3, knife: count + w * 2 / 3, late: count + w * 0.75, raccoon: count + w * 0.9, names }
+  }
   let count = nextAt(tz, now + (first ? 13 : 6) * HOUR, 12)
   let names = nextAt(tz, count, 20)
   if (finale && names > finale - 6 * HOUR) names = finale
@@ -63,12 +78,13 @@ export function dayTimes(tz, now, first, finale) {
   return { count, floor: count + w * 0.625, knife: count + w * 0.75, late: count + w * 0.8125, raccoon: count + w * 0.9375, names }
 }
 
-// How many daily rounds until eight are left: one for each person over eight, and one more
-// from fourteen people up, because that's when somebody comes back from the dead on the way.
+// How many days until eight are left: one for each person over eight. Nobody comes back from the dead until the sides
+// are pushed together, and that's the last night.
 export const LIVE = 8
-export const dailyRounds = (n) => Math.max(0, n - LIVE) + (n >= 14 ? 1 : 0)
+export const dailyRounds = (n) => Math.max(0, n - LIVE)
 export function suggestFinale(tz, now, n) {
-  const first = dayTimes(tz, now, true, null).names
+  // the first night: three sides' count in the morning, a side's Knife by noon, somebody cut by 8
+  const first = n > LIVE ? dayTimes(tz, dayTimes(tz, now, true, null, 'outer').knife, false, null, 'inner').names : dayTimes(tz, now, true, null).names
   return daysOn(tz, first, Math.max(0, dailyRounds(n) - 1))
 }
 
@@ -89,6 +105,7 @@ export function dayTime(ms, now, tz, lang = 'en-US') {
 
 // What to tell people before they start. Minutes in one place, counted from the times above. Longer if one of you has to type.
 export function aboutHowLong(n, typing) {
-  const known = { 2: 5, 3: 10, 4: 15, 5: 20, 6: 30, 7: 40, 8: 50, 9: 60, 10: 75, 11: 90, 12: 105, 13: 135, 14: 165, 15: 210, 16: 270, 17: 345, 18: 435, 19: 555, 20: 690 }
-  return Math.round(known[Math.min(20, Math.max(2, n))] * (typing ? 1.3 : 1) / 5) * 5
+  // nine and up is sides: two counts for every cut, and the second one's quick
+  const known = { 2: 5, 3: 10, 4: 15, 5: 20, 6: 30, 7: 40, 8: 50, 9: 60, 10: 70, 11: 85, 12: 105, 13: 140, 14: 180, 15: 235, 16: 305, 17: 390, 18: 490, 19: 620, 20: 765, 21: 905, 22: 1055, 23: 1215, 24: 1390 }
+  return Math.round(known[Math.min(24, Math.max(2, n))] * (typing ? 1.3 : 1) / 5) * 5
 }

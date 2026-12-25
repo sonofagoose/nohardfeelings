@@ -1,32 +1,38 @@
 // What your phone says while it's in your pocket: what just happened, and what to do about it.
 // It's going to be on a lock screen, so if you're in the room with everybody it never says what somebody wrote.
 import * as W from './words.js'
-import { seatOf, now3, options, paceOf, isFar } from './rules.js'
+import { seatOf, now3, options, paceOf, isFar, isSide, folks } from './rules.js'
 import { dayTime, clockIn, nextAt, SEC, MIN, HOUR, DAY } from './clock.js'
 
-const TURN = ['names', 'wrong', 'hurry', 'tie', 'last', 'knife', 'risk', 'raccoon'] // things you can still do something about in the morning
+const TURN = ['names', 'wrong', 'hurry', 'tie', 'last', 'knife', 'risk', 'raccoon', 'tcut'] // things you can still do something about in the morning
 
 export function tapFor(room, id, e, now) {
   const me = seatOf(room, id), r = now3(room), p = paceOf(room, now), long = p === 'days' || p === 'slow', far = me && (p === 'days' || isFar(room, me))
   if (!me || me.left) return null
   // right there in the room, playing fast: only when it's about you. Gone quiet for days: only the big things.
-  if (!long && !far && !e.tonight && !['tie', 'last', 'knife', 'risk', 'raccoon'].includes(e.k)) return null
+  if (!long && !far && !e.tonight && !['tie', 'last', 'knife', 'risk', 'raccoon', 'moved'].includes(e.k) && !(e.k === 'tcut' && me.alive && e.who === me.side)) return null
   if (me.missed >= 4 && !['mail', 'claim', 'soon', 'sooner', 'last', 'over'].includes(e.k)) return null
-  const name = (x) => seatOf(room, x)?.name || 'Somebody', N = (x, cap) => (x === id ? (cap ? 'You' : 'you') : name(x)), others = (l) => l.filter((x) => x !== id).map(name), at = (t) => dayTime(t, now, me.tz)
-  const when = long && room.due ? at(room.due) : null
+  // a side's name is its name. Mine is whatever's me, or the side I'm sitting at.
+  const name = (x) => W.SIDE[x] || seatOf(room, x)?.name || 'Somebody', N = (x, cap) => (x === id ? (cap ? 'You' : 'you') : name(x)), mine = (x) => x === id || (me.alive && x === me.side), others = (l) => l.filter((x) => !mine(x)).map(name), at = (t) => dayTime(t, now, me.tz)
+  const when = long && room.due ? at(room.due) : null, T = !!r && (r.kind === 'sides')
+  // by the time a tap goes out, the round can have moved on. Then there's nothing left to say about it.
+  if (['tie', 'last'].includes(e.k) && !r?.tie) return null
+  if (['knife', 'risk'].includes(e.k) && (!r?.knife || r.knife === 'raccoon')) return null
   const say = {
-    names: () => (e.tonight ? W.push.tonight(r.up.includes(id)) : W.push.names(r.up.includes(id), others(r.up), when)),
+    names: () => (e.tonight ? W.push.tonight(r.up.includes(id)) : T ? W.push.sides(others(r.up), when) : W.push.names(r.up.includes(id), others(r.up), when)),
+    tcut: () => { const o = room.rounds[r.outer - 1]; return o ? W.push.tcut(o.how === 'knife' ? W.sides.cut.knife(name(o.by), name(o.cut)) : o.how === 'floor' ? W.sides.cut.floor(name(o.cut), false) : W.sides.cut.raccoon(name(o.cut), o.chance), mine(o.cut)) : null },
+    moved: () => W.push.moved(name(e.to)),
     wrong: () => W.push.wrong(r.up.includes(id), others(r.up)),
     hurry: () => (e.at === 'floor' ? W.push.hurryFloor(others(r.tie.who), when) : e.at === 'knife' ? W.push.hurryKnife(options(room).map(name), when) : W.push.hurry(when)),
-    tie: () => (r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.third(r.tie.who.map(name))),
+    tie: () => (T ? (r.tie.who.some(mine) ? W.push.tieT(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.thirdT(r.tie.who.map(name))) : r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.third(r.tie.who.map(name))),
     favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? (r.aside.with === e.by ? N(e.by, true) : N(r.aside.with)) : null), W.favor.then(e.f, N(e.to))),
     shine: () => W.push.shine(W.favor.light.saw(name(e.who), e.round)),
     last: () => W.push.last(r.tie.who.map(name), r.tie.who.includes(id) && others(r.tie.who)[0]),
     back: () => W.push.back(name(e.who), e.who === id),
-    knife: () => (r.kind === 'back' ? W.push.back(me.name, true) : W.push.knife(options(room).map(name), when, !!r.tie)),
-    risk: () => W.push.risk(name(r.knife), others(options(room)), !!r.tie),
+    knife: () => (r.kind === 'back' ? W.push.back(me.name, true) : T ? W.push.knifeT(options(room).map(name), when, !!r.tie) : W.push.knife(options(room).map(name), when, !!r.tie)),
+    risk: () => (T ? W.push.riskT(name(r.knife), others(options(room)), !!r.tie) : W.push.risk(name(r.knife), others(options(room)), !!r.tie)),
     raccoon: () => W.push.raccoon(when),
-    cut: () => W.push.cut(W.cutLine(r, id, name, N), r.cut === id),
+    cut: () => (r.cut && !isSide(r.cut) ? W.push.cut(W.cutLine(r, id, name, N), r.cut === id) : null),
     words: () => W.push.words(name(e.by), W.fact(e.words, N), e.words.about === id),
     over: () => W.push.over(W.winLine(room.result, false, N, id)),
     soon: () => W.push.soon(at(room.finale)), sooner: () => W.push.sooner(at(room.finale)),
@@ -49,9 +55,9 @@ export const asleep = (room, s, now) => { if (paceOf(room, now) !== 'days') retu
 export function todo(room, id) {
   const r = now3(room), s = seatOf(room, id), st = room.stage
   if (!r || !s || s.left) return null
-  if (st === 'save') return r.saves[id] ? null : { k: r.kind === 'back' ? 'wrong' : 'names' }
-  if (st === 'floor') return r.tie.who.includes(id) && !r.tie.taps[id] ? { k: r.kind === 'last' ? 'last' : 'tie' } : null
-  if (st === 'knife') return r.knife === id ? { k: 'knife' } : options(room).includes(id) ? { k: 'risk' } : null
+  if (st === 'save') return r.saves[id] || (r.side && s.alive && s.side !== r.side) ? null : { k: r.kind === 'back' ? 'wrong' : 'names' }
+  if (st === 'floor') return folks(room, r.tie.who).includes(id) && !r.tie.taps[id] ? { k: r.kind === 'last' ? 'last' : 'tie' } : null
+  if (st === 'knife') return isSide(r.knife) ? (folks(room, [r.knife]).includes(id) ? (r.chops[id] ? null : { k: 'knife' }) : folks(room, options(room)).includes(id) ? { k: 'risk' } : null) : r.knife === id ? { k: 'knife' } : options(room).includes(id) ? { k: 'risk' } : null
   return st === 'raccoon' && !s.alive && !r.orders[id] ? { k: 'raccoon' } : null
 }
 

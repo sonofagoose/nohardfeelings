@@ -1,6 +1,6 @@
 # No Hard Feelings
 
-A game for 2 to 20 people who think they know each other.
+A game for 2 to 24 people who think they know each other.
 
 **With phones:** one person opens **nohardfeelings.ampactor.dev** and taps “Start a game.” Everybody else points a camera at that phone, or opens the same page and types the two silly words. The phones keep the secrets, keep the time and say what just happened. You do the talking.
 
@@ -28,6 +28,10 @@ Somebody tells everybody this, in these words or their own:
 
 That’s enough to play. The rest can wait until it happens to you.
 
+**Nine or more of you?** Then there’s one more line, straight after the third: “There’s nine or more of us, so the raccoon picks sides. Three sides are up, same thing: save a side that isn’t yours. The side that gets cut has to cut one of its own.”
+
+**One thing’s true all the way up: you can’t do it for yourself.** You can’t save yourself. You can’t save your own side. You can’t do yourself a favor. Whatever you need, you’re going to have to get it out of somebody else.
+
 ## A round
 
 **1. Three names come out of the trash.** Everybody’s name goes in at the start, and the raccoon pulls three. Those three are up.
@@ -46,6 +50,34 @@ If you can’t do it, give the Knife to the raccoon. Then it’s not up to you a
 
 Then there’s some yelling. Then three more names, and round you go until two people are left.
 
+## Sides
+
+Nine or more of you, and the raccoon picks sides. There are three: **Checks, Stripes and Dots.** He makes them as even as they’ll go. Your phone shows your side’s pattern, so hold it up and find the others. Sit with them or don’t.
+
+Then it’s the same round, one size up.
+
+**1. Three sides are up.** All three, every time.
+
+**2. Everybody saves a side.** In secret, the same as ever. You can’t save your own.
+
+**3. Count the saves.** The side with the most is safe, and gets the Knife.
+
+**4. The side with the Knife cuts one of the other two.** They get half a minute to talk their way out of it, the same as people do. Then everybody on the side with the Knife taps, in secret, and most taps does it. Everybody sees how it split. Nobody sees who.
+
+If they’re split, or nobody taps, they couldn’t do it, and the raccoon’s got it. Then it could be any of the three, them included.
+
+**5. The side that’s cut has to cut one of its own.** Three of their names come out of the trash, and it’s a round like any other, except that it’s their business. Only that side saves, and the dead. Everybody else can yell, pass notes and do favors.
+
+Then somebody’s dead, and three sides are up again.
+
+- **A tie between two sides** puts the Knife on the floor between them. Everybody on those two sides taps, in secret. A side grabs it if more of them grab it than leave it. After that it’s the same three lines as for people: they both leave it and the third side’s cut, one grabs it and has the Knife, they both grab it and the raccoon’s got it.
+- **A side needs three people.** When one’s down to two, the raccoon makes somebody from the biggest side switch. Who is luck.
+- **Eight of you left? No more sides.** Three sides need three people each, and eight isn’t enough. From here it’s the game above, and everybody’s name goes back in the trash.
+- **The dead aren’t on anybody’s side.** They save in everything, and they can save any side they like.
+- **“I got you” in writing** goes to a person, like always. With sides up, it means their side.
+- **A favor works on whatever’s up.** With three sides up, the oven mitt goes on a side, and the butter goes on a whole side’s fingers. Never your own side.
+- **Whoever the dead pick** is up if it’s their side that gets cut.
+
 ## Favors
 
 Everybody gets one before the first three names, and everybody can see whose is whose.
@@ -61,8 +93,8 @@ Everybody gets one before the first three names, and everybody can see whose is 
 
 | Favor | What it does for somebody else | When |
 | --- | --- | --- |
-| The oven mitt | They can’t be cut this round. It goes on one of the three who are up. If everybody who could be cut is wearing one, mitts don’t count. | Before the cut |
-| The flashlight | They look at one round that’s been counted, and see who everybody really saved. Nobody else sees. They can say whatever they like about it. | After the first count |
+| The oven mitt | They can’t be cut this round. It goes on one of the three who are up: a person, or a side. If everybody who could be cut is wearing one, mitts don’t count. | Before the cut |
+| The flashlight | They look at one round that’s been counted, and see what everybody really did: who they saved, and who on a side tapped what. Nobody else sees. They can say whatever they like about it. | After the first count |
 | A second magnet | Their next save counts twice. It works on the dead, because the dead still save. | Any time |
 | The superglue | Their magnet’s glued down. Everybody sees who they’re saving this round, and they can’t change it. It’s the only way anybody can prove a thing. | Before the count |
 | The pantry | Twenty seconds alone with whoever has the Knife. Nobody else gets a word in, and the Knife can’t move until they’re out. | While somebody’s holding the Knife |
@@ -98,7 +130,7 @@ If you don’t choose, you left it.
 
 ## Dead is good
 
-When you’re cut, you know everything. You see who everybody really saved, this round and every round before it. And you’ve got things to do:
+When you’re cut, you know everything. You see who everybody really saved, and who on a side tapped what, this round and every round before it. And you’ve got things to do:
 
 - **Last words.** You show everybody one true thing: who one person really saved, and who they’d told “I got you” in writing. It can’t be something somebody’s already shown. Then that person has some explaining to do. It can also be your own. If you saved the person who cut you, everybody should probably hear about it. A phone only knows what’s in writing, so if somebody lied to your face, show who they really saved. You know the rest.
 - **You’ve got company.** Everybody dead knows the same things you do, and you can talk about it all you like.
@@ -118,7 +150,7 @@ A name that’s been pulled stays out until the trash is empty. Then everybody w
 
 When three people are left, all three are up.
 
-**The wrong trash.** Once a game, when there are fewer than three names left in the trash and at least three people are dead, the raccoon gets the wrong trash and pulls three dead names. Everybody saves one of them. Whoever gets the most is alive again, gets the Knife, and cuts anybody who’s alive. If it’s a tie, luck decides.
+**The wrong trash.** Once a game, once there aren’t any sides, when there are fewer than three names left in the trash and at least three people are dead, the raccoon gets the wrong trash and pulls three dead names. Everybody saves one of them. Whoever gets the most is alive again, gets the Knife, and cuts anybody who’s alive. If it’s a tie, luck decides.
 
 ## The end
 
@@ -165,18 +197,20 @@ More people, more time. In one place, or all on one call:
 | 6 | half an hour |
 | 7 | 40 minutes |
 | 9 | an hour |
+| 11 | an hour and a half |
 | 12 | an hour and three quarters |
-| 14 | under three hours |
-| 16 | four and a half hours |
+| 14 | three hours |
+| 16 | five hours |
 | 20 | a whole day |
+| 24 | a day and a night |
 
-**Thirteen or more in one place?** It runs behind the rest of your day until twelve are left. The count’s at a time on the clock, so everybody can wander off and scheme. Whoever might get cut gets two minutes to beg, because they’ve got to find you first.
+**Thirteen or more in one place?** It runs behind the rest of your day until twelve are left. The count’s at a time on the clock, so everybody can wander off and scheme. Whoever might get cut gets two minutes to beg, because they’ve got to find you first. A side that’s been cut can get itself into one room, so that part takes ten minutes.
 
 **Somebody’s not in the room?** They say so on their phone, and then they type what everybody else just says. Everybody gets a bit longer, because typing’s slower than talking. All on one call counts as being in the room.
 
-**Nine or more of you, and you’re not in one place?** You play one round a day: three names at 8 at night, the count at noon, the floor by 5, the Knife by 6 (6:30 if it was on the floor), the raccoon by 7:30. When about eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
+**Nine or more of you, and you’re not in one place?** Somebody’s cut every day, and there are two counts. Three sides are up at 8 at night, and that count’s at 9 in the morning. The side with the Knife has until noon. Then the side that got cut has the afternoon: its count’s at 5, its Knife by 7, and three sides are up again at 8. When eight are left, everybody shows up at 8 at night and finishes it live. Twenty people take about two weeks.
 
-If a lot of people wander off over the days, the wrong trash comes round again, once for each of them, so there’s still somebody left for the last night. Whoever hasn’t been in it yet gets pulled first.
+If a lot of people wander off over the days, the raccoon gets the wrong trash, once for each of them, so there’s still somebody left for the last night. Whoever hasn’t been in it yet gets pulled first.
 
 ## With pen and paper
 
@@ -194,5 +228,9 @@ If a lot of people wander off over the days, the wrong trash comes round again, 
 - **The Knife:** a spoon. Whoever’s got it is going to point it at people.
 - **The floor:** put the spoon on the floor. The table’s fine if getting down there’s a whole thing. Hands behind your backs. On three: a fist is grab it, an open hand is leave it. If nobody can tell, it’s a fist.
 - **The dead choosing:** on three, everybody dead points at somebody.
+- **Sides:** three patterns on scraps of paper, as many of each as you need, shuffled and dealt. Checks, stripes and dots, because anybody can draw those.
+- **Saving a side:** the same slips. One dot for Checks, two for Stripes, three for Dots.
+- **A side with the Knife, or on the floor:** slips again, so nobody sees who. Somebody dead counts them out loud. If nobody’s dead yet, somebody from the third side does.
+- **A side that’s cut:** their names come out of the cup, and only their slips go in, and the dead’s.
 - **Luck:** put the names in the cup and pull one.
 - **Taking forever?** Somebody dead keeps the time. They’ve got nothing else on.

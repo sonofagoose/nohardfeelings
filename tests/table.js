@@ -6,9 +6,10 @@ import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, HOUR,
 export const dice = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
 export const T0 = Date.UTC(2027, 0, 5, 2, 0) // Monday January 4, 8 PM in Chicago
 
-export function table(n, { seed = 1, apart = false, start = T0, brisk = false, heard = true, far = [] } = {}) {
+// flat: no sides whatever the head count, the way it was before there were any
+export function table(n, { seed = 1, apart = false, start = T0, brisk = false, heard = true, far = [], flat = false } = {}) {
   const ctx = { now: start, rnd: dice(seed), online: null }
-  const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.brisk = brisk
+  const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.brisk = brisk; room.flat = flat
   const ids = Array.from({ length: n }, (_, i) => G.arrive(room, { name: 'P' + (i + 1), tz: 'America/Chicago' }, ctx).seat)
   for (const s of room.seats) s.heard = heard
   const act = (id, a) => G.act(room, id, a, ctx)
@@ -20,18 +21,20 @@ export const pick = (rnd, a) => a[Math.floor(rnd() * a.length)]
 
 // One random thing each person might do, looking only at their own phone.
 export function maybe(v, rnd) {
-  const r = v.round, me = v.you.id, mine = v.people.find((p) => p.id === me).favor
+  const r = v.round, me = v.you.id, mine = v.people.find((p) => p.id === me).favor, at = v.you.alive && v.you.side, sided = r?.kind === 'sides'
+  const elsewhere = () => v.people.filter((p) => p.alive && p.id !== me && p.side !== at).map((p) => p.id), ours = (x) => x === me || (v.you.alive && x === at)
   if (v.you.light && rnd() < 0.5) return { t: 'shine', n: pick(rnd, v.rounds.filter((x) => x.tally)).n }
   // a favor, now and then, for whoever comes to hand. Some of them get told no, and that's fine.
-  if (mine && !mine.used && !mine.lost && v.you.alive && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) && r && ['cut', 'back'].includes(r.kind) && rnd() < 0.06) return { t: 'favor', to: pick(rnd, mine.k === 'mitt' && r.kind === 'cut' ? r.up : v.people.map((p) => p.id)) }
-  if (v.stage === 'save') {
-    const three = r.up.filter((x) => x !== me)
-    if (rnd() < 0.4) return { t: 'got', to: pick(rnd, three), text: 'Like a cold.' }
+  if (mine && !mine.used && !mine.lost && v.you.alive && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) && r && ['cut', 'back', 'sides'].includes(r.kind) && rnd() < 0.06) return { t: 'favor', to: pick(rnd, mine.k === 'mitt' && r.kind !== 'back' ? r.up : v.people.map((p) => p.id)) }
+  // a side that's been cut sorts it out itself, with the dead
+  if (v.stage === 'save' && !(r.side && at && at !== r.side)) {
+    const three = r.up.filter((x) => !ours(x))
+    if (rnd() < 0.4) return { t: 'got', to: pick(rnd, sided ? elsewhere() : three), text: 'Like a cold.' }
     if (!v.mine.save || rnd() < 0.1) return { t: 'save', who: pick(rnd, three) }
   }
-  if (v.stage === 'floor' && r.tie.who.includes(me) && !v.mine.tap && v.now >= v.opens) return { t: 'tap', v: pick(rnd, ['grab', 'leave']) }
+  if (v.stage === 'floor' && r.tie.who.some(ours) && !v.mine.tap && v.now >= v.opens) return { t: 'tap', v: pick(rnd, ['grab', 'leave']) }
   if (v.stage === 'read') return v.reader === me ? { t: rnd() < 0.2 ? 'pass' : 'read' } : undefined
-  if (v.stage === 'knife' && r.knife === me && !(v.now < v.opens)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.can) }
+  if (v.stage === 'knife' && ours(r.knife) && !v.mine.chop && !(v.now < v.opens)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.can) }
   if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return { t: 'order', who: pick(rnd, v.can) }
   if (v.stage === 'after' && v.trueThings) return { t: 'words', fact: v.trueThings.length ? pick(rnd, v.trueThings).id : 'none' }
   if (v.stage === 'after' && v.canPick && !v.mine.pick) return { t: 'pick', who: pick(rnd, v.canPick) }
@@ -39,7 +42,7 @@ export function maybe(v, rnd) {
   if (rnd() < 0.1 && v.people.length > 1) return { t: 'note', to: pick(rnd, v.people.filter((p) => p.id !== me)).id, text: 'secret ' + me }
 }
 
-const SECRET = ['saves', 'dealt', 'orders', 'picks', 'truth', 'liars', 'trueThings', 'canPick']
+const SECRET = ['saves', 'dealt', 'orders', 'picks', 'truth', 'liars', 'trueThings', 'canPick', 'chops']
 export function checkSecrets(t, everDead) {
   for (const id of t.ids) {
     const v = G.view(t.room, id, t.ctx), s = JSON.stringify(v)
@@ -61,10 +64,14 @@ export function playOut(n, opt) {
     if (opt?.keen) for (const p of t.room.seats) p.missed = 0 // nobody wanders off
     G.dead(t.room).forEach((x) => everDead.add(x))
     const r = G.now3(t.room)
-    if (r && ['cut', 'back'].includes(r.kind)) { assert.equal(r.up.length, 3); assert.equal(new Set(r.up).size, 3) }
+    if (r && ['cut', 'back', 'sides'].includes(r.kind)) { assert.equal(r.up.length, 3); assert.equal(new Set(r.up).size, 3) }
+    // with sides picked, there are three of them and every one has three people on it when its turn comes
+    if (r?.kind === 'sides' && !r.counted) for (const x of G.SIDES) assert.ok(G.sitting(t.room, x).length >= 3, 'a side needs three')
+    if (r?.side) assert.ok(r.up.every((x) => G.seatOf(t.room, x).side === r.side), 'three names from the side that was cut')
+    if (t.room.sides) assert.ok(G.living(t.room).length >= G.SPLIT || t.room.stage === 'after' || r?.side, 'eight left and there are no sides')
     if (steps % 11 === 0) checkSecrets(t, everDead)
     const id = pick(rnd, t.ids.filter((x) => rnd() > (opt?.lazy || 0) || x === t.ids[0])), a = maybe(G.view(t.room, id, t.ctx), rnd)
-    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou', 'beg', 'glued', 'tape', 'pantry', 'selfish', 'nomitt', 'twice', 'seesall', 'dark', 'noknife', 'notnow', 'nofavor', 'odd'].includes(e.message), e.message) } }
+    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou', 'beg', 'glued', 'tape', 'pantry', 'selfish', 'nomitt', 'twice', 'seesall', 'dark', 'noknife', 'notnow', 'nofavor', 'odd', 'theirs', 'yourside'].includes(e.message), e.message) } }
     if (rnd() < 0.5) t.later(rnd() * (t.room.days && G.paceOf(t.room, t.ctx.now) === 'days' ? 40 * MIN : 3 * SEC))
     if (rnd() < 0.02) t.due()
   }
