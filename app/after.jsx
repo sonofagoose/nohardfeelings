@@ -63,7 +63,7 @@ export function End(g) {
   const res = v.result, won = res.who.includes(me), duel = !!v.duel, two = v.round.up, rac = duel && res.how === 'dead', loser = two.find((x) => !res.who.includes(x)), bin = res.how === 'dead' || rac || res.how === 'nobody', [sent, setSent] = useState(false)
   const how = res.how === 'both' ? (won ? W.end.bothYou : W.end.bothSmall) : res.how === 'dead' && !duel ? `${W.end.bothGrab} ${W.end.losers(two.map(name))}` : res.how === 'one' && !duel ? W.end.oneSmall(N(res.who[0], true), N(loser, true)) : ''
   const stake = duel && v.stake ? (rac ? W.end.stakeRaccoon(v.stake) : res.how === 'both' ? W.end.stakeBoth(v.stake) : W.end.stakeOne(name(loser), v.stake)) : null
-  const lied = {}; for (const t of v.truth || []) for (const [w, told] of Object.entries(t.told || {})) if (told.includes(me) && t.saves[w] !== me && w !== me) lied[w] = (lied[w] || 0) + 1
+  const lied = {}; for (const t of v.truth || []) for (const [w, told] of Object.entries(t.told || {})) if (told.includes(me) && t.saves[w] !== (t.sat ? t.sat[me] : me) && w !== me) lied[w] = (lied[w] || 0) + 1
   const toldMe = (v.truth || []).some((t) => Object.values(t.told || {}).some((x) => x.includes(me)))
   const a = v.awards || {}, aw = []
   if (a.liar) aw.push(W.end.liar(name(a.liar.id), a.liar.said, a.liar.meant)); else if (!duel && v.people.length > 3) aw.push(W.end.boring)

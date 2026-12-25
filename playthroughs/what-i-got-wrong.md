@@ -6,6 +6,8 @@ All three were fair. So I went back through the whole game: the rulebook I was h
 
 Nobody real has played any of this. That hasn’t changed.
 
+There turned out to be a fourth thing, and it was under all three: the game was meant to be the same at every size, and mine wasn’t. That one has [a page of its own](the-first-goal.md).
+
 ## 1. The powers
 
 **What the old rulebook had.** Everybody was dealt one of seven powers, face up. It called them favors, and it had one law: you can’t do yourself a favor. Your power only works when you give it to somebody else. So whatever you need, you have to get out of another person.

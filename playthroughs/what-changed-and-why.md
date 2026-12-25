@@ -2,7 +2,7 @@
 
 The rules, the words and the screens, and the moment each one came from. The numbers are [the forty-one games](README.md#the-forty-one), and I’ve put the time in so you can go and read what happened around it. The titles are the stories. Four of those are from [before the favors came back](before-the-favors), and they’re kept because a lot of the game still comes from them.
 
-The biggest change of all was one I got wrong the first time, and [that’s got a page of its own](what-i-got-wrong.md).
+The biggest change of all was one I got wrong the first time, and [that’s got a page of its own](what-i-got-wrong.md). The second biggest is sides, and that’s got one too: [the first goal](the-first-goal.md).
 
 Some of it didn’t come from a moment at all. Those parts say so, and [they’re all together near the end](#nobody-made-me-do-these).
 
@@ -45,6 +45,30 @@ Some of it didn’t come from a moment at all. Those parts say so, and [they’r
 **A second magnet makes one more slip than people.** They were looking for a fifth one in [The card table](stories/four-the-card-table.md), and it was in Walt’s shirt pocket.
 
 **The last screen says whose are still in their pockets.** Kelsey couldn’t pick who to hand a flashlight to. Walt just never did his.
+
+## Sides
+
+**Nine or more of you is three sides.** It used to be one lot of people at every size. In [You know I got you](before-the-favors/twenty-you-know-i-got-you.md), on a Wednesday afternoon: “She isn’t up and she isn’t dead and there’s nothing for her to do.” With twenty people and three names, that’s seventeen of you, every day. [The whole argument’s on its own page](the-first-goal.md).
+
+**It’s the same round, one size up.** Three sides are up, you save one that isn’t yours, and the side with the most saves gets the Knife. I didn’t want a second game for big groups. The first rulebook had one, with a page of rules of its own. Theo says this one in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md), out loud, in the middle of the other eight lines.
+
+**Your phone turns into your side’s pattern.** Checks, Stripes and Dots, so you can tell whose is whose from across a room, and without the colors. In [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) everybody held them up, and then Imani said “I’m not getting up,” and that decided where everybody sat. The phone never says where to sit.
+
+**A side decides by most taps, and everybody sees how it split.** Nobody sees who. “Two,” says Ren, in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) at 8:04 PM, and she’s wrong about which two.
+
+**It’s done once most of a side agrees.** Imani tapped and Priya tapped, and it was over before Tasha’s thumb got there: “I didn’t tap! It went off before I…” I’ve left that alone.
+
+**The side that’s cut sorts it out itself.** Only that side saves, and the dead. Jonah’s phone, while Checks did it: “Not your side, so not your call. You can still make it worse.” Seven people watched four people on a floor, and that was the best minute of the first ten.
+
+**The flashlight shows who tapped what.** Because of “I didn’t TAP.” Tasha knew she hadn’t, and nothing in the game could show it. Now there is. “Imani and Priya,” says Ren, four minutes later.
+
+**Favors work on whatever’s up.** With three sides up, an oven mitt goes on a side. In [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) nobody did that. Dom did send Ren into the pantry with all three Dots, by pointing, because he had duct tape on.
+
+**Eight left and there aren’t any sides.** Three sides need three people each. At 8:14 PM in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md): “Eight left, so there aren’t any sides now. It’s everybody for themselves.”
+
+**A side needs three, so the raccoon makes somebody switch.** That didn’t come up in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md). It’s there because of arithmetic: cut the same side twice and it’s down to two.
+
+**The dead aren’t on anybody’s side.** Caleb took his drink to the kitchen doorway and saved whoever he liked. By 8:29 PM there were six of them in that doorway, and they were running the count.
 
 ## The Knife on the floor
 
@@ -134,7 +158,7 @@ The second time, I took out the stage directions and left the rest: an “I got 
 
 **A favor comes out of the phone of whoever did it.** Every phone says who, and who for, and what it means. Everybody looks up at the right person.
 
-**The rules are eight lines, and somebody tells everybody.** Tasha, in [38](earlier/38-four-and-a-kind-raccoon.md) at 6:40 PM: “we’re not just standing here staring at our phones.” One phone’s got the eight lines. The rest say who’s got them. It used to end with everybody saying “No hard feelings” together, like a class. Now the last line says it’s polite, and in [The card table, the first time](before-the-favors/four-the-card-table.md) Walt tries it out on all three of them, like he’s shaking hands.
+**The rules are eight lines, nine with sides, and somebody tells everybody.** Tasha, in [38](earlier/38-four-and-a-kind-raccoon.md) at 6:40 PM: “we’re not just standing here staring at our phones.” One phone’s got the eight lines. The rest say who’s got them. It used to end with everybody saying “No hard feelings” together, like a class. Now the last line says it’s polite, and in [The card table, the first time](before-the-favors/four-the-card-table.md) Walt tries it out on all three of them, like he’s shaking hands.
 
 **There’s nothing you can only hear.** Tova’s deaf. She couldn’t get into [41](earlier/41-a-birthday-dinner-again.md) at first, because the code got said out loud. “Wait, what’s the code? Say it to my face.” So once you’re in, your phone shows the way in too, with a big square for somebody else’s camera. The rules are on your phone if you want them, and in [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) she’s finished them before Marcus has. The ticking’s a number on the screen as well.
 
@@ -158,7 +182,7 @@ The second time, I took out the stage directions and left the rest: an “I got 
 
 **What gets people to open it again is somebody they know.** On day 3 of [04](earlier/04-twenty-people-two-weeks-the-old-rules.md) I asked what it’d take. Caleb: “Kels texting me, or somebody saying my name in there.” Three days later, Gloria: “One of my kids writing me, or it buzzing with my name.” So the messages are in the game, and when your phone taps you it says who and what.
 
-**“If you get it, who are you cutting?”** Priya typed that out in [21](earlier/21-twenty-people-eleven-days.md) on day 3, and Simone did on day 9. Ren in [30](earlier/30-twenty-people-thirteen-days.md), on day 2: “sixteen. cute. who are you cutting”. So it’s a button. So’s the answer, and that one’s Ren’s too, from [14](earlier/14-nine-friends.md) at 8:14 PM: “vote Dom. I won’t cut you.”
+**“If you get it, who are you cutting?”** Priya typed that out in [21](earlier/21-twenty-people-eleven-days.md) on day 3, and Simone did on day 9. Ren in [30](earlier/30-twenty-people-thirteen-days.md), on day 2: “sixteen. cute. who are you cutting”. For a while that was a button. It’s something you type now, like everything else you’d say. The answer’s Ren’s too, from [14](earlier/14-nine-friends.md) at 8:14 PM: “vote Dom. I won’t cut you.” The second half of that can still go in writing with one tap.
 
 **If you’re not in the room, you type.** Your phone used to write you something to send. Kelsey got one in [You know I got you](before-the-favors/twenty-you-know-i-got-you.md), in a room full of paintings of horses, went red, and sent her own. So that’s all anybody does now.
 
@@ -167,6 +191,8 @@ The second time, I took out the stage directions and left the rest: an “I got 
 **“While you were gone.”** Fern got to [01](earlier/01-seven-friends-the-old-rules.md) an hour late, and at the end she was still asking: “was I alive this whole time”. In [28](earlier/28-seven-friends-and-the-floor.md), at 8:05 PM: “why am I dead? I literally just got here”. So if you’ve been away, the first thing you get is what you missed, in order, and it’s short.
 
 **Three names at eight at night, the count at noon.** [Evenings are when people look at their phones](what-real-people-do.md#for-days), and by noon most people are at lunch. At 2 PM on day 3 of [30](earlier/30-twenty-people-thirteen-days.md) Nadia’s “Asleep, eye mask on, phone on Do Not Disturb.” So nothing runs out in the middle of an afternoon any more. In [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) the floor did, while she was asleep with somebody’s life in her hands, and now that’s good until five.
+
+**With sides there are two counts a day.** Three sides at 8 at night and a count at 9 in the morning, and then the side that got cut has the afternoon. Nobody’s played that one. It’s there because one count a day gave Priya nothing to do on a Wednesday, and because a side with the Knife needs a morning to find each other.
 
 **It asks to tap you once you’ve saved somebody.** Twenty-nine of the forty people who got invited to [21](earlier/21-twenty-people-eleven-days.md) and [30](earlier/30-twenty-people-thirteen-days.md) said yes before anything had even happened. [Real ones say yes about one time in five](what-real-people-do.md#for-days). So it waits until there’s something you’d be sorry to miss.
 
@@ -228,6 +254,8 @@ When somebody real finally plays it:
 3. Look for the moment when everybody’s looking down. Whatever screen that is, it’s wrong.
 4. Write down which favors got done, and which one nobody ever does.
 5. Listen for “put it in writing.” If nobody says it, the notes aren’t earning their place.
-6. Write down when it started and when it finished.
+6. With nine or more: see if they go and sit with their side. And watch the two sides that aren’t cutting anybody. If they get their phones out, that part’s too long.
+7. See if anybody puts an oven mitt on a side.
+8. Write down when it started and when it finished.
 
 Then change it, and put the reason here.

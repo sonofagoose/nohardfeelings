@@ -118,7 +118,7 @@ function Rules({ home }) {
 function Pretend({ home, start }) {
   const [n, set] = useState(7), [days, setDays] = useState(false)
   useEffect(() => { document.body.dataset.spot = 'fridge' }, [])
-  return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(20, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
+  return <Name title="What do they call you?" button={`Play with ${n - 1} pretend ${n === 2 ? 'person' : 'people'}`} back={home} send={async (name) => start(name, n, days && n > 8)} extra={<><div class="howmany"><span>How many of you?</span><Btn onClick={() => set(Math.max(2, n - 1))} aria-label="Fewer">−</Btn><b>{n}</b><Btn onClick={() => set(Math.min(24, n + 1))} aria-label="More">+</Btn></div>{n > 8 && <div class="opts"><Btn k={'small ' + (days ? '' : 'ink')} aria-pressed={!days} onClick={() => setDays(false)}>All in one go</Btn><Btn k={'small ' + (days ? 'ink' : '')} aria-pressed={days} onClick={() => setDays(true)}>One round a day</Btn></div>}</>} />
 }
 function Practice({ name, n, days, home }) {
   const conn = useMemo(() => practice(name, n, { days }), []), [who, set] = useState(conn.me), [st, setSt] = useState(null), a = st?.aloud, pace = st?.view.pace

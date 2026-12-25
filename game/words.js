@@ -171,7 +171,7 @@ export const sides = {
   risk: { big: (h, o) => `${h} has to cut you or ${o}.`, small: 'That’s your whole side. One of you would have to go.', mitt: (h, o) => `${h} has to cut ${o}. Your side’s got an oven mitt on.`, bare: (h, o) => `${h} has to cut you. ${o} has an oven mitt on.`, any: (h) => `${h} has the Knife, and it could be your side.`, tapped: (n, of) => `${n} of ${of} of them have tapped.` },
   cut: {
     knife: (b, c) => `${b} cut ${c}.`, floor: (c, you) => `${you ? 'You' : 'They'} both left it. ${c} is cut.`, raccoon: (c, chance) => (chance ? `The raccoon cut ${c}. He didn’t ask anybody.` : `The raccoon asked the dead. They said ${c}.`),
-    split: (n) => { const v = Object.values(n || {}).sort((a, b) => b - a); return v.length ? `${v[0]} ${v[0] === 1 ? 'tap' : 'taps'} to ${v[1] || 0}.` : '' },
+    split: (n) => { const v = Object.values(n || {}).sort((a, b) => b - a); return v.length ? `${v[0]} ${v[0] === 1 ? 'tap' : 'taps'} to ${v[1] || 'nothing'}.` : '' },
     then: (c) => `${c} has to cut one of its own.`, you: 'That’s your side. You have to cut one of your own.', mine: (b) => (b ? `${b} cut your side. One of you has to go.` : 'Your side got cut. One of you has to go.'), theirs: (b, c) => (b ? `${b} cut ${c}.` : `${c} got cut.`),
   },
   inner: { big: (n) => `${n} has to cut one of its own.`, small: (u, n) => `It’s ${list(u, 'or')}. That’s up to ${n}, and the dead.`, one: 'Not your side, so not your call. You can still make it worse.', waiting: (n) => (n ? `Waiting on ${n} of them.` : 'They’re all in.') },
@@ -220,7 +220,7 @@ export const floor = {
 
 export const raccoon = {
   dead: 'Who do I cut, boss?', deadSmall: 'The raccoon’s got the Knife, and he works for you. Most taps goes.', why: { handed: (n) => `${n} couldn’t do it.`, unused: (n) => `${n} never used it.`, tie: 'They both grabbed it.', three: (n) => (n === 0 ? 'Nobody grabbed it.' : n === 2 ? 'Two of them grabbed it.' : 'All three grabbed it.') },
-  you: (o) => `The raccoon’s got the Knife. It’s you, ${list(o, 'or')}.`, youAll: 'The raccoon’s got the Knife, and it could be anybody.', youSmall: 'He’s asking the dead who to cut. Be nice to the dead.', living: 'The raccoon’s got the Knife. He’s asking the dead.', livingSmall: (o) => (o.length === 3 ? `It’s ${list(o, 'or')}.` : 'It could be anybody.'), 
+  you: (o) => `The raccoon’s got the Knife. It’s ${list(['you', ...o], 'or')}.`, youAll: 'The raccoon’s got the Knife, and it could be anybody.', youSmall: 'He’s asking the dead who to cut. Be nice to the dead.', living: 'The raccoon’s got the Knife. He’s asking the dead.', livingSmall: (o) => (o.length === 3 ? `It’s ${list(o, 'or')}.` : 'It could be anybody.'), 
 }
 
 export const dead = {
@@ -231,7 +231,7 @@ export const dead = {
 export const after = {
   cut: { knife: (b, c) => `${b} cut ${c}.`, floor: (c, you, me) => `${you ? 'You' : 'They'} both left it. ${me ? 'You’re' : `${c}’s`} cut.`, raccoon: (c, chance) => (chance ? `The raccoon cut ${c}. He didn’t ask anybody.` : `The raccoon asked the dead. They said ${c}.`) }, nhf: 'No hard feelings.',
   // what everybody’s last words come to, depending on what got shown. The last one’s for when nobody lied in writing. Maybe they did it to your face.
-  explain: (n) => `${n}’s got some explaining to do.`, bow: (n) => `${n}’s actually nice.`, guilt: (who, n) => `${n} was on ${who}’s side.`, what: (n) => `What did ${n} tell you?`,
+  explain: (n) => `${n}’s got some explaining to do.`, bow: (n) => `${n}’s actually nice.`, guilt: (who, n) => `${n} had ${who}’s back.`, what: (n) => `What did ${n} tell you?`,
   picking: (n) => `${n}’s picking one true thing to put on everybody’s phone.`, yell: 'We’re not done yelling', yelling: (n, me) => (me && !n.length ? 'You’re not done yelling.' : `${list(me ? ['You', ...n] : n)} ${me || n.length > 1 ? 'aren’t' : 'isn’t'} done yelling.`), words: (n) => `${n}’s last words:`, real: 'That’s real.', none: (n) => `${n} had no last words. Unlike ${n}.`, you: 'That’s you. Everybody can see it.', youNice: 'That’s you. Everybody thinks you’re nice now.', youGuilt: (n) => `${n} saved you. You cut ${n}.`, says: (n) => `${n} says:`, names: (t) => `Three more names ${at(t)}.`, next: (n) => (n.length === 1 ? `${n[0]}’s picking who’s up next. Be nice.` : 'The dead are picking who’s up next. Be nice to them.'), three: 'Three left. You’re all up next.', last: 'Two left. The Knife’s going on the floor.', back: 'The raccoon’s digging in the wrong trash.',
   quiet: 'It’s gone quiet.', quietSmall: (t) => `A lot of people wandered off, so the last night’s sooner now: ${t}. If you can read this, be there.`,
   wander: (n) => `${n} wandered off. ${n}’s dead now. It happens.`, bye: (n) => `${n} had to go. Dead, but in a nice way.`,
@@ -309,7 +309,7 @@ export const push = {
   names: (up, others, when) => (up ? ['You’re up.', `It’s you, ${list(others, 'or')}. Get saved or get cut.`] : ['Save one.', `${list(others, 'or')}. ${when ? `The raccoon counts ${at(when)}.` : 'The raccoon’s waiting.'}`]),
   sides: (o, when) => ['Three sides are up.', `Save ${list(o, 'or')}. ${when ? `The raccoon counts ${at(when)}.` : 'The raccoon’s waiting.'}`],
   tcut: (line, mine) => (mine ? ['Your side got cut.', `${line} One of you has to go.`] : [line, 'They have to cut one of their own.']),
-  tieT: (o, when, dropped) => ['The Knife’s on the floor.', `${dropped ? `${dropped} dropped it. It’s between your side and ${list(o)}` : `Your side and ${list(o)} tied`}. Grab it or leave it${when ? ` by ${when}` : ''}. Most taps.`], thirdT: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, your side’s cut.`],
+  tieT: (o, when, dropped) => ['The Knife’s on the floor.', `${dropped ? `${dropped} dropped it. It’s between your side and ${list(o)}` : `${list(['Your side', ...o])} tied`}. Grab it or leave it${when ? ` by ${when}` : ''}. Most taps.`], thirdT: (two) => ['The Knife’s on the floor.', `If ${list(two)} both leave it, your side’s cut.`],
   knifeT: (o, when, grabbed) => ['Your side’s got the Knife.', `${grabbed ? 'You grabbed it.' : 'You got the most saves.'} Cut ${list(o, 'or')}${when ? ` by ${when}` : ''}. Most taps.`],
   riskT: (h, o, grabbed) => [`${h} has the Knife.`, `${h} ${grabbed ? 'grabbed it.' : 'got the most saves.'} ${o.length === 1 ? `It’s your side or ${o[0]}. Beg.` : 'It could be your side. Beg.'}`],
   moved: (to) => ['The raccoon made you switch sides.', `You’re ${to} now. A side needs three.`],

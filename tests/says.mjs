@@ -16,6 +16,9 @@ for (const s of stops.filter((s) => when === 'all' || when.split('|').some((w) =
     const seat = s.room.seats.find((x) => x.name === n); if (!seat) continue
     const ctx = { now: s.now, rnd: Math.random, online: null }, seen = { eyes: 1 }
     for (const x of s.room.rounds) for (const k of ['count', 'floor', 'floor2', 'floor3', 'wrong']) seen[`${s.room.game}:${x.n}:${k}`] = 1
+    // the raccoon picking sides plays once, when the names come out. A side getting cut plays at the moment it happens.
+    if (!/ 1 names$/.test(s.what)) seen[`${s.room.game}:1:deal`] = 1
+    for (const x of s.room.rounds) if (!(/side cut$/.test(s.what) && x.n === s.room.rounds.length - 1)) seen[`${s.room.game}:${x.n}:tcut`] = 1
     await page.evaluate((x) => window.show(x), JSON.parse(JSON.stringify({ view: G.view(s.room, seat.id, ctx), mail: G.mailFor(s.room, seat.id), over: null, seen, rules: true })))
     await page.waitForTimeout(when === 'all' ? 60 : 450); const said = await page.evaluate(() => document.getElementById('app').innerText)
     console.log(`\n### ${s.what}: ${n}\n` + said.replace(/\n{2,}/g, '\n').trim())
