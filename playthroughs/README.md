@@ -1,74 +1,76 @@
 # The run-throughs
 
-**Nobody real has ever played this game.** Not this version, and not any version before it. Everybody in this folder is made up, and so are their evenings. It’s how the rules got decided, and it’s as far as I could get without your friends. The first real game will teach it more than all of this did.
+**As of December 25, no real person has played this game.** That goes for this version and for every version before it. Everyone in this folder is made up. It’s how I worked out the rules, and it’s as far as I could get without your friends, so I expect the first real game to teach us more than all of this did.
 
 ## Start here
 
-Four games on the rules as they are now, written as stories. Everything it says was on somebody’s phone really is what the phones say.
+These four games use the rules the way they are now, and they’re written like stories. Whenever a story says something was on somebody’s phone, that’s really what the phone says.
 
 | | |
 | --- | --- |
-| [The dishes](stories/two-the-dishes.md) | Two people. Seven minutes in a kitchen, and somebody has to do the dishes. |
-| [The card table](stories/four-the-card-table.md) | Four people and no phones. A sun room, a mug, a spoon and seven index cards. |
-| [I always save Ren](stories/seven-i-always-save-ren.md) | Seven friends on a Friday. |
-| [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) | The same seven and four more, in a living room, and the raccoon picks sides. If you only read one, read this one. |
+| [The dishes](stories/two-the-dishes.md) | Two people in a kitchen for seven minutes. The loser does the dishes. |
+| [The card table](stories/four-the-card-table.md) | Four people in a sun room, playing without phones. They use a mug, a spoon and seven index cards. |
+| [I always save Ren](stories/seven-i-always-save-ren.md) | Seven friends on a Friday night. |
+| [I didn’t even vote](stories/eleven-i-didnt-even-vote.md) | The same seven and four more in a living room, playing on three sides. If you’re only going to read one, read this one. |
 
 Then there’s:
 
-- **[What I got wrong](what-i-got-wrong.md).** I’d taken the favors out of the game, and I’d left the phones doing people’s talking. This is what I found when I went back through all of it.
-- **[The first goal](the-first-goal.md).** The same game at every size. How the game got here against that, and why nine or more of you is three sides now.
-- **[What changed and why](what-changed-and-why.md).** The rules, the words and the screens, and the moment each one came from.
-- **[What real people do](what-real-people-do.md).** Real players and real numbers, with links. It’s the other half of this folder.
-- **[What this game is when it’s going well](what-this-game-is.md).** One page, written before anything else was.
-- **The people.** [The first twenty-four](cast/first-cast.md) were written before the first game. [The other twenty-eight](cast/fresh-cast.md) came later, so the rules would have to work on somebody they hadn’t been made for.
+- **[What I got wrong](what-i-got-wrong.md).** I’d taken the favors out of the game, and I’d left the phones doing people’s talking for them. This is what I found when I went back through everything.
+- **[The first goal](the-first-goal.md).** The game was always supposed to work the same way at any size. This is how it got there, and why there are three sides once you have nine people.
+- **[What changed and why](what-changed-and-why.md).** The changes to the rules, the wording and the screens, each with the moment that caused it.
+- **[What real people do](what-real-people-do.md).** Things real players have said and done in games like this one, with numbers and links.
+- **[What this game is when it’s going well](what-this-game-is.md).** One page that I wrote before I did anything else.
+- **The people.** I wrote [the first twenty-four](cast/first-cast.md) before the first game. [The other twenty-eight](cast/fresh-cast.md) came later, so that the rules would have to work for people they weren’t made for.
 
-### Before the favors came back
+### From before the favors came back
 
-Four games on the rules as they stood on December 22. There are no favors in them and no sides, whoever might get cut gets ten seconds, and the phones still had lines ready for people to say. A lot of the game comes from these, so they’re kept as they were.
+These four use the rules from December 22. There aren’t any favors or sides in them, you only get ten seconds to talk somebody out of cutting you, and the phones still had lines ready for people to say. A lot of the game came out of these, so I’ve left them the way they were.
 
 | | |
 | --- | --- |
-| [The card table, the first time](before-the-favors/four-the-card-table.md) | The same four people. Where the dots and the fist come from. |
-| [It’s fine](before-the-favors/seven-its-fine.md) | The same seven friends, on a different night. |
-| [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) | Twelve people in a cabin, and two of them have something they haven’t told the others. |
-| [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) | Twenty people for two weeks, and what they’re doing at two o’clock on a Wednesday. |
+| [The card table, the first time](before-the-favors/four-the-card-table.md) | The same four people. This is where the dots and the fist come from. |
+| [It’s fine](before-the-favors/seven-its-fine.md) | The same seven friends on a different night. |
+| [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) | Twelve people in a cabin. Two of them have something they haven’t told the others. |
+| [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) | Twenty people over two weeks, and what they’re all doing at two o’clock on a Wednesday. |
 
-**Eleven is the biggest game I’ve played on the rules as they are now.** Twenty people over two weeks, with sides and favors, hasn’t been played. That’s the biggest hole in this folder.
+**Eleven people is the biggest game I’ve played with the rules the way they are now.** I haven’t played twenty people over two weeks with sides and favors, and that’s the biggest thing missing from this folder.
 
-## How they were played
+## How I played them
 
 ### The first forty-one
 
 They’re in [earlier](earlier), numbered in the order they were played.
 
-Every person was played by a separate mind. Each one was told who they are, where they are, what’s been said out loud near them, and exactly what’s on their phone, and nothing else. They never saw what anybody else was thinking. They said what they’d say, pressed what they’d press, and wrote down what they were keeping to themselves. A script kept score, and anything that’s luck in the game was dice.
+Each person was played by a separate AI. It was told who that person is, where they are, what’s been said out loud near them and exactly what’s on their phone, and that’s all it knew. It never saw what anyone else was thinking. Each one said what their person would say, pressed what they’d press, and wrote down what they were keeping to themselves. A script kept score and rolled the dice for anything that’s supposed to be random.
 
-So when somebody gets caught in one of these, they got caught. Nobody had planned it.
+So when somebody gets caught lying in one of these, they really did get caught, and nobody planned it.
 
-They read like notes, because that’s what they are. There’s about 400,000 words, and nobody should read all of it. The top of each page says what it showed.
+They read like notes because they are notes. There are about 400,000 words of them, and nobody should read all of that. The top of each page says what the game showed.
 
 ### The stories
 
-I played everybody in the stories myself. Playing people as separate minds costs a lot, and forty-one was a lot of times to do it.
+I played everyone in the stories myself. Using a separate AI for every person costs a lot, and I’d already done it forty-one times.
 
-For every round I wrote down first what each of them was going to do. Who they’d tell “I got you.” Who they’d really save. What they’d promise, which way they’d go if the Knife ended up on the floor, who they’d cut, and what they’d show everybody if they died. Then the real rules, the same ones the phones use, said what came of it. After that I wrote what they said and how they looked saying it.
+Before each round I wrote down what everybody was going to do. That meant who they’d say “I got you” to, who they’d really save, what they’d promise, whether they’d grab the Knife if it ended up on the floor, who they’d cut, and what they’d show everyone if they died. Then the real rules, the same ones the phones use, worked out what happened. After that I wrote down what people said and how they looked when they said it.
 
-That’s weaker, and here’s how. One mind knows everybody’s secrets, so nobody in there can really surprise me, and they’re all a bit quicker and funnier than they’d be. What it’s good for is hearing how the finished game sounds, and catching what’s wrong with it. It caught plenty. Every story ends with a list.
+It isn’t as good a test. I know everyone’s secrets, so nobody in there can really surprise me, and they’re all a bit quicker and funnier than they’d be in real life. What it’s good for is hearing what the finished game sounds like and finding what’s wrong with it. It found plenty, and every story ends with a list.
 
-The rules changed in the middle of it once. Priya couldn’t prove she’d saved the person who cut her, so now you can. After that I went back to everybody who’d been cut in the three big games and asked what they’d show now, and three of them changed their minds.
+The rules changed once while I was doing it. Priya couldn’t prove that she’d saved the person who cut her, so I changed that, and now you can. Then I went back to everyone who’d been cut in the three big games and worked out what they’d show people now, and three of them changed their minds.
 
-Then the phones changed. They’d been telling everybody who to look at and what to say, and when I read the stories back, the best things in them were people ignoring that. So [the phones don’t do it any more](what-changed-and-why.md#everybody-in-one-room), and I played them again that way: the three where everybody’s in one room, and the last night of the two weeks. The plans are the same, except that seven times somebody says “I got you” out loud who used to send it.
+After that the phones changed. They’d been telling people who to look at and what to say, and when I read the stories back, the best parts were when people ignored them. So [the phones don’t do that anymore](what-changed-and-why.md#everybody-in-one-room), and I played those games again. That was the three where everyone’s in one room, and the last night of the two weeks. I used the same plans, except that seven times somebody says “I got you” out loud when they used to send it.
 
-Then the favors came back, and that changes who gets cut, so there was no playing the same plans again. I started the two-person, four-person and seven-person games over. Wes put an oven mitt on Priya in the third minute, and nothing after that was the same night.
+Then the favors came back. That changes who gets cut, so the old plans were no use, and I started over with the two-person, four-person and seven-person games. Wes put an oven mitt on Priya in the third minute, and it turned into a completely different night.
+
+And on December 25 I reworded the whole game, because it sounded like an AI had written it. The four stories got rewritten then too, so the phones in them say what the phones say now. The same things happen in them.
 
 ## What none of this can tell you
 
-- **How long it takes.** The time you see before you press Start is my guess.
-- **Whether it’s funny.** I think so. I also wrote both sides.
-- **Whether twenty real people keep it up for two weeks.** Going by [real ones](what-real-people-do.md), five or six of them won’t.
-- **Whether a game that runs for days works with sides and favors.** Twelve people in a cabin and twenty over two weeks were both played before there were either. In a game that runs for days, a favor might be the thing that makes somebody open it again. I don’t know, because I haven’t played it.
-- **Whether somebody new gets it.** This is the one I’d watch. On the way out of sixteen of those games I asked everybody what the Knife does and how you get it. That’s 112 people. Eleven of them knew it had something to do with being saved, and one of them had all of it. The rule had been on their phones the whole time, in the small words. Now somebody tells everybody before you start, and every count ends with it in the big ones. I haven’t tried that on separate minds, so I don’t know that it worked.
-- **What it’s like with the sound on, in a room.** Nobody’s ever heard it.
+- **How long it takes.** The time your phone gives you before you start is a guess.
+- **Whether it’s funny.** I think it is, but I wrote both sides of every conversation.
+- **Whether twenty real people will keep it up for two weeks.** Going by [real games](what-real-people-do.md), five or six of them won’t.
+- **Whether sides and favors work in a game that goes on for days.** The twelve people in the cabin and the twenty over two weeks both played before there were any. Having a favor left might be what gets somebody to open the game again on day six, but I don’t know that, because I haven’t played it.
+- **Whether somebody new will get it.** This is the one I’d watch most closely. At the end of sixteen of the earlier games I asked everyone what the Knife does and how you get it. That was 112 people. Eleven of them knew it had something to do with being saved, and one of them got all of it right. The rule had been on their phones the whole time, but in small print. Now somebody reads the rules out loud before you start, and after every count it says in big letters who got the most saves and gets the Knife. I haven’t tried that on separate AIs, so I don’t know if it worked.
+- **What it’s like in a room with the sound on.** Nobody’s ever heard it.
 
 ## The forty-one
 
@@ -77,15 +79,15 @@ Then the favors came back, and that changes who gets cut, so there was no playin
 [two](earlier/02-two-people-the-old-rules.md),
 [four in a van](earlier/03-four-in-a-van-the-old-rules.md),
 [twenty for two weeks](earlier/04-twenty-people-two-weeks-the-old-rules.md).
-The begging was alive from the first minute, and nearly everything around it was in the way.
+The begging was great from the first minute, and nearly everything else got in the way of it.
 
-**Finding it.**
+**Looking for the game.**
 [Seven with their hands up](earlier/05-seven-friends-hands-up.md),
 [seven with promises](earlier/06-seven-friends-promises.md),
 [two saying “mine” or “yours”](earlier/07-two-people-mine-or-yours.md),
 [two and the ice cream](earlier/08-two-people-and-the-ice-cream.md),
 [two kids in a back seat](earlier/09-two-kids-in-a-back-seat.md).
-06 is the one where it turned into this game. You can promise as many people as you like, and you can only keep one.
+Number 6 is where it turned into this game. You can promise as many people as you like, but you can only save one of them.
 
 **“Vote.”**
 [Three](earlier/10-three-in-a-kitchen.md),
@@ -94,7 +96,7 @@ The begging was alive from the first minute, and nearly everything around it was
 [a family](earlier/13-five-after-lunch.md),
 [nine](earlier/14-nine-friends.md),
 and [one line on a phone](earlier/15-what-does-this-sentence-mean.md).
-People kept getting hurt by the friend who’d saved them, because it said “voted for you.”
+People kept getting hurt by the friend who’d saved them, because the phone said that friend had “voted for you.”
 
 **“Give.”**
 [Three](earlier/16-three-in-a-kitchen-again.md),
@@ -115,16 +117,16 @@ and [one more line on a phone](earlier/22-which-word-means-help.md).
 [seven](earlier/28-seven-friends-and-the-floor.md),
 [nine](earlier/29-nine-friends-and-the-floor.md),
 [twenty for thirteen days](earlier/30-twenty-people-thirteen-days.md).
-“It’s on the floor. Grab it or leave it.” It’s the first rule in any version that people could explain back to me.
+“It’s on the floor. Grab it or leave it.” That was the first rule in any version that people could explain back to me.
 
-**People who’d never been near it.**
+**People who’d never seen it before.**
 [Two at an airport](earlier/31-two-people-at-gate-14.md),
 [two on a couch](earlier/32-two-people-one-who-cant-lie.md),
 [three kids](earlier/33-three-kids-and-the-rain.md),
 [a bakery at four in the morning](earlier/34-five-at-four-in-the-morning.md),
 [a birthday dinner](earlier/35-a-birthday-dinner.md),
 [twelve at a cabin](earlier/36-twelve-at-a-cabin.md).
-It held up. What didn’t was being dead, and nobody knew what the raccoon was for.
+Most of it worked fine for them. The part that didn’t was being dead, and nobody could tell what the raccoon was for.
 
 **The raccoon gets a job.**
 [Three kids](earlier/37-three-kids-and-his-raccoon.md),
@@ -132,20 +134,20 @@ It held up. What didn’t was being dead, and nobody knew what the raccoon was f
 [the bakery](earlier/39-a-bakery-with-staff.md),
 [seven](earlier/40-seven-friends-and-a-raccoon-with-a-job.md),
 [the birthday dinner](earlier/41-a-birthday-dinner-again.md).
-He works for the dead now, and 40 ended so well by accident that for a while it’s how every game ended. That was a mistake, and [it’s been put right](what-changed-and-why.md#the-end): the dead pick, and it’s only on the floor if they tie.
+He works for the dead now. Number 40 had such a good ending, completely by accident, that I made every game end that way for a while. That was a mistake, and [I’ve put it right](what-changed-and-why.md#the-end). Now the dead pick who wins, and it only goes to the floor if they tie.
 
 ## Playing them again
 
-The plans for the stories are in [by-hand](by-hand). The ones from before the favors are in a folder inside it. They still play the way they were played: nobody does a favor, and twelve and twenty people are one big lot with no sides. From the top of the repo, after `npm ci`:
+The plans for the stories are in [by-hand](by-hand), and the plans from before the favors are in a folder inside that one. Those older ones still play the way they did back then, so nobody uses a favor, and twelve or twenty people are all in one big group with no sides. From the top of the repo, after `npm ci`:
 
 ```
 node tests/hand.mjs playthroughs/by-hand/seven.json
 ```
 
-That plays the whole game again and says what happened. This one shows you anybody’s phone at any moment of it, and it needs Playwright and Chromium:
+That plays the whole game again and tells you what happened. This one shows you anybody’s phone at any moment in it, and it needs Playwright and Chromium:
 
 ```
 node tests/says.mjs playthroughs/by-hand/seven.json "round 2 knife" Wes,Ren
 ```
 
-Leave off the last two parts and it lists the moments.
+If you leave off the last two parts, it lists all the moments you can ask for.

@@ -1,177 +1,158 @@
 # The dishes
 
-*Two people. Dom and Imani’s kitchen, a Wednesday in January, 6:50 to 6:57 PM.*
+*Two people in Dom and Imani’s kitchen, on a Wednesday in January, from 6:50 to 6:57 PM.*
 
-There are nine plates in the sink, because Odell eats here on Tuesdays and nobody did them last night either.
+There are nine plates in the sink. Odell comes over for dinner on Tuesdays, and nobody washed up after he left.
 
-Imani’s six months pregnant and she’s got her feet up on the other chair. Dom’s been on roofs since eight. He’s standing with his back against the sink so he can say he never saw it.
+Imani’s six months pregnant and has her feet up on the other chair. Dom’s been working on roofs since eight this morning. He’s leaning on the counter right in front of the sink, and neither of them has mentioned it yet.
 
-“Knife,” says Imani.
+“We could play Knife for it,” says Imani. “Loser does the dishes.”
 
-“I would NEVER.”
+“You’re on,” says Dom.
 
-“The game, Dominic. Loser does the dishes.”
+She starts a game and he points his phone at the square on hers, and he’s in before he’s found somewhere to put his beer.
 
-She starts it on her phone. He points his at it and he’s in before he’s found somewhere to put his beer.
+> **Imani’s phone:** With two people it’s a short version. First to three points wins. The loser has to
 
-> **Imani’s phone:** Just the two of you? Then the Knife’s already on the floor. Loser has to…
-
-The first button under that says “do the dishes.” She looks at the sink, she looks at the phone, she presses it.
+There’s a list under that, and the first thing on it is “do the dishes,” so she picks that one.
 
 ## The first go, 6:50 PM
 
-> **Both phones:** The Knife’s on the floor between you. You both leave it? **A point each.** One of you grabs it? **That one gets a point.** You both grab it? **The raccoon gets a point.** First to three. Loser has to do the dishes. If the raccoon wins, you both do.
+> **Both phones:** The Knife’s on the floor between you. **If you both leave it,** you each get a point. **If one of you grabs it,** they get a point. **If you both grab it,** the raccoon gets one. First to three wins, and the loser has to do the dishes. If the raccoon gets there first, you both do.
 
-Dom puts a hand on his heart, like he’s being sworn in. “I’m leaving it,” he says. “And I’m telling you that before you even asked.”
+“I’m leaving it,” says Dom, with his hand on his heart. “I’m telling you now so you know.”
 
-“Mm-hm.”
+“Okay.”
 
-“What are *you* doing?”
+“What are you doing?”
 
-“I’m leaving it, Dominic,” says Imani, the way you’d tell a dog it’s not the vet.
+“I’m leaving it too, Dominic,” says Imani.
 
-They look down, and they each tap one.
+They look down at their phones and each tap one.
 
-> **Both phones:** You both grabbed it. The raccoon gets a point. He’s not even trying.
+> **Both phones:** You both grabbed it. The raccoon gets the point.
 
-“He’s got a POINT? What did HE do?”
+“You said you were leaving it!” says Dom.
 
-“What did you do?” says Imani.
+“So did you,” says Imani.
 
 ## The second go, 6:51 PM
 
-The hand goes back on the heart. “If I grab it, you can have my van.”
+Dom says he’s really leaving it this time, and if he grabs it she can have his van.
 
-“It’s not your van.”
+“It’s not your van,” says Imani.
 
-“That’s how sure I am.”
+“Okay, but that’s how sure I am.”
 
-He leaves it. He means it, too. He just got caught and he’s being good.
+He does leave it. He got caught a minute ago and he’s trying to be good. Imani leaves it too, mostly because she wants to see what he does right after he’s been caught.
 
-She leaves it because she wants to see what he does right after he’s been caught.
+> **Both phones:** You both left it. You get a point each.
 
-> **Both phones:** You both left it. A point each. Sweet. Suspicious.
+“See? We can do this,” says Dom.
 
-“See?” says Dom. “That’s a marriage.”
-
-So that’s what he does. Good to know.
+So now she knows he’ll behave himself after he’s been caught, and she keeps that in mind.
 
 ## The third go, 6:52 PM
 
-One each, all three of them. Imani uses her work voice, the one for people who’ve kept their receipts in a shoebox. “We both leave it, that’s two each. We leave it again, that’s three each. We both win. I did the math.”
+They’ve got one point each, and so does the raccoon. Imani’s an accountant, and she explains this one to him the way she’d explain it to a client. “If we both leave it, that’s two each. Then we leave it again and that’s three each, and we both win. I worked it out.”
 
-He believes it, because it’s a number.
+Dom believes her because she did the math. He says he’s leaving it, and he really does.
 
-“I’m leaving it. I’ve told my thumb,” says Dom, with his hand on his heart. “My thumb’s on board.”
+> **Dom’s phone:** Imani grabbed it and you left it. One point for Imani.
 
-It really is.
+“You said you worked it out!”
 
-> **Dom’s phone:** Imani grabbed it. You left it. One point.
+“I did work it out.”
 
-“You said you did the MATH.”
+“You said two each!”
 
-“I did.”
+“I said that’s what we’d get if we both left it,” says Imani.
 
-“You said two EACH.”
-
-She holds up her phone. “I’ve got mine.”
-
-“You said you were leaving it!”
-
-“I said I was *thinking* about leaving it.”
-
-She said nothing like that. He can’t prove it, and he knows that when he gets to the van tomorrow he’ll tell Odell she did.
+That’s true, so he can’t really argue. When he tells Odell about it in the van tomorrow, he’ll say she swore she was leaving it.
 
 ## The fourth go, 6:53 PM
 
-This one’s nothing much. He’s going to get her back, she’s going to finish it, they hardly say a word, and they both grab it.
+They hardly talk before this one. Dom wants to get her back and Imani wants to finish it, so they both grab it.
 
-> **Both phones:** You both grabbed it. The raccoon gets a point.
+> **Both phones:** You both grabbed it. The raccoon gets the point.
 
-Imani two, Dom one, and two for a raccoon.
-
-They both look at the sink. If they do that again they’ll be standing at it together until eight.
+That’s two for Imani, one for Dom and two for the raccoon. If the raccoon gets one more they’ll both be doing dishes, and they both look over at the sink.
 
 ## The fifth go, 6:54 PM
 
-It’s the longest anybody’s been quiet.
+It’s quiet for a while, because Imani’s thinking about it.
 
-Imani’s working it out. Dom’s on one. He *has* to grab it, there’s no version of this where he doesn’t. If she grabs it too, the raccoon’s got three and she’s drying.
+Dom’s only got one point, so he pretty much has to grab it this time. If she grabs it too, the raccoon wins and she has to help. So she’s going to leave it and let him have the point.
 
-“Look at this face,” says Dom. The hand’s back on the heart. “Would this face pick a knife up off that floor? *Look* at that floor.”
+“You think I’d pick a knife up off that floor?” says Dom. The hand’s on his heart again. “Look at it.”
 
-It’s a dirty floor. That’s also his.
+The floor’s pretty bad. He was supposed to do that this week too.
 
-“No,” says Imani, kindly. “I don’t think it would.”
+“No,” says Imani. “I don’t think you would.”
 
-> **Dom’s phone:** You grabbed it. Imani left it. One point.
+> **Dom’s phone:** You grabbed it and Imani left it. One point for you.
 
-“HA. HA! Two! Two two two, that’s, HA.” He does a lap of the kitchen. It’s a small kitchen. Then he looks at the phone again, and slows down.
-
-“You left it?”
+“HA! That’s two! I’ve got two!” He does a lap of the kitchen, and then he looks at his phone again. “Wait, you left it?”
 
 “Mm-hm.”
 
 “Why’d you leave it?”
 
-“Because you were going to grab it, and I’m not doing dishes tonight, Dominic.”
+“I knew you were going to grab it, and I don’t want to do dishes tonight.”
 
-He sits down. He came in here to rob somebody and she held the door.
+He sits down. He thought he’d gotten away with something.
 
 ## The sixth go, 6:55 PM
 
-Two, two, and two.
+It’s two each now, and two for the raccoon.
 
-He doesn’t put his hand on his heart. It’s the first time all night he hasn’t.
-
-“Okay,” he says. “Okay, okay. Listen. We both leave it.”
+Dom doesn’t put his hand on his heart for this one. “Okay, listen,” he says. “Let’s both leave it.”
 
 “Mm-hm.”
 
-“No, *listen*. That’s three and three. We both win. It’s your math! Nobody does the dishes.”
+“I mean it. That’s three each and we both win, like you said before. Nobody has to do the dishes.”
 
-“They’d just sit there.”
+“They’d still be there in the morning.”
 
-“They just SIT there. We go to bed. We’re a team. Forget the raccoon.” He taps his, and puts the phone face down on the table, and slides it into the middle where she could turn it over if she wanted.
+“Then we’ll do them in the morning, together. Come on. We’re on the same team here.” He taps his, puts the phone face down on the table and pushes it over to her, so she can turn it over and check if she wants to.
 
-She doesn’t touch it. She looks at him for about one second, which is all she’s ever needed.
+She doesn’t check. She can always tell with Dom, and this time he means it. He’s left it, and he looks really happy about the whole plan.
 
-He means it. He’s left it. He’s sitting there with his whole face open like a garage.
+So she grabs it.
 
-She grabs it.
+> **Imani’s phone:** You win! You grabbed it and Dom left it. No hard feelings. Dom has to do the dishes.
 
-> **Imani’s phone:** You win. You grabbed it. Dom left it. No hard feelings. Dom has to do the dishes.
+“I LEFT it,” says Dom.
 
-“I LEFT it.”
-
-“I know.”
+“I know you did.”
 
 “I was being NICE.”
 
-“I know you were.”
+“I know, honey. I’m sorry,” says Imani, but she’s laughing too hard to sound sorry.
 
-6:57 PM. The water runs for a while. Somewhere around the fourth plate he starts laughing, by himself, with his back to her.
+Dom does the dishes. Somewhere around the fourth plate he starts laughing too, with his back to her.
 
-“No hard feelings?” he says.
+“No hard feelings?” says Imani.
 
-“None at all,” says Imani, with her feet up.
+“You could dry,” says Dom.
+
+“I’m six months pregnant.”
 
 ## The next morning
 
-In the van, Dom tells it for eleven miles. His wife robbed him *while he was being honest.* It was the one time! He had tears in his eyes. She did the math on him.
+Dom tells Odell all about it in the van, and it takes him most of the drive. He says it was the one time he was being completely honest and she used it against him.
 
-Odell drives and thinks about it.
-
-“How many of them plates were mine?” he says.
+Odell thinks about that for a bit. “How many of those plates were mine?” he says.
 
 ---
 
 ## What it showed
 
-- **Their phones used to feed them lines.** The first time I played this, they each had something to say on the screen, a new one every go, and they read them to each other. The last go only got good when Dom didn’t read his. So nobody gets one now. There’s the three things that can happen and the two buttons, and after that there’s nothing to look at but each other.
-- **You could see which way a thumb went.** When I first played this, “Grab it” was red and always on the left, and these two were sitting across a kitchen table from each other. Imani didn’t need it, she’s got his face. Anybody else would’ve cheated. Now the two buttons look the same, and every phone puts them in its own order, a new one every time.
-- **The dishes only came up at the end.** The whole last go is about the sink, and nothing on either phone said so until it was over. What the loser has to do sits under the score now, the whole game, along with what happens if the raccoon wins.
-- **There aren’t any favors with two.** Everybody else gets one now, and it only works on somebody else. With two of you there’s nobody to do one for except the person you’re trying to beat. So these two played exactly what they played before.
-- **Nobody asked what anything meant.** It’s the same three lines as any tie in a bigger game, so this is also how somebody learns the floor in seven minutes.
+- **Their phones used to feed them lines.** The first time I played this, each of them had something to say on the screen, with a new one every go, and they read them out to each other. The last go only got good when Dom didn’t read his. So nobody gets a line now. The phone shows the three things that can happen and the two buttons, and they do the talking.
+- **You could see which way a thumb went.** The first time I played this, “Grab it” was red and it was always on the left, and these two were sitting across a kitchen table from each other. Imani didn’t need the help, because she can read his face, but anyone else would have been able to cheat. Now the two buttons look the same, and each phone puts them in a different order every time.
+- **The dishes only came up at the end.** They talk about the sink through the whole last go, and neither phone said anything about it until it was over. Now what the loser has to do stays under the score the whole game, along with what happens if the raccoon wins.
+- **There aren’t any favors with two people.** With more people everyone gets one, and you can only use it on someone else. With two, the only other person is the one you’re trying to beat, so it wouldn’t make sense.
+- **Nobody had to ask what anything meant.** It’s the same three lines you see when there’s a tie in a bigger game, so this is also a quick way to learn how the floor works.
+- **The phones used to make a joke after every go.** When they both grabbed it, it said the raccoon wasn’t even trying. When they both left it, it said “Sweet. Suspicious.” Reading it back with these two actually being funny in between, it sounded like the phone was trying to get in on it. Now it says what happened and who got the point.
 
-*[I played both of them](../README.md), so they’re probably a bit quicker than two tired people would be. What each of them was going to do on each go was written down before the rules said what it got them. [The plan](../by-hand/two.json), which `node tests/hand.mjs playthroughs/by-hand/two.json` plays again.*
+*I played both of them myself ([here’s how that works](../README.md)), so they’re probably a bit quicker than two tired people would be. I wrote down what each of them was going to do on each go before the rules said what they’d get for it. That’s [the plan](../by-hand/two.json), and `node tests/hand.mjs playthroughs/by-hand/two.json` plays it again.*

@@ -1,60 +1,58 @@
 # I always save Ren
 
-*Seven friends. Theo and Ren’s living room, a Friday in January, 8:20 to 8:49 PM.*
+*Seven friends in Theo and Ren’s living room, on a Friday in January from 8:20 to 8:49 PM.*
 
-Theo runs a restaurant kitchen, so Fridays cost him. He traded away two Mondays to get this one, and he’s made enough food for a wedding.
+Theo runs a restaurant kitchen, so he hardly ever gets a Friday off. He traded away two Mondays for this one, and he’s made way too much food.
 
-Everybody’s where they always sit. Dom’s in the good chair with his third beer. Wes is on the end of the couch next to Priya, and next to the lamp, because you can lean a phone on that lamp and there’s a basketball game on. Kelsey’s on the floor with her back against the bookcase. Ren’s on the arm of the couch.
+Everyone’s sitting where they usually sit. Dom’s in the good chair with his third beer. Wes is on the end of the couch next to Priya, right by the lamp, because he can lean his phone against it and watch the basketball game. Kelsey’s on the floor with her back against the bookcase, and Ren’s on the arm of the couch.
 
-Tasha’s on the floor too, on the other side of the room, because that’s where the outlet is. Her phone’s at eight percent and her charger’s in the car. She’s using Ren’s. It’s a short cord.
+Tasha’s on the floor on the other side of the room, because that’s where the outlet is. Her phone’s at eight percent and her charger’s in the car, so she’s borrowing Ren’s, and it’s a short cord. She’s got a babysitter until 9:30.
 
-She’s got a babysitter until 9:30.
+“Okay okay okay. So,” says Theo. He walks around the room holding out his phone, which has a big square on it for everyone to scan.
 
-“Okay okay okay. So,” says Theo, and he carries his phone around the room with the big square on it, like a tray.
+“What am I pressing?” says Dom. “Just tell me what I’m pressing.”
 
-“What am I pressing,” says Dom. “Just tell me what I’m pressing.”
+“Nothing. Just point your camera at it.”
 
-“Nothing. Point it at me.”
+It takes about a minute to get everyone in, and most of that’s Dom.
 
-It takes everybody about a minute to get in, and most of that’s Dom.
-
-> **Theo’s phone:** 7 people. About 40 minutes.
+> **Theo’s phone:** With 7 people it takes about 40 minutes.
 
 ## The rules, 8:20 PM
 
-> **Theo’s phone:** Tell everybody how this works.
+> **Theo’s phone:** Read this out loud.
 
-> **Everybody else’s phone:** Theo’s got the rules. It’s eight lines. You’ll live.
+> **Everyone else’s phone:** Theo is explaining the rules. It only takes a minute.
 
 “Okay okay okay. So there’s a raccoon,” says Theo.
 
-“Start at the beginning,” says Ren. He’s explained a lot of games in this room, and he’s started every one of them in the middle.
+“Start at the beginning,” says Ren. Theo’s explained a lot of games in this room, and he usually starts somewhere in the middle.
 
-“That IS the beginning!” He holds the phone up to show her. That’s the beginning. He gives up and reads it.
+“That IS the beginning!” He holds the phone up to show her, and then he gives up and reads it the way it’s written.
 
-“Everybody’s name is in the trash. A raccoon pulls out three. Each of us secretly saves one of the three. You can’t save yourself. Whoever gets the most saves gets the Knife, and cuts one of the other two.”
+“‘Everyone’s name is in the trash, and each round a raccoon pulls out three. We each secretly save one of those three. You can’t save yourself. Whoever gets the most saves gets the Knife, and has to cut one of the other two.’”
 
 “Point of order,” says Priya. “What happens if it’s a tie?”
 
-“It doesn’t say.”
+Theo looks. “It doesn’t say.”
 
-There’s a button on her phone for anybody who can’t hear, and she’s pressed it, and she’s reading along to check on him. It doesn’t say.
+Priya’s already opened the rules on her own phone so she can check what he’s reading, and it doesn’t say on hers either.
 
-“So tell people ‘I got you,’” reads Theo. “That means you’re saving them. It doesn’t have to be true.”
+“‘So we talk first,’” reads Theo. “‘“I got you” means “I’m saving you,” and you’re allowed to lie.’”
 
-Ren looks up. It’s the first rule she’s liked.
+That’s the first part that gets Ren’s attention.
 
-“If you get cut, you’re dead. The dead find out who lied, and they talk. Everybody’s got one favor to do. You can’t do yourself a favor.”
+“‘If you get cut you’re dead, but you keep playing. You get to see who lied, and you can tell everyone. You each get one favor for the whole game, and you can only use it on someone else.’”
 
-“A what?” says Dom.
+“One what?” says Dom.
 
-“Get to the last two, and the dead pick who wins. So when you cut somebody, it’s smart to say ‘No hard feelings.’”
+“One favor. Hang on, I’m almost done. ‘When there are two people left, the dead vote for who wins. So be nice when you cut someone, because you might need their vote. That’s why it’s called No Hard Feelings.’”
 
-“Point of order,” says Priya. “The people you cut pick who wins?”
+“Wait,” says Priya. “So the people you cut pick who wins?”
 
-“Yes.”
+“Yeah.”
 
-“So don’t cut anybody,” says Kelsey.
+“Then just don’t cut anybody,” says Kelsey.
 
 “You have to,” says Theo.
 
@@ -62,73 +60,73 @@ Ren looks up. It’s the first rule she’s liked.
 
 “Cut who?” says Wes.
 
-## The junk drawer
+## Favors
 
-Three phones go *pop*. But nobody’s looking at whose, because every phone in the room has a new thing in the top corner, and it’s a different thing on every one.
+Three of the phones make a popping noise, which means those three people are up. But everyone’s busy looking at the top corner of their own phone, because there’s a little picture there now, and they’ve all got a different one.
 
-> **Dom’s phone:** The butter is up top. That’s your favor. It only works on somebody else.
+> **Dom’s phone:** Your favor is the butter. Tap the picture at the top to see what it does.
 
 “I’ve got BUTTER,” says Dom.
 
-So then they all have to say. Wes has an oven mitt. Kelsey has a flashlight, and she holds her phone up to show people, as if it might be a mistake. Tasha has a second magnet. Ren has duct tape, and she looks across the room at Dom when she says so.
+So then everyone has to say what they’ve got. Wes has an oven mitt. Kelsey has a flashlight and Tasha has a second magnet. Ren has duct tape, and she looks over at Dom when she says so.
 
 “I’ve got the pantry,” says Theo. “We don’t have a pantry.”
 
-“The hall,” says Ren.
+“Use the hall,” says Ren.
 
-Priya has superglue. She doesn’t say so until she’s read what it does, and then she reads what the other six do. You can. You tap somebody’s name and it’s right there.
+Priya has superglue. She reads what it does, and then she taps on everyone else’s name and reads what theirs do too.
 
-“Wes.”
+“Wes,” she says.
 
 “Mm.”
 
-“You have the oven mitt. Whoever’s wearing it can’t be cut. If I’m up, and somebody else gets the Knife, you put it on me.”
+“You have the oven mitt. Whoever you put it on can’t get cut. So if I’m up and someone else gets the Knife, put it on me.”
 
-“Yeah,” says Wes, to the lamp.
+“Yeah,” says Wes, watching the game.
 
-“You can’t put it on yourself. It says so. It only works on somebody else.”
+“You can’t use it on yourself anyway.”
 
-“Yeah.”
+“Yeah, okay.”
 
 ## The first three names
 
 It’s Ren, Tasha and Priya.
 
-> **Ren’s phone:** You’re up. Get saved or get cut. It’s you, Tasha or Priya. Whoever gets the most saves gets the Knife, and cuts one of the other two.
+> **Ren’s phone:** You’re up! Get people to save you. It’s you, Tasha and Priya this round. Whoever gets the most saves gets the Knife, and has to cut one of the other two.
 
-Nobody needs telling what to do next. Theo tells Ren he’s got her. Then he tells Priya, and then he goes across the room and crouches down by the outlet and tells Tasha, and he tells her about the time she drove him to the airport.
+Everybody starts talking at once. Theo tells Ren he’s got her. Then he tells Priya the same thing, and then he goes across the room, crouches down by the outlet and tells Tasha, and he brings up the time she drove him to the airport.
 
 “Put it in writing,” says Priya.
 
 “What?”
 
-“It says if it’s in writing, the dead can show everybody. So put it in writing.”
+“If you put it in writing, the dead can prove you said it. So put it in writing.”
 
-Theo’s never said no to anybody in this room. He taps her name, and there it is, and he sends it. It comes up on her phone with his name on it. Then he sends Ren one, because that one’s true.
+Theo’s bad at saying no to people. He taps her name and sends her “I got you,” and it shows up on her phone with his name on it. Then he sends Ren one, and that one’s true.
 
-Priya makes Wes send her one too. His is true as well.
+Priya gets Wes to send her one too. His is true as well.
 
-Ren tells Priya she’s got her too. She says it like she’s telling her which chair to sit in.
+Ren tells Priya she’s got her.
 
-“In writing,” says Priya.
+“In writing?” says Priya.
 
 “I just told you,” says Ren.
 
-Dom doesn’t get up. He does Ren from the chair, with his hand on his heart. Priya’s close enough to do in person, so he takes her hand in both of his. “I got you,” he says. “With both hands. Look, both hands.”
+Dom doesn’t get up. He tells Ren from his chair, with his hand on his heart. Priya’s close enough to reach, so he takes her hand in both of his. “I got you,” he says. “With both hands. Look.”
 
 “In writing.”
 
-“My hands are full,” says Dom.
+“I can’t, my hands are full,” says Dom.
 
-Then they all go quiet for a second, with their thumbs.
+Then it goes quiet for a few seconds while everyone picks.
 
-> **Dom’s phone:** Done. Act natural.
+> **Dom’s phone:** Your save is in.
 
-The raccoon counts. Tasha’s phone clicks over by the outlet, and Ren’s, and Priya’s, and Tasha’s, and Ren’s, and Tasha’s, and Tasha’s. Then it goes *shing*.
+The raccoon counts the saves, and every time someone gets one, their phone clicks. Tasha gets four, Ren gets two and Priya gets one.
 
-> **Tasha’s phone:** Here’s the Knife. Cut Ren or Priya. Nobody put “I got you” in writing. Smart.
+> **Tasha’s phone:** You have the Knife. Who are you cutting, Ren or Priya? Nobody wrote “I got you” to you this round.
 
-It’s not a hard one. Ren’s her best friend. They work thirty feet apart. Tasha’s already got her thumb on the Knife, and it won’t go. They’ve got half a minute first.
+That’s an easy choice. Ren’s her closest friend here, and they work at the same dentist’s office. Tasha would cut Priya right now, but the phone makes her wait half a minute first.
 
 “Wes,” says Priya.
 
@@ -136,97 +134,95 @@ It’s not a hard one. Ren’s her best friend. They work thirty feet apart. Tas
 
 “WES.”
 
-He looks up. Everybody’s looking at him. Dom’s pointing at him with a slider.
+He looks up, and the whole room’s looking at him.
 
-“Oh,” says Wes. “Yeah.” He taps the thing in the corner, and he taps her name, and it asks him if he’s sure, and he is.
+“Oh, right,” says Wes. He taps the picture in the corner and then Priya’s name, and it asks him if he’s sure, and he says yes.
 
-> **Everybody’s phone:** Wes put the oven mitt on Priya. Priya can’t be cut this round.
+> **Everyone’s phone:** Wes put the oven mitt on Priya. Priya can’t be cut this round.
 
-> **Tasha’s phone:** Here’s the Knife. It’s Ren. Priya has an oven mitt on.
+> **Tasha’s phone:** You have the Knife, and you have to cut Ren. Priya is wearing an oven mitt, so they can’t be cut.
 
-> **Ren’s phone:** Tasha has to cut you. Priya’s got an oven mitt on. You’ve got half a minute to talk your way out of it. Unless somebody finds you one too. Then they don’t count.
+> **Ren’s phone:** Priya has an oven mitt on, so Tasha has to cut you. If someone gives you an oven mitt too, they cancel out.
 
-“Is there another one?” says Ren.
+“Does anyone have another one?” says Ren.
 
-There isn’t. There’s seven of them, and seven things, and that was the mitt.
+Nobody does. There’s only one of each when there are seven people.
 
 “No,” says Tasha. “No no no. I’m not doing that.”
 
-Her phone starts ticking. Everybody can hear it. Nobody’s got anything. Dom’s got butter, and he’s looking at it, and he’s looking at Tasha, who laughs at everything he says. He puts it away.
+Her phone starts ticking for the last ten seconds, loud enough for everyone to hear. Dom could still use his butter to make her drop the Knife. But then Tasha might be the one who gets cut, and she laughs at everything he says, so he keeps quiet about it.
 
-It rings, like an egg timer.
+Then it rings like an egg timer, and time’s up.
 
-> **Tasha’s phone:** I can’t. Give it to the raccoon.
+> **Tasha’s phone:** I can’t do it, let the raccoon decide
 
-She presses that, to see. It says he’ll pick, any of the three, and it could be her. It can’t be Priya. So it’s her or Ren, and he’d flip for it.
+She presses that to see what it does. It says he’d pick someone at random and it could be her.
 
-“Don’t be stupid,” says Ren. “Do it.”
+“Don’t be stupid,” says Ren. “Just do it.”
 
-*Chop.*
+So Tasha drags the Knife across Ren’s name.
 
-“No hard feelings,” says Tasha. She’s laughing, and it’s not going very well.
+“No hard feelings,” says Tasha. She’s laughing, but she obviously feels terrible.
 
 “Some,” says Ren.
 
-> **Ren’s phone:** Tasha cut you. You’re dead. Now you know everything. Pick one true thing. It goes on everybody’s phone. Those are your last words.
+> **Ren’s phone:** Tasha cut you. You got cut. Pick one true thing to show everyone. It’ll go on all their phones as your last words.
 
-She’s been in the game for three minutes. She’s got a roll of duct tape she never used. She looks at Dom, and then at the tape, and it’s the saddest she’s looked all night.
+Ren was only in the game for about three minutes, and she never got to use her duct tape, which bothers her more than anything.
 
-The second thing on her list says “Make Tasha feel it.” She’d saved Tasha. She could put that on everybody’s phone, and Tasha’s over there on the floor on a three-foot cord with her hand over her mouth.
+There’s a list of things she can show people. One of them says “Make Tasha feel bad,” because Ren had saved Tasha that round. She could put that on everyone’s phone. But Tasha’s sitting over there with her hand over her mouth, so Ren leaves it alone and picks a different one.
 
-She goes past it.
+> **Everyone’s phone:** Ren’s last words: Dom tried to save Tasha. That’s really what happened.
 
-> **Everybody’s phone:** Ren’s last words: Dom tried to save Tasha. That’s real.
+> **Kelsey’s phone:** Did Dom tell you something different?
 
-> **Kelsey’s phone:** What did Dom tell you?
-
-Nobody’s phone knows what Dom told her. He never sent it.
+The phones don’t know what Dom told anybody, because he never put it in writing.
 
 “He told me he had me,” says Ren. “He put his hand on his heart.”
 
-Dom gets up out of the good chair, which he never does, and takes a bow.
+Dom gets up out of the good chair just to take a bow.
 
-> **Ren’s phone:** Welcome to the trash. You’re the first one here. It gets busier. Who do you want up next?
+> **Ren’s phone:** You’re in the trash now. You’re the first one in here. Who do you want up next?
 
-She doesn’t have to think about it.
+She already knows.
 
 ## An apology, 8:25 PM
 
-> **Everybody’s phone:** The dead picked Wes.
+> **Everyone’s phone:** The dead picked Wes for this round.
 
 “My bad,” says Wes.
 
-It’s Wes, Theo and Dom. Tasha hasn’t said anything since the Knife. Now she says, “Ren,” and Ren doesn’t turn around, so she does it anyway.
+This time it’s Wes, Theo and Dom. Tasha hasn’t said anything since she cut Ren. Now she says “Ren,” and Ren doesn’t turn around, so she goes ahead anyway.
 
-> **Everybody’s phone:** Tasha gave Ren a second magnet. Ren’s next save counts twice.
+> **Everyone’s phone:** Tasha gave Ren a second magnet. Ren’s next save counts twice.
 
-“That’s an apology,” says Tasha.
+“That’s me saying sorry,” says Tasha.
 
 “I know what it is,” says Ren.
 
-She’s dead, and it works on the dead. They still save.
+You’re allowed to give one to someone who’s dead, because dead people still save someone every round.
 
-Priya puts hers in writing to Wes without being asked, because she’s saving him and she wants it on the record. Then she goes round the room and tells Kelsey to save him, and tells Tasha, and Tasha looks at her like she’s asked to borrow the car.
+Priya puts “I got you” in writing to Wes without anyone asking her to. She really is saving him, and she’d like that to be on the record. Then she goes around trying to get other people to save him. She asks Kelsey, and then she asks Tasha, who can’t believe she’s being asked.
 
 The raccoon counts.
 
-> **Everybody’s phone:** Theo got the most saves, so Theo gets the Knife. Ren counted twice.
+> **Everyone’s phone:** Theo got the most saves and gets the Knife. Ren had a second magnet, so their save counted twice.
 
-> **Theo’s phone:** Here’s the Knife. Cut Wes or Dom.
+> **Theo’s phone:** You have the Knife. Who are you cutting, Wes or Dom?
 
-Dom’s his best friend. He’s got a beer of Theo’s in his hand.
+Theo and Dom have been best friends since they were twelve.
 
 “Wes,” says Ren, from the arm of the couch.
 
-Theo can’t do it with everybody looking at him. He never can. He looks at the thing in his corner. He can’t send himself anywhere. But he’s the one with the Knife, and he can send somebody in with him.
+Theo hates doing this with everyone watching. Then he remembers he’s got the pantry. He can’t use it on himself, but it sends someone in to talk to whoever has the Knife, and that’s him.
 
-> **Everybody’s phone:** Theo took Wes into the pantry. Twenty seconds, just the two of them.
+> **Everyone’s phone:** Theo took Wes into the pantry. They get twenty seconds to talk alone.
 
-> **Priya’s phone:** Wes and Theo are in the pantry. Talk amongst yourselves.
+> **Priya’s phone:** Wes and Theo are in the pantry.
 
-They go and stand in the hall, by the coats. You can see them from the couch. You can’t hear them, and Priya’s trying.
+They go and stand in the hall next to the coats. Everyone can see them from the couch but nobody can hear them, and Priya’s leaning over trying to.
 
-“Listen,” says Theo. “She’s going to kill me if I don’t. And he’s Dom. But you did the mitt for Priya, that was nice, and I want you to know I think it was nice, and I feel terrible, and there’s more brisket.”
+“Okay, listen,” says Theo. “She’s going to kill me if I don’t. And the other one’s Dom. But it was really nice, what you did for Priya, and I feel terrible, and there’s more brisket.”
 
 “It’s the fourth quarter,” says Wes.
 
@@ -234,235 +230,211 @@ They go and stand in the hall, by the coats. You can see them from the couch. Yo
 
 “If I’m dead, do I have to do anything?”
 
-Theo thinks about it. “You could save people.”
+Theo thinks about it. “You could still save people.”
 
 “Do I have to?”
 
 “No.”
 
-“Cut me,” says Wes.
+“Then yeah, cut me,” says Wes.
 
-They come back in. Theo looks like he’s been let off a parking ticket.
-
-*Chop.*
+They come back in, and Theo looks like a huge weight’s been lifted off him. He cuts Wes.
 
 “No hard feelings,” says Theo.
 
-“None,” says Wes, and he means it more than anybody’s ever going to.
+“None,” says Wes, and he means it.
 
-> **Wes’s phone:** Theo cut you. You’re dead. Now you know everything. Pick one true thing.
+> **Wes’s phone:** Theo cut you. You got cut. Pick one true thing to show everyone.
 
-He presses the top one, because it’s at the top.
+He presses the first one on the list, because it’s first.
 
-> **Everybody’s phone:** Wes’s last words: Priya tried to save Wes. That’s real.
+> **Everyone’s phone:** Wes’s last words: Priya tried to save Wes. That’s really what happened.
 
-> **Dom’s phone:** Priya’s actually nice.
+> **Dom’s phone:** Priya really did try to save Wes.
 
-“That’s not NEWS,” says Priya. “Wes. You get ONE. You could have shown them anything.”
+“Everyone KNOWS that,” says Priya. “Wes, you only get one. You could have shown them anything.”
 
-“My bad,” says Wes. He leans his phone back up against the lamp.
+“My bad,” says Wes, and he leans his phone back against the lamp.
 
-That’s the last thing he does for twenty minutes. Nobody waits for him, and nothing does either.
+He doesn’t do anything else for the next twenty minutes, and that’s fine, because the game doesn’t wait for him.
 
 ## Butter, 8:28 PM
 
-> **Everybody’s phone:** The dead picked Priya.
+> **Everyone’s phone:** The dead picked Priya for this round.
 
 It’s Priya, Theo and Kelsey.
 
-Priya’s a paralegal. She can count a room. Ren’s saving Theo. Dom’s saving Theo. Tasha’s been saving whoever Ren looks at. That’s three for Theo before anybody’s said a word, and he’s already had the Knife once.
+Priya can already see how this one’s going to go. Ren’s saving Theo and so is Dom, and Tasha’s been saving whoever Ren wants. That’s three for Theo before anyone’s said anything, and he’s already had the Knife once.
 
 Kelsey tells her she’s got her.
 
 “In writing?”
 
-Kelsey can’t say no to that either. But hers is true.
+Kelsey sends it. It’s true, but it doesn’t help.
 
-It doesn’t help.
+> **Theo’s phone:** You have the Knife. Who are you cutting, Priya or Kelsey?
 
-> **Theo’s phone:** Here’s the Knife. Cut Priya or Kelsey.
-
-Kelsey teaches art to little kids. Nobody’s cutting Kelsey. Priya’s got half a minute, and nobody left on her side who’s awake, and one idea.
-
-She doesn’t say it to Theo. She turns around on the couch.
+Kelsey teaches art to little kids, and nobody’s going to cut her. Priya’s got half a minute, and the only person who’d stick up for her is dead and watching basketball. So she doesn’t bother arguing with Theo. She turns around on the couch.
 
 “Dom. You’ve got butter.”
 
 “I do have butter.”
 
-“Whoever’s holding the Knife drops it. It goes on the floor between the other two. That’s me and Kelsey.” She’s read it more times than he has. “When are you ever going to get to butter Theo?”
+“If you use it on Theo, he drops the Knife, and it’s on the floor between me and Kelsey.” She’s read what it does more times than he has. “When are you ever going to get another chance to butter Theo?”
 
 “Don’t,” says Ren.
 
-Dom looks at Theo. Theo’s his oldest friend. Theo’s standing in his own living room in an apron, holding a phone with a knife on it, and it’s started ticking.
+Dom looks at Theo, who’s standing in his own living room in an apron, and his phone’s started ticking.
 
 “Dom,” says Theo. “No. Dom.”
 
 “I’m sorry,” says Dom. “It’s butter.”
 
-> **Everybody’s phone:** Dom buttered Theo’s fingers. The Knife’s on the floor.
+> **Everyone’s phone:** Dom buttered Theo’s fingers. The Knife’s on the floor.
 
-Something goes *clunk*.
-
-> **Theo’s phone:** You dropped the Knife. It’s on the floor between Priya and Kelsey. They both leave it? They’re both safe, and you’re cut.
+> **Theo’s phone:** You dropped the Knife, and it’s on the floor between Priya and Kelsey. If they both leave it, they’re both safe and you get cut.
 
 “I’m CUT?” says Theo.
 
-> **Priya’s phone:** Theo dropped the Knife. It’s on the floor between you and Kelsey. You both leave it? You’re both safe, and Theo’s cut. One of you grabs it? That one gets the Knife. You both grab it? The raccoon gets it, and the dead say who’s cut. Any of the three.
+> **Priya’s phone:** Theo dropped the Knife, and it’s on the floor between you and Kelsey. If you both leave it, you’re both safe and Theo gets cut. If one of you grabs it, they get the Knife. If you both grab it, the raccoon gets it and the dead choose who gets cut. It could be any of the three.
 
-Priya reads all of it, and then she reads the last line again, because the dead are Ren and Wes, and Wes is watching basketball.
+Priya reads all of it, and then she goes back and reads the last part again. The dead are Ren and Wes, and Wes isn’t paying attention, so that really means Ren.
 
-“Kelsey. Don’t touch anything. If you don’t tap, you left it. It says so.”
+“Kelsey, don’t touch anything,” she says. “If you don’t pick, it counts as leaving it, and then we’re both safe.”
 
-“But then it’s Theo,” says Kelsey.
+“But then Theo gets cut,” says Kelsey.
 
-“Kels,” says Theo. “Grab it. Grab it and give it to the raccoon.”
+“Kels,” says Theo. “Just grab it. Grab it and give it to the raccoon.”
 
-“Then Ren picks,” says Priya. “And it’s me. Or it’s you, Kelsey. It could be you.”
+“Then Ren decides,” says Priya, “and she’ll say me. Or she might say you, Kelsey.”
 
-Kelsey looks at Theo, who made all this food. She looks at Priya, whose boyfriend just got cut, and who the dead picked on purpose. She doesn’t want to be the reason for anything. She puts her phone face down on the rug and sits on her hands.
+Kelsey looks at Theo, who cooked for everyone tonight. Then she looks at Priya, whose boyfriend just got cut. She doesn’t want this to be her fault either way. So she puts her phone face down on the rug and sits on her hands.
 
-*Chop.*
-
-> **Everybody’s phone:** They both left it. Theo’s cut.
+> **Everyone’s phone:** They both left the Knife, so Theo got cut.
 
 “You BUTTERED me,” says Theo.
 
-“I contain multitudes,” says Dom.
+“I know,” says Dom. “I had to.”
 
-> **Theo’s phone:** They both left it. You’re cut. You’re dead. Now you know everything.
+Theo’s dead now, so he gets to read what everyone’s really been doing, and he starts laughing before he’s finished the list.
 
-He reads his list, and he starts laughing before he’s got to the bottom of it.
+> **Everyone’s phone:** Theo’s last words: Dom tried to save Theo. That’s really what happened.
 
-> **Everybody’s phone:** Theo’s last words: Dom tried to save Theo. That’s real.
+> **Dom’s phone:** Everyone can see you tried to save Theo.
 
-> **Dom’s phone:** That’s you. Everybody thinks you’re nice now.
+“He SAVED me,” Theo tells everyone. “He saved me, and then he buttered me.”
 
-“He SAVED me,” Theo tells the room. “He saved me, and then he buttered me.”
+“I saved you twice,” says Dom.
 
-“Twice,” says Dom. “I saved you twice.”
+## The wrong trash can, 8:32 PM
 
-## The wrong trash, 8:32 PM
+All seven phones start rattling at once.
 
-All seven phones rattle at once.
+> **Kelsey’s phone:** Who are you bringing back? Whoever gets the most saves comes back to life, gets the Knife, and can cut anyone. They know who everyone really saved, too.
 
-> **Kelsey’s phone:** Theo, Ren and Wes are dead. Save one. Whoever gets the most saves is alive again, gets the Knife, and cuts anybody. And they know what you did.
+> **Theo’s phone:** You could come back to life!
 
-> **Theo’s phone:** You might be coming back. Get saved.
+The three dead people are up this time, which is Theo, Ren and Wes. Wes’s phone says the same thing as Theo’s, and he turns it face down so he can see the game.
 
-Over by the lamp, Wes’s phone says the same thing. He turns it over.
+Dom’s saving Theo, and he makes sure everyone knows about it. Kelsey’s saving Theo too, because she feels like it was her fault. Tasha puts “I got you” in writing to Ren. Ren reads it and nods at her. Priya’s saving Wes, and she puts that in writing, but nobody else is.
 
-Dom saves Theo. He’d like that on the record, and he says so, at some length. Kelsey saves Theo, because it’s her fault. Tasha puts “I got you” in writing to Ren, and Ren reads it, and nods, once. Priya saves Wes, and sends him that one too. Nobody else does.
+The dead get to save as well, so Ren saves Theo and Theo saves Ren.
 
-The dead still save, so Ren saves Theo. And Theo saves Ren.
+“I always save Ren,” he says. He really does, and he tells people about it at parties.
 
-“I always save Ren,” he says. He’s said it at parties.
+> **Everyone’s phone:** Theo is back from the dead!
 
-> **Everybody’s phone:** Theo’s back from the dead.
+> **Theo’s phone:** You’re alive again! Now pick someone to cut.
 
-> **Theo’s phone:** You’re alive again. Pick who takes your place.
+This time he can cut anyone who’s alive, so all four of them are on his phone: Dom, Priya, Kelsey and Tasha.
 
-It’s all four of them on his phone this time. Dom, Priya, Kelsey and Tasha.
-
-> **Kelsey’s phone:** Theo has the Knife, and can cut anybody. You’ve got half a minute to talk your way out of it.
+> **Kelsey’s phone:** Theo has the Knife and can cut anyone.
 
 “Priya,” says Ren.
 
-Dom stands up again. That’s twice in one night. He walks into the middle of the rug and puts his arms out.
+Dom gets up again, stands in the middle of the rug and puts his arms out.
 
-“Do it,” says Dom. “I buttered you. Look me in the eye and do it. It’s the only ending.”
+“Do it,” says Dom. “I buttered you. You have to. Look me in the eye and do it.”
 
 “Priya,” says Ren.
 
-Theo looks at Ren. Then he looks at Dom, who’s got his eyes shut, and his arms out, and is having the best night of his year.
+Theo looks at Ren. Then he looks at Dom, who’s got his eyes shut and his arms out and is having the best night he’s had in months.
 
-*Chop.*
+He cuts Dom.
 
 “No hard feelings,” says Theo.
 
-Dom goes down on the rug, slowly, in stages. He knocks over Kelsey’s drink.
+Dom falls down on the rug very slowly, and knocks over Kelsey’s drink on the way.
 
 “I said Priya,” says Ren.
 
 “I know,” says Theo. “I heard you.”
 
-Dom’s got his phone up over his face, lying down. He’s reading. “Oh,” he says. “Oh, THEODORE.”
+Dom’s lying on his back reading his phone. “Oh,” he says. “Oh, THEODORE.”
 
-> **Everybody’s phone:** Dom’s last words: Theo tried to save Ren, after telling Priya “I got you.” That’s real.
+> **Everyone’s phone:** Dom’s last words: Theo told Priya “I got you,” but tried to save Ren. That’s really what happened.
 
-> **Priya’s phone:** Theo’s got some explaining to do.
+> **Priya’s phone:** Theo has some explaining to do.
 
-*Womp, womp, wommmp,* goes Theo’s phone.
+Theo’s phone plays the sad trombone.
 
-“In writing,” says Priya. “I asked you to put it in writing. And you did.”
+“I asked you to put it in writing,” says Priya, “and you actually did it.”
 
-Theo’s got plenty. He’s already laughing, and when Theo gets caught it all comes out at once. “Okay, okay, and I told Tasha too, I told all of them, I did the airport thing, I always save Ren, I’m always going to save Ren, and it was me that broke your cooler.”
+Theo’s already laughing. When he gets caught, everything comes out at once. “Okay, okay, and I told Tasha too, I told all three of you, I did the whole airport thing, I was always going to save Ren, and also I’m the one who broke your cooler.”
 
 Dom sits up.
 
 “My COOLER?”
 
-> **Kelsey’s phone:** Theo and Dom aren’t done yelling.
+> **Kelsey’s phone:** Theo and Dom asked for another minute.
 
 ## Superglue, 8:37 PM
 
-> **Everybody’s phone:** The dead picked Priya.
+> **Everyone’s phone:** The dead picked Priya for this round.
 
-That’s Ren. Dom wanted Theo, and said so, and it was one each, so the raccoon picked. He went Ren’s way.
+That was close. Ren asked for Priya and Dom asked for Theo, so it was a tie, and the raccoon went with Ren’s. The other two are Tasha and Theo.
 
-It’s Priya, Tasha and Theo.
-
-“I got you,” Theo tells Priya. He’s still pink.
+“I got you,” Theo tells Priya.
 
 “Say that again,” says Priya.
 
 “I got you.”
 
-She puts hers in writing to him. She’s saving him. He could have cut her five minutes ago, and he cut Dom. Then she waits until the thumbs have all stopped, and she does the one thing she’s got.
+She puts hers in writing to him, and she means it, because he could have cut her a few minutes ago and he cut Dom. Then she waits until everyone’s picked, and she uses her superglue.
 
-> **Everybody’s phone:** Priya glued Theo’s magnet down. Everybody can see who Theo’s saving.
+> **Everyone’s phone:** Priya glued Theo’s magnet down. Everyone can see who Theo picks.
 
-It comes up on all seven phones, under a name, with his little magnet next to it. He can’t change it now.
+Now his magnet’s on everyone’s screen, and he can’t move it. It’s on Tasha.
 
-It’s under Tasha.
+> **Theo’s phone:** Your magnet’s glued down, so everyone can see who you picked and you can’t change it.
 
-> **Theo’s phone:** Your magnet’s glued down. Everybody can see it.
+“Technically, that’s all I wanted to know,” says Priya.
 
-“Technically,” says Priya, “that’s all I wanted to know.”
+The raccoon counts. Tasha gets three, Theo gets three, and Priya doesn’t get any.
 
-The raccoon counts. Tasha’s phone clicks, and Theo’s, and Tasha’s, and Theo’s, and Tasha’s, and Theo’s. Priya’s doesn’t make a sound.
+> **Priya’s phone:** Tasha and Theo tied, so the Knife’s on the floor. If they both leave it, they’re both safe and you get cut.
 
-*Clunk.*
+So Priya needs one of them to grab it. She reminds Tasha that Theo came back from the dead and cut his own best friend, so he can’t be trusted. She tells Theo that Tasha’s going to grab it, because she’s been waiting all night for something to go her way. She tells them both that if one of them does pick it up, at least she’ll get her half a minute.
 
-> **Priya’s phone:** Tasha and Theo tied. The Knife’s on the floor. They both leave it? They’re both safe, and you’re cut. If they both leave it, you’re cut. So talk.
+She’s good at this, but all they have to do is nothing and they’re both safe, and they know it.
 
-She does. She’s good at it. She tells Tasha he came back from the dead and cut his best friend. She tells Theo that Tasha will grab it, because Tasha’s been waiting all night for something to be hers. She tells them both that if either of them picks it up, she at least gets her half a minute.
+> **Everyone’s phone:** They both left the Knife, so Priya got cut.
 
-It’s all true, and they both know what happens if they do nothing.
+“You didn’t even have to DO anything,” says Priya.
 
-*Chop.*
+She’s dead now, so she can see the whole list, and she reads every line of it before she picks one about herself.
 
-> **Everybody’s phone:** They both left it. Priya’s cut.
+> **Theo’s phone:** Priya’s last words: Priya tried to save you. That’s really what happened.
 
-“Nobody even had to DO anything,” says Priya.
+“I put it in writing and it was true,” says Priya. “I’d like that noted.”
 
-> **Priya’s phone:** They both left it. You’re cut. You’re dead. Now you know everything.
-
-She reads every line of it. It takes her the whole minute. Then she shows them her own.
-
-> **Theo’s phone:** Priya’s last words: Priya tried to save you. That’s real.
-
-“In writing,” says Priya. “It’s the only true thing anybody put in writing all night. I’d like that noted.”
-
-“So noted,” says Dom, from the rug.
+“It’s noted,” says Dom, from the rug.
 
 ## It’s fine, 8:42 PM
 
-> **Everybody’s phone:** Three left. You’re all up next.
+> **Everyone’s phone:** There are only three of you left, so you’re all up next.
 
-It’s Theo, Kelsey and Tasha.
-
-Kelsey’s still got a flashlight. Everybody else’s corner is empty, and hers has had the same thing in it since 8:20.
+It’s Theo, Kelsey and Tasha. Kelsey’s the only one of them who still has her favor. She’s had the flashlight since 8:20.
 
 “Kels,” says Tasha. “Give me the flashlight.”
 
@@ -470,238 +442,231 @@ Kelsey’s still got a flashlight. Everybody else’s corner is empty, and hers 
 
 “He won’t,” says Tasha.
 
-Kelsey looks at the flashlight. She’d have to pick one of them, and then the other one would know she had. “I’d rather not,” she says.
+If Kelsey gives it to one of them, the other one’s going to be annoyed with her. “I’d rather not,” she says.
 
-The dead have been talking. There’s four of them now. Dom’s on the rug, and Priya’s got down there with him. Ren wants the last two to be Theo and Tasha.
+There are four dead people now, and they’ve been talking about who they want at the end. Priya’s down on the rug with Dom. Ren wants it to be Theo and Tasha.
 
 “Why?” says Dom.
 
 “I want them to have to ask me,” says Ren.
 
-Priya’s saving Kelsey. Kelsey’s the only one who’s saved her since Wes.
+Priya’s saving Kelsey, because Kelsey’s one of the only two people who saved her all night.
 
-> **Theo’s phone:** Here’s the Knife. Cut Kelsey or Tasha.
+> **Theo’s phone:** You have the Knife. Who are you cutting, Kelsey or Tasha?
 
-That’s his fourth.
+That’s the fourth time he’s had it.
 
-“If you take Kelsey to the end, you lose,” says Tasha. “Everybody down there loves Kelsey. Nobody’s got a thing on her.”
+“If you take Kelsey to the end, you lose,” says Tasha. “Everyone over there loves Kelsey. She hasn’t done anything to anybody.”
 
-He looks at the rug. Dom gives him a wave.
+Theo looks over at the rug, and Dom waves.
 
 “I know,” says Theo.
 
-Kelsey doesn’t use her half a minute. She’s still got the flashlight. She could hand it to him right now, and it’d be worth something. She doesn’t think of it.
+Kelsey could offer him the flashlight right now to save herself, but she doesn’t think of it.
 
 “It’s fine,” says Kelsey. “I don’t mind. It’s fine.”
 
-*Chop.*
+He cuts her.
 
 “No hard feelings, Kels,” says Theo. “I mean it. I feel sick.”
 
-> **Kelsey’s phone:** Theo cut you. You’re dead. Now you know everything.
+> **Kelsey’s phone:** Theo cut you. You got cut.
 
-The second thing on her list says “Make Theo feel it.” She’d saved him out of the wrong trash ten minutes ago. She goes straight past that. She goes a long way down.
+One of the things on her list says “Make Theo feel bad,” because she helped bring him back from the dead ten minutes ago. She skips that and goes a long way down the list.
 
-> **Everybody’s phone:** Kelsey’s last words: Priya tried to save Kelsey. That’s real.
+> **Everyone’s phone:** Kelsey’s last words: Priya tried to save Kelsey. That’s really what happened.
 
-*Ding,* goes Priya’s phone, on the rug.
+> **Priya’s phone:** Everyone can see you tried to save Kelsey.
 
-> **Priya’s phone:** That’s you. Everybody thinks you’re nice now.
-
-Priya’s been picked twice, glared at for twenty minutes, and cut by nobody at all. She looks at that for a second.
+The dead have picked Priya twice tonight, and Ren’s been glaring at her for twenty minutes, so she isn’t expecting that.
 
 “Thank you,” she says.
 
-Kelsey’s flashlight goes in the trash with her. Nobody ever looked at anything.
+Kelsey loses the flashlight when she gets cut, so nobody ever used it.
 
 ## The last two, 8:45 PM
 
-> **Theo’s phone:** It’s you or Tasha. The dead pick who wins. You cut Dom, Wes and Kelsey. No hard feelings?
+> **Theo’s phone:** It’s down to you and Tasha. The dead pick who wins. You cut Dom, Wes and Kelsey, and now you need their votes.
 
-Under that there’s a list, all five of them, and what he did to each one.
+Under that there’s a list of all five of them, with what he did to each one.
 
-> **Theo’s phone:** Priya. You left it on the floor, and they got cut. You lied to them in writing.
+> **Theo’s phone:** Priya. You left the Knife on the floor, so they got cut. You also lied to them in writing.
 
 “Oh no,” says Theo.
 
-Tasha’s is shorter.
+Tasha’s looks better than his.
 
-> **Tasha’s phone:** It’s you or Theo. The dead pick who wins. You cut Ren. No hard feelings?
+> **Tasha’s phone:** It’s down to you and Theo. The dead pick who wins. You cut Ren, and now you need their vote.
 
-> **Tasha’s phone:** Ren. You cut them. You saved them twice.
+> **Tasha’s phone:** Ren. You cut them and saved them twice.
 
-There’s five of them. Three are on the rug, one’s on the arm of the couch, and one’s by the lamp, and he doesn’t know.
+Dom, Priya and Kelsey are on the rug, Ren’s on the arm of the couch, and Wes is over by the lamp with the game on.
 
-“Okay okay okay,” says Theo. He’s up. He can’t do this sitting down. “First of all, does anybody need a drink?”
+“Okay okay okay,” says Theo, getting up. “First of all, does anybody need a drink?”
 
 “That’s bribery,” says Priya.
 
-“It’s brisket,” says Theo. He’s got the plate. He takes it round all three of them on his knees. “Dom. Buddy. You TOLD me to. You had your arms out.”
+“It’s brisket,” says Theo. He’s picked up the plate, and he takes it around to the three of them on the rug. “Dom. Buddy. You TOLD me to cut you. You had your arms out.”
 
-“I did. It was beautiful,” says Dom. He’s got his phone up over his face. “It says here you saved me once.”
+“I did. It was beautiful,” says Dom. He’s reading his phone. “It says here you saved me once.”
 
-“I DID save you! Round two!”
+“I DID save you! In round two!”
 
 “And then you broke my cooler.”
 
-“I felt sick about it, Kels. I said so. I said it at the time.”
+Theo moves on to Kelsey. “I felt sick about it, Kels. I said so at the time.”
 
 “It’s fine,” says Kelsey.
 
 “Priya.”
 
-“You’re one for two in writing,” says Priya. “She’s one for one. It isn’t personal.”
+“You put ‘I got you’ in writing twice tonight and one of them was a lie,” says Priya. “Tasha only did it once, but she meant it. It’s nothing personal.”
 
-Tasha hasn’t moved. She’s on a short cord. She isn’t good at this, and she knows it.
+Tasha’s still sitting by the outlet. She isn’t good at this kind of thing, and she knows it.
 
-“I never did a thing for any of you,” says Tasha. “It says so. I was busy.” She’s only looking at one of them.
+“I never saved most of you,” says Tasha. “It says so right here.” She’s only really talking to Ren.
 
-> **Ren’s phone:** Theo or Tasha. Pick who wins. Tasha. Cut you. Saved you twice. Theo. Saved you twice.
+> **Ren’s phone:** Who should win, Theo or Tasha? Theo: Saved you twice. Tasha: Cut you and saved you twice.
 
-“Twice,” says Ren, “and twice.”
+“So you both saved me twice,” says Ren.
 
-“And one of us cut you,” says Theo. He sounds pretty happy about it.
+“And one of us cut you,” says Theo, and he sounds pretty happy about it.
 
 “I said Priya.”
 
 “What?”
 
-“When you came back. I said Priya. I said it two times. And you heard me, and you cut Dom.”
+“When you came back. I said Priya. I said it twice, and you heard me, and you cut Dom.”
 
-“It was FUNNY,” says Dom.
+“That was FUNNY, though,” says Dom.
 
-“I did hear you,” says Theo. “I just, he had his arms out, and I thought, okay, she’s going to say she said it, and you did say it, and that’s on me, but the thing is…”
+“I did hear you,” says Theo. “I just, he had his arms out, and I knew you were going to say you said it, and you did say it, and that’s on me, but the thing is…”
 
-She can always tell when he’s lying, because he starts explaining. He isn’t lying now. He’s only explaining.
+Theo over-explains when he’s lying, and that’s how Ren can always tell. He isn’t lying this time, though. He just can’t stop.
 
-Ren turns round. It’s the first time she’s looked at the outlet since 8:23.
+Ren turns around and looks over at Tasha for the first time since she got cut.
 
 “I told you to do it,” says Ren.
 
 “No, look at me when you say that,” says Tasha, and Ren already is.
 
-“I said do it. And you didn’t want to, and you did it.”
+“I said do it. You didn’t want to, and you did it because I told you to.”
 
 Tasha’s got her hand over her mouth again.
 
-On the rug, Kelsey’s got her thumb over a button. “‘Then everybody sees who you picked,’” she reads. “Oh no.”
+On the rug, Kelsey’s about to press a button, and then she reads it again. “‘Everyone will see who you picked,’” she says. “Oh no.”
 
-> **Kelsey’s phone:** Theo or Tasha. Pick who wins. Save one. Whoever gets the most saves wins the whole game. Then everybody sees who you picked.
+> **Kelsey’s phone:** Who should win, Theo or Tasha? Whoever gets the most votes wins the game, and everyone will see who you picked.
 
 “WES,” says Priya.
 
-He looks up. “Is it my turn, or.”
+He looks up. “Is it my turn, or…”
 
-“You have to pick who wins the game.”
+“You have to vote for who wins the game.”
 
 “I thought I was dead.”
 
 “You ARE dead.”
 
-Wes looks at it. There’s two names. One of them cut him in a hall, next to the coats, and said sorry the whole time. “He was nice about it,” says Wes. He presses that one, and he leans the phone back up.
+Wes looks at the two names. Theo’s the one who cut him, out in the hall by the coats, and apologized the whole time. “He was nice about it,” says Wes. He votes for Theo and leans his phone back up.
 
-Ren’s the last. She doesn’t hide it with her hand or anything. She just looks at both of them for a while, and then she does it.
+Ren goes last. She looks at both of them for a while, and then she votes.
 
-> **Everybody’s phone:** The raccoon’s counting. This one’s out in the open.
+> **Everyone’s phone:** The raccoon’s counting the votes. Everyone gets to see who voted for who.
 
-He does them one at a time, and he says whose they are.
-
-> **Everybody’s phone:** Wes saved Theo.
+> **Everyone’s phone:** Wes voted for Theo.
 
 “Thank you, WES,” says Theo.
 
 “No problem,” says Wes.
 
-> **Everybody’s phone:** Dom saved Tasha.
+> **Everyone’s phone:** Dom voted for Tasha.
 
 “DOMINIC.”
 
-“That,” says Dom, “was for the cooler.”
+“That’s for the cooler,” says Dom.
 
-> **Everybody’s phone:** Kelsey saved Theo.
+> **Everyone’s phone:** Kelsey voted for Theo.
 
-“You did feel sick,” says Kelsey. She’s bright red. “Sorry, Tasha. Sorry.”
+“You did feel sick,” says Kelsey. She’s gone bright red. “Sorry, Tasha. Sorry.”
 
-> **Everybody’s phone:** Priya saved Tasha.
+> **Everyone’s phone:** Priya voted for Tasha.
 
-“One for one,” says Priya.
+“I told you, she meant hers,” says Priya.
 
-That’s two each. There’s one left, and nobody has to ask whose it is.
+That’s two each, and the only one left is Ren’s.
 
-“I always save Ren,” says Theo. He isn’t saying it to the room.
+“I always save Ren,” says Theo, to Ren.
 
-“I know,” says Ren. “I was counting on it.”
+“I know you do,” says Ren. “So you’ll get over it.”
 
-> **Everybody’s phone:** Ren saved Tasha.
+> **Everyone’s phone:** Ren voted for Tasha.
 
-> **Tasha’s phone:** You got the most saves. You win.
+> **Tasha’s phone:** You win! The dead voted 3 to 2 for you.
 
-Tasha doesn’t say anything. Then she stands up, and the charger comes out of the wall, and she dances. There isn’t any music. She does it all the way round the rug.
+Tasha doesn’t say anything for a second. Then she jumps up, which yanks the charger out of the wall, and she dances all the way around the rug with no music on.
 
 “You PICKED me,” says Tasha.
 
 “You did what I said,” says Ren.
 
-> **Theo’s phone:** Tasha wins. The dead saved Tasha, 3 to 2. No hard feelings.
+> **Theo’s phone:** Tasha wins! The dead voted 3 to 2 for Tasha. No hard feelings.
 
-Ren gets off the arm of the couch, and goes and sits on the arm of his chair. He’s still got the plate.
+Ren goes and sits down next to Theo, who’s still holding the plate.
 
-“Priya,” says Theo.
+“You should have cut Priya,” says Ren.
 
-“Priya,” says Ren.
+“I know,” says Theo.
 
 “I’m right HERE,” says Priya.
 
-> **Everybody’s phone:** Hardly anybody lied in writing. What are you, lawyers?
+Then they go through the rest of what it says.
 
-“One of us,” says Priya. She’s nearly one.
+> **Everyone’s phone:** Hardly anyone lied in writing this game.
 
-> **Everybody’s phone:** Dom saved Theo every single time. Theo cut Dom.
+“One person did,” says Priya.
 
-“Not EVERY time,” says Dom.
+> **Everyone’s phone:** Dom saved Theo every single time, and Theo cut them anyway.
 
-> **Everybody’s phone:** Tasha saved Theo every single time. Nobody noticed.
+“Well, not the LAST time,” says Dom.
 
-Theo hadn’t. He looks at her. She shrugs, and she doesn’t stop dancing to do it.
+> **Everyone’s phone:** Tasha saved Theo every single time.
 
-> **Everybody’s phone:** Still in somebody’s pocket: Ren’s duct tape and Kelsey’s flashlight.
+Theo had no idea. He looks over at her, and she shrugs and keeps dancing.
+
+> **Everyone’s phone:** Favors nobody used: Ren’s duct tape and Kelsey’s flashlight.
 
 “I had TAPE,” says Ren, and she looks at Dom again.
 
-> **Everybody’s phone:** Theo cut 3 people.
+> **Everyone’s phone:** Theo cut 3 people.
 
 “I’m a nice person!” says Theo.
 
-Over by the lamp, somebody’s won the basketball.
+Over by the lamp, the basketball game finishes. “Oh, nice,” says Wes.
 
-“Oh, nice,” says Wes.
+It’s 8:49, so Tasha’s still got forty-one minutes.
 
-It’s 8:49. Tasha’s got forty-one minutes.
-
-“Again,” says Dom. “And I want the tape.”
+“Let’s go again,” says Dom. “And this time I want the tape.”
 
 ---
 
 ## What it showed
 
-This is the third time I’ve played these seven. The first two times they had no favors, because [I’d taken them out](../what-i-got-wrong.md). It’s the same people, the same couch and the same dice, and it’s a different night.
+This is the third time I’ve played these seven. The first two times there weren’t any favors, because [I’d taken them out](../what-i-got-wrong.md). It’s the same people in the same spots with the same dice, and it turned into a completely different night. I’ve also played the end of this one twice.
 
-And I’ve played the end of it twice.
+- **The dead pick who wins.** The first time I played this one through, the last two had the Knife on the floor between them and nobody else had a say. Theo and Tasha both grabbed it, so the dead won. It was a good last minute. But Ren had been dead for twenty-two minutes by then, and one of the last two was her boyfriend and the other was the friend who’d cut her, and the game never asked her what she thought. Now it does. [The reasons for changing it](../what-changed-and-why.md#the-end) are mostly from other people’s games, but this is the one where I noticed what was missing.
+- **Ren said “Priya” and Theo cut Dom.** I wrote that at 8:35 because it was funny, and ten minutes later it decided who won. The rules don’t know anything about it and it wasn’t on anyone’s phone.
+- **It tells you that everyone will see who you picked.** The last count says who voted for who, out loud. The first time I got to Kelsey here, I realized she’d want to know that before she pressed anything, and her phone didn’t say so. It does now.
+- **Wes hadn’t saved anyone for twenty minutes,** so the phones had stopped waiting for him. The last vote was going to wait for him anyway, and it wasn’t going to tell anyone he was the one holding it up. Now everyone’s phone says his name.
+- **Wes put the oven mitt on Priya,** so the first cut got decided by someone who didn’t have the Knife. The other two times I played this round it was up to Tasha, and she kept her best friend, like anyone would. This time Ren’s dead at 8:23 and holding a grudge, and most of the rest of the night comes from that.
+- **“Dom. You’ve got butter.”** This is what the half a minute’s for. It used to be ten seconds, and all you could do was beg the one person with the Knife. Now somebody else in the room might be able to help you, so you can ask them instead. Priya had nobody on her side and it still worked.
+- **Five of the seven favors got used,** and the phones never told anyone to use one. Most of the time it was because somebody asked for it, or somebody was about to lose something. It also helps that you lose yours if you get cut first. The first time I ever played with favors, [seven people got one each and nobody used one in an hour](../earlier/01-seven-friends-the-old-rules.md).
+- **The other two never got used.** Ren got cut in the first four minutes, and Kelsey couldn’t decide who to give a flashlight to. The last screen lists those now. Two out of seven seems okay to me, but if there turns out to be one that nobody ever uses, it should go.
+- **Priya used the superglue to catch somebody lying.** It’s the only way someone who’s alive can be sure who anyone’s saving. I’d thought of it as something you’d do for a friend.
+- **Theo took Wes into the hall.** I wrote the pantry for people who are begging. The first person to use it was the one with the Knife, because he couldn’t do it in front of everyone. The phone said “Theo sent Wes into the pantry with Theo,” so I changed that to “took.”
+- **Tasha used her second magnet to say sorry,** which I hadn’t thought of when I made it.
+- **Not much went in writing.** “I got you” used to be a button next to every name, and in the last version of this game it got sent 46 times. Now you tap a name to send a note, and this time it went in writing eight times. Six of those were from Priya, or were there because Priya asked for them. So the dead could only prove one lie all night, and people argued about the rest out loud. I think that’s how it should be when you’re all in one room, but I’d want to hear that from someone real.
+- **Dom, Tasha and Ren kept saving Theo,** and he had the Knife four times. Priya noticed in round three, and the only thing she could do about it was the butter. I’d keep an eye on whether that’s enough.
+- **It took 29 minutes.** The last one took 23. The rulebook still says about 40, because the games where every person was played by a separate mind ran longer than these.
 
-- **The dead pick who wins.** The first time I played this one out, the last two had the Knife on the floor between them, and nobody else had a say. Theo and Tasha both grabbed it, so the dead won. It was a good last minute. But Ren had been dead for twenty-two minutes by then, with her boyfriend on one side and the friend who’d cut her on the other, and nothing in the game ever asked her what she thought. Now it’s the last thing that happens. [Why it changed](../what-changed-and-why.md#the-end) is mostly other people’s games, but this is the one where I saw what I’d been missing.
-- **“I said Priya.”** I wrote that at 8:35 because it was funny. Ten minutes later it decided the game. Nothing in the rules knows about it, and nobody’s phone had it.
-- **“Then everybody sees who you picked.”** The last count says whose is whose, out loud. The first time I got to Kelsey, she’d have wanted to know that before she pressed anything, and the phone didn’t say. It does now.
-- **Wes hadn’t saved anybody for twenty minutes,** so the phones had stopped counting him. The last count was going to wait for him anyway, and it wasn’t going to tell anybody that’s who it was waiting for. Now everybody’s phone says his name.
-
-- **Wes put the oven mitt on Priya.** The first cut of the game got decided by somebody who wasn’t holding the Knife, and wasn’t even looking. The other two times I played this round it was up to Tasha, and she kept her best friend, the way anybody would. This time Ren’s dead at 8:23 with a grudge, and the whole night comes out of that.
-- **“Dom. You’ve got butter.”** That’s what the half a minute is for. It used to be ten seconds, and all there was to do in it was beg the one person with the Knife. Now there’s a whole room that might do something, so you turn around and yell at the room. Priya had nobody on her side and it still worked.
-- **Five of the seven got done, and nobody’s phone told anybody to.** Four of the five were somebody asking out loud for the one thing that would help, or somebody about to lose something. That’s what “if you’re cut with it in your pocket, it’s gone” is for. The first time I ever played with favors, [seven people got one and nobody did one in an hour](../earlier/01-seven-friends-the-old-rules.md).
-- **Two of them never got done.** Ren was cut before she’d been alive four minutes. Kelsey couldn’t pick who to hand a flashlight to, which is exactly who Kelsey is. So the last screen says whose are still in their pockets. I think that’s about right. I’d watch for a favor that never gets done by anybody.
-- **“Technically, that’s all I wanted to know.”** Superglue is the only way anybody alive can prove a thing. Priya used it to catch a liar while he was still lying. I’d thought of it as something you’d do for a friend.
-- **Theo took Wes into the hall.** I’d written the pantry for somebody begging. The first person to use it was the one holding the Knife, on the one he was about to cut, because he couldn’t do it in front of people. The phone said “Theo sent Wes into the pantry with Theo.” Now it says “took.”
-- **A second magnet was an apology.** I didn’t design that. Tasha did.
-- **Hardly anything went in writing.** “I got you” used to be a button next to every name, and in the last version of this game it got sent 46 times. Now you tap a name to pass a note, and this time it went in writing eight times. Six of those were Priya’s, or because Priya asked. So the dead had less to show: only one lie all night could be proved. The room did the rest out loud. I think that’s the right trade for a game in one room. Somebody real should tell me.
-- **The same four people saved Theo every time,** and he held the Knife four times. Priya saw it in round three and couldn’t do a thing about it except butter. That’s the one favor that goes after whoever everybody likes, and I’d keep an eye on whether one’s enough.
-- **It took 29 minutes.** The last one took 23. The rulebook still says about 40, because the games where everybody was played by a separate mind ran longer.
-
-*[I played all seven](../README.md), and what each of them would say and do in a round was written down before the rules said what came of it. [The plan](../by-hand/seven.json). The night these seven had before the favors came back is [here](../before-the-favors/seven-its-fine.md).*
+*I played all seven of them myself ([here’s how that works](../README.md)). I wrote down what each of them would say and do in a round before the rules said what came of it. That’s [the plan](../by-hand/seven.json). The night these seven had before the favors came back is [here](../before-the-favors/seven-its-fine.md).*

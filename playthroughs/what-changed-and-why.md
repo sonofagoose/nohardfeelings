@@ -50,11 +50,11 @@ Some of it didn’t come from a moment at all. Those parts say so, and [they’r
 
 **Nine or more of you is three sides.** It used to be one lot of people at every size. In [You know I got you](before-the-favors/twenty-you-know-i-got-you.md), on a Wednesday afternoon: “She isn’t up and she isn’t dead and there’s nothing for her to do.” With twenty people and three names, that’s seventeen of you, every day. [The whole argument’s on its own page](the-first-goal.md).
 
-**It’s the same round, one size up.** Three sides are up, you save one that isn’t yours, and the side with the most saves gets the Knife. I didn’t want a second game for big groups. The first rulebook had one, with a page of rules of its own. Theo says this one in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md), out loud, in the middle of the other eight lines.
+**It’s the same round, one size up.** Three sides are up, you save one that isn’t yours, and the side with the most saves gets the Knife. I didn’t want a second game for big groups. The first rulebook had one, with a page of rules of its own. Theo says this one in [I didn’t even vote](stories/eleven-i-didnt-even-vote.md), out loud, in the middle of the other eight lines.
 
-**Your phone turns into your side’s pattern.** Checks, Stripes and Dots, so you can tell whose is whose from across a room, and without the colors. In [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) everybody held them up, and then Imani said “I’m not getting up,” and that decided where everybody sat. The phone never says where to sit.
+**Your phone turns into your side’s pattern.** Checks, Stripes and Dots, so you can tell whose is whose from across a room, and without the colors. In [I didn’t even vote](stories/eleven-i-didnt-even-vote.md) everybody held them up, and then Imani said “I’m not getting up,” and that decided where everybody sat. The phone never says where to sit.
 
-**A side decides by most taps, and everybody sees how it split.** Nobody sees who. “Two,” says Ren, in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) at 8:04 PM, and she’s wrong about which two.
+**A side decides by most taps, and everybody sees how it split.** Nobody sees who. “Two,” says Ren, in [I didn’t even vote](stories/eleven-i-didnt-even-vote.md) at 8:04 PM, and she’s wrong about which two.
 
 **It’s done once most of a side agrees.** Imani tapped and Priya tapped, and it was over before Tasha’s thumb got there: “I didn’t tap! It went off before I…” I’ve left that alone.
 
@@ -62,11 +62,11 @@ Some of it didn’t come from a moment at all. Those parts say so, and [they’r
 
 **The flashlight shows who tapped what.** Because of “I didn’t TAP.” Tasha knew she hadn’t, and nothing in the game could show it. Now there is. “Imani and Priya,” says Ren, four minutes later.
 
-**Favors work on whatever’s up.** With three sides up, an oven mitt goes on a side. In [Two taps to nothing](stories/eleven-two-taps-to-nothing.md) nobody did that. Dom did send Ren into the pantry with all three Dots, by pointing, because he had duct tape on.
+**Favors work on whatever’s up.** With three sides up, an oven mitt goes on a side. In [I didn’t even vote](stories/eleven-i-didnt-even-vote.md) nobody did that. Dom did send Ren into the pantry with all three Dots, by pointing, because he had duct tape on.
 
-**Eight left and there aren’t any sides.** Three sides need three people each. At 8:14 PM in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md): “Eight left, so there aren’t any sides now. It’s everybody for themselves.”
+**Eight left and there aren’t any sides.** Three sides need three people each. At 8:14 PM in [I didn’t even vote](stories/eleven-i-didnt-even-vote.md): “Eight left, so there aren’t any sides now. It’s everybody for themselves.”
 
-**A side needs three, so the raccoon makes somebody switch.** That didn’t come up in [Two taps to nothing](stories/eleven-two-taps-to-nothing.md). It’s there because of arithmetic: cut the same side twice and it’s down to two.
+**A side needs three, so the raccoon makes somebody switch.** That didn’t come up in [I didn’t even vote](stories/eleven-i-didnt-even-vote.md). It’s there because of arithmetic: cut the same side twice and it’s down to two.
 
 **The dead aren’t on anybody’s side.** Caleb took his drink to the kitchen doorway and saved whoever he liked. By 8:29 PM there were six of them in that doorway, and they were running the count.
 
