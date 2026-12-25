@@ -87,7 +87,7 @@ There are two ways to say something in this game now, and they’re good for dif
 
 Favors happen in front of everyone, too. Every phone says who did it and who it’s for, and the sound comes out of the phone of the person who did it.
 
-**If you send a note, only one person sees it.** That’s the one thing a phone does better than talking. You tap somebody’s name and write whatever you like. There are two things you can put in writing with one tap, “I got you” and “I won’t cut you,” and the game keeps track of those, so the dead can show them to everyone. If you only said it out loud, it’s your word against theirs. So now people tell each other to put it in writing. Priya does it four times in one night.
+**If you send a note, only one person sees it.** That’s the one thing a phone does better than talking. You tap somebody’s name and write whatever you like. There are two things you can put in writing with one tap, “I got you” and “I won’t cut you,” and the game keeps track of those, so the dead can show them to everyone. If you only said it out loud, it’s your word against theirs. So now people tell each other to put it in writing. Priya does it all night in [the new game](stories/seven-i-always-save-ren.md).
 
 ## 5. The practice copy
 
