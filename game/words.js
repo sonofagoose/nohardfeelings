@@ -129,7 +129,7 @@ const said = (told, meant) => (!told ? 'Nobody wrote “I got you” to you this
 export const knife = {
   big: (o) => (o.length === 2 ? `You have the Knife. Who are you cutting, ${list(o, 'or')}?` : o.length === 1 ? `You have the Knife, and you have to cut ${o[0]}.` : 'You have the Knife, and you can cut anyone.'), backBig: 'You’re alive again! Now pick someone to cut.', mitt: (n) => `${list(n)} ${n.length > 1 ? 'are' : 'is'} wearing an oven mitt, so they can’t be cut.`,
   said, let: (n) => `${secs(n)}for them to talk you out of it.`, ready: 'When you’re ready,', drag: 'drag the Knife across a name.', tapOne: 'tap a name.', cut: (n) => `Cut ${n}`, sure: (n) => `Are you sure you want to cut ${n}?`, no: 'Not yet',
-  hand: 'I can’t do it, let the raccoon decide', handWarn: (nobody) => (nobody ? 'He’ll pick one of the three of you at random, so it could be you.' : 'Then the dead decide who gets cut, and it could be you.'), handYes: 'Let him decide',
+  hand: 'I can’t do it, let the raccoon decide', handWarn: (nobody, can) => (!nobody ? 'Then the dead decide who gets cut, and it could be you.' : can.length > 1 ? 'He’ll pick one of the three of you at random, so it could be you.' : `He’ll pick ${list(['you', ...can], 'or')} at random.`), handYes: 'Let him decide',
 }
 // The other thing that can go in writing, for whoever's up. Free, like everything else anybody says.
 export const deal = {
@@ -202,11 +202,13 @@ export const sides = {
   knife: {
     big: (o) => (o.length === 2 ? `Your side has the Knife. Who are you cutting, ${list(o, 'or')}?` : o.length === 1 ? `Your side has the Knife, and it has to cut ${o[0]}.` : 'Your side has the Knife.'),
     small: 'Everyone on your side votes. If it’s a tie, the raccoon gets the Knife, and he could cut your side.', cut: (n) => `Cut ${n}`, tapped: (n) => (n === 'raccoon' ? 'You voted to let the raccoon decide.' : `You voted to cut ${n}.`), of: (n, of) => `${n} out of ${of} of you have voted.`, change: 'You can still change your vote.', hand: 'Let the raccoon decide', by: (t) => `Your side has until ${t}.`,
+    handWarn: (nobody, can) => (!nobody ? 'Then the dead decide which side gets cut, and it could be yours.' : can.length > 1 ? 'He’ll pick one of the three sides at random, so it could be yours.' : `He’ll pick ${list(['your side', ...can], 'or')} at random.`),
   },
   risk: { big: (h, o) => `${h} has to cut your side or ${o}.`, small: 'If they pick your side, one of you has to go.', mitt: (h, o) => `Your side has an oven mitt on, so ${h} has to cut ${o}.`, bare: (h, o) => `${o} has an oven mitt on, so ${h} has to cut your side.`, any: (h) => `${h} has the Knife, and it could cut your side.`, tapped: (n, of) => `${n} out of ${of} of them have voted.` },
   cut: {
     knife: (b, c) => `${b} cut ${c}.`, floor: (c, you) => `${you ? 'You' : 'They'} both left the Knife, so ${c} got cut.`, raccoon: (c, chance) => (chance ? `The raccoon picked ${c} at random.` : `The dead told the raccoon to cut ${c}.`),
-    split: (n) => { const v = Object.values(n || {}).sort((a, b) => b - a); return !v.length ? '' : v[1] ? `The vote was ${v[0]} to ${v[1]}.` : 'They all agreed on it.' },
+    // it's over once most of a side agrees, so the last one or two might not have voted yet
+    split: (n, of) => { const v = Object.values(n || {}).sort((a, b) => b - a); return !v.length ? '' : v[0] === of ? 'They all agreed on it.' : `The vote was ${v[0]} to ${v[1] || 0}.` },
     then: (c) => `Now ${c} has to cut one of its own people.`, you: 'That’s your side, so you have to cut one of your own people.', mine: (b) => (b ? `${b} cut your side, so one of you has to go.` : 'Your side got cut, so one of you has to go.'), theirs: (b, c) => (b ? `${b} cut ${c}.` : `${c} got cut.`),
   },
   inner: { big: (n) => `${n} has to cut one of its own people.`, small: (u, n) => `It’ll be ${list(u, 'or')}. Only ${n} and the dead get to save this time.`, one: 'This isn’t your side, so you don’t save anyone this time. You can still talk to them.', waiting: (n) => (n ? `Waiting for ${n} more of them.` : 'They’ve all picked.') },

@@ -121,7 +121,7 @@ export function SideCut(g) {
   const { v, round: o, name, done, rings, ours } = g, mine = ours(o.cut), dead = !v.you.alive
   useEffect(() => { if (rings(o.cut)) play('chop'); if (mine) buzz([80, 60, 200]); const t = setTimeout(done, 5600); return () => clearTimeout(t) }, [])
   const big = o.how === 'knife' ? W.sides.cut.knife(name(o.by), name(o.cut)) : o.how === 'floor' ? W.sides.cut.floor(name(o.cut), o.tie.who.some(ours)) : W.sides.cut.raccoon(name(o.cut), o.chance)
-  const split = o.how === 'knife' && o.chopped ? W.sides.cut.split(o.chopped) : ''
+  const split = o.how === 'knife' && o.chopped ? W.sides.cut.split(o.chopped, g.on(o.by).length) : ''
   return <Spot k={mine ? 'risk' : dead ? 'trash' : 'table'} top={<><Big>{big}</Big><p class="lead">{split} {mine ? W.sides.cut.you : W.sides.cut.then(name(o.cut))}</p></>} foot={<Btn k="wide" onClick={done}>Okay</Btn>}>
     <div class="hanging"><div class="swing"><Knife /></div><SideCard g={g} id={o.cut} mine={mine} big /></div>
   </Spot>
@@ -193,7 +193,7 @@ export function Hold(g) {
       {v.gotYou && !back && <p class="lead">{W.knife.said(v.gotYou.said.length, v.gotYou.meant)}</p>}
       {yours && <p class="lead">{yours}</p>}
       {at && <p class="lead">{W.slow.cutBy(at)}</p>}</>}
-      foot={ask === 'hand' ? <div class="sure"><p>{W.knife.handWarn(nobody)}</p><Btn k="ink" onClick={() => act({ t: 'hand' })}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(null)}>{W.knife.no}</Btn></div>
+      foot={ask === 'hand' ? <div class="sure"><p>{W.knife.handWarn(nobody, v.can.map(name))}</p><Btn k="ink" onClick={() => act({ t: 'hand' })}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(null)}>{W.knife.no}</Btn></div>
         : ask ? <div class="sure"><p>{W.knife.sure(name(ask))}</p><Btn k="red" onClick={() => doCut(ask)}>{W.knife.cut(name(ask))}</Btn><Btn onClick={() => { setAsk(null); above(null) }}>{W.knife.no}</Btn></div>
           : <Btn k="wide quiet" disabled={wait} onClick={() => setAsk('hand')}>{W.knife.hand}</Btn>}>
       <Inbox mail={mail} r={r} me={me} name={name} person={person} most={v.pace === 'days' ? 3 : 1} />
@@ -218,7 +218,7 @@ export function SideHold(g) {
     foot={<>
       <p class="waiting">{mine ? W.sides.knife.tapped(mine === 'raccoon' ? 'raccoon' : name(mine)) + ' ' : ''}{W.sides.knife.of(n, of)}</p>
       {mine ? <p class="tiny">{W.sides.knife.change}</p> : !wait && <p class="tiny">{W.sides.knife.small}</p>}
-      {ask ? <div class="sure"><p>{W.knife.handWarn(nobody)}</p><Btn k="ink" onClick={() => { act({ t: 'hand' }); setAsk(false) }}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(false)}>{W.knife.no}</Btn></div>
+      {ask ? <div class="sure"><p>{W.sides.knife.handWarn(nobody, v.can.map(name))}</p><Btn k="ink" onClick={() => { act({ t: 'hand' }); setAsk(false) }}>{W.knife.handYes}</Btn><Btn onClick={() => setAsk(false)}>{W.knife.no}</Btn></div>
         : <Btn k={'wide quiet' + (mine === 'raccoon' ? ' picked' : '')} disabled={wait} aria-pressed={mine === 'raccoon'} onClick={() => setAsk(true)}>{W.sides.knife.hand}</Btn>}</>}>
     <div class="sidechop">{opts.map((id) => safe.includes(id)
       ? <div class="sidepick safe" key={id}><SideCard g={g} id={id}><Worn v={v} id={id} person={g.person} /></SideCard></div>
