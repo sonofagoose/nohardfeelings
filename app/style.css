@@ -234,11 +234,18 @@ button { touch-action: manipulation; }
 .peekbar .dot { background: #ff2440; color: #fff; margin-left: .45rem }
 .peekbar ~ .spot, .peekbar ~ .app { min-height: calc(100 * var(--vh) - 3.3rem) }
 .peekbar ~ .app .toast { top: 3.45rem }
+/* pretend people on the fridge: how many of them */
+.fill { display: grid; gap: .4rem; justify-items: center; text-align: center; margin: .2rem 0 .6rem } .fill p { font-size: 1rem; line-height: 1.3; max-width: 21rem } .fill .btn { padding: .2rem 1.05rem; min-height: 2.9rem }
 /* practice: the room's the dark part on top, with whoever's talking in it, and the phone starts where the corners do */
 .around { --room: 6.35rem; position: sticky; top: 0; z-index: 20; height: var(--room); background: var(--ink); color: #fff } .around .peekbar { position: static }
 .around::after { content: ''; position: absolute; inset: 100% 0 auto; height: 1.2rem; pointer-events: none; background: radial-gradient(circle at 100% 100%, transparent 1.17rem, var(--ink) 1.2rem) 0 0 / 1.2rem 1.2rem no-repeat, radial-gradient(circle at 0 100%, transparent 1.17rem, var(--ink) 1.2rem) 100% 0 / 1.2rem 1.2rem no-repeat }
 .heard { height: 3rem; padding: 0 .9rem .25rem; display: grid; align-items: center; font-size: 1.06rem; line-height: 1.22; animation: heard .3s ease-out } .heard span { animation: spoken 1.5s 9s forwards } .heard .who { animation: none } .heard b { color: var(--yellow) } .heard .long { font-size: .95rem } .heard .who { color: #fff; opacity: .85; justify-self: center }
 .around ~ .app { min-height: calc(100 * var(--vh) - 6.35rem) } .around ~ .app .bar { padding-top: .75rem } .around ~ .app .toast { top: 6.6rem }
+.around.slim { --room: 3.35rem; padding-top: .3rem } .around.slim ~ .app { min-height: calc(100 * var(--vh) - 3.35rem) } .around.slim ~ .app .toast { top: 3.6rem } .peekbar ~ .around { top: 3.3rem }
+.peekbar .seen { border-color: var(--yellow); color: var(--yellow); font-weight: 700 } .peekbar .skip:disabled { opacity: .7 }
+/* everything that can happen, ticked off as it does */
+.seenlist ul { display: grid; gap: .3rem } .seenlist li button { display: flex; align-items: center; gap: .7rem; width: 100%; text-align: left; background: none; border: 0; border-radius: .8rem; padding: .45rem .5rem; min-height: 2.75rem; font: inherit; font-size: 1.05rem; line-height: 1.25; color: inherit; cursor: pointer } .seenlist li button[aria-pressed='true'] { background: var(--yellow) } .seenlist li button:disabled { cursor: default }
+.seenlist li i { flex: none; width: 1.6rem; height: 1.6rem; border: 3px solid var(--ink); border-radius: .45rem; display: grid; place-items: center; font: 700 1.05rem/1 var(--text) } .seenlist li .done i { background: var(--leaf) } .seenlist li .favor { flex: none; width: 1.9rem; height: 1.9rem } .seenlist li small { display: block; font-size: .95rem }
 @keyframes heard { from { transform: translateY(-.5rem); opacity: 0 } }
 @keyframes spoken { to { opacity: .45 } }
 .rulespage .note { box-shadow: none; border: 3px solid #1b1426; transform: none }

@@ -104,6 +104,8 @@ export function dayTime(ms, now, tz, lang = 'en-US') {
 }
 
 // What to tell people before they start. Minutes in one place, counted from the times above. Longer if one of you has to type.
+// By yourself with pretend people it's a lot quicker, because nobody else has anything to think about.
+export const practiceTakes = (n) => Math.round((2 * n + 1) / 5) * 5
 export function aboutHowLong(n, typing) {
   // nine and up is sides: two counts for every cut, and the second one's quick
   const known = { 2: 5, 3: 10, 4: 15, 5: 20, 6: 30, 7: 40, 8: 50, 9: 60, 10: 70, 11: 85, 12: 105, 13: 140, 14: 180, 15: 235, 16: 305, 17: 390, 18: 490, 19: 620, 20: 765, 21: 905, 22: 1055, 23: 1215, 24: 1390 }

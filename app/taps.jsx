@@ -40,7 +40,7 @@ async function still(conn) {
 
 export function useTaps(conn, want) {
   const [is, setIs] = useState(null)
-  useEffect(() => { if (!want || conn.pretend) return; let off = false; if (able()) ready(); still(conn).catch(() => false).then((on) => off || setIs(on ? 'on' : might())); return () => { off = true } }, [conn, want])
+  useEffect(() => { if (!want) return; let off = false; if (able()) ready(); still(conn).catch(() => false).then((on) => off || setIs(on ? 'on' : might())); return () => { off = true } }, [conn, want])
   // you're looking at it now, so the little red dot and the old ones can go
   useEffect(() => { const seen = () => { if (document.visibilityState === 'hidden') return; navigator.clearAppBadge?.().catch(() => {}); if (able()) navigator.serviceWorker.getRegistration().then((r) => r?.getNotifications()).then((l) => l?.forEach((n) => n.close())).catch(() => {}) }; seen(); document.addEventListener('visibilitychange', seen); return () => document.removeEventListener('visibilitychange', seen) }, [])
   return { is, async on() { setIs('busy'); setIs(await ask(conn)) }, async off() { setQuiet(true); setIs('ask'); await conn.tapMe(null) } }

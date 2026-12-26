@@ -5,6 +5,7 @@ import { list } from '../game/words.js'
 import { Raccoon, Magnet, MAGNET, Favor } from './art.jsx'
 import { Btn, Cloth, Letters, Sheet, Who, dayTime, useDraft } from './bits.jsx'
 import { Square, linkTo } from './before.jsx'
+import { fill } from './practice.jsx'
 import { know } from './know.js'
 import { How } from './book.jsx'
 import { prettyCode } from '../game/codes.js'
@@ -25,7 +26,8 @@ export function Sheets(g) {
   if (s.k === 'gone') return <Sheet title={W.slow.gone} onClose={close}><Happened {...g} feed={v.feed.slice(s.from)} /></Sheet>
   if (s.k === 'how') return <Sheet title={W.home.how} onClose={close}><How /></Sheet>
   if (s.k === 'keep') return <Sheet title={W.tap.keep} onClose={close}><Keep conn={g.conn} /></Sheet>
-  if (s.k === 'friend') return <Sheet title={W.friend.big} onClose={close}><p class="tiny">{W.friend.small}</p><div class="picks">{v.people.filter((p) => p.id !== me && !p.left && !g.friend.has(p.name)).sort((a, b) => a.here - b.here).map((p) => <Btn onClick={() => { g.friend.ask(p.name); close() }}><Who p={p} /></Btn>)}</div></Sheet>
+  if (s.k === 'friend') return <Sheet title={W.friend.big} onClose={close}><p class="tiny">{W.friend.small}</p><div class="picks">{v.people.filter((p) => p.id !== me && !p.left && !p.pretend && !g.friend.has(p.name)).sort((a, b) => a.here - b.here).map((p) => <Btn onClick={() => { g.friend.share(p.name); close() }}><Who p={p} /></Btn>)}</div></Sheet>
+  if (s.k === 'nophone') return <NoPhone {...g} />
   if (s.k === 'people') return <Sheet title={W.notes.title} onClose={close}><p class="tiny">{W.notes.sub}</p><People {...g} /></Sheet>
   if (s.k === 'talk') return <Talk {...g} key={s.to} />
   if (s.k === 'menu') return <Menu {...g} />
@@ -58,19 +60,28 @@ function Lit({ sheet, v, N, close }) {
     {x.hands && v.people.filter((p) => x.hands[p.id]).map((p) => <li><Cloth t={x.sat?.[p.id]} /><span>{W.sides.grabbed(N(p.id, true), x.hands[p.id] === 'grab')}</span></li>)}</ul></section><p class="tiny"><b>{W.favor.light.hush}</b></p></Sheet>
 }
 
-function Menu({ v, act, open, close, sheet, conn, near, onLeave, site, taps, friend }) {
-  const [on, set] = useState(soundOn()), live = !['lobby', 'over'].includes(v.stage)
+// Somebody who hasn't got a phone, before it starts. They get a seat of their own, and it's on yours.
+function NoPhone({ friend, close }) {
+  const [name, set] = useState(''), [busy, setBusy] = useState(false)
+  return <Sheet title={W.friend.none} onClose={close}><p>{W.friend.small}</p><form class="own" onSubmit={async (e) => { e.preventDefault(); if (busy || !name.trim()) return; setBusy(true); const x = await friend.share(name.trim(), true); setBusy(false); if (!x?.no) close() }}><input value={name} maxLength={14} onInput={(e) => set(e.target.value)} placeholder={W.friend.name} aria-label={W.friend.name} autocomplete="off" enterKeyHint="go" /><Btn k="ink" type="submit" disabled={busy || !name.trim()}>{W.friend.add}</Btn></form></Sheet>
+}
+
+// Everything hardly anybody needs, before the game and during it.
+function Menu({ v, act, open, close, sheet, conn, onLeave, site, taps }) {
+  const [on, set] = useState(soundOn()), lobby = v.stage === 'lobby', live = !lobby && v.stage !== 'over', real = v.people.filter((p) => !p.pretend).length, apart = lobby ? v.apart && v.people.length > 8 : v.pace === 'days'
   return <Sheet title={W.TITLE} onClose={close}><div class="menu">
-    {!conn.pretend && <div class="letin small"><Square text={linkTo(v.code)} /><div><b>{W.lobby.show}</b><Letters text={prettyCode(v.code)} class="codeletters two" /><small>{site}</small></div></div>}
+    {!lobby && <div class="letin small"><Square text={linkTo(v.code)} /><div><b>{W.lobby.show}</b><Letters text={prettyCode(v.code)} class="codeletters two" /><small>{site}</small></div></div>}
     {live && v.pace !== 'days' && <Btn k="wide" onClick={() => { act({ t: 'hold' }); close() }}>{W.hold.ask}</Btn>}
-    {live && v.pace !== 'days' && !conn.pretend && <Btn k="wide" onClick={() => { act({ t: 'far', v: !v.you.far }); close() }}>{v.you.far ? W.room.now : W.room.leave}</Btn>}
-    {live && friend && v.people.length > 2 && <Btn k="wide" onClick={() => open({ k: 'friend' })}>{W.friend.menu}</Btn>}
+    {v.stage !== 'over' && !apart && real > 1 && <Btn k="wide" onClick={() => { act({ t: 'far', v: !v.you.far }); close() }}>{v.you.far ? W.room.now : lobby ? W.room.not : W.room.leave}</Btn>}
+    {live && real > 2 && <Btn k="wide" onClick={() => open({ k: 'friend' })}>{W.friend.menu}</Btn>}
+    {lobby && <Btn k="wide" onClick={() => open({ k: 'nophone' })}>{W.friend.none}</Btn>}
+    {lobby && v.you.host && real > 1 && real === v.people.length && real < 24 && <Btn k="wide" onClick={() => { fill(v, act); close() }}>{W.pretend.add}</Btn>}
     <Btn k="wide" onClick={() => open({ k: 'how' })}>{W.home.how}</Btn>
-    {v.stage !== 'lobby' && <Btn k="wide" onClick={() => open({ k: 'story' })}>{W.slow.story}</Btn>}
+    {!lobby && <Btn k="wide" onClick={() => open({ k: 'story' })}>{W.slow.story}</Btn>}
     {taps.is === 'ask' && <Btn k="wide" onClick={taps.on}>{W.tap.ask}</Btn>}{taps.is === 'on' && <Btn k="wide" onClick={taps.off}>{W.tap.off}</Btn>}
-    {!conn.pretend && canKeep() && <Btn k="wide" onClick={() => open({ k: 'keep' })}>{W.tap.keep}</Btn>}
+    {!conn.look && canKeep() && <Btn k="wide" onClick={() => open({ k: 'keep' })}>{W.tap.keep}</Btn>}
     <Btn k="wide" onClick={() => { setSound(!on); set(!on) }}>{on ? W.sound.on : W.sound.off}</Btn>
-    {sheet.sure ? <div class="sure"><p>{!live || conn.pretend ? 'Leave this game?' : 'If you leave, you’re out of the game.'}</p><Btn k="red" onClick={async () => { if (!conn.pretend) await act({ t: 'bye' }); onLeave() }}>Leave</Btn><Btn onClick={close}>Stay</Btn></div> : <Btn k="wide quiet" onClick={() => open({ k: 'menu', sure: true })}>Leave the game</Btn>}
+    {sheet.sure ? <div class="sure"><p>{live && real > 1 ? 'If you leave, you’re out of the game.' : 'Leave this game?'}</p><Btn k="red" onClick={() => onLeave(true)}>Leave</Btn><Btn onClick={close}>Stay</Btn></div> : <Btn k="wide quiet" onClick={() => open({ k: 'menu', sure: true })}>Leave the game</Btn>}
   </div></Sheet>
 }
 

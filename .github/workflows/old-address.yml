@@ -1,0 +1,30 @@
+# The old game used to be at sonofagoose.github.io/nohardfeelings. This puts a page there that sends people to the real one.
+name: Old address
+
+on:
+  push:
+    branches: [main]
+    paths: ["old-address/**", ".github/workflows/old-address.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: github-pages
+      url: ${{ steps.up.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      # for any address under there, not only the front one
+      - run: cp old-address/index.html old-address/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: old-address
+      - id: up
+        uses: actions/deploy-pages@v4

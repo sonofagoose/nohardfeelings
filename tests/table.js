@@ -1,15 +1,17 @@
 // A table of pretend phones for the tests: random hands that only look at their own screen.
 import assert from 'node:assert/strict'
 import * as G from '../game/rules.js'
+import * as C from '../game/cast.js'
+import { happened, forPhone, askFor } from '../game/practice.js'
 import { clockIn, momentIn, nextAt, dayTimes, suggestFinale, aboutHowLong, HOUR, MIN, DAY, SEC } from '../game/clock.js'
 
 export const dice = (seed) => { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 } }
 export const T0 = Date.UTC(2027, 0, 5, 2, 0) // Monday January 4, 8 PM in Chicago
 
 // flat: no sides whatever the head count, the way it was before there were any
-export function table(n, { seed = 1, apart = false, start = T0, brisk = false, heard = true, far = [], flat = false } = {}) {
+export function table(n, { seed = 1, apart = false, start = T0, heard = true, far = [], flat = false } = {}) {
   const ctx = { now: start, rnd: dice(seed), online: null }
-  const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.brisk = brisk; room.flat = flat
+  const room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }); room.flat = flat
   const ids = Array.from({ length: n }, (_, i) => G.arrive(room, { name: 'P' + (i + 1), tz: 'America/Chicago' }, ctx).seat)
   for (const s of room.seats) s.heard = heard
   const act = (id, a) => G.act(room, id, a, ctx)
@@ -81,3 +83,24 @@ export function playOut(n, opt) {
   return { ...t, took: t.ctx.now - start, steps }
 }
 
+// Practice, the way the room service runs it: one real person tapping at random, and everybody else pretend.
+// hands: 'taps' all the way through, 'skips' with Skip ahead a lot of the time, or 'nothing' for somebody who only watches.
+export function practice(n, { seed = 1, games = 1, hands = 'taps', wish = null, each = () => {} } = {}) {
+  const ctx = { now: T0 + seed * 61e3, rnd: dice(seed), online: null }, rnd = dice(seed * 7919 + n), room = G.create({ code: 'SOUPTAXI', now: ctx.now, tz: 'America/Chicago' }), cast = C.newCast(), out = []
+  const me = G.arrive(room, { name: 'Kid' }, ctx).seat, act = (a) => { try { G.act(room, me, a, ctx) } catch (e) { if (!(e instanceof G.Nope)) throw e } C.catchUp(room, cast) }
+  act({ t: 'pretend', n: n - 1 })
+  for (let g = 0; g < games; g++) {
+    act({ t: g ? 'again' : 'go' }); if (g) act({ t: 'go' }); if (wish && !g) askFor(room, cast, wish)
+    const start = ctx.now, lines = []
+    for (let i = 0; room.stage !== 'over'; i++) {
+      assert.ok(i < 20000, `${n} people, seed ${seed}: it got stuck at ${room.stage}`)
+      ctx.now += SEC; const x = C.turns(room, cast, ctx); if (x.aloud) lines.push(x.aloud)
+      G.tick(room, ctx); C.catchUp(room, cast); each(room, ctx, x)
+      if (hands === 'skips' && rnd() < 0.25) { ctx.now += C.skipAhead(room, cast, ctx); C.catchUp(room, cast) }
+      if (hands !== 'nothing' && rnd() < 0.4 && room.stage !== 'over') { const a = maybe(G.view(room, me, ctx), rnd); if (a) act(a) }
+      for (const d of room.doors.slice()) if (rnd() < 0.3) act({ t: 'door', id: d.id, ok: true })
+    }
+    const { list, shown } = forPhone(room, cast); out.push({ n: happened(room), left: list.filter((k) => !shown.includes(k)), took: ctx.now - start, lines, how: room.result.how })
+  }
+  return { room, cast, ctx, me, act, out }
+}

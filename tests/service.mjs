@@ -1,25 +1,14 @@
 // The room service for real, on this machine, with a pretend phone company to deliver the taps and one browser page.
 //   npm run build && node tests/service.mjs
 import assert from 'node:assert/strict'
-import { spawn } from 'node:child_process'
 import { createServer } from 'node:http'
-import { mkdtempSync } from 'node:fs'
-import { tmpdir } from 'node:os'
-import { join } from 'node:path'
-import { createRequire } from 'node:module'
 import { b64, un64 } from '../server/push.js'
-const { chromium } = createRequire(import.meta.url)('playwright')
-const port = 8790, at = `http://127.0.0.1:${port}`, enc = new TextEncoder(), curve = { name: 'ECDH', namedCurve: 'P-256' }, wait = (ms) => new Promise((r) => setTimeout(r, ms))
+import { server, wait } from './server.mjs'
+const enc = new TextEncoder(), curve = { name: 'ECDH', namedCurve: 'P-256' }
 
-const srv = spawn('npx', ['wrangler', 'dev', '--port', String(port), '--ip', '127.0.0.1', '--inspector-port', '0', '--var', 'TEST_CLOCK:1', '--persist-to', mkdtempSync(join(tmpdir(), 'nhf-'))], { env: { ...process.env, CI: '1', WRANGLER_SEND_METRICS: 'false' }, detached: true })
-let noise = ''; srv.stdout.on('data', (d) => (noise += d)); srv.stderr.on('data', (d) => (noise += d))
-const got = [], status = {}, company = createServer((q, s) => { const b = []; q.on('data', (d) => b.push(d)).on('end', () => { got.push({ to: q.url.slice(1), h: q.headers, body: Buffer.concat(b) }); s.statusCode = status[q.url.slice(1)] || 201; s.end() }) }).listen(8791, '127.0.0.1')
-let browser; const done = async (code) => { await browser?.close().catch(() => {}); company.close(); try { process.kill(-srv.pid, 'SIGTERM') } catch {} process.exit(code) }
-setTimeout(() => { console.log('took too long\n' + noise.slice(-1500)); done(1) }, 100e3)
-for (const k of ['unhandledRejection', 'uncaughtException']) process.on(k, (e) => { console.log(e, '\n', noise.slice(-1500)); done(1) })
-for (let i = 0; i < 100; i++) { try { if ((await fetch(at)).ok) break } catch {} await wait(300) }
-
-const call = async (path, body, key) => (await fetch(`${at}/api/${path}`, { method: body ? 'POST' : 'GET', headers: { 'content-type': 'application/json', ...(key ? { authorization: 'Bearer ' + key } : {}) }, body: body && JSON.stringify(body) })).json()
+const got = [], status = {}
+createServer((q, s) => { const b = []; q.on('data', (d) => b.push(d)).on('end', () => { got.push({ to: q.url.slice(1), h: q.headers, body: Buffer.concat(b) }); s.statusCode = status[q.url.slice(1)] || 201; s.end() }) }).listen(8791, '127.0.0.1')
+const srv = await server(8790, 100, process.argv[2]), { at, call, bad } = srv
 // a phone's own lock and key, and how it opens what we send it
 async function phone(name) {
   const pair = await crypto.subtle.generateKey(curve, true, ['deriveBits']), pub = new Uint8Array(await crypto.subtle.exportKey('raw', pair.publicKey)), auth = crypto.getRandomValues(new Uint8Array(16))
@@ -58,7 +47,7 @@ assert.equal(got.slice(n).filter((x) => x.to === 'theo').length, 0); console.log
 // the iPhone's Home Screen copy, and a page with no signal
 const link = at + new URL(hi.notification.navigate).pathname, man = await (await fetch(`${at}/api/r/${code}/app.webmanifest?me=${seats[1].key}`)).json()
 assert.equal(new URL(man.start_url, at).href, `${link}?me=${seats[1].key}`); assert.equal((await fetch(`${at}/api/r/${code}/app.webmanifest?me=nope`)).status, 404)
-browser = await chromium.launch(); const ctx = await browser.newContext({ viewport: { width: 390, height: 780 } }), page = await ctx.newPage(), bad = []; page.on('pageerror', (e) => bad.push(e.message))
+const page = await srv.phone({ quiet: true, viewport: { width: 390, height: 780 } }), ctx = page.context()
 await page.goto(at + man.start_url); await page.waitForFunction(() => /./.test(document.querySelector('h1.big')?.textContent || '') && !/Getting you back/.test(document.querySelector('h1.big').textContent)); assert.equal(page.url(), link)
 console.log('ok  opened from the Home Screen, straight into the seat:', await page.textContent('h1.big'))
 // nine people is three sides: after how it works, the next thing on a phone is which side you're on
@@ -69,26 +58,26 @@ await ctx.setOffline(true); await page.reload(); await page.waitForSelector('.pe
 await ctx.setOffline(false); await page.waitForSelector('.bar', { timeout: 12000 }); console.log('ok  signal’s back, and so is the game')
 
 // Theo's battery died, so Theo plays on Tasha's phone. Tasha can't just say so: two other people have to.
-const shots = process.argv[2], shot = async (name) => { if (shots) { await page.waitForTimeout(700); await page.screenshot({ path: join(shots, name + '.png') }) } }, btn = (name) => page.getByRole('button', { name, exact: false }).first()
-await shot('1-save'); await btn('Menu').click(); await shot('2-menu'); await btn('How to play').click(); await page.locator('summary').first().click(); await shot('3-how'); await page.keyboard.press('Escape'); await btn('Menu').click()
-await btn('Someone’s phone died').click(); await shot('4-whose'); await page.locator('.sheet .picks').getByRole('button', { name: 'Theo' }).click(); await page.waitForSelector('.asking'); await shot('5-asking')
+const shot = (name, p = page) => srv.shot(p, name), btn = (name) => page.getByRole('button', { name, exact: false }).first()
+await shot('save'); await btn('Menu').click(); await shot('menu'); await btn('How to play').click(); await page.locator('summary').first().click(); await shot('how'); await page.keyboard.press('Escape'); await btn('Menu').click()
+await btn('Someone’s phone died').click(); await shot('whose'); await page.locator('.sheet .picks').getByRole('button', { name: 'Theo' }).click(); await page.waitForSelector('.asking'); await shot('asking')
 const view = async (i) => (await call(`r/${code}/do`, { a: { t: 'wave' } }, seats[i].key)).view, c = (await view(3)).claims[0]; assert.ok(c.by && c.need === 2)
 assert.deepEqual(await call(`r/${code}/do`, { a: { t: 'claim', id: c.id, ok: true } }, seats[1].key), { no: 'odd' })
 for (const i of [3, 4]) await call(`r/${code}/do`, { a: { t: 'claim', id: c.id, ok: true } }, seats[i].key)
-await page.locator('.peekbar').getByRole('button', { name: 'Theo' }).click(); await shot('6-give'); await btn('I’m Theo').click(); await okay(page); await page.waitForSelector('.bar'); await shot('7-theo')
+await page.locator('.peekbar').getByRole('button', { name: 'Theo' }).click(); await shot('give'); await btn('I’m Theo').click(); await okay(page); await page.waitForSelector('.bar'); await shot('theo')
 assert.equal((await page.locator('.peekbar button[aria-pressed=true]').textContent()).replace('!', ''), 'Theo'); console.log('ok  Theo’s playing on Tasha’s phone, once Wes and Priya said so')
 await page.reload(); await page.waitForSelector('.peekbar button'); assert.equal((await page.locator('.peekbar button[aria-pressed=true]').textContent()).replace('!', ''), 'Tasha')
 const again = await call(`r/${code}/me`, { name: 'Theo' }); for (const i of [3, 4]) await call(`r/${code}/do`, { a: { t: 'claim', id: (await view(i)).claims[0].id, ok: true } }, seats[i].key)
-await page.waitForFunction(() => !document.querySelector('.peekbar')); await shot('8-back'); assert.ok((await call(`r/${code}/do`, { a: { t: 'wave' } }, again.key)).ok); console.log('ok  Theo’s phone came back, and Tasha’s let go of the seat')
-await page.goto(at + '/rules'); await page.waitForSelector('.rulespage'); await shot('9-rules')
+await page.waitForFunction(() => !document.querySelector('.peekbar')); await shot('back'); assert.ok((await call(`r/${code}/do`, { a: { t: 'wave' } }, again.key)).ok); console.log('ok  Theo’s phone came back, and Tasha’s let go of the seat')
+await page.goto(at + '/rules'); await page.waitForSelector('.rulespage'); await shot('rules')
 
 // "Notify me when it's my turn," once you've saved somebody. On an iPhone that means the Home Screen first.
 const saveOne = async (p) => { await okay(p); await p.locator('.row .btn.go').first().click(); await p.waitForSelector('.tapme') }
 await ctx.addInitScript(() => Object.defineProperty(Notification, 'permission', { get: () => 'default' })) // a browser with no window says no to everything
-await page.goto(link); await page.waitForSelector('.bar'); await saveOne(page); await shot('a-tapme'); assert.match(await page.textContent('.tapme .btn'), /Notify me/)
-const ios = await browser.newContext({ viewport: { width: 390, height: 780 }, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' }); await ios.addInitScript(() => { delete window.PushManager })
-const ip = await ios.newPage(); ip.on('pageerror', (e) => bad.push(e.message)); await ip.goto(`${link}?me=${seats[4].key}`); await ip.waitForSelector('.bar', { state: 'attached' }); await saveOne(ip); if (shots) await ip.screenshot({ path: join(shots, 'b-iphone.png') })
-await ip.getByRole('button', { name: 'Home Screen' }).click(); await ip.waitForSelector('.steps'); await ip.waitForFunction(() => location.search.includes('me=')); if (shots) { await ip.waitForTimeout(500); await ip.screenshot({ path: join(shots, 'c-steps.png') }) }
+await page.goto(link); await page.waitForSelector('.bar'); await saveOne(page); await shot('tapme'); assert.match(await page.textContent('.tapme .btn'), /Notify me/)
+const ip = await srv.phone({ quiet: true, viewport: { width: 390, height: 780 }, userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.5 Mobile/15E148 Safari/604.1' }); await ip.addInitScript(() => { delete window.PushManager })
+await ip.goto(`${link}?me=${seats[4].key}`); await ip.waitForSelector('.bar', { state: 'attached' }); await saveOne(ip); await shot('iphone', ip)
+await ip.getByRole('button', { name: 'Home Screen' }).click(); await ip.waitForSelector('.steps'); await ip.waitForFunction(() => location.search.includes('me=')); await shot('steps', ip)
 assert.equal(ip.url(), `${link}?me=${seats[4].key}`); assert.match(await ip.evaluate(() => document.querySelector('link[rel=manifest]').href), /app\.webmanifest\?me=/)
 await ip.getByRole('button', { name: 'Close' }).click(); await ip.waitForFunction(() => !location.search); assert.equal(ip.url(), link); console.log('ok  the iPhone steps carry your seat along, and put the address back after')
-assert.deepEqual(bad, []); console.log('all good'); await done(0)
+assert.deepEqual(bad, []); console.log('all good'); await srv.done()

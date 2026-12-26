@@ -1,52 +1,40 @@
 // A family game, from the very first tap to the end, on the real room service. Two of them are real pages the size of an iPhone:
-// whoever starts it, and somebody who pointed a camera at their phone. The rest only send what their phones would.
+// whoever starts it, and somebody who pointed a camera at their phone. June hasn't got a phone, so she plays on Gloria's.
+// The rest only send what their phones would. They play a practice round first, and then a whole game, and Marcus turns up in the middle of it.
 //   npm run build && node tests/family.mjs [how many people] [folder for pictures]
 import assert from 'node:assert/strict'
-import { spawn } from 'node:child_process'
-import { mkdirSync, mkdtempSync } from 'node:fs'
-import { tmpdir } from 'node:os'
-import { join } from 'node:path'
-import { createRequire } from 'node:module'
 import { move } from './thumbs.mjs'
 import { maybe, dice } from './table.js'
-const { chromium } = createRequire(import.meta.url)('playwright')
-const N = Number(process.argv[2] || 6), shots = process.argv[3], port = 8792, at = `http://127.0.0.1:${port}`, wait = (ms) => new Promise((r) => setTimeout(r, ms)), rnd = dice(Number(process.env.SEED || 7))
-if (shots) mkdirSync(shots, { recursive: true })
+import { server, wait, big, btn, showing, begin, scan, inLobby } from './server.mjs'
+const N = Number(process.argv[2] || 6), rnd = dice(Number(process.env.SEED || 7)), s = await server(8792, 115, process.argv[3]), { call, shot } = s
+const strip = (p) => p.locator('.strip', { hasText: 'practice round' }).count(), says = (p, what) => p.waitForFunction((x) => new RegExp(x).test(document.querySelector('h1.big')?.textContent || ''), what)
+// whoever's got Gloria's phone right now, and handing it to whoever it's waiting for
+const holding = (p) => p.evaluate(() => document.querySelector('.peekbar button[aria-pressed=true]')?.textContent.replace('!', ''))
+const pass = async (p) => { const b = p.locator('.peekbar button[aria-pressed=false]:has(.dot)'); if (!(await b.count())) return false; await b.first().click(); await btn(p, /^I’m /).click(); return true }
 
-const srv = spawn('npx', ['wrangler', 'dev', '--port', String(port), '--ip', '127.0.0.1', '--inspector-port', '0', '--var', 'TEST_CLOCK:1', '--persist-to', mkdtempSync(join(tmpdir(), 'nhf-'))], { env: { ...process.env, CI: '1', WRANGLER_SEND_METRICS: 'false' }, detached: true })
-let noise = '', browser; srv.stdout.on('data', (d) => (noise += d)); srv.stderr.on('data', (d) => (noise += d))
-const done = async (code) => { await browser?.close().catch(() => {}); try { process.kill(-srv.pid, 'SIGTERM') } catch {} process.exit(code) }
-setTimeout(() => { console.log('took too long\n' + noise.slice(-900)); done(1) }, 115e3)
-for (const k of ['unhandledRejection', 'uncaughtException']) process.on(k, (e) => { console.log(e, '\n', noise.slice(-900)); done(1) })
-for (let i = 0; i < 100; i++) { try { if ((await fetch(at)).ok) break } catch {} await wait(300) }
-const call = async (path, body, key) => (await fetch(`${at}/api/${path}`, { method: 'POST', headers: { 'content-type': 'application/json', ...(key ? { authorization: 'Bearer ' + key } : {}) }, body: JSON.stringify(body) })).json()
+const A = await s.phone(), code = await begin(s, A, 'Gloria'), room = 'r/' + code.replace('-', '')
+const B = await s.phone(); await scan(s, B, code, 'Ray'); await says(B, 'You’re in'); await shot(B, 'in')
+await btn(A, 'More').click(); await shot(A, 'more'); await btn(A, 'Someone here doesn’t have a phone').click(); await A.fill('.sheet input', 'June'); await shot(A, 'no-phone'); await btn(A, 'Add them').click(); await A.waitForSelector('.peekbar'); await inLobby(A, 3)
+const seats = []; for (const name of ['Bea', 'Jonah', 'Hollis', 'Theo', 'Ren', 'Dom', 'Priya', 'Wes'].slice(0, N - 3)) seats.push(await call(room + '/in', { name, tz: 'America/Chicago' }))
+assert.ok(seats.every((x) => x.key), 'everybody got in'); await inLobby(A, N); await shot(A, 'everybody')
+await btn(A, 'Start').click(); await says(A, 'Read this out loud'); await shot(A, 'rules'); await shot(B, 'got-the-rules'); await btn(A, 'Practice round first').click()
+await B.locator('.strip', { hasText: 'practice round' }).waitFor(); await shot(B, 'practice-round')
 
-browser = await chromium.launch(); const bad = []
-const phone = async () => { const p = await (await browser.newContext({ viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true })).newPage(); p.on('pageerror', (e) => bad.push(e.message)); p.on('console', (m) => m.type() === 'error' && bad.push(m.text())); return p }
-let n = 0; const shot = async (p, name) => { if (shots) { await p.waitForTimeout(450); await p.screenshot({ path: join(shots, String(++n).padStart(2, '0') + '-' + name + '.png') }) } }
-const big = (p) => p.evaluate(() => (document.querySelector('.end') ? 'END ' : '') + (document.querySelector('h1.big')?.textContent || '')), btn = (p, name) => p.getByRole('button', { name }).first()
-
-// somebody opens the page, starts a game and says who they are
-const A = await phone(); await A.goto(at); await shot(A, 'home'); await btn(A, 'Start a game').click(); await A.fill('#name', 'Gloria'); await shot(A, 'name'); await A.locator('button[type=submit]').click(); await A.waitForSelector('.codeletters'); await shot(A, 'alone')
-const code = (await A.getAttribute('.codeletters', 'aria-label')).replace(/\W/g, '').toUpperCase()
-// somebody points a camera at it. The square's the address, in capitals.
-const B = await phone(); await B.goto(`${at}/${(await A.getAttribute('.codeletters', 'aria-label')).trim().replace(/\s+/g, '-').toUpperCase()}`); await B.waitForSelector('#name'); await shot(B, 'scanned'); await B.fill('#name', 'Ray'); await B.locator('button[type=submit]').click(); await B.waitForFunction(() => /You’re in/.test(document.querySelector('h1.big')?.textContent || '')); await shot(B, 'in')
-const seats = []; for (const name of ['Bea', 'Jonah', 'Hollis', 'Theo', 'Ren', 'Dom', 'Priya', 'Wes'].slice(0, N - 2)) seats.push(await call(`r/${code}/in`, { name, tz: 'America/Chicago' }))
-assert.ok(seats.every((s) => s.key), 'everybody got in'); await A.waitForFunction((k) => document.querySelectorAll('.door li').length === k, N); await shot(A, 'everybody')
-await btn(A, 'Start').click(); await A.waitForFunction(() => /Read this out loud/.test(document.querySelector('h1.big')?.textContent || '')); await shot(A, 'rules'); await shot(B, 'got-the-rules'); await btn(A, 'Okay, let’s start').click()
-
-const heads = { A: [], B: [] }, t0 = Date.now(); let v, idle = 0
+const heads = { A: [], B: [] }, pages = [['A', A], ['B', B]], t0 = Date.now(); let v, idle = 0, passed = 0, trial = true
 for (let i = 0; i < 2000; i++) {
-  for (const s of seats) { v = (await call(`r/${code}/do`, { a: { t: 'wave' } }, s.key)).view; if (v.stage === 'over') break; const a = maybe(v, rnd); if (a) await call(`r/${code}/do`, { a }, s.key) }
+  for (const x of seats) { v = (await call(room + '/do', { a: { t: 'wave' } }, x.key)).view; if (v.stage === 'over') break; const a = maybe(v, rnd); if (a) await call(room + '/do', { a }, x.key) }
+  if (trial && !v.trial) { trial = false; assert.equal(v.rounds.length, 1); assert.ok(v.people.every((p) => p.alive), 'everyone’s back'); await wait(400); assert.equal(await strip(B), 0); console.log('ok  they played a practice round, and then everyone came back and it counted') }
   let busy = false
-  for (const [k, p] of [['A', A], ['B', B]]) { const h = await big(p); if (h && h !== heads[k].at(-1)) { heads[k].push(h); if (k === 'A') await shot(p, 'a') } if (await move(p)) busy = true; if (await p.locator('.foot > .btn.wide:disabled').count()) busy = true }
-  if (v.stage === 'over' && heads.A.at(-1)?.startsWith('END') && heads.B.at(-1)?.startsWith('END')) break
+  if (pages.length < 3 && v.rounds.length === 2 && v.stage === 'save') { const C = await s.phone(); await scan(s, C, code, 'Marcus'); await C.getByText('has to let you in').waitFor(); await shot(C, 'late'); pages.push(['C', C]); heads.C = [] }
+  for (const [k, p] of pages) { const h = await big(p); if (h && h !== heads[k].at(-1)) { heads[k].push(h); if (k === 'A') await shot(p, 'a') } if (await move(p)) busy = true; else if (k === 'A' && await pass(p)) { busy = true; if (++passed < 3) await shot(p, 'passed') } if (await showing(p)) busy = true }
+  if (v.stage === 'over' && Object.values(heads).every((h) => h.at(-1)?.startsWith('END'))) break
   // nobody's doing anything, and nothing's playing on either page: on to the next thing that happens
-  idle = busy ? 0 : idle + 1; if (idle > 1 && v.stage !== 'over') await call(`r/${code}/skip`, { ms: 6000 }, seats[0].key)
+  idle = busy ? 0 : idle + 1; if (idle > 1 && v.stage !== 'over') await call(room + '/skip', { ms: 6000 }, seats[0].key)
   await wait(60)
 }
 const nm = (id) => v.people.find((p) => p.id === id).name, winner = v.result.who.map(nm)
-console.log('Gloria: ' + heads.A.join(' | ')); console.log('Ray: ' + heads.B.join(' | '))
-assert.equal(v.stage, 'over'); for (const [k, me] of [['A', 'Gloria'], ['B', 'Ray']]) { const h = heads[k].at(-1); assert.ok(h.startsWith('END'), `${me}’s phone never got to the end`); if (v.result.how !== 'dead' && winner.length === 1) assert.ok(winner[0] === me ? /You win/.test(h) : h.includes(winner[0]), `${me}’s phone says ${h}, and it was ${winner}`) }
-assert.deepEqual(bad, []); console.log(`ok  ${N} people, ${v.rounds.length} rounds, ${v.result.how === 'saved' ? `the dead picked ${winner[0]}, ${v.result.saves.join(' to ')}` : `it was a tie, and then ${v.result.how}: ${winner.join(' and ')}`}. ${Math.round((Date.now() - t0) / 1000)}s, no errors`)
-await done(0)
+console.log('Gloria’s phone: ' + heads.A.join(' | ')); console.log('Ray’s: ' + heads.B.join(' | '))
+assert.equal(v.stage, 'over'); assert.ok(!trial && passed > 1, 'the phone got passed back and forth'); assert.equal(v.people.length, N + 1); assert.ok(heads.C.length > 3); console.log('ok  Marcus turned up in round 2 and got let in')
+for (const [k, me] of [['A', await holding(A)], ['B', 'Ray'], ['C', 'Marcus']]) { const h = heads[k].at(-1); assert.ok(h.startsWith('END'), `${me}’s phone never got to the end`); if (v.result.how !== 'dead' && winner.length === 1) assert.ok(winner[0] === me ? /You win/.test(h) : h.includes(winner[0]), `${me}’s phone says ${h}, and it was ${winner}`) }
+assert.deepEqual(s.bad, []); console.log(`ok  ${N} people, ${v.rounds.length} rounds, ${v.result.how === 'saved' ? `the dead picked ${winner[0]}, ${v.result.saves.join(' to ')}` : `it was a tie, and then ${v.result.how}: ${winner.join(' and ')}`}. Gloria and June passed the phone ${passed} times. ${Math.round((Date.now() - t0) / 1000)}s, no errors`)
+await s.done()

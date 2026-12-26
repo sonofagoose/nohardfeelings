@@ -1,0 +1,44 @@
+# When something that's part of the game changes on main, this tests it, puts it up, and then plays it on the real site to make sure it works.
+name: Put the game up
+
+on:
+  push:
+    branches: [main]
+    # The stories and the notes aren't part of the game, so changing only those doesn't put a new one up.
+    paths-ignore: ["playthroughs/**", "raw-material/**", "README.md", "HANDOFF.md", "old-address/**", ".github/workflows/old-address.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# one at a time
+concurrency:
+  group: live
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAVE_KEY: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+      WRANGLER_SEND_METRICS: "false"
+      WRANGLER_HIDE_BANNER: "true"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - if: env.HAVE_KEY != 'true'
+        run: echo "::notice::There's no CLOUDFLARE_API_TOKEN, so the tests ran and nothing went up."
+      # these logs are public, so nothing that says whose account it is
+      - if: env.HAVE_KEY == 'true'
+        shell: bash
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx wrangler deploy 2>&1 | sed -uE 's/[[:alnum:]._%+-]+@[[:alnum:].-]+/(hidden)/g; s/[0-9a-f]{32}/(hidden)/g'
+      - if: env.HAVE_KEY == 'true'
+        run: sleep 10; node tests/live.mjs https://nohardfeelings.ampactor.dev

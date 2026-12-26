@@ -67,8 +67,8 @@ export function todo(room, id) {
 export function taps(room, out, here, now, mornings) {
   const by = {}
   for (const e of out) for (const id of e.to || []) {
-    if (here.has(id)) continue
-    const n = tapFor(room, id, e, now), s = seatOf(room, id); if (!n) continue
+    const s = seatOf(room, id); if (here.has(id) || s?.pretend) continue
+    const n = tapFor(room, id, e, now); if (!n) continue
     if (asleep(room, s, now)) { if (n.turn) mornings[id] = nextAt(s.tz, now, 8); continue }
     ;(by[id] ||= {})[n.tag] = n
   }

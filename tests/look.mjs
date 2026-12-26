@@ -1,12 +1,14 @@
 // A picture of every screen, without playing a whole game to get to it.
 //   node tests/look.mjs folder [part of a name, or several with | between them]
+// All of them takes a few minutes, so do it in parts, side by side: PART=1/4, PART=2/4 and so on.
 import { mkdirSync, mkdtempSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import * as G from '../game/rules.js'
 import * as W from '../game/words.js'
 import { SEC, MIN, HOUR } from '../game/clock.js'
-import { table, maybe, dice, pick } from './table.js'
+import { forPhone } from '../game/practice.js'
+import { table, maybe, dice, pick, practice } from './table.js'
 import { onePhone } from './page.mjs'
 
 const NAMES = ['Ren', 'Tasha', 'Theo', 'Wes', 'Priya', 'Kelsey', 'Dom', 'Odell', 'Gloria', 'Hollis', 'Mina', 'Bea', 'Ray', 'Simone', 'Greg', 'Imani', 'Fern', 'Sam', 'Lorna', 'Christopher J']
@@ -39,6 +41,10 @@ const P = (room, f = () => true) => room.seats.find((s) => !s.alive && !s.left &
 const give = (t, id, k) => { G.seatOf(t.room, id).favor = { k, used: null, lost: false } }
 const other = (t, but = []) => t.room.seats.find((s) => s.alive && s.id !== t.who && !but.includes(s.id)).id
 const wait = (t, ms) => { t.ctx.now += ms; return t }
+// the lobby, with some of them pretend
+const fake = (n, k) => { const t = until(n, null, { lobby: 1 }); t.act(t.ids[0], { t: 'pretend', n: k }); return t }
+// a practice game, stopped the first time something's true
+const alone = (n, when, games = 1) => { let got; for (let seed = 1; !got && seed < 60; seed++) { try { practice(n, { seed, games, each(room, ctx, x) { if (x?.aloud) alone.said = x.aloud; const who = when(room, room.seats.find((s) => !s.pretend).id); if (who) { got = { room: structuredClone(room), ctx: { ...ctx, now: ctx.now }, ids: [room.seats[0].id], who: who === true ? room.seats.find((s) => !s.pretend).id : who, aloud: alone.said }; throw 0 } } }) } catch (e) { if (e) throw e } } return got }
 const scenes = {
   'lobby, whoever started it': () => until(7, null, { lobby: 1 }),
   'lobby, everybody else': () => { const t = until(7, null, { lobby: 1 }); return { ...t, who: t.ids[3] } },
@@ -47,6 +53,22 @@ const scenes = {
   'lobby, somebody sent you the link': () => { const t = until(5, null, { lobby: 1 }); t.room.seats[3].ask = true; return { ...t, who: t.ids[3] } },
   'lobby, one of you’s somewhere else': () => until(5, null, { lobby: 1, far: [3] }),
   'lobby, and it’s you': () => { const t = until(5, null, { lobby: 1, far: [3] }); return { ...t, who: t.ids[3] } },
+  'lobby, just you': () => until(1, null, { lobby: 1 }),
+  'lobby, practicing': () => fake(1, 6),
+  'lobby, practicing with a lot of them': () => fake(1, 10),
+  'lobby, four of you and three pretend': () => fake(4, 3),
+  'lobby, more': () => ({ ...until(3, null, { lobby: 1 }), tap: ['.under .more:last-child'] }),
+  'lobby, no phone': () => ({ ...until(3, null, { lobby: 1 }), tap: ['.under .more:last-child', '.menu .btn:has-text("doesn’t have a phone")'] }),
+  'practice: the rules': () => { const t = fake(1, 6); t.room.seats[0].heard = false; t.go(); return t },
+  'practice: first round': () => alone(7, (room) => room.stage === 'save' && r(room).n === 1 && Object.keys(r(room).saves).length > 2),
+  'practice: you’ve got the Knife': () => alone(7, (room, me) => room.stage === 'knife' && r(room).knife === me),
+  'practice: somebody else’s phone': () => alone(7, (room, me) => room.stage === 'save' && r(room).n === 2 && r(room).up.find((x) => x !== me)),
+  'practice: somebody’s at the door': () => alone(7, (room) => room.doors.length > 0),
+  'practice: somebody real’s at the door': () => { const t = alone(7, (room) => room.stage === 'save' && r(room).n === 2); G.arrive(t.room, { name: 'Bea' }, t.ctx); return t },
+  'practice: what you’ve seen': () => ({ ...alone(7, (room) => room.stage === 'save' && r(room).n === 4), tap: ['.peekbar .seen'] }),
+  'practice: it’s over': () => alone(7, (room) => room.stage === 'over'),
+  'a practice round': () => { const t = until(6, at('read', (_, room) => room.reader), { heard: false }); t.act(t.room.reader, { t: 'read', trial: true }); return t },
+  'a practice round, over': () => { const t = until(6, at('read', (_, room) => room.reader), { heard: false, seed: 4 }); t.act(t.room.reader, { t: 'read', trial: true }); for (let i = 0; i < 9 && !(t.room.stage === 'after' && r(t.room).words); i++) { if (t.room.stage === 'after') t.act(r(t.room).cut, { t: 'words', fact: 'none' }); else t.due() } return { ...t, who: t.room.seats.find((s) => s.alive).id } },
   'you’ve got the rules': () => until(7, at('read', (_, room) => room.reader), { heard: false }),
   'somebody else has the rules': () => until(7, at('read', (_, room) => not(room, [room.reader])), { heard: false }),
   'somebody else has the rules, and you’re somewhere else': () => until(7, at('read', (_, room) => room.seats[3].id), { heard: false, far: [3] }),
@@ -174,21 +196,22 @@ const scenes = {
   'sides: over days, save a side by nine': () => until(12, at('save', (x) => S(x) && x.n === 3), { apart: true }),
   'sides: over days, your side’s got till noon': () => until(12, at('knife', (x, room) => S(x) && x.n === 3 && G.isSide(x.knife) && on(room, x.knife)[0]), { apart: true }),
   'menu': () => ({ ...until(7, at('save', (x, room) => not(room, x.up))), tap: ['.tools .chip:last-child'] }),
-  'how it works': () => ({ ...until(7, at('save', (x, room) => not(room, x.up))), tap: ['.tools .chip:last-child', '.menu > .btn:nth-of-type(2)'] }),
+  'how it works': () => ({ ...until(7, at('save', (x, room) => not(room, x.up))), tap: ['.tools .chip:last-child', '.menu .btn:has-text("How to play")'] }),
 }
 
-const folder = process.argv[2] || mkdtempSync(join(tmpdir(), 'nhf-look-')), only = process.argv[3], [w, h] = (process.env.SIZE || '390x844').split('x').map(Number)
+const folder = process.argv[2] || mkdtempSync(join(tmpdir(), 'nhf-look-')), only = process.argv[3], [w, h] = (process.env.SIZE || '390x844').split('x').map(Number), [part, of] = (process.env.PART || '1/1').split('/').map(Number)
 mkdirSync(folder, { recursive: true })
 const { page, bad, close } = await onePhone(w, h)
 let i = 0; const report = []
 for (const [title, make] of Object.entries(scenes)) {
-  i++; if (only && !new RegExp(only).test(title)) continue
+  i++; if ((only && !new RegExp(only).test(title)) || i % of !== part % of) continue
   let t; try { t = make() } catch (e) { report.push(`${title}: ${e.message}`); continue }
   const who = t.who || t.ids[0], view = G.view(t.room, who, t.ctx), seen = { eyes: t.eyes }, before = bad.length
+  if (G.solo(t.room)) view.practice = forPhone(t.room, t.cast || { shown: ['most', 'one', 'magnet', 'mine', 'late', 'pick', 'butter'], wish: { k: 'handed' } })
   // what a scene wants played is left unseen. A side getting cut belongs to the round before the one it's now inside of.
   for (const x of t.room.rounds) for (const k of all) if (!(t.no || []).includes(k) || x.n !== t.room.rounds.length - (k === 'tcut' ? 1 : 0)) seen[`${t.room.game}:${x.n}:${k}`] = 1
   if (t.rules === false) { await page.reload(); await page.waitForFunction(() => window.show) }
-  await page.evaluate((s) => window.show(s), JSON.parse(JSON.stringify({ view, mail: G.mailFor(t.room, who), over: t.over, seen, rules: t.rules })))
+  await page.evaluate((s) => window.show(s), JSON.parse(JSON.stringify({ view, mail: G.mailFor(t.room, who), over: t.over, aloud: t.aloud, seen, rules: t.rules })))
   await page.waitForTimeout(t.ms || 900)
   for (const sel of t.tap || []) { await page.locator(sel).first().click({ timeout: 2000 }).catch((e) => bad.push(title + ': ' + e.message.split('\n')[0])); await page.waitForTimeout(350) }
   await page.screenshot({ path: join(folder, `${String(i).padStart(2, '0')}.png`) })

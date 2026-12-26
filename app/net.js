@@ -13,11 +13,14 @@ export const forget = (code) => { const all = read(); delete all[code]; write(al
 // a game this phone's finished with, so an old Home Screen icon doesn't keep walking back into it
 export const finished = (code) => { try { return (localStorage.getItem(DONE) || '').split(',').includes(code) } catch { return false } }
 
-// What this phone has already shown you, so nothing plays twice and nothing gets missed.
+// What this phone has already shown you, so nothing plays twice and nothing gets missed. Somebody else's seat on it has a page of its own.
 const SEEN = 'nhf.seen.', READ = 'nhf.read'
 let told = false
-export function seenIn(conn, who) { if (conn.pretend) return ((conn.mem ||= {})[who] ||= {}); try { return JSON.parse((conn.guest ? sessionStorage : localStorage).getItem(SEEN + conn.code + (conn.guest || '')) || '{}') || {} } catch { return {} } }
-export function keepSeen(conn, who, o) { if (conn.pretend) return void (conn.mem[who] = o); try { (conn.guest ? sessionStorage : localStorage).setItem(SEEN + conn.code + (conn.guest || ''), JSON.stringify(o)) } catch {} }
+const page = (conn) => (conn.guest && !conn.look ? [sessionStorage, SEEN + conn.code + conn.guest] : [localStorage, SEEN + conn.code])
+const pageOf = (conn) => { try { const [where, k] = page(conn); return JSON.parse(where.getItem(k) || '{}') || {} } catch { return {} } }
+// In practice, if you watched the raccoon count on one phone, you don't have to sit through it again on the next. The notes are still whoever's they are.
+export function seenIn(conn) { const o = pageOf(conn); if (conn.look) { delete o.mail; delete o.eyes } return o }
+export function keepSeen(conn, o) { try { const [where, k] = page(conn); if (conn.look) { const { mail, eyes } = pageOf(conn); o = { ...o, mail, eyes } } where.setItem(k, JSON.stringify(o)) } catch {} }
 // somebody's read you the rules, or you've read them yourself
 export function knowsRules(yes) { if (yes) { told = true; try { localStorage.setItem(READ, '1') } catch {} } try { return told || localStorage.getItem(READ) === '1' } catch { return told } }
 export const keyFor = (code) => read()[code]?.key || null
@@ -30,7 +33,8 @@ export async function call(path, body, key) {
   } catch { return { no: 'net' } } finally { clearTimeout(t) }
 }
 
-export function connect(code, key, guest = '') {
+// guest: whoever else is on this phone. look: they're pretend, and you're only holding their phone for a minute.
+export function connect(code, key, guest = '', look = false) {
   let ws = null, dead = false, tries = 0, timer = 0, beat = 0, pong = 0, rev = 0, quiet = 0
   const subs = new Set(), state = { view: null, mail: [], status: 'joining', waiting: null, no: null, offset: 0 }
   const say = () => { for (const f of subs) f({ ...state }) }
@@ -39,6 +43,7 @@ export function connect(code, key, guest = '') {
   const got = (m) => {
     if (m.no) return stop(m.no)
     if ('over' in m) { state.over = m.over; return say() }
+    if (m.aloud) { state.aloud = { ...m.aloud, at: Date.now() }; return say() }
     if (m.waiting) { state.waiting = m.waiting; state.status = 'on'; return say() }
     if (!m.view) return
     if (m.all) state.mail = m.mail || []
@@ -72,7 +77,9 @@ export function connect(code, key, guest = '') {
   beat = setInterval(() => { if (ws?.readyState === 1 && document.visibilityState !== 'hidden') { if (Date.now() - pong > 25000) { ws.close(); ws = null; open() } else ws.send('ping') } }, 9000)
   open()
   return {
-    code, key, guest,
+    code, key, guest, look,
+    // practice: pick up somebody's phone, ask to see something, or get on with it
+    pickUp: (seat) => call(`r/${code}/look`, { seat }, key), wish: (k) => call(`r/${code}/wish`, { k }, key), skip: () => call(`r/${code}/skip`, {}, key),
     tapMe: (to, first) => call(`r/${code}/tap`, { to, first }, key),
     hover(id) { try { ws?.readyState === 1 && ws.send(JSON.stringify({ over: id })) } catch {} },
     sub(f) { subs.add(f); f({ ...state }); return () => subs.delete(f) },

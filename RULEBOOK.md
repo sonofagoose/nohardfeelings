@@ -2,7 +2,7 @@
 
 A party game for 2 to 24 people.
 
-**With phones:** One person opens **nohardfeelings.ampactor.dev** and taps “Start a game.” Everyone else scans the code on that phone with their camera, or opens the same page and types in the two words it shows. The phones keep track of the secrets and the time, and they tell you what just happened. You do the talking.
+**With phones:** One person opens **nohardfeelings.ampactor.dev** and taps “Start a game.” Everyone else scans the code on that phone with their camera, or opens the same page and types in the two words it shows. If someone doesn’t have a phone, they can share one. The phones keep track of the secrets and the time, and they tell you what just happened. You do the talking.
 
 **With pen and paper:** It’s the same game with the same rules. You’ll need paper, pens, a cup for the trash, an envelope, and a spoon to be the Knife. The last section explains how to do the secret parts.
 
@@ -31,6 +31,12 @@ That’s enough to start playing. You can look up the rest when it comes up.
 **If there are nine or more of you,** add this after the third line: “There are a lot of us, so we start out on three sides. You save a side that isn’t yours, and the side that gets cut has to cut one of its own people.”
 
 You can’t save yourself, you can’t save your own side, and you can’t use your favor on yourself. So if you need something, you have to get someone else to do it for you.
+
+## Trying it first
+
+**If it’s just you,** start a game and tap “Practice with pretend people.” They play the other people, so you get to see a whole game. The list at the top has everything that can happen on it, and it gets checked off as you see it. If you want to see something sooner, tap it. You can also tap someone’s name to see what’s on their phone, and you can skip ahead.
+
+**If nobody in the room has played before,** you can start with a practice round. When you’re done reading the short version out loud, tap “Practice round first.” You play one round, and it doesn’t count. Then everyone who got cut comes back, you all get a new favor, and you start for real. On paper you just agree that the first round doesn’t count.
 
 ## A round
 
@@ -187,7 +193,8 @@ First to three wins. Before you start, decide what the loser has to do. If you b
 - **Someone needs a minute.** Anyone can pause the game, and anyone can start it again.
 - **Nobody’s saving because everyone’s yelling.** When time’s almost up, the phones that haven’t saved anyone make a knocking sound. If that’s most of you, the raccoon gives you one more minute, once a round.
 - **You’re not done yelling after a cut.** You can ask for another minute before the next three names.
-- **Someone’s phone dies.** Open the game on another phone, and type in the code and the same name. Or share a friend’s phone and pass it back and forth, which is in the menu. Either way, two other people have to say it’s really you.
+- **Someone doesn’t have a phone.** Before you start, tap “More” and then “Someone here doesn’t have a phone.” Then two of you play on one phone and pass it back and forth.
+- **Someone’s phone dies.** Open the game on another phone, and type in the code and the same name. Or share a friend’s phone, which is in the menu. Either way, two other people have to say it’s really you.
 
 ## How long it takes
 

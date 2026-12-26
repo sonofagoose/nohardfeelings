@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite build && wrangler dev",
     "build": "vite build",
-    "build:practice": "vite build --mode practice",
     "deploy": "vite build && wrangler deploy",
     "test": "node --test"
   },

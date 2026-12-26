@@ -24,14 +24,30 @@ export const TITLE = 'No Hard Feelings'
 export const home = {
   big: ['No', 'Hard', 'Feelings'],
   line: 'A party game for 2 to 24 people. Everyone plays on their own phone.',
-  start: 'Start a game', join: 'Join a game', practice: 'Practice with pretend people', how: 'How to play', back: (code) => `Back to your game (${code})`,
-  pretendOnly: 'This copy is just for practice, so everyone else in it is pretend.',
+  start: 'Start a game', startSub: 'or try it by yourself first', join: 'Join a game', how: 'How to play', back: (code) => `Back to your game (${code})`,
 }
-// Practice has two halves: what the pretend people say out loud, and the phone.
+// Pretend people. They sit in the empty seats, so you can try the whole game by yourself first, or make up the numbers.
 export const pretend = {
-  room: 'Up here is what people in the room are saying. Your phone is below.', house: 'With this many people they’re all over the house, so most of the talking happens on your phone.', apart: 'Nobody’s in the same place in this one, so it all happens on your phone.',
+  start: 'Practice with pretend people', startSub: 'so you can see how it goes first', add: 'Add pretend people', tag: 'pretend', big: 'Practice game',
+  how: 'Pretend people', fewer: 'One fewer', more: 'One more',
+  why: (n) => (n < 5 ? 'With 6 of them you’ll see nearly everything.' : n < 8 ? 'That’s enough to see nearly everything.' : 'With this many there are sides, too.'), go: 'The pretend people will leave when someone real joins.',
+  about: (n, m) => `A practice game with ${n} people takes about ${m} minutes, or less if you skip ahead.`,
+  // The strip across the top while you're practicing. It's the room: who's saying what, and whose phone you've picked up.
+  whose: 'Whose phone?', yours: 'Yours', skip: 'Skip ahead',
+  room: 'Up here is what people in the room are saying. Tap a name to see what’s on their phone.', apart: 'Nobody’s in the same place in this one, so it all happens on the phones. Tap a name to see theirs.', some: 'What the pretend people say shows up here.',
   says: (who, to, dead) => `${who}${dead ? ' (dead)' : ''}${to ? ` to ${to}` : ''}:`,
+  // Everything that can happen, ticked off as it does.
+  list: 'What you’ve seen so far', seen: (a, b) => (a === b ? 'You’ve seen everything that can happen.' : `You’ve seen ${a} of the ${b} things that can happen.`), again: 'If you play again, they’ll try to get to the rest.',
+  ask: 'If there’s something you want to see, tap it and they’ll try to make it happen.', soon: 'They’ll do it as soon as they can.', own: 'This one’s your favor, so it’s up to you.', favors: 'Favors',
+  can: {
+    share: 'You both leave the Knife.', take: 'One of you grabs it.', clash: 'You both grab it.',
+    sideknife: 'A side gets the Knife and votes on who to cut.', sidecut: 'A side gets cut and has to cut one of its own people.', sidetie: 'Two sides tie.', moved: 'Someone has to switch sides.', push: 'There aren’t enough people left for sides.',
+    most: 'Someone gets the most saves, so they get the Knife.', one: 'Two people tie, and one of them grabs the Knife.', leave: 'Two people tie, and they both leave it.', grabs: 'Two people tie, and they both grab it.', handed: 'Someone gives the Knife to the raccoon.',
+    mine: 'You get the Knife.', cutyou: 'You get cut.', pick: 'The dead pick who’s up.', back: 'The raccoon opens the wrong trash can.', late: 'Someone joins late.', vote: 'The dead vote for who wins.', votetie: 'The vote is a tie, so the Knife goes on the floor.',
+  },
 }
+// A round that doesn't count, for real people who'd rather try it before they play it.
+export const trial = { ask: 'Practice round first', strip: 'This is a practice round, so it doesn’t count.', next: 'That was the practice round. Everyone comes back now, and this time it counts.' }
 export const nopes = {
   charger: 'There’s nobody else left to say it’s really them, so they’ll have to use their own phone.', noname: 'Type your name first.', taken: 'Someone already has that name. Is that you on a different phone?', raccoon: 'That name’s already used in the game. Pick another one.', oddname: 'That name would get confusing. Pick another one.',
   full: 'This game is full. It only goes up to 24 people.', crowd: 'A few people are already waiting to get in. Try again in a minute.', alone: 'You need at least one other person to start.', nocode: 'There’s no game with that code. Check the spelling and try again.', slow: 'That’s too many wrong codes. Wait ten minutes and try again.',
@@ -48,7 +64,7 @@ export const lobby = {
   where: 'Are you all in the same place?', yes: 'Yes', no: 'No', call: 'Being on a call together counts.',
   about: (n, m) => `With ${n} people ${n >= 9 ? 'there are three sides, and ' : ''}it takes ${howLong(m)}.${n >= 13 ? ' You can do other things in between.' : ''}`,
   days: (n, when) => `With ${n} people in different places, someone gets cut every day until the last night, which is ${when}. Everyone should be around for that one.`,
-  start: 'Start', startSub: 'once everyone’s joined', send: 'Send someone the link', magnet: 'Tap your magnet to change it',
+  start: 'Start', startSub: 'once everyone’s joined', send: 'Send someone the link', more: 'More', magnet: 'Tap your magnet to change it',
   stake: 'The loser has to', stakes: ['do the dishes', 'make the coffee', 'take out the trash', 'get the snacks'], pride: 'nothing, it’s just for fun',
   two: 'With two people it’s a short version. First to three points wins.',
 }
@@ -74,7 +90,7 @@ export const reading = [
 const SIDES_LINE = 'There are a lot of us, so we start out on three sides. You save a side that isn’t yours, and the side that gets cut has to cut one of its own people.'
 export const readingFor = (n) => (n >= 9 ? [...reading.slice(0, 3), SIDES_LINE, ...reading.slice(3)] : reading)
 export const read = {
-  big: 'Read this out loud.', done: 'Okay, let’s start', pass: 'Have someone else read it', pretend: 'In a real game you’d read this out loud. The pretend people already know how to play.', fresh: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so read this out loud.`,
+  big: 'Read this out loud.', done: 'Okay, let’s start', pass: 'Let someone else read', pretend: 'In a real game you’d read this out loud. The pretend people already know how to play.', fresh: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so read this out loud.`,
   got: (n) => `${n} is explaining the rules.`, small: 'It only takes a minute.', here: 'Read it here instead', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so you’re all hearing the rules again.`, foryou: 'You haven’t played before, so this is for you.',
   alone: { big: 'Here’s how to play.', ok: 'Okay' }, same: (n) => `${n} is explaining this to everyone in the room, so here it is for you.`,
 }
@@ -128,7 +144,7 @@ const meantIt = (told, meant) => (meant === told ? `they ${told === 2 ? 'both' :
 const said = (told, meant) => (!told ? 'Nobody wrote “I got you” to you this round.' : `${cap(many(told))} wrote “I got you” to you, ${told === 1 ? (meant ? 'and they meant it' : 'but they didn’t mean it') : `${meant === told ? 'and' : 'but'} ${meantIt(told, meant)}`}.`)
 export const knife = {
   big: (o) => (o.length === 2 ? `You have the Knife. Who are you cutting, ${list(o, 'or')}?` : o.length === 1 ? `You have the Knife, and you have to cut ${o[0]}.` : 'You have the Knife, and you can cut anyone.'), backBig: 'You’re alive again! Now pick someone to cut.', mitt: (n) => `${list(n)} ${n.length > 1 ? 'are' : 'is'} wearing an oven mitt, so they can’t be cut.`,
-  said, let: (n) => `${secs(n)}for them to talk you out of it.`, ready: 'When you’re ready,', drag: 'drag the Knife across a name.', tapOne: 'tap a name.', cut: (n) => `Cut ${n}`, sure: (n) => `Are you sure you want to cut ${n}?`, no: 'Not yet',
+  said, let: (n, one = 'them') => `${secs(n)}for ${one} to talk you out of it.`, ready: 'When you’re ready,', drag: 'drag the Knife across a name.', tapOne: 'tap a name.', cut: (n) => `Cut ${n}`, sure: (n) => `Are you sure you want to cut ${n}?`, no: 'Not yet',
   hand: 'I can’t do it, let the raccoon decide', handWarn: (nobody, can) => (!nobody ? 'Then the dead decide who gets cut, and it could be you.' : can.length > 1 ? 'He’ll pick one of the three of you at random, so it could be you.' : `He’ll pick ${list(['you', ...can], 'or')} at random.`), handYes: 'Let him decide',
 }
 // The other thing that can go in writing, for whoever's up. Free, like everything else anybody says.
@@ -152,7 +168,7 @@ export const risk = {
   big: (h, o) => (o.length === 1 ? `${h} has to cut you or ${o[0]}.` : `${h} has the Knife and can cut anyone.`), ten: (n) => `${secs(n)}to talk your way out of it.`, now: (h) => `${h} can cut someone any time now.`, over: 'The Knife’s over your name.', overOther: (n) => `The Knife’s over ${n}’s name.`,
   mitt: (h, o) => `You have an oven mitt on, so ${h} has to cut ${o}.`, mittSmall: 'You can’t be cut this round.', bare: (h, o) => `${o} has an oven mitt on, so ${h} has to cut you.`, bareSmall: 'If someone gives you an oven mitt too, they cancel out.',
 }
-export const watch = { big: (h, o) => (o.length < 3 ? `${h} has to cut ${list(o, 'or')}.` : `${h} has the Knife and can cut anyone.`), ten: (n) => `${secs(n)}for them to get out of it.`, small: 'You’re safe this round.', dead: 'You know who really saved who. You can tell them, or make something up.' }
+export const watch = { big: (h, o) => (o.length < 3 ? `${h} has to cut ${list(o, 'or')}.` : `${h} has the Knife and can cut anyone.`), ten: (n, one = 'them') => `${secs(n)}for ${one} to get out of it.`, small: 'You’re safe this round.', dead: 'You know who really saved who. You can tell them, or make something up.' }
 
 // One favor each. Everybody can see whose is whose, and it only works on somebody else.
 const yours = (x) => (x === 'you' ? 'your' : /^(Checks|Stripes|Dots)$/.test(x) ? `${x}’` : `${x}’s`)
@@ -280,9 +296,10 @@ export const after = {
   quiet: 'A lot of people have stopped playing.', quietSmall: (t) => `So the last night’s been moved up to ${t}. Try to be there.`, still: (l) => `${list(l)} ${l.length > 1 ? 'are' : 'is'} still playing.`,
   wander: (n) => `${n} stopped playing, so now they’re dead.`, bye: (n) => `${n} had to leave, so they’re out of the game.`,
 }
-export const late = { wandered: 'You were gone too long, so you’re dead.', big: 'You joined late, so you start out dead.', small: 'You’re still playing. You can see what everyone really did, you save someone every round, and at the end you help pick who wins.', ok: 'Okay', door: (n) => `${n} wants to join. Let them in?`, yes: 'Let them in', no: 'No', waiting: 'Someone in the game has to let you in. Hang on.' }
-// Two people on one phone, because somebody's battery died.
+export const late = { wandered: 'You were gone too long, so you’re dead.', big: 'You joined late, so you start out dead.', small: 'You’re still playing. You can see what everyone really did, you save someone every round, and at the end you help pick who wins.', ok: 'Okay', door: (n) => `${n} wants to join. Let them in?`, ends: (n) => `${n} wants to join. If you let them in, that’s the end of this practice game.`, yes: 'Let them in', no: 'No', waiting: 'Someone in the game has to let you in. Hang on.' }
+// Two people on one phone, because somebody hasn't got one, or their battery died.
 export const friend = {
+  none: 'Someone here doesn’t have a phone', name: 'What’s their name?', add: 'Add them',
   menu: 'Someone’s phone died', big: 'Whose phone died?', small: 'They can play on your phone. You’ll pass it back and forth, so no peeking.', give: (n) => `Hand the phone to ${n}.`, giveSmall: 'Don’t look while it’s their turn.', im: (n) => `I’m ${n}`, never: 'Never mind', whose: 'Whose turn is it on this phone?',
   asking: (n) => `Asking the others if that’s really ${n}.`, ask: (a, n) => `${a} says ${n}’s phone died and they want to share. Is that right?`, back: (n) => `${n} is back on their own phone.`, nope: (n) => `Someone said that’s not ${n}.`,
 }

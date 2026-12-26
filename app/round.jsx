@@ -162,7 +162,9 @@ function useEgg({ v, rings }, left) {
 const Ten = ({ left }) => <span class="ten" role="timer" key={left}>{left > 59 ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : left}</span>
 
 // the number and the rest of its sentence. Over days, two people can be in the pantry for an hour, and then there's nothing to count down.
-const Beg = ({ left, say }) => (left > 125 ? W.favor.pantry.nocut : <><Ten left={left} />{say(left)}</>)
+const Beg = ({ left, say, one }) => (left > 125 ? W.favor.pantry.nocut : <><Ten left={left} />{say(left, one)}</>)
+// if somebody's got an oven mitt on, there's only one of them it could be
+const only = ({ v, name }) => (v.can.length === 1 ? name(v.can[0]) : undefined)
 
 export function Hold(g) {
   const { v, act, name, me, mail, person, hover, offset } = g
@@ -200,7 +202,7 @@ export function Hold(g) {
       <div class={'chop n' + Math.min(4, opts.length)} ref={box}>
         {opts.map((id, i) => safe.includes(id) ? <div class="cutme safe" key={id}><Slip name={name(id)} tilt={tilts[i % 6]}><Worn v={v} id={id} person={person} /></Slip></div> : <button type="button" class={'cutme' + (cut === id ? ' cutting' : '')} disabled={wait} data-cut={id} key={id} onClick={() => { setAsk(id); above(id) }} aria-label={W.knife.cut(name(id))}><Slip name={name(id)} tilt={tilts[i % 6]}><Worn v={v} id={id} person={person} /></Slip><span class="half" aria-hidden="true"><Slip name={name(id)} tilt={tilts[i % 6]} /></span></button>)}
       </div>
-      <div class="grip">{wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(left)}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
+      <div class="grip">{wait ? <p class="dragme beg"><Ten left={left} />{W.knife.let(left, only(g))}</p> : <p class="dragme">{W.knife.ready} {opts.length > 4 ? W.knife.tapOne : W.knife.drag}</p>}
       {opts.length <= 4 && <div class={'blade' + (wait ? ' wait' : '')} ref={blade} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}><Knife /></div>}</div>
     </Spot>
   )
@@ -214,7 +216,7 @@ export function SideHold(g) {
   useEgg(g, left)
   return <Spot k="board" top={<><Big>{W.sides.knife.big(v.can.map(name))}</Big>
     {safe.length > 0 && <p class="lead">{W.knife.mitt(safe.map(name))}</p>}
-    <p class="lead">{wait ? <><Ten left={left} />{W.knife.let(left)}</> : at ? W.sides.knife.by(at) : W.sides.knife.small}</p></>}
+    <p class="lead">{wait ? <><Ten left={left} />{W.knife.let(left, only(g))}</> : at ? W.sides.knife.by(at) : W.sides.knife.small}</p></>}
     foot={<>
       <p class="waiting">{mine ? W.sides.knife.tapped(mine === 'raccoon' ? 'raccoon' : name(mine)) + ' ' : ''}{W.sides.knife.of(n, of)}</p>
       {mine ? <p class="tiny">{W.sides.knife.change}</p> : !wait && <p class="tiny">{W.sides.knife.small}</p>}
@@ -253,7 +255,7 @@ export function Watch(g) {
   const r = v.round, two = v.risk.length <= 3, left = useLeft(v.opens, offset), dead = !v.you.alive, told = v.offers?.[r.knife], h = name(r.knife), safe = v.risk.filter((x) => !v.can.includes(x))
   useEgg(g, left)
   return <Spot k={dead ? 'trash' : 'table'} top={<><Big>{W.watch.big(h, v.can.map(name))}</Big>
-    <p class="lead">{safe.length > 0 && W.knife.mitt(safe.map(name)) + ' '}{left > 0 ? <Beg left={left} say={W.watch.ten} /> : over ? W.risk.overOther(name(over)) : dead ? W.watch.dead : W.watch.small} {told ? `${h} told you “${W.deal.spare}”` : ''}</p></>}
+    <p class="lead">{safe.length > 0 && W.knife.mitt(safe.map(name)) + ' '}{left > 0 ? <Beg left={left} say={W.watch.ten} one={only(g)} /> : over ? W.risk.overOther(name(over)) : dead ? W.watch.dead : W.watch.small} {told ? `${h} told you “${W.deal.spare}”` : ''}</p></>}
     foot={dead && <Btn k="wide quiet" onClick={() => open({ k: 'truth' })}>{W.end.all}</Btn>}>
     {two ? <div class="onboard">{v.risk.map((id, i) => <div class={'spotted' + (over === id ? ' hot' : '')}><Slip name={name(id)} tilt={tilts[i]}><Worn v={v} id={id} person={person} /></Slip>{over === id && <Knife class="over" />}</div>)}{!over && <Knife class="lying" />}</div> : over ? <div class="onboard"><div class="spotted hot"><Slip name={name(over)} tilt={-3} /><Knife class="over" /></div></div> : <div class="mid"><Knife class="lying" /></div>}
     {W.isT(r.knife) ? <p class="lead center">{W.sides.risk.tapped(v.tapped?.[r.knife] || 0, g.on(r.knife).length)}</p> : <Write g={g} to={r.knife} />}
