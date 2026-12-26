@@ -230,11 +230,11 @@ export const sides = {
   inner: { big: (n) => `${n} has to cut one of its own people.`, small: (u, n) => `It’ll be ${list(u, 'or')}. Only ${n} and the dead get to save this time.`, one: 'This isn’t your side, so you don’t save anyone this time. You can still talk to them.', waiting: (n) => (n ? `Waiting for ${n} more of them.` : 'They’ve all picked.') },
   floor: {
     tieYou: (o) => `${list(['Your side', ...o])} tied, so the Knife’s on the floor.`, dropYou: (n, o) => `${n} dropped the Knife, and it’s on the floor between your side and ${o}.`, dropMe: (o) => `Your side dropped the Knife, and it’s on the floor between ${o}.`,
-    tap: 'Your side grabs it if more than half of you do.', tapped: (n, of) => `${n} out of ${of} of you have voted.`, third: 'If they both leave it, your side gets cut.',
-    rules({ you, three, third, nobody }) {
-      const B = you ? 'If you both' : 'If they both', O = you ? 'If one of you' : 'If one of them'
-      if (three) return [['If only one side grabs it,', 'that side gets the Knife.'], ['Otherwise,', nobody ? 'the raccoon gets it and cuts a side at random.' : 'the raccoon gets it and the dead choose which side gets cut.']]
-      return [[`${B} leave it,`, `${you ? 'you’re' : 'they’re'} both safe and ${third === 'you' ? 'your side' : third} gets cut.`], [`${O} grabs it,`, 'that side gets the Knife.'], [`${B} grab it,`, nobody ? 'the raccoon gets it and cuts one of the three at random.' : 'the raccoon gets it and the dead choose which side gets cut. It could be any of the three.']]
+    tap: 'Your side grabs it if more than half of you do.', tapped: (n, of) => `${n} out of ${of} of you have voted.`,
+    rules({ you, third, nobody, safe }) {
+      const B = you ? 'If you both' : 'If they both', O = you ? 'If one of you' : 'If one of them', his = floor.toHim(nobody ? 'cuts a side at random.' : 'the dead choose which side gets cut.', third, safe)
+      if (!third || safe.includes(third)) return [['If only one side grabs it,', 'that side gets the Knife.'], ['Otherwise,', his]]
+      return [[`${B} leave it,`, `${you ? 'you’re' : 'they’re'} both safe and ${third} gets cut.`], [`${O} grabs it,`, 'that side gets the Knife.'], [`${B} grab it,`, his]]
     },
     tag: (grab, n, of) => `${grab ? 'grabbed it' : 'left it'}, ${grab ? n : of - n} to ${grab ? of - n : n}`,
     gets: (n, you) => (you ? 'Your side gets the Knife.' : `${n} gets the Knife.`), safe: (c, you, me) => `${you ? 'You’re' : 'They’re'} both safe, and ${me ? 'your side' : c} gets cut.`,
@@ -253,21 +253,23 @@ export const sides = {
 export const floor = {
   tieYou: (o) => `${list(['You', ...o])} tied, so the Knife’s on the floor.`, tie: (n) => `${list(n)} tied, so the Knife’s on the floor.`,
   lastYou: (o) => `It’s down to you and ${o}, and the Knife’s on the floor.`, last: (n) => `It’s down to ${list(n)}, and the Knife’s on the floor.`, duel: 'The Knife’s on the floor between you.',
-  rules({ kind, you, three, third, nobody }) {
-    const B = you ? 'If you both' : 'If they both', O = you ? 'If one of you' : 'If one of them'
-    if (three) return [[`If only one of ${you ? 'you' : 'them'} grabs it,`, 'they get the Knife.'], ['Otherwise,', nobody ? 'the raccoon gets it and cuts someone at random.' : 'the raccoon gets it and the dead choose who gets cut.']]
-    const end = kind === 'last', duel = kind === 'duel'
+  // third: who's not in the tie, if anybody. safe: whoever's in an oven mitt, so it can't be them.
+  rules({ kind, you, third, nobody, safe }) {
+    const B = you ? 'If you both' : 'If they both', O = you ? 'If one of you' : 'If one of them', end = kind === 'last', duel = kind === 'duel', his = floor.toHim(nobody ? 'cuts someone at random.' : 'the dead choose who gets cut.', third, safe)
+    if (!end && !duel && (!third || safe.includes(third))) return [[`If only one of ${you ? 'you' : 'them'} grabs it,`, 'they get the Knife.'], ['Otherwise,', his]]
     return [
       [`${B} leave it,`, end ? `${you ? 'you' : 'they'} both win.` : duel ? 'you each get a point.' : `${you ? 'you’re' : 'they’re'} both safe and ${third === 'you' ? 'you get' : `${third} gets`} cut.`],
       [`${O} grabs it,`, end ? 'that person wins.' : duel ? 'they get a point.' : 'they get the Knife.'],
-      [`${B} grab it,`, end ? 'the dead win instead.' : duel ? 'the raccoon gets one.' : nobody ? 'the raccoon gets it and cuts one of the three at random.' : 'the raccoon gets it and the dead choose who gets cut. It could be any of the three.'],
+      [`${B} grab it,`, end ? 'the dead win instead.' : duel ? 'the raccoon gets one.' : his],
     ]
   },
+  // what happens if he ends up with it
+  toHim: (what, third, safe) => `the raccoon gets it and ${what}${safe.length ? ` It can’t be ${list(safe, 'or')}, because of the oven mitt${safe.length > 1 ? 's' : ''}.` : third ? ' It could be any of the three.' : ''}`,
   drop: (n, o) => `${n} dropped the Knife, and it’s on the floor between ${o}.`, dropYou: (n, o) => `${n} dropped the Knife, and it’s on the floor between you and ${o}.`, dropMe: (o) => `You dropped the Knife, and it’s on the floor between ${o}.`,
   talk: 'Talk about it first, then each of you picks in secret.', wait: 'You can pick in', grab: 'Grab it', leave: 'Leave it', done: 'You’ve picked.', waiting: (n) => `Waiting for ${list(n)}.`,
-  third: 'If they both leave it, you get cut.', dead: 'Try to get them both to grab it.', deadWhy: (n) => `If they both grab it, ${n === 1 ? 'you win' : `all ${n} of you win`}.`, record: (n, told, meant) => (told ? `${n} ${wrote(told, meant)}.` : `${n} never wrote “I got you.”`),
+  dead: 'Try to get them both to grab it.', deadWhy: (n) => `If they both grab it, ${n === 1 ? 'you win' : `all ${n} of you win`}.`, record: (n, told, meant) => (told ? `${n} ${wrote(told, meant)}.` : `${n} never wrote “I got you.”`),
   first: (t) => (t ? `First to three wins, and the loser has to ${t}. If the raccoon gets there first, you both do.` : 'First to three wins, even if it’s the raccoon.'), noTap: 'If you don’t pick, it counts as leaving it.',
-  show: 'Let’s see who grabbed it.', gets: (n) => (n ? `${n} gets the Knife.` : 'You get the Knife.'), safe: (c, you) => `${you ? 'You’re' : 'They’re'} both safe, and ${c ? `${c} gets` : 'you get'} cut.`, his: 'So the raccoon gets it.',
+  show: 'Let’s see who grabbed it.', gets: (n) => (n ? `${n} gets the Knife.` : 'You get the Knife.'), safe: (c, you) => `${you ? 'You’re' : 'They’re'} both safe, and ${c ? `${c} gets` : 'you get'} cut.`, his: 'So the raccoon gets it.', mitt: (c) => `${c === 'you' ? 'You have' : `${cap(c)} has`} an oven mitt on, so the raccoon gets it.`,
   point: { one: (n) => `One point for ${n}.`, both: 'You get a point each.', raccoon: 'The raccoon gets the point.' }, next: 'Next round',
   result: { one: (g, l) => `${g} grabbed it and ${list(l)} left it.`, both: 'They both left it.', bothYou: 'You both left it.', all: 'They both grabbed it.', allYou: 'You both grabbed it.', three: (g) => (g.length === 3 ? 'All three grabbed it.' : g.length ? `${list(g)} both grabbed it.` : 'Nobody grabbed it.') },
 }
@@ -277,7 +279,7 @@ function wrote(told, meant) { return `wrote “I got you” ${times(told)} and $
 export const raccoon = {
   dead: 'Who should the raccoon cut?', deadSmall: (why) => `${why}, so the raccoon has the Knife. He cuts whoever gets the most votes.`,
   // why he's got it
-  why: { handed: (n) => `${n} couldn’t do it`, unused: (n) => `${n} ran out of time`, tie: 'They both grabbed it', three: (n) => (n === 0 ? 'Nobody grabbed it' : n === 2 ? 'Two of them grabbed it' : 'All three grabbed it') },
+  why: { handed: (n) => `${n} couldn’t do it`, unused: (n) => `${n} ran out of time`, tie: (you, left) => `${you ? 'You' : 'They'} both ${left ? 'left' : 'grabbed'} it`, three: (n) => (n === 0 ? 'Nobody grabbed it' : n === 2 ? 'Two of them grabbed it' : 'All three grabbed it') },
   you: (o) => `The raccoon has the Knife, and it could be ${list(['you', ...o], 'or')}.`, youAll: 'The raccoon has the Knife, and it could be anyone.', small: (why) => `${why}, so the dead are telling him who to cut.`, living: 'The raccoon has the Knife.', livingSmall: (o) => (o.length < 4 ? `It’ll be ${list(o, 'or')}.` : 'It could be anyone.'),
 }
 
@@ -343,7 +345,7 @@ export function story(e, N, when) {
     case 'wrong': return `The raccoon opened the wrong trash can, and ${row(e.up, N)} were in it.`
     case 'back': return `${c(e.who)} came back from the dead.`
     case 'tie': return `${row(e.who, N, true)} tied, so the Knife went on the floor.`
-    case 'floor': return e.how === 'one' ? `${c(e.grab[0])} grabbed it.` : e.how === 'both' ? 'They both left it.' : e.grab.length > 1 ? 'More than one of them grabbed it.' : 'Nobody grabbed it.'
+    case 'floor': return e.how === 'one' ? `${c(e.grab[0])} grabbed it.` : e.how === 'both' ? (e.mitt ? `They both left it, but ${n(e.third)} had an oven mitt on, so the raccoon got it.` : 'They both left it.') : e.grab.length > 1 ? 'More than one of them grabbed it.' : 'Nobody grabbed it.'
     case 'knife': return `${c(e.who)} ${e.most ? 'got the most saves and ' : ''}got the Knife.`
     case 'handed': return `${c(e.who)} couldn’t do it, so the raccoon got the Knife.`
     case 'unused': return `${c(e.who)} ${isT(e.who) ? 'couldn’t agree' : 'ran out of time'}, so the raccoon got the Knife.`

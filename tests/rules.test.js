@@ -412,8 +412,11 @@ test('the oven mitt: whoever\'s wearing it can\'t be cut, unless everybody who c
   // and if the Knife goes to the raccoon, he can't cut them either
   const q = table(7); q.go(); const [k, l, m, n] = q.ids; hand(q, n, 'mitt'); toKnife(q, 7); q.act(n, { t: 'favor', to: l }); q.later(SHOW + 30 * SEC); q.act(k, { t: 'hand' })
   assert.notEqual(G.now3(q.room).cut, l, 'nobody was dead to ask, so the raccoon picked. Any of the three, except the one in the mitt.'); assert.deepEqual(G.options(q.room).sort(), [k, m].sort())
-  // the third one in a tie gets cut if they both leave it, mitt or no mitt
-  const f = tieUp(), [x, y, z, w] = f.ids; hand(f, w, 'mitt'); f.act(w, { t: 'favor', to: z }); f.later(SHOW + 16 * SEC); f.act(x, { t: 'tap', v: 'leave' }); f.act(y, { t: 'tap', v: 'leave' }); assert.equal(G.now3(f.room).cut, z)
+  // A tie, and the third one's in a mitt. If they both leave it, the raccoon gets it, and it's one of those two.
+  const f = tieUp(), [x, y, z, w] = f.ids; hand(f, w, 'mitt'); f.act(w, { t: 'favor', to: z }); assert.deepEqual(G.view(f.room, z, f.ctx).can.sort(), [x, y].sort()); f.later(SHOW + 16 * SEC); f.act(x, { t: 'tap', v: 'leave' }); f.act(y, { t: 'tap', v: 'leave' })
+  let end = G.now3(f.room); assert.equal(end.how, 'raccoon'); assert.ok([x, y].includes(end.cut)); assert.match(f.room.feed.filter((m) => m.k === 'floor').map((m) => W.story(m, (id) => (id === z ? 'you' : G.seatOf(f.room, id).name)))[0], /They both left it, but you had an oven mitt on, so the raccoon got it\./)
+  // unless all three are wearing one, and then none of them counts
+  const all = tieUp(), [l1, l2, l3, m1, m2, m3] = all.ids; for (const [by, to] of [[m1, l1], [m2, l2], [m3, l3]]) { hand(all, by, 'mitt'); all.act(by, { t: 'favor', to }) } all.later(SHOW + 16 * SEC); all.act(l1, { t: 'tap', v: 'leave' }); all.act(l2, { t: 'tap', v: 'leave' }); end = G.now3(all.room); assert.equal(end.how, 'floor'); assert.equal(end.cut, l3)
 })
 
 test('a second magnet: their next save counts twice, and only once', () => {

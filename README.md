@@ -35,7 +35,6 @@ Then open the address it gives you. If you need a second phone, open a private w
 | `app/` | Everything you see on your phone. |
 | `tests/` | The checks, and some tools for looking at every screen without needing seven friends. |
 | `playthroughs/` | How the game got to where it is now. |
-| `old-address/` | A page that sends you to the real game, for anyone who still has the old address. |
 | `raw-material/` | The old game that this one replaced. |
 
 ## Putting it online

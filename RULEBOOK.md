@@ -127,7 +127,7 @@ You can still lie in writing. The difference is that the dead can show everyone 
 
 If two people tie for the most saves, the Knife goes on the floor between them. That also happens when someone uses the butter. You talk about it first, then you each choose in secret, and everyone finds out at the same time.
 
-- **If you both leave it,** you’re both safe, and the third person gets cut.
+- **If you both leave it,** you’re both safe, and the third person gets cut. If that person’s wearing an oven mitt, they can’t be, so the raccoon gets the Knife instead.
 - **If one of you grabs it,** that person gets the Knife.
 - **If you both grab it,** the raccoon gets it, and the dead choose who gets cut. It could be any of the three.
 

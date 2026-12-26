@@ -275,18 +275,17 @@ export function Floor(g) {
   const { v, act, name, N, me, offset, mail, person, ours } = g
   const r = v.round, t = r.tie, S = r.kind === 'sides', last = r.kind === 'last', duel = r.kind === 'duel', in_ = t.who.some(ours), others = t.who.filter((x) => !ours(x)), three = t.who.length === 3, nobody = v.people.every((p) => p.alive), dead = !v.you.alive, seat = v.people.findIndex((p) => p.id === me)
   const wait = useLeft(v.opens, offset), lie = last && dead
-  const F = S ? W.sides.floor : W.floor, rows = F.rules({ kind: r.kind, you: in_, three, third: ours(t.third) ? 'you' : t.third && name(t.third), nobody })
+  const F = S ? W.sides.floor : W.floor, them = (x) => (ours(x) ? (S ? 'your side' : 'you') : name(x)), rows = F.rules({ kind: r.kind, you: in_, third: t.third && them(t.third), nobody, safe: v.can ? r.up.filter((x) => !v.can.includes(x)).map(them) : [] })
   const big = duel ? W.floor.duel : t.dropped ? (in_ ? F.dropYou(name(t.dropped), name(others[0])) : ours(t.dropped) ? F.dropMe(W.list(t.who.map(name))) : W.floor.drop(name(t.dropped), W.list(t.who.map(name)))) : in_ ? (last && !r.tally ? W.floor.lastYou(name(others[0])) : F.tieYou(others.map(name))) : lie ? W.floor.dead : last && !r.tally ? W.floor.last(t.who.map(name)) : W.floor.tie(t.who.map(name))
   const who = in_ ? others[seat % others.length] : t.who[seat % t.who.length], card = !S && in_ && !v.mine.tap && !talking(g, who)
   // with sides on the floor, it's how many of yours have tapped, never what
   const mineOf = S && in_ ? [v.tapped?.[v.you.side] || 0, g.on(v.you.side).length] : null
   return (
     <Spot k={lie ? 'trash floorish' : 'floor'} top={<><Big>{big}</Big>{lie ? <p class="lead">{W.floor.deadWhy(v.people.filter((p) => !p.alive).length)}</p> : <Rules rows={rows} />}{duel && <><p class="lead">{W.floor.first(v.stake)}</p><Score v={v} N={N} /></>}</>}
-      foot={in_ ? (v.mine.tap ? <p class="waiting big2">{W.floor.done} {S ? W.sides.floor.tapped(...mineOf) : W.floor.waiting(others.map(name))}</p> : <>
+      foot={in_ && (v.mine.tap ? <p class="waiting big2">{W.floor.done} {S ? W.sides.floor.tapped(...mineOf) : W.floor.waiting(others.map(name))}</p> : <>
         <p class="tiny">{W.floor.talk} {S ? W.sides.floor.tap + ' ' : ''}{W.floor.noTap}</p>
         <div class="pair">{mixed(['grab', 'leave'], 'tap' + v.game + r.n).map((x) => <Btn k="ink" key={x} disabled={wait > 0} onClick={() => act({ t: 'tap', v: x })}>{W.floor[x]}</Btn>)}</div>
-        {wait > 0 && <p class="waiting">{W.floor.wait} 0:{String(wait).padStart(2, '0')}</p>}</>)
-        : ours(t.third) && <p class="tiny">{S ? W.sides.floor.third : W.floor.third}</p>}>
+        {wait > 0 && <p class="waiting">{W.floor.wait} 0:{String(wait).padStart(2, '0')}</p>}</>)}>
       <div class={'tiles' + (card ? ' tight' : ' short') + (S ? ' ofsides' : '')}><div class="lino" /><Slip name={name(t.who[0])} you={ours(t.who[0])} tilt={-5} class="left">{S && <Cloth t={t.who[0]} class="corner" />}</Slip><Knife class="onfloor" /><Slip name={name(t.who[1])} you={ours(t.who[1])} tilt={4} class="right">{S && <Cloth t={t.who[1]} class="corner" />}</Slip>{three && <Slip name={name(t.who[2])} you={ours(t.who[2])} tilt={-2} class="mid3">{S && <Cloth t={t.who[2]} class="corner" />}</Slip>}</div>
       <div class="under2">
         {!S && (!in_ || !v.mine.tap) && <Write g={g} to={who} />}
@@ -304,7 +303,7 @@ export function tieLine(r, me, name, ours = (x) => x === me) {
 export function FloorShow({ v, round: r = v.round, name, me, done, rings, ours = (x) => x === me }) {
   const t = r.tie, S = W.isT(t.who[0]), last = r.kind === 'last', [on, set] = useState(false), grab = t.grab || t.who.filter((x) => t.taps?.[x] === 'grab'), it = grab[0], shown = t.how === 'one', you = t.who.some(ours)
   useEffect(() => { const a = setTimeout(() => { set(true); buzz([30, 40, 90]); if (!last && shown && rings(it)) play('shing') }, 1500), b = setTimeout(done, last ? 5200 : 4600); return () => { clearTimeout(a); clearTimeout(b) } }, [])
-  const what = last ? '' : shown ? (S ? W.sides.floor.gets(name(it), ours(it)) : W.floor.gets(it === me ? null : name(it))) : t.how === 'both' ? (S ? W.sides.floor.safe(name(t.third), you, ours(t.third)) : W.floor.safe(t.third === me ? null : name(t.third), you)) : W.floor.his
+  const what = last ? '' : shown ? (S ? W.sides.floor.gets(name(it), ours(it)) : W.floor.gets(it === me ? null : name(it))) : t.mitt ? W.floor.mitt(ours(t.third) ? (S ? 'your side' : 'you') : name(t.third)) : t.how === 'both' ? (S ? W.sides.floor.safe(name(t.third), you, ours(t.third)) : W.floor.safe(t.third === me ? null : name(t.third), you)) : W.floor.his
   return <Spot k="floor" top={<><Big>{on ? tieLine(r, me, name, ours) : W.floor.show}</Big><p class="lead">{on ? what : '\u00a0'}</p></>} foot={<Btn k="wide" disabled={!on} onClick={done}>Okay</Btn>}>
     <div class="tiles"><div class="lino" />{t.who.map((id, i) => <Slip name={name(id)} you={ours(id)} tilt={[-5, 4, -2][i]} class={['left', 'right', 'mid3'][i]}>{S && <Cloth t={id} class="corner" />}{on && <span class={'tag ' + (grab.includes(id) ? 'grab' : 'leave')}>{S ? W.sides.floor.tag(grab.includes(id), t.grabs?.[id] || 0, t.of?.[id] || 0) : grab.includes(id) ? 'grabbed it' : 'left it'}</span>}</Slip>)}<Knife class="onfloor" /></div></Spot>
 }
@@ -316,7 +315,7 @@ export function Point({ v, act, name, N, me }) {
 // ---------- the raccoon has the Knife ----------
 export function Boss(g) {
   const { v, act, name, me, open, ours } = g
-  const r = v.round, S = r.kind === 'sides', dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(name(r.handed)) : r.unused ? (S ? W.sides.raccoon.split(name(r.unused)) : W.raccoon.why.unused(name(r.unused))) : r.tie?.who.length === 3 ? W.raccoon.why.three((r.tie.grab || []).length) : W.raccoon.why.tie, n = {}, seat = v.people.findIndex((p) => p.id === me)
+  const r = v.round, S = r.kind === 'sides', dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(name(r.handed)) : r.unused ? (S ? W.sides.raccoon.split(name(r.unused)) : W.raccoon.why.unused(name(r.unused))) : r.tie?.who.length === 3 ? W.raccoon.why.three((r.tie.grab || []).length) : W.raccoon.why.tie(r.tie?.who.some(ours), r.tie?.mitt), n = {}, seat = v.people.findIndex((p) => p.id === me)
   useEffect(() => { if (dead) play('chitter') }, [])
   if (dead) for (const x of Object.values(v.orders || {})) n[x] = (n[x] || 0) + 1
   const up = v.can.some(ours), others = v.can.filter((x) => !ours(x))

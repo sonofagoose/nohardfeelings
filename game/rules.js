@@ -410,6 +410,8 @@ function floor(room, ctx) {
   const grab = t.who.filter((x) => hands(x) * 2 > folks(room, [x]).length), two = t.who.length === 2
   t.how = grab.length === 1 ? 'one' : two && !grab.length ? 'both' : 'raccoon'
   t.grab = grab; t.at = ctx.now
+  // If they both leave it, it's the third one who gets cut. Somebody in an oven mitt can't be, so then it's the raccoon's.
+  t.mitt = t.how === 'both' && !!t.third && !options(room).includes(t.third)
   if (r.kind === 'duel') {
     const sc = room.duel.score
     if (t.how === 'one') sc[grab[0]]++
@@ -421,10 +423,10 @@ function floor(room, ctx) {
     room.stage = 'after'; room.opens = null; room.due = ctx.now + 30 * SEC
     return
   }
-  feed(room, ctx, 'floor', { who: t.who, grab, how: t.how, third: t.third })
+  feed(room, ctx, 'floor', { who: t.who, grab, how: t.how, third: t.third, ...(t.mitt ? { mitt: 1 } : {}) })
   if (r.kind === 'last') return over(room, ctx, t.how === 'one' ? { how: 'one', who: grab } : t.how === 'both' ? { how: 'both', who: t.who } : { how: 'dead', who: dead(room) })
   if (t.how === 'one') return toKnife(room, grab[0], ctx)
-  if (t.how === 'both') return cut(room, t.third, { how: 'floor' }, ctx)
+  if (t.how === 'both' && !t.mitt) return cut(room, t.third, { how: 'floor' }, ctx)
   toRaccoon(room, ctx)
 }
 
@@ -904,7 +906,7 @@ export function mailFor(room, id, from = 0) {
 
 const openRound = (r) => ({ n: r.n, kind: r.kind, lost: r.lost, sigh: !!r.sigh, up: r.up, pick: r.pick, tally: r.tally, lead: r.lead || null, knife: r.knife, handed: r.handed, unused: r.unused, chance: !!r.chance, cut: r.cut, by: r.by, how: r.how, words: r.words, more: r.more || [],
   // with sides on the floor, everybody sees how many of each grabbed it, and nobody sees who
-  tie: r.tie && { who: r.tie.who, third: r.tie.third, how: r.tie.how, taps: r.tie.how && !isSide(r.tie.who[0]) ? r.tie.taps : null, grab: r.tie.how ? r.tie.grab : null, grabs: r.tie.how ? r.tie.grabs || null : null, of: r.tie.how ? r.tie.of || null : null, i: r.tie.i || 1, dropped: r.tie.dropped || null },
+  tie: r.tie && { who: r.tie.who, third: r.tie.third, how: r.tie.how, taps: r.tie.how && !isSide(r.tie.who[0]) ? r.tie.taps : null, grab: r.tie.how ? r.tie.grab : null, grabs: r.tie.how ? r.tie.grabs || null : null, of: r.tie.how ? r.tie.of || null : null, mitt: !!r.tie.mitt, i: r.tie.i || 1, dropped: r.tie.dropped || null },
   // side: the one this round is inside of. sat: who was on which side. chopped: how the side with the Knife split.
   side: r.side || null, outer: r.outer || null, sat: r.sat || null, chopped: r.chopped || null,
   // favors are done in front of everybody: who's in a mitt, whose magnet is glued down where everybody can see it, who's in the pantry
@@ -942,6 +944,7 @@ export function view(room, id, ctx) {
   v.offers = Object.fromEntries(Object.entries(r.deals).filter(([, d]) => d[id]).map(([x, d]) => [x, d[id]]))
   // v.risk is who the Knife's pointing at. v.can is who can really be cut: somebody in a mitt can't.
   if (st === 'knife' || st === 'raccoon') { v.risk = atRisk(room); v.can = options(room) }
+  if (st === 'floor' && ['cut', 'sides'].includes(r.kind)) v.can = options(room)
   // What the flashlight showed you, in the rounds you got to look at: who everybody saved, and, when it was sides,
   // who on a side tapped what. That's the one thing nobody alive can see any other way.
   if (me.alive && me.lit?.length) v.lit = room.rounds.filter((x) => x.counted && me.lit.includes(x.n)).map((x) => ({ n: x.n, up: x.up, cut: x.cut, did: x.saves, ...(x.sat ? { sat: x.sat } : {}), ...(x.chopped ? { tapped: x.chops } : {}), ...(x.tie?.how && isSide(x.tie.who[0]) ? { hands: x.tie.taps } : {}) }))

@@ -5,7 +5,7 @@ on:
   push:
     branches: [main]
     # The stories and the notes aren't part of the game, so changing only those doesn't put a new one up.
-    paths-ignore: ["playthroughs/**", "raw-material/**", "README.md", "HANDOFF.md", "old-address/**", ".github/workflows/old-address.yml"]
+    paths-ignore: ["playthroughs/**", "raw-material/**", "README.md", "HANDOFF.md"]
   workflow_dispatch:
 
 permissions:

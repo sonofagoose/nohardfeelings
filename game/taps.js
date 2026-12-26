@@ -24,7 +24,7 @@ export function tapFor(room, id, e, now) {
     moved: () => W.push.moved(name(e.to)),
     wrong: () => W.push.wrong(r.up.includes(id), others(r.up)),
     hurry: () => (e.at === 'floor' ? W.push.hurryFloor(others(r.tie.who), when) : e.at === 'knife' ? W.push.hurryKnife(options(room).map(name), when) : W.push.hurry(when)),
-    tie: () => (r.kind === 'last' && me.id !== r.up[0] && me.id !== r.up[1] ? W.push.lastTie(r.tie.who.map(name)) : T ? (r.tie.who.some(mine) ? W.push.tieT(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.thirdT(r.tie.who.map(name))) : r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : W.push.third(r.tie.who.map(name))),
+    tie: () => (r.kind === 'last' && me.id !== r.up[0] && me.id !== r.up[1] ? W.push.lastTie(r.tie.who.map(name)) : T ? (r.tie.who.some(mine) ? W.push.tieT(others(r.tie.who), when, e.dropped && name(e.dropped)) : options(room).includes(me.side) ? W.push.thirdT(r.tie.who.map(name)) : null) : r.tie.who.includes(id) ? W.push.tie(others(r.tie.who), when, e.dropped && name(e.dropped)) : options(room).includes(id) ? W.push.third(r.tie.who.map(name)) : null),
     favor: () => W.push.favor(W.favor.did(e.f, N(e.by, true), N(e.to), e.f === 'pantry' && r.aside ? (r.aside.with === e.by ? N(e.by, true) : N(r.aside.with)) : null), W.favor.then(e.f, N(e.to), r?.kind === 'last', !!r?.times)),
     shine: () => W.push.shine(W.favor.light.saw(name(e.who), e.round)),
     last: () => W.push.last(r.up.map(name), r.up.includes(id) && others(r.up)[0], !!r.tie),

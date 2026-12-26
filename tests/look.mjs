@@ -40,6 +40,11 @@ const P = (room, f = () => true) => room.seats.find((s) => !s.alive && !s.left &
 // for the favor pictures: hand somebody a particular favor, and find somebody alive who isn't in the middle of it
 const give = (t, id, k) => { G.seatOf(t.room, id).favor = { k, used: null, lost: false } }
 const other = (t, but = []) => t.room.seats.find((s) => s.alive && s.id !== t.who && !but.includes(s.id)).id
+// Two of them tied and both left it, but the third one's in an oven mitt. You're one of the two.
+function bothLeft() {
+  const t = wait(until(7, at('floor', (x) => x.kind === 'cut' && x.tie.third && x.n > 1 && x.tie.who[0])), 22 * SEC), { who, third } = r(t.room).tie, d = other(t, r(t.room).up)
+  give(t, d, 'mitt'); t.act(d, { t: 'favor', to: third }); for (const x of who) t.act(x, { t: 'tap', v: 'leave' }); return t
+}
 const wait = (t, ms) => { t.ctx.now += ms; return t }
 // the lobby, with some of them pretend
 const fake = (n, k) => { const t = until(n, null, { lobby: 1 }); t.act(t.ids[0], { t: 'pretend', n: k }); return t }
@@ -106,6 +111,10 @@ const scenes = {
   'first one dead': () => wait(until(7, at('after', (x) => x.n === 1 && x.words?.fact && x.cut)), 6 * SEC),
   'on the floor, you': () => wait(until(7, at('floor', (x) => x.kind === 'cut' && x.tie.who.length === 2 && x.n > 1 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 8 * SEC),
   'on the floor, not you': () => until(7, at('floor', (x, room) => x.kind === 'cut' && x.tie.third && x.tie.third)),
+  'on the floor, and the third one’s in a mitt': () => { const t = wait(until(7, at('floor', (x) => x.kind === 'cut' && x.tie.third && x.n > 1 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 8 * SEC), d = other(t, r(t.room).up); give(t, d, 'mitt'); t.act(d, { t: 'favor', to: r(t.room).tie.third }); return t },
+  'on the floor, and you’re the third one, in a mitt': () => { const t = until(7, at('floor', (x) => x.kind === 'cut' && x.tie.third && x.tie.third)), d = other(t, r(t.room).up); give(t, d, 'mitt'); t.act(d, { t: 'favor', to: t.who }); return t },
+  'they both left it, and the third one’s in a mitt': () => ({ ...bothLeft(), no: ['floor'], ms: 2600 }),
+  'the raccoon’s got it, because they both left it': () => bothLeft(),
   'three on the floor': () => wait(until(6, at('floor', (x) => x.kind === 'cut' && x.tie.who.length === 3 && !x.tie.taps[x.tie.who[0]] && x.tie.who[0])), 25 * SEC),
   'hands up': () => ({ ...until(7, at('knife', (x, room) => x.tie?.how === 'one' && not(room, x.tie.who))), no: ['floor'], ms: 2300 }),
   'who do I cut, boss': () => until(7, at('raccoon', (x, room) => Object.keys(x.orders).length && not(room, x.up, (s) => !s.alive))),

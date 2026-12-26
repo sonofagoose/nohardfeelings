@@ -109,7 +109,9 @@ function onTheFloor(g) {
     return speak(to, isIn ? line('leave') : line('grab', { a: other && nm(other) }))
   }
   if (!isIn || v.mine.tap || cue.tap === 'wait' || now < v.opens + 1500) return null
-  return { do: { t: 'tap', v: cue.tap || (S && R.lean) || (rnd() < b.grab ? 'grab' : 'leave') } }
+  // If the third one's in an oven mitt, leaving it doesn't get anybody out of trouble, so most people would go for it.
+  const race = v.can && r.tie.third && !v.can.includes(r.tie.third)
+  return { do: { t: 'tap', v: cue.tap || (S && R.lean) || (rnd() < (race ? 0.8 : b.grab) ? 'grab' : 'leave') } }
 }
 
 function withTheKnife(g) {
