@@ -314,8 +314,8 @@ export function Point({ v, act, name, N, me }) {
 
 // ---------- the raccoon has the Knife ----------
 export function Boss(g) {
-  const { v, act, name, me, open, ours } = g
-  const r = v.round, S = r.kind === 'sides', dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(name(r.handed)) : r.unused ? (S ? W.sides.raccoon.split(name(r.unused)) : W.raccoon.why.unused(name(r.unused))) : r.tie?.who.length === 3 ? W.raccoon.why.three((r.tie.grab || []).length) : W.raccoon.why.tie(r.tie?.who.some(ours), r.tie?.mitt), n = {}, seat = v.people.findIndex((p) => p.id === me)
+  const { v, act, name, N, me, open, ours } = g
+  const r = v.round, S = r.kind === 'sides', dead = !v.you.alive, why = r.handed ? W.raccoon.why.handed(N(r.handed, true)) : r.unused ? (S ? W.sides.raccoon.split(name(r.unused)) : W.raccoon.why.unused(N(r.unused, true))) : r.tie?.who.length === 3 ? W.raccoon.why.three((r.tie.grab || []).length) : W.raccoon.why.tie(r.tie?.who.some(ours), r.tie?.mitt), n = {}, seat = v.people.findIndex((p) => p.id === me)
   useEffect(() => { if (dead) play('chitter') }, [])
   if (dead) for (const x of Object.values(v.orders || {})) n[x] = (n[x] || 0) + 1
   const up = v.can.some(ours), others = v.can.filter((x) => !ours(x))

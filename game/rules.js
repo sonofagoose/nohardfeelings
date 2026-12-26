@@ -982,10 +982,10 @@ export function awards(room) {
     ...crushes(room),
   }
 }
-// Who saved somebody every single time they were up, and who got lied to the most. Anybody who got cut for it goes first,
+// Who saved somebody every single time they were up, wrong trash can and all, and who got lied to the most. Anybody who got cut for it goes first,
 // then whoever had a whole gang doing it, then somebody who did it for a person who didn't always do it back.
 function crushes(room) {
-  const c = room.rounds.filter((r) => r.counted && r.kind === 'cut'), all = [], lied = {}
+  const c = room.rounds.filter((r) => r.counted && ['cut', 'back'].includes(r.kind)), all = [], lied = {}
   for (const a of room.seats) for (const b of room.seats) {
     if (a.id === b.id) continue
     const up = c.filter((r) => r.up.includes(b.id) && r.saves[a.id])

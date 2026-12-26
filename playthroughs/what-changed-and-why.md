@@ -4,9 +4,19 @@ This page goes through the rules, the words and the screens, and for each one it
 
 Three of the changes are a lot bigger than the rest. The favors are back, and [taking them out was my mistake](what-i-got-wrong.md). Big groups [play on three sides now](the-first-goal.md). And [the dead pick who wins](#the-end), which is where the name of the game comes from.
 
-The newest change is [the wording](#the-wording). I rewrote all of it on December 25.
+The newest changes are [the wording](#the-wording), which I rewrote on December 25, and [how you start a game](#getting-started).
 
 Some things here didn’t come from a moment in a game. [Those are all together near the end](#nobody-made-me-do-these).
+
+## Getting started
+
+**There’s only one way to start a game.** Practicing used to be a separate thing on the front page. It only ran on your own phone, so nobody could join you, and you never saw the screen where everyone scans in. In [That one didn’t count](stories/six-that-one-didnt-count.md) Theo starts a game by himself at 4:40 PM, his mom joins him a few minutes later, and that’s the same game the whole family plays after dinner. Pretend people sit in the empty seats, and when someone real joins, they leave.
+
+**You can ask to see something.** It used to be luck which parts of the game came up when you practiced. Now there’s a list of everything that can happen, and if you tap one, the pretend people try to make it happen. You can also tap any of their names to see what’s on their phone. In [That one didn’t count](stories/six-that-one-didnt-count.md) Theo asks for a tie, and he finds [a mistake in the rules](#the-knife-on-the-floor).
+
+**It can’t show you what a real room is like.** The pretend people talk at the top of the screen, and they ask for favors and use them. But you can’t yell at them, so practicing is always going to feel more like an app than the game does.
+
+**You can play a round that doesn’t count.** In [That one didn’t count](stories/six-that-one-didnt-count.md) Gloria reads the rules out loud, and then she reads the buttons out loud too. One of them says “Practice round first,” and Ray says, “I want the practice one.” Everyone who gets cut comes back afterwards, and you all get a new favor.
 
 ## A round
 
@@ -77,6 +87,8 @@ Some things here didn’t come from a moment in a game. [Those are all together 
 **If two people tie, they each grab it or leave it.** It used to be that they’d each say “mine” or “yours,” and if everyone said “yours” they had to go again. At 10:26 AM in [12](earlier/12-five-in-a-van.md), Fern and Ty said “yours” three times in a row, because he’s sweet and she’d promised him flowers forever. At 8:29 PM in [14](earlier/14-nine-friends.md), Caleb, Wes and Kelsey did the same thing, and Wes just wanted it to be over so he could check the score. Now you only do it once. If you both leave it, you’re both safe and the third person gets cut.
 
 **It also ends up there when somebody uses the butter.** Then the third person is whoever dropped it, so if the other two both leave it there, that’s who gets cut. Theo found that out in [I always save Ren](stories/seven-i-always-save-ren.md): “I’m CUT?”
+
+**If you both leave it and the third person’s in an oven mitt, the raccoon gets the Knife.** It used to be that the third person got cut anyway. In [That one didn’t count](stories/six-that-one-didnt-count.md) Theo tells his mom that nobody could cut her, and then that she got cut, and she says, “Then what was the oven mitt for?”
 
 **You can see all three things that could happen before you pick.** Theo and Ren tied at the very end of [21](earlier/21-twenty-people-eleven-days.md), after eleven days, and eighteen of the twenty people never understood how Ren won. Then Priya, the day after [30](earlier/30-twenty-people-thirteen-days.md), said, “nobody ever explained what happens on a tie.” So now it’s on everyone’s screen every time.
 
@@ -181,9 +193,9 @@ It still says “vote” when a side’s deciding something together, and when t
 
 **Nobody gets called a liar by accident.** At the end of [25](earlier/25-four-and-the-floor.md), everyone’s phone said that Mina was the biggest liar, and she said, “Biggest liar? Oh no. I’m so sorry, I thought that’s just what you say!” Now you have to break at least three promises before it says that about you.
 
-**The last screen tells you who was nice to you.** In [It’s fine](before-the-favors/seven-its-fine.md) Kelsey saved Tasha every single time, and Tasha cut her, and Kelsey would never have brought it up. In [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) four people did it for Izzy. So if somebody saved you every time, the last screen says so, and it starts with the ones who got cut anyway.
+**The last screen tells you who was nice to you.** In [It’s fine](before-the-favors/seven-its-fine.md) Kelsey saved Tasha every single time, and Tasha cut her, and Kelsey would never have brought it up. In [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md) four people did it for Izzy. So if somebody saved you every time, the last screen says so, and it starts with the ones who got cut anyway. It didn’t count the wrong trash can until I played [That one didn’t count](stories/six-that-one-didnt-count.md), where it said that Gloria and Ray had saved Theo every single time. They’d both picked Jonah that round, with Theo sitting right there.
 
-**You always come first.** At the end of [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) Hollis’s phone said “Ray and you both win.” Nobody talks like that, so now it’s “You and Ray.”
+**You always come first.** At the end of [You know I got you](before-the-favors/twenty-you-know-i-got-you.md) Hollis’s phone said “Ray and you both win.” Nobody talks like that, so now it’s “You and Ray.” In [That one didn’t count](stories/six-that-one-didnt-count.md) Theo gives the Knife to the raccoon, and his own phone told him “Theo couldn’t do it.” Now it says “You couldn’t do it.”
 
 ## Everybody in one room
 
@@ -223,7 +235,7 @@ The second time, I took those instructions out and left everything else. There w
 
 **You get one more minute if most of you were busy talking.** In round nine of [No, you go ahead](before-the-favors/twelve-no-you-go-ahead.md), five people never got around to saving anyone. Now if you’re holding things up, your phone makes a noise first, and if it’s most of you, the raccoon gives everyone one more minute.
 
-**You can play on a friend’s phone.** At 10:38 AM in [12](earlier/12-five-in-a-van.md), Ty said, “wait my phone died. what’d Dom do? can somebody lemme see”. Devon’s died in the middle of [36](earlier/36-twelve-at-a-cabin.md), and Nell handed over hers: “Devon, here, use mine. ...No, that’s the work one. Here.” Two other people have to say it’s really you, because otherwise anybody could pretend to be you and see who you saved.
+**You can play on a friend’s phone.** At 10:38 AM in [12](earlier/12-five-in-a-van.md), Ty said, “wait my phone died. what’d Dom do? can somebody lemme see”. Devon’s died in the middle of [36](earlier/36-twelve-at-a-cabin.md), and Nell handed over hers: “Devon, here, use mine. ...No, that’s the work one. Here.” Two other people have to say it’s really you, because otherwise anybody could pretend to be you and see who you saved. You can start out that way, too. In [That one didn’t count](stories/six-that-one-didnt-count.md) Hollis’s phone won’t open the camera until he deletes something, so Bea adds him to hers and they pass it back and forth.
 
 **You can play without a phone in your hand.** Sam was driving the whole time in [03](earlier/03-four-in-a-van-the-old-rules.md), [12](earlier/12-five-in-a-van.md), [18](earlier/18-five-in-a-van-again.md) and [26](earlier/26-five-in-a-van-one-more-time.md): “I’m driving, so read it to me.” Stan did all of [34](earlier/34-five-at-four-in-the-morning.md) by talking. Somebody else taps it for you, so it helps if you can trust them.
 
@@ -289,7 +301,6 @@ I came up with these by thinking about it. If real people have trouble with any 
 - **The dead can’t pick the same person twice in a row.** I’m pretty sure they would.
 - **Your phone doesn’t say anything else while the raccoon’s counting.** I caught it saying “Lorna’s got 1:58” at the top while he was still counting, so everyone knew who had the Knife before he’d finished. Now the top stays blank, and messages wait until he’s done.
 - **The Knife stays where you can see it.** When people begged by message, their messages pushed it off the bottom of a short phone, and there was hardly any of it left to pick up. Now it sits next to the words when there isn’t much room.
-- **You can practice with pretend people,** so you can see what it’s like before you’ve talked anyone into it. The top of the screen is what people in the room are saying, and the bottom is your phone. The pretend people talk normally, and they ask for favors and use them. But it can’t show you what a real room is like, so it’s always going to feel more like an app than the game does.
 - **It says “the raccoon” every time.** Your phone used to buzz at work and say “He counts at noon,” and you’d have no idea who that was.
 - **You get one tip a round,** in the three rounds after the first one.
 - **Strangers.** The old codes were short enough to guess. There are about seven thousand of these, so after forty wrong guesses you have to wait ten minutes, and once a game’s started somebody inside it has to let you in.
@@ -307,7 +318,8 @@ When real people play it:
 6. With nine or more people, see if they go and sit with their side. Watch the two sides that aren’t cutting anyone, too. If they start doing other things on their phones, that part takes too long.
 7. See if anyone puts an oven mitt on a whole side.
 8. At the end, watch the people who are voting. If they’ve all voted in five seconds, nobody asked the last two anything, and that part needs work.
-9. If somebody makes a face at something their phone says, write down what it said.
+9. See if the dead ever tie the vote on purpose, like Jonah does in [That one didn’t count](stories/six-that-one-didnt-count.md), and what the last two do about it.
+10. If somebody makes a face at something their phone says, write down what it said.
 10. Write down what time it started and what time it finished.
 
 Then change the game, and put the reason here.

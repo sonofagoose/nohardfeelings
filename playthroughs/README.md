@@ -4,12 +4,13 @@
 
 ## Start here
 
-These four games use the rules the way they are now, and they’re written like stories. Whenever a story says something was on somebody’s phone, that’s really what the phone says.
+These five games use the rules the way they are now, and they’re written like stories. Whenever a story says something was on somebody’s phone, that’s really what the phone says.
 
 | | |
 | --- | --- |
 | [The dishes](stories/two-the-dishes.md) | Two people in a kitchen for seven minutes. The loser does the dishes. |
 | [The card table](stories/four-the-card-table.md) | Four people in a sun room, playing without phones. They use a mug, a spoon and seven index cards. |
+| [That one didn’t count](stories/six-that-one-didnt-count.md) | Somebody practices by himself before dinner, and then six of the family play it. |
 | [I always save Ren](stories/seven-i-always-save-ren.md) | Seven friends on a Friday night. |
 | [I didn’t even vote](stories/eleven-i-didnt-even-vote.md) | The same seven and four more in a living room, playing on three sides. If you’re only going to read one, read this one. |
 
@@ -61,7 +62,9 @@ After that the phones changed. They’d been telling people who to look at and w
 
 Then the favors came back. That changes who gets cut, so the old plans were no use, and I started over with the two-person, four-person and seven-person games. Wes put an oven mitt on Priya in the third minute, and it turned into a completely different night.
 
-And on December 25 I reworded the whole game, because it sounded like an AI had written it. The four stories got rewritten then too, so the phones in them say what the phones say now. The same things happen in them.
+And on December 25 I reworded the whole game, because it sounded like an AI had written it. The four stories I had then got rewritten too, so the phones in them say what the phones say now. The same things happen in them.
+
+The six-person game came after that. It’s the only one that starts with somebody practicing, and the only one with a practice round in it. I picked the dice for its first two rounds, because I wanted to see two people tie on one phone, and after that I took whatever came.
 
 ## What none of this can tell you
 

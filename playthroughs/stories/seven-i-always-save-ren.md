@@ -630,9 +630,11 @@ Then they go through the rest of what it says.
 
 “Well, not the LAST time,” says Dom.
 
-> **Everyone’s phone:** Tasha saved Theo every single time.
+> **Everyone’s phone:** Theo and Tasha saved Ren every single time.
 
-Theo had no idea. He looks over at her, and she shrugs and keeps dancing.
+“I TOLD you,” says Theo.
+
+“So did Tasha,” says Ren.
 
 > **Everyone’s phone:** Favors nobody used: Ren’s duct tape and Kelsey’s flashlight.
 

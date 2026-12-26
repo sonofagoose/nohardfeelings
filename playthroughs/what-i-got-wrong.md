@@ -89,9 +89,11 @@ Favors happen in front of everyone, too. Every phone says who did it and who it�
 
 **If you send a note, only one person sees it.** That’s the one thing a phone does better than talking. You tap somebody’s name and write whatever you like. There are two things you can put in writing with one tap, “I got you” and “I won’t cut you,” and the game keeps track of those, so the dead can show them to everyone. If you only said it out loud, it’s your word against theirs. So now people tell each other to put it in writing. Priya does it all night in [the new game](stories/seven-i-always-save-ren.md).
 
-## 5. The practice copy
+## 5. Practicing
 
-Until December 25 that was the only way to see this game, and it can’t show you what it’s like in a room. You can’t yell at pretend people. So it’s always going to feel more like an app than the real game does. I’ve made it plainer, and the pretend people ask for favors and use them on each other. To really find out you need three or more people on a couch.
+Until December 25 the only way to see this game was a practice copy with pretend people in it. When the real one went up, I put practicing on the front page next to starting a game, and that was wrong too. It only ran on your own phone, nobody could join it, and it never showed you how you’d get your friends into a game. Now there’s one way to start. Pretend people sit in the empty seats, and they leave when someone real joins. [That one didn’t count](stories/six-that-one-didnt-count.md) begins like that.
+
+It still can’t show you what it’s like in a room, because you can’t yell at pretend people. To find that out you need three or more people on a couch.
 
 ## 6. What I’m still not sure about
 
@@ -99,5 +101,5 @@ Until December 25 that was the only way to see this game, and it can’t show yo
 - **Some favors don’t get used.** Two out of seven didn’t in the new game. One of those was Kelsey’s, because she couldn’t decide who to give a flashlight to. If there turns out to be one that nobody ever uses, it should go.
 - **Half a minute might be too long** when nobody has anything to say. Ten seconds was too short to do anything in.
 - **People might miss having proof.** “I got you” isn’t on the main screen anymore, so it went in writing eight times in a game where it used to get sent 46 times, and the dead can’t prove as much. I think people in a room would rather argue about it, but I don’t know.
-- **The two biggest stories are out of date.** I’ve played two, four, seven and eleven people with the new rules. The ones with twelve and twenty people are from before the favors came back, and I’ve [left them the way they were](before-the-favors).
+- **The two biggest stories are out of date.** I’ve played two, four, six, seven and eleven people with the new rules. The ones with twelve and twenty people are from before the favors came back, and I’ve [left them the way they were](before-the-favors).
 - **The ending** was on this list too, and I changed it a day later. It’s in the table in part 2.

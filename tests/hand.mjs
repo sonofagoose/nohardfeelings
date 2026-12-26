@@ -13,13 +13,18 @@ const S = { now: 0, dice: 0, log: [], room: null, stops: [], fed: 0 }
 // a side goes by its name in a plan, the same as a person does
 const SIDEID = Object.fromEntries(Object.entries(W.SIDE).map(([id, n]) => [n, id]))
 // every moment worth looking at somebody's phone, for says.mjs
-const stop = (what) => S.stops.push({ what: `${S.room.duel ? 'go' : 'round'} ${S.room.rounds.length} ${what}`, now: S.now, room: structuredClone(S.room) })
+const stop = (what) => S.stops.push({ what: `${S.room.trial ? 'practice' : (S.room.duel ? 'go ' : 'round ') + S.room.rounds.length} ${what}`, now: S.now, room: structuredClone(S.room) })
 const rnd = () => { let a = (S.dice = (S.dice + 0x6d2b79f5) >>> 0); let t = Math.imul(a ^ (a >>> 15), a | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
 const ctx = () => ({ now: S.now, rnd, online: null }), ID = (n) => SIDEID[n] || S.room.seats.find((s) => s.name === n)?.id, nm = (id) => (id === 'raccoon' ? 'the raccoon' : W.SIDE[id] || S.room.seats.find((s) => s.id === id)?.name)
 const say = (...x) => S.log.push(x.join(' ').trimEnd()), at = () => (S.room.days ? new Intl.DateTimeFormat('en-US', { timeZone: TZ, weekday: 'short', hour: 'numeric', minute: '2-digit' }).format(S.now) : clockTime(S.now, TZ) + (S.now % MIN ? '' : ''))
 const act = (n, a) => { try { G.act(S.room, ID(n), a, ctx()); return true } catch (e) { if (e instanceof G.Nope) { S.log.push(`   ! ${n} ${JSON.stringify(a)} -> ${e.message}`); return false } throw e } }
 const later = (ms) => { S.now += ms; G.tick(S.room, ctx()) }, due = () => { S.now = Math.max(S.now, G.nextAlarm(S.room)); G.tick(S.room, ctx()) }
 const names = (l) => W.list(l.map(nm)), r = () => G.now3(S.room), first = (l, ok) => (Array.isArray(l) ? l : [l]).find((n) => ok.includes(ID(n)))
+// who's holding which favor: the plan can say, or it's however they were dealt
+function holding(whose) {
+  for (const [n, k] of Object.entries(whose || {})) S.room.seats.find((x) => x.name === n).favor = { k, used: null, lost: false }
+  if (S.room.seats[0].favor) say(`   favors: ${S.room.seats.map((s) => `${s.name} has ${W.favor.name[s.favor.k].toLowerCase()}`).join(', ')}`)
+}
 function next() {
   const x = r(); if (S.room.stage === 'over') return say(`${at()}  THE END: ${W.winLine(S.room.result, !!S.room.duel, nm)}`, S.room.duel ? JSON.stringify(Object.fromEntries(Object.entries(S.room.duel.score).map(([k, v]) => [nm(k), v]))) : '')
   if (S.room.stage === 'rest') return say(`${at()}  everybody waits for the last night, ${dayTime(S.room.finale, S.now, TZ)}`)
@@ -46,14 +51,14 @@ function next() {
   act(host, { t: 'go' }); say(`${at()}  ${host} starts it. ${S.room.seats.length} people.`)
   // who's on which side: the plan can say, or it's however the raccoon picked
   if (game.sides) G.seatAt(S.room, Object.fromEntries(Object.entries(game.sides).flatMap(([s, l]) => l.map((n) => [ID(n), SIDEID[s]]))))
-  // who's holding which favor: the plan can say, or it's however they were dealt
-  for (const [n, k] of Object.entries(game.favors || {})) S.room.seats.find((x) => x.name === n).favor = { k, used: null, lost: false }
-  if (S.room.seats[0].favor) say(`   favors: ${S.room.seats.map((s) => `${s.name} has ${W.favor.name[s.favor.k].toLowerCase()}`).join(', ')}`)
-  if (S.room.stage === 'read') { stop('read'); later(50 * SEC); act(nm(S.room.reader), { t: 'read' }); say(`${at()}  ${host} has read it out loud.`) }
+  holding(game.practice ? game.practice.holding : game.favors)
+  if (S.room.stage === 'read') { stop('read'); for (const n of game.passes || []) act(n, { t: 'pass' }); const reader = nm(S.room.reader); later(50 * SEC); act(reader, { t: 'read', trial: !!game.practice }); say(`${at()}  ${reader} has read it out loud.${game.practice ? ' They want a practice round first.' : ''}`) }
   next()
 }
-for (const p of game.rounds) {
+// A plan can have a practice round in it. It goes first, and then everybody's back and holding something else.
+for (const p of [...(game.practice ? [game.practice] : []), ...game.rounds]) {
   if (S.room.stage === 'over') break
+  if (game.practice && p === game.rounds[0]) { say(`${at()}  that was the practice round. Everybody’s back.`); holding(game.favors); S.fed = S.room.feed.length }
   const x0 = r()
   const sleep = new Set(p.asleep || []), awake = (n) => !sleep.has(n)
   // favors, each at the moment its person would do it: when the names come out, in the middle of the talking, once everybody's saved, with the Knife out, on the floor, or after
@@ -84,7 +89,7 @@ for (const p of game.rounds) {
   // The floor and the Knife can each come round more than once now, if somebody butters somebody's fingers.
   for (let go = 0; go < 6 && ['floor', 'knife'].includes(S.room.stage); go++) {
     if (S.room.stage === 'floor') {
-      const x = r(), t = x.tie; if (x.kind === 'cut' || x.kind === 'sides' || x.counted) say(`   the Knife's on the floor: ${names(t.who)}${t.third ? `. If they both leave it, ${nm(t.third)}'s cut` : ''}`)
+      const x = r(), t = x.tie; if (x.kind === 'cut' || x.kind === 'sides' || x.counted) say(`   the Knife's on the floor: ${names(t.who)}${t.third ? `. If they both leave it, ${G.options(S.room).includes(t.third) ? `${nm(t.third)}'s cut` : `the raccoon gets it, because ${nm(t.third)}'s in a mitt`}` : ''}`)
       S.now = Math.max(S.now, S.room.opens) + (p.floorTalk || 20) * SEC; G.tick(S.room, ctx()); favors('floor'); stop(t.i > 1 ? 'floor again' : 'floor')
       const taps = (t.i > 1 && p.tap2) || p.tap
       // with sides on the floor, everybody on them taps: the plan can say it for one person, or for a whole side

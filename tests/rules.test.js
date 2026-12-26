@@ -236,6 +236,9 @@ test('at the end it names whoever saved somebody every time: cut for it first, t
   assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['ae', 'b', false], ['c', 'e', false]])
   room.rounds[1].cut = 'a'; room.rounds[1].by = 'b'
   assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['a', 'b', true], ['cd', 'e', false]])
+  // picking somebody else out of the wrong trash can means it wasn't every time
+  room.rounds.push(round(5, 'bxy', 'ax cx dx', { kind: 'back' }))
+  assert.deepEqual(G.awards(room).loyal.map((x) => [x.who.join(''), x.to, x.cut]), [['cd', 'e', false], ['e', 'b', false]])
   assert.equal(W.end.loyal(['Ann'], 'Bo', true), 'Ann saved Bo every single time, and Bo cut them anyway.'); assert.equal(W.end.loyal(['Ann'], 'Bo'), 'Ann saved Bo every single time.')
 })
 

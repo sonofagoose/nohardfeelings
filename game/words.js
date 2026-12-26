@@ -239,7 +239,7 @@ export const sides = {
     tag: (grab, n, of) => `${grab ? 'grabbed it' : 'left it'}, ${grab ? n : of - n} to ${grab ? of - n : n}`,
     gets: (n, you) => (you ? 'Your side gets the Knife.' : `${n} gets the Knife.`), safe: (c, you, me) => `${you ? 'You’re' : 'They’re'} both safe, and ${me ? 'your side' : c} gets cut.`,
   },
-  raccoon: { split: (n) => `${n} couldn’t agree`, you: (o) => `The raccoon has the Knife, and it could be ${list(['your side', ...o], 'or')}.`, small: (why) => `${why}, so the dead are telling him which side to cut.` },
+  raccoon: { split: (n) => `${n} couldn’t agree`, you: (o) => `The raccoon has the Knife, and it could be ${list(['your side', ...o], 'or')}.`, small: (why) => `${why}, so the dead are telling the raccoon which side to cut.` },
   after: { again: 'All three sides are up again next.', push: 'There aren’t enough of you left for sides anymore.', pick: 'Pick anyone. If their side gets cut, they’ll be one of the three.' },
   moved: (who, from, to) => `${who} moved from ${from} to ${to}, because every side needs at least three people.`, movedYou: (to) => `You’re on ${to} now, because every side needs at least three people.`,
   pushed: 'There aren’t enough of you left for sides anymore, so it’s everyone for themselves now.',
@@ -280,7 +280,7 @@ export const raccoon = {
   dead: 'Who should the raccoon cut?', deadSmall: (why) => `${why}, so the raccoon has the Knife. He cuts whoever gets the most votes.`,
   // why he's got it
   why: { handed: (n) => `${n} couldn’t do it`, unused: (n) => `${n} ran out of time`, tie: (you, left) => `${you ? 'You' : 'They'} both ${left ? 'left' : 'grabbed'} it`, three: (n) => (n === 0 ? 'Nobody grabbed it' : n === 2 ? 'Two of them grabbed it' : 'All three grabbed it') },
-  you: (o) => `The raccoon has the Knife, and it could be ${list(['you', ...o], 'or')}.`, youAll: 'The raccoon has the Knife, and it could be anyone.', small: (why) => `${why}, so the dead are telling him who to cut.`, living: 'The raccoon has the Knife.', livingSmall: (o) => (o.length < 4 ? `It’ll be ${list(o, 'or')}.` : 'It could be anyone.'),
+  you: (o) => `The raccoon has the Knife, and it could be ${list(['you', ...o], 'or')}.`, youAll: 'The raccoon has the Knife, and it could be anyone.', small: (why) => `${why}, so the dead are telling the raccoon who to cut.`, living: 'The raccoon has the Knife.', livingSmall: (o) => (o.length < 4 ? `It’ll be ${list(o, 'or')}.` : 'It could be anyone.'),
 }
 
 export const dead = {

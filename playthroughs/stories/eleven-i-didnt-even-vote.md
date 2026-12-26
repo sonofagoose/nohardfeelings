@@ -368,7 +368,7 @@ There’s one more button at the bottom of his screen, and he presses it.
 
 > **Theo’s phone:** I can’t do it, let the raccoon decide
 
-> **Theo’s phone:** The raccoon has the Knife, and it could be you or Ren. Theo couldn’t do it, so the dead are telling him who to cut.
+> **Theo’s phone:** The raccoon has the Knife, and it could be you or Ren. You couldn’t do it, so the dead are telling the raccoon who to cut.
 
 > **Priya’s phone:** Who should the raccoon cut? Theo couldn’t do it, so the raccoon has the Knife. He cuts whoever gets the most votes.
 

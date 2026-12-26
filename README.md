@@ -11,7 +11,7 @@ With nine or more people you start out on three sides. It works the same way, ex
 It’s made for people who are in the same room. The phones keep track of the secrets and the time, and you do the talking. You can also play it with pen and paper and a spoon.
 
 - **[The rules](RULEBOOK.md).** The short version takes about a minute to read out loud, and you can look up the rest when you need it.
-- **[The practice games](playthroughs/README.md).** These are written out like stories, and they show where the rules, the words and the screens came from. The people in them are made up. Nobody real has played it yet.
+- **[The run-throughs](playthroughs/README.md).** These are written out like stories, and they show where the rules, the words and the screens came from. The people in them are made up. Nobody real has played it yet.
 - **[What I got wrong](playthroughs/what-i-got-wrong.md).** For a while I’d taken the favors out and had the phones doing people’s talking for them. This is how that got fixed.
 - **[The first goal](playthroughs/the-first-goal.md).** The game was supposed to work the same way at any size, and for a while it didn’t. This is how the sides fixed it.
 
