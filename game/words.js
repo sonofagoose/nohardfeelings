@@ -90,7 +90,7 @@ export const reading = [
 const SIDES_LINE = 'There are a lot of us, so we start out on three sides. You save a side that isn’t yours, and the side that gets cut has to cut one of its own people.'
 export const readingFor = (n) => (n >= 9 ? [...reading.slice(0, 3), SIDES_LINE, ...reading.slice(3)] : reading)
 export const read = {
-  big: 'Read this out loud.', done: 'Okay, let’s start', pass: 'Let someone else read', pretend: 'In a real game you’d read this out loud. The pretend people already know how to play.', fresh: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so read this out loud.`,
+  big: 'Read this out loud.', done: 'Okay, let’s start', pass: 'Let someone else read', pretend: 'In a real game, one of you reads this out loud.', fresh: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so read this out loud.`,
   got: (n) => `${n} is explaining the rules.`, small: 'It only takes a minute.', here: 'Read it here instead', rerun: (n) => `${list(n)} ${n.length > 1 ? 'haven’t' : 'hasn’t'} played before, so you’re all hearing the rules again.`, foryou: 'You haven’t played before, so this is for you.',
   alone: { big: 'Here’s how to play.', ok: 'Okay' }, same: (n) => `${n} is explaining this to everyone in the room, so here it is for you.`,
 }
