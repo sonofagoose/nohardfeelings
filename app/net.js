@@ -43,7 +43,7 @@ export function connect(code, key, guest = '', look = false) {
   const got = (m) => {
     if (m.no) return stop(m.no)
     if ('over' in m) { state.over = m.over; return say() }
-    if (m.aloud) { state.aloud = { ...m.aloud, at: Date.now() }; return say() }
+    if (m.aloud) { state.aloud = { ...m.aloud, at: Date.now(), n: state.view?.round?.n }; return say() }
     if (m.waiting) { state.waiting = m.waiting; state.status = 'on'; return say() }
     if (!m.view) return
     if (m.all) state.mail = m.mail || []

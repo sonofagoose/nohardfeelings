@@ -22,7 +22,7 @@ export function Around({ mine, front, pick }) {
   const [st, set] = useState(null), [open, setOpen] = useState(false), [busy, setBusy] = useState(false), v = st?.view, p = v?.practice
   useEffect(() => mine.sub(set), [mine])
   if (!v?.people.some((x) => x.pretend) || ['lobby', 'read'].includes(v.stage)) return null
-  const me = v.you.id, over = v.stage === 'over', a = over ? null : st.aloud, name = (id, cap) => (id === me ? (cap ? 'You' : 'you') : id === 'dead' ? 'the dead' : v.people.find((x) => x.id === id)?.name)
+  const me = v.you.id, over = v.stage === 'over', a = !over && st.aloud?.n === v.round?.n ? st.aloud : null, name = (id, cap) => (id === me ? (cap ? 'You' : 'you') : id === 'dead' ? 'the dead' : v.people.find((x) => x.id === id)?.name)
   const seen = p && p.list.filter((k) => p.shown.includes(k)).length, all = p && seen === p.list.length
   const skip = async () => { if (front.showing) return front.showing(); setBusy(true); await mine.skip(); setBusy(false) }
   return <div class={'around' + (p ? '' : ' slim')}>
