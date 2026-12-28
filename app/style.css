@@ -343,3 +343,120 @@ button { touch-action: manipulation; }
 @media (max-height: 760px) { .spot.reading .loud { font-size: 1.04rem; line-height: 1.2; gap: .26rem; padding: .6rem .9rem .6rem; } .spot.reading .loud.nine { font-size: .92rem; line-height: 1.16; gap: .18rem; padding: .5rem .85rem .5rem; } .spot.reading .foot { gap: .3rem; } }
 @media (max-height: 655px) { .spot.reading .loud { font-size: .96rem; line-height: 1.17; gap: .18rem; } .spot.reading .loud.nine { font-size: .88rem; line-height: 1.14; gap: .14rem; } }
 @media (max-height: 760px) { .home .lead { margin-top: .95rem; } } /* the g hangs down */
+
+/* ---------- sticky timer bar, Flip, Afterparty neon, 3-way grid & cute-gnarly upgrades ---------- */
+.bar { position: sticky; top: 0; z-index: 15; background: var(--wall); border-bottom: 3px solid rgb(27 20 38 / .12); }
+body[data-spot~='trash'] .bar, body[data-spot~='risk'] .bar { border-bottom-color: rgb(255 255 255 / .14); }
+.peekbar ~ .app .bar { top: 3.3rem; }
+.around ~ .app .bar { top: 6.35rem; }
+.around.slim ~ .app .bar { top: 3.35rem; }
+.peekbar ~ .around ~ .app .bar { top: 9.65rem; }
+
+.clock.pantry b { background: var(--ink); color: #ffd84d; padding: .1rem .45rem; border-radius: .5rem; }
+.clock.begclock b { background: var(--blood); color: #fff; padding: .1rem .45rem; border-radius: .5rem; }
+
+/* Nocturnal neon Afterparty & electric Flip screens */
+body[data-spot~='trash'] { --wall: #1d1030; --fg: var(--paper); }
+.trash .scene { background-color: #160b26; background-image: radial-gradient(circle at 18% 18%, rgb(255 62 165 / .18), transparent 44%), radial-gradient(circle at 84% 78%, rgb(183 227 75 / .15), transparent 46%), repeating-linear-gradient(90deg, rgb(255 255 255 / .045) 0 1.7rem, transparent 0 3.4rem); }
+body[data-spot~='flip'] { --wall: #ff3ea5; --fg: var(--ink); }
+.flip .scene { border-top: 5px solid var(--ink); background-color: #ff69b8; background-image: repeating-linear-gradient(-45deg, rgb(27 20 38 / .09) 0 1.3rem, transparent 0 2.6rem); }
+.fliphead { font-size: clamp(3rem, 15vw, 4.4rem); color: var(--yellow); paint-order: stroke fill; -webkit-text-stroke: .09em var(--ink); filter: drop-shadow(0 4px 0 rgb(27 20 38 / .35)); }
+.flip-note { color: var(--slime); margin-top: .35rem; }
+
+/* Subtle rabid raccoon twitch (disabled under prefers-reduced-motion above) */
+.raccoon .twitch { transform-origin: 110px 104px; animation: twitch 4.2s ease-in-out infinite; }
+@keyframes twitch { 0%, 88%, 100% { transform: translate(0, 0) rotate(0deg); } 90% { transform: translate(-1.5px, .5px) rotate(-1.6deg); } 93% { transform: translate(1.5px, -.5px) rotate(1.4deg); } 96% { transform: translate(0, 0) rotate(0deg); } }
+
+/* Clean button fit for "Trust with knife" across all phone widths (340px-430px) */
+.row { grid-template-columns: minmax(0, 1fr) minmax(7.6rem, auto); gap: .65rem; }
+.rows .row .acts .btn.go { min-width: 7.4rem; font-size: .98rem; padding: .6rem .75rem; line-height: 1.12; white-space: normal; text-align: center; }
+@media (max-width: 389px) {
+  .row { grid-template-columns: minmax(0, 1fr) 7.2rem; gap: .5rem; }
+  .rows .row .acts .btn.go { min-width: 0; font-size: .92rem; padding: .55rem .45rem; }
+}
+@media (max-height: 700px) {
+  .rows .row .acts .btn.go { white-space: normal; font-size: .94rem; padding: .5rem .6rem; }
+}
+
+/* Subtle persistent picked row indicator (replaces hold-to-peek) */
+.row.picked .slip::before { background: #d6f9e4; }
+.row.picked .slip { filter: drop-shadow(0 4px 0 rgb(27 20 38 / .48)); }
+.picked-pill { font: 700 .76rem/1 var(--text); text-transform: uppercase; letter-spacing: .04em; background: var(--leaf); color: var(--ink); border: 2px solid var(--ink); border-radius: 99px; padding: .2rem .52rem; margin-left: auto; }
+.picked-pill.sidepill { margin-left: .2rem; margin-top: .25rem; }
+.picked-summary { display: block; font-size: .98rem; opacity: .9; }
+
+/* Tap-to-cut selection & poised Knife */
+.cutme.selected .slip::before { background: #ffe45c; }
+.cutme.selected .slip { transform: rotate(var(--t)) scale(1.06); outline: 4px solid var(--blood); outline-offset: 3px; border-radius: .35rem; }
+.blade.poised { cursor: default; touch-action: auto; width: 3.6rem; margin-top: -.15rem; margin-bottom: -3.4rem; transform: rotate(-16deg); transition: transform .2s ease-out; }
+.blade.poised.armed { transform: rotate(-34deg) scale(1.08); }
+@media (max-height: 700px) { .blade.poised { width: 2.8rem; margin: -.8rem .5rem -2.4rem 0; } }
+
+/* Non-overlapping CSS grid for 3-way ties on mobile (Floor + FloorShow) */
+.tiles.three { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto 3.2rem auto; align-items: center; justify-items: center; gap: .45rem .6rem; padding: .85rem .7rem 1rem; min-height: 15.5rem; max-height: none; }
+.tiles.three .slip { position: relative !important; left: auto; right: auto; top: auto; bottom: auto; max-width: 100%; padding: .42rem .72rem .55rem; }
+.tiles.three .nm { font-size: 1.6rem; }
+.tiles.three .nm.long { font-size: 1.25rem; }
+.tiles.three .left { grid-column: 1; grid-row: 1; }
+.tiles.three .right { grid-column: 2; grid-row: 1; }
+.tiles.three .mid3 { grid-column: 1 / -1; grid-row: 3; }
+.tiles.three .onfloor { position: absolute !important; left: 50%; top: 50%; transform: translate(-50%, -50%) rotate(90deg); width: 2.3rem; pointer-events: none; }
+.tiles.three .tag { font-size: .88rem; }
+
+/* Afterparty Receipts chip, Leaked Receipt stamped banner, & serrated Receipts Vault */
+.receipt-ic { width: 1.25rem; height: 1.25rem; flex: none; vertical-align: -.2rem; }
+.receipt-ic.inline { width: 1.15rem; height: 1.15rem; margin-right: .25rem; }
+.chip.receipts { display: inline-flex; align-items: center; gap: .3rem; padding: 0 .62rem; }
+.chip.receipts.armed { background: var(--blood); color: #fff; border-color: #fff; }
+.chip.receipts.armed .dot { background: var(--yellow); color: var(--ink); }
+.bar .clock small { white-space: nowrap; }
+@media (max-width: 410px) {
+  .bar { gap: .38rem; padding-left: .7rem; padding-right: .7rem; }
+  .tools { gap: .3rem; }
+  .chip { padding: 0 .62rem; font-size: .88rem; }
+  .chip.receipts { padding: 0 .52rem; }
+}
+
+.leaked-banner { display: flex; align-items: center; gap: .7rem; width: 100%; margin: 0; padding: .65rem .9rem; border: 0; border-bottom: 4px solid var(--blood); background: var(--paper); color: var(--ink); font: inherit; text-align: left; cursor: pointer; animation: favdid .32s cubic-bezier(.3, 1.5, .6, 1); }
+.leaked-banner.exposed { background: #ffe4e8; }
+.leaked-body { display: grid; gap: .12rem; min-width: 0; }
+.leaked-body small { font-size: .84rem; font-weight: 700; opacity: .75; }
+.leaked-body b { font-size: 1rem; line-height: 1.25; }
+.leaked-body em { font-style: normal; font-weight: 700; font-size: .88rem; color: var(--blood); }
+
+.stamp { display: inline-block; flex: none; font: 700 .72rem/1.05 var(--text); letter-spacing: .06em; color: var(--blood); border: 2.5px solid var(--blood); border-radius: .3rem; padding: .24rem .4rem; transform: rotate(-6deg); text-transform: uppercase; background: rgb(207 34 56 / .07); }
+.stamp.sm { font-size: .68rem; padding: .16rem .32rem; margin-left: auto; }
+
+.receipt-status { display: flex; align-items: center; gap: .45rem; padding: .5rem .75rem; border-radius: .7rem; background: #ece7f3; font-size: .95rem; }
+.receipt-status.armed { background: #ffe4e8; color: var(--blood); border: 2px solid var(--blood); }
+.receipt-card { background: #fff; border: 2.5px solid var(--ink); border-radius: .65rem; padding: .75rem .8rem; box-shadow: 0 3px 0 rgb(27 20 38 / .22); }
+.truth .receipt-card li { flex-wrap: wrap; padding: .35rem 0; border-bottom: 1.5px dashed rgb(27 20 38 / .16); }
+.truth .receipt-card li:last-child { border-bottom: 0; }
+.truth .receipt-card li.is-leaked { background: rgb(207 34 56 / .06); margin: 0 -.35rem; padding: .35rem .35rem; border-radius: .45rem; }
+.receipt-line { flex: 1; min-width: 10rem; }
+.drop-btn { margin-left: auto; min-height: 2.2rem !important; font-size: .86rem !important; padding: .28rem .58rem !important; }
+.drop-confirm { width: 100%; margin-top: .35rem; padding: .55rem .65rem; border-radius: .65rem; background: #fff4f5; border: 2px solid var(--blood); display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
+.drop-confirm p { width: 100%; font-size: .92rem; }
+.fresh-receipts { display: grid; gap: .45rem; }
+.fresh-receipts h3 { font: 400 1.2rem/1.1 var(--letters); color: var(--slime); }
+
+/* Private Gut Check pills in Rap Sheet & badges in Notes */
+.vibe-row { display: grid; gap: .35rem; }
+.vibe-row small { font-size: .82rem; font-weight: 700; opacity: .72; }
+.vibe-pills { display: flex; flex-wrap: wrap; gap: .45rem; }
+.vibe-pill { appearance: none; border: 2.5px solid var(--ink); border-radius: 99px; background: #fff; color: var(--ink); font: 700 .88rem/1 var(--text); padding: .4rem .75rem; min-height: 2.25rem; cursor: pointer; }
+.vibe-pill.v-0.on { background: var(--leaf); }
+.vibe-pill.v-1.on { background: var(--yellow); }
+.vibe-pill.v-2.on { background: var(--blood); color: #fff; }
+.vibe-badge { display: inline-block; margin-left: .4rem; font: 700 .74rem/1 var(--text); padding: .16rem .45rem; border-radius: 99px; border: 1.5px solid var(--ink); vertical-align: .12rem; text-decoration: none !important; }
+.vibe-badge.v-0 { background: var(--leaf); color: var(--ink); }
+.vibe-badge.v-1 { background: var(--yellow); color: var(--ink); }
+.vibe-badge.v-2 { background: var(--blood); color: #fff; }
+.known li.leaked-item { border-left: 4px solid var(--blood); padding-left: .5rem; }
+
+/* Clearer active vs. spent Favor badges in Notes drawer */
+.favbadge { display: inline-flex; flex-direction: column; align-items: center; gap: .12rem; margin-left: auto; flex: none; }
+.favbadge .favor.has { width: 1.75rem; height: 1.75rem; margin: 0; }
+.favbadge.spent .favor.has { opacity: .35; filter: grayscale(1); }
+.favtag { font-style: normal; font-size: .68rem; font-weight: 700; line-height: 1; text-transform: uppercase; letter-spacing: .04em; padding: .12rem .32rem; border-radius: .3rem; background: #1b14261a; color: #1b1426aa; }
+

@@ -12,7 +12,7 @@ export const newCast = () => ({ minds: {}, used: [], busy: 0, since: 0, place: '
 const about = (room) => room.seats.some((s) => s.pretend && !s.left) && !room.hold && !['lobby', 'read', 'rest', 'over'].includes(room.stage)
 export const live = (room, now) => !['slow', 'days'].includes(paceOf(room, now))
 // Anything you'd look up for. It's also where "Skip ahead" stops.
-const place = (room) => { const r = now3(room); return [room.game, room.stage, room.rounds.length, r?.favors.length, r?.tie?.i, !!r?.words, room.doors.length].join() }
+const place = (room) => { const r = now3(room); return [room.game, room.stage, room.rounds.length, r?.favors.length, r?.tie?.i, (room.leaks || []).length, room.flipped ? 1 : 0, room.doors.length].join() }
 // Nobody talks over the raccoon while he's counting, or while everybody's watching what happened on the floor.
 const watching = (room, now) => { const r = now3(room); return now < Math.max(r.counted || 0, r.tie?.at || 0, r.side ? r.at : 0) + SHOW }
 

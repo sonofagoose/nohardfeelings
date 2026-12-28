@@ -1,44 +1,160 @@
-// Everything drawn: the raccoon, the Knife, the trash can, everybody's magnet, and the seven favors.
-const INK = '#1b1426', FUR = '#8d8599', DARK = '#3b2a4d', PALE = '#fffdf7'
+// Everything drawn: our adorably rabid raccoon, the nicked Knife, the dented trash can, Receipt icon, magnets, and favors.
+const INK = '#1b1426', FUR = '#8c8399', DARK = '#352447', PALE = '#fffdf7', BLOOD = '#cf2238', SLIME = '#b7e34b', PINK = '#ff3ea5'
 const line = { stroke: INK, 'stroke-width': 6, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }
 
-export function Raccoon({ mood = 'idle', paws = true, vest, class: c = '' }) {
+export function Raccoon({ mood = 'idle', paws = true, vest, afterparty, class: c = '' }) {
   const lid = mood === 'boss' ? 7 : 0
+  const feral = mood === 'grin' || mood === 'boss' || mood === 'flip'
+  const flip = mood === 'flip'
   return (
-    <svg viewBox="0 0 220 200" class={'raccoon ' + c} aria-hidden="true">
-      <path d="M40 66C20 24 40 4 60 12c16 6 26 22 28 36z" fill={FUR} {...line} /><path d="M180 66c20-42 0-62-20-54-16 6-26 22-28 36z" fill={FUR} {...line} />
-      <path d="M50 46c-6-16 4-24 12-18 8 5 11 12 13 20z" fill="#d8a7b1" /><path d="M170 46c6-16-4-24-12-18-8 5-11 12-13 20z" fill="#d8a7b1" />
-      <path d="M110 30c50 0 88 30 92 76 2 32-42 58-92 58s-94-26-92-58c4-46 42-76 92-76z" fill={FUR} {...line} />
-      <path d="M110 34c10 18 12 36 0 56-12-20-10-38 0-56z" fill={DARK} opacity=".55" />
-      <path d="M99 78C82 58 50 60 32 88c20-10 46-10 64 6z" fill={PALE} /><path d="M121 78c17-20 49-18 67 10-20-10-46-10-64 6z" fill={PALE} />
-      <path d="M97 94c-14-18-50-16-70 14 12 26 50 30 68 8 5-6 6-14 2-22z" fill={DARK} /><path d="M123 94c14-18 50-16 70 14-12 26-50 30-68 8-5-6-6-14-2-22z" fill={DARK} />
-      <ellipse cx="110" cy="133" rx="36" ry="25" fill={PALE} />
-      <g class="eyes"><circle cx="70" cy="104" r="14" fill={PALE} /><circle cx="150" cy="104" r="14" fill={PALE} />
-        <circle cx={mood === 'oops' ? 70 : 74} cy={mood === 'oops' ? 100 : 105} r={mood === 'oops' ? 5 : 7} fill={INK} /><circle cx={mood === 'oops' ? 150 : 146} cy={mood === 'oops' ? 100 : 105} r={mood === 'oops' ? 5 : 7} fill={INK} />
-        {lid > 0 && <><path d="M54 104a16 16 0 0132 0z" fill={DARK} /><path d="M134 104a16 16 0 0132 0z" fill={DARK} /></>}</g>
-      <path d="M95 116c0-9 30-9 30 0 0 10-10 14-15 14s-15-4-15-14z" fill={INK} />
-      {mood === 'grin' ? <><path d="M84 138c14 6 38 6 52 0-2 16-14 22-26 22s-24-6-26-22z" fill={INK} /><path d="M92 141h36l-3 7H95z" fill={PALE} /></> : mood === 'oops' ? <ellipse cx="110" cy="146" rx="7" ry="8" fill={INK} /> : <path d="M94 140c8 7 24 7 32 0" fill="none" {...line} stroke-width="5" />}
-      {vest && <path d="M70 158l40 30 40-30 24 42H46z" fill="#ff9f1c" {...line} />}
-      {paws && <g><path d="M30 200c-6-24 4-38 20-38s24 14 20 38z" fill={DARK} {...line} /><path d="M190 200c6-24-4-38-20-38s-24 14-20 38z" fill={DARK} {...line} /></g>}
+    <svg viewBox="0 0 220 205" class={'raccoon ' + c} aria-hidden="true">
+      {/* Left ear with comic bite notch + scruffy right ear */}
+      <path d="M40 66C20 28 32 8 46 8l6 11 10-8c12 8 22 22 26 37z" fill={FUR} {...line} />
+      <path d="M180 66c20-42 0-62-20-54-16 6-26 22-28 36z" fill={FUR} {...line} />
+      <path d="M49 47c-5-14 2-21 10-16 7 4 10 11 12 19z" fill="#e598aa" />
+      <path d="M170 46c6-16-4-24-12-18-8 5-11 12-13 20z" fill="#e598aa" />
+
+      {/* Crooked neon Afterparty mini party hat on right ear */}
+      {afterparty && (
+        <g transform="translate(150 2) rotate(22)">
+          <path d="M16 4L2 44h28z" fill={PINK} {...line} stroke-width="5" />
+          <path d="M8 27h16M5 36h22" stroke={SLIME} stroke-width="4" stroke-linecap="round" />
+          <circle cx="16" cy="4" r="6" fill="#ffd84d" stroke={INK} stroke-width="4" />
+        </g>
+      )}
+
+      {/* Scruffy head silhouette with spiky crown & cheek tufts */}
+      <path d="M110 28l-11-11 3 13c-44 4-76 32-83 74l-9 7 9 6c3 28 43 49 91 49s88-21 91-49l9-6-9-7c-7-42-39-70-83-74l6-12-14 10z" fill={FUR} {...line} />
+      <path d="M110 34c10 18 12 36 0 56-12-20-10-38 0-56z" fill={DARK} opacity=".58" />
+
+      {/* Pale brow ridges + bandit mask */}
+      <path d="M99 78C82 58 50 60 32 88c20-10 46-10 64 6z" fill={PALE} />
+      <path d="M121 78c17-20 49-18 67 10-20-10-46-10-64 6z" fill={PALE} />
+      <path d="M97 94c-14-18-50-16-70 14 12 26 50 30 68 8 5-6 6-14 2-22z" fill={DARK} />
+      <path d="M123 94c14-18 50-16 70 14-12 26-50 30-68 8-5-6-6-14-2-22z" fill={DARK} />
+      <ellipse cx="110" cy="134" rx="37" ry="26" fill={PALE} />
+
+      {/* Unhinged asymmetric rabid eyes + tiny red veins */}
+      <g class="eyes twitch">
+        <circle cx="70" cy="104" r="15" fill={PALE} stroke={INK} stroke-width="3.5" />
+        <circle cx="150" cy="104" r={flip ? 16 : 14} fill={PALE} stroke={INK} stroke-width="3.5" />
+        {/* Tiny comic bloodshot squiggles */}
+        <path d="M57 100l6 2-2 3M83 108l-5-2" stroke={BLOOD} stroke-width="2" stroke-linecap="round" fill="none" />
+        <path d="M137 107l6-2M163 100l-6 2 2 3" stroke={BLOOD} stroke-width="2" stroke-linecap="round" fill="none" />
+        {/* Asymmetric pupils: one big wild pupil, one twitchy pinpoint */}
+        {mood === 'oops' ? (
+          <>
+            <circle cx="70" cy="101" r="4.5" fill={INK} />
+            <circle cx="150" cy="101" r="7.5" fill={INK} />
+            <circle cx="152" cy="99" r="2" fill={PALE} />
+          </>
+        ) : flip ? (
+          <>
+            <circle cx="72" cy="104" r="9" fill={PINK} />
+            <circle cx="72" cy="104" r="4.5" fill={INK} />
+            <circle cx="148" cy="104" r="3.5" fill={INK} />
+            <circle cx="148" cy="104" r="9.5" fill="none" stroke={BLOOD} stroke-width="2.5" stroke-dasharray="4 3" />
+          </>
+        ) : (
+          <>
+            <circle cx="73" cy="105" r="8.5" fill={INK} />
+            <circle cx="75.5" cy="102" r="2.3" fill={PALE} />
+            <circle cx="147" cy="104" r="4.2" fill={INK} />
+            <circle cx="148.2" cy="102.5" r="1.3" fill={PALE} />
+          </>
+        )}
+        {/* Angry brow slant on boss/flip */}
+        {lid > 0 && (
+          <>
+            <path d="M53 96l34 10V90H53z" fill={DARK} />
+            <path d="M167 96l-34 10V90h34z" fill={DARK} />
+          </>
+        )}
+      </g>
+
+      {/* Nose */}
+      <path d="M95 117c0-9 30-9 30 0 0 10-10 14-15 14s-15-4-15-14z" fill={INK} />
+
+      {/* Mouth: crooked fangs + cute comic foam bubbles on feral moods */}
+      {feral ? (
+        <>
+          <path d="M80 137c16 7 44 7 60 0-2 19-16 25-30 25s-28-6-30-25z" fill={INK} />
+          {/* Jagged little teeth/fangs */}
+          <path d="M87 139l6 10 6-9 7 8 7-8 7 8 6-9 5 10 3-10z" fill={PALE} />
+          <path d="M96 157c6-4 22-4 28 0-6 4-22 4-28 0z" fill="#ff5a79" />
+          {/* Comic rabid foam bubbles at corner of mouth */}
+          <circle cx="141" cy="144" r="6" fill={PALE} stroke={INK} stroke-width="3.5" />
+          <circle cx="149" cy="149" r="4.2" fill={PALE} stroke={INK} stroke-width="3" />
+          <circle cx="144" cy="155" r="3" fill={PALE} stroke={INK} stroke-width="2.6" />
+          {flip && <circle cx="78" cy="146" r="4.8" fill={PALE} stroke={INK} stroke-width="3" />}
+        </>
+      ) : mood === 'oops' ? (
+        <>
+          <ellipse cx="110" cy="147" rx="8" ry="9" fill={INK} />
+          <circle cx="119" cy="154" r="3.4" fill={PALE} stroke={INK} stroke-width="2.5" />
+        </>
+      ) : (
+        <>
+          <path d="M92 140c9 8 27 8 36 0" fill="none" {...line} stroke-width="5" />
+          {/* One crooked little fang poking out even when idle */}
+          <path d="M118 142l4 9 5-7z" fill={PALE} stroke={INK} stroke-width="3.2" stroke-linejoin="round" />
+          <circle cx="129" cy="145" r="3.2" fill={PALE} stroke={INK} stroke-width="2.4" />
+        </>
+      )}
+
+      {vest && <path d="M70 160l40 30 40-30 24 44H46z" fill="#ff9f1c" {...line} />}
+      {paws && (
+        <g>
+          <path d="M30 204c-6-24 4-38 20-38s24 14 20 38z" fill={DARK} {...line} />
+          <path d="M190 204c6-24-4-38-20-38s-24 14-20 38z" fill={DARK} {...line} />
+        </g>
+      )}
     </svg>
   )
 }
 
 export const Knife = ({ class: c = '', ...p }) => (
   <svg viewBox="0 0 90 300" class={'knife ' + c} aria-hidden="true" {...p}>
-    <path d="M26 190V52C26 26 42 8 66 4c4 60 4 130 0 186z" fill="#eef3f6" {...line} /><path d="M29 187V60c6 44 14 92 18 127z" fill="#b7c3cc" />
-    <rect x="20" y="186" width="52" height="18" rx="5" fill="#75828c" {...line} /><path d="M26 204h40l2 74c0 12-8 18-22 18s-22-6-22-18z" fill="#e63946" {...line} />
-    <circle cx="46" cy="226" r="5" fill={PALE} /><circle cx="46" cy="252" r="5" fill={PALE} />
+    {/* Blade with a little battle nick on the cutting edge */}
+    <path d="M26 190V116l7-6-7-7V52C26 26 42 8 66 4c4 60 4 130 0 186z" fill="#eef3f6" {...line} />
+    <path d="M29 187V60c6 44 14 92 18 127z" fill="#b7c3cc" />
+    {/* Comic crimson sheen & droplet near tip */}
+    <path d="M48 22c6-9 12-13 17-15 1 16 1 30 0 42-6-3-10-12-17-27z" fill={BLOOD} />
+    <path d="M68 58c4 7 6 12 0 16-6-4-4-9 0-16z" fill={BLOOD} stroke={INK} stroke-width="3.5" stroke-linejoin="round" />
+    <rect x="20" y="186" width="52" height="18" rx="5" fill="#75828c" {...line} />
+    <path d="M26 204h40l2 74c0 12-8 18-22 18s-22-6-22-18z" fill="#e63946" {...line} />
+    <circle cx="46" cy="226" r="5" fill={PALE} />
+    <circle cx="46" cy="252" r="5" fill={PALE} />
   </svg>
 )
 
 export const Can = ({ eyes, class: c = '' }) => (
-  <svg viewBox="0 0 240 260" class={'can ' + c} aria-hidden="true">
-    <path d="M36 84l16 158c1 8 8 14 16 14h104c8 0 15-6 16-14l16-158z" fill="#6f7f8c" {...line} />
-    {[70, 100, 130, 160].map((x, i) => <path d={`M${x + 2} 100l${6 - i * 3} 136`} stroke="#4f5c67" stroke-width="7" stroke-linecap="round" />)}
-    <rect x="30" y="66" width="180" height="24" rx="6" fill={INK} />
-    {eyes && <g class="eyes"><circle cx="98" cy="79" r="8" fill="#ffe45c" /><circle cx="142" cy="79" r="8" fill="#ffe45c" /><circle cx="100" cy="80" r="3.5" fill={INK} /><circle cx="140" cy="80" r="3.5" fill={INK} /></g>}
-    <g class="lid"><path d="M20 66c0-26 40-40 100-40s100 14 100 40z" fill="#8b9ba8" {...line} /><path d="M98 26c0-20 44-20 44 0" fill="none" {...line} stroke-width="9" /></g>
+  <svg viewBox="0 0 240 272" class={'can ' + c} aria-hidden="true">
+    {/* Comic stink squiggles */}
+    <path d="M74 28c-6-8 6-14 0-22M120 20c-6-7 6-12 0-18M166 28c6-8-6-14 0-22" fill="none" stroke={SLIME} stroke-width="5" stroke-linecap="round" />
+    <path d="M36 96l16 158c1 8 8 14 16 14h104c8 0 15-6 16-14l16-158z" fill="#6f7f8c" {...line} />
+    {[70, 100, 130, 160].map((x, i) => <path d={`M${x + 2} 112l${6 - i * 3} 136`} stroke="#4f5c67" stroke-width="7" stroke-linecap="round" />)}
+    <rect x="30" y="78" width="180" height="24" rx="6" fill={INK} />
+    {eyes && (
+      <g class="eyes twitch">
+        <circle cx="96" cy="91" r="9" fill={SLIME} />
+        <circle cx="144" cy="91" r="7.5" fill="#ffe45c" />
+        <circle cx="98" cy="91" r="4.5" fill={INK} />
+        <circle cx="143" cy="91" r="2.6" fill={INK} />
+      </g>
+    )}
+    <g class="lid" transform="rotate(-3 120 78)">
+      <path d="M20 78c0-26 40-40 100-40s100 14 100 40z" fill="#8b9ba8" {...line} />
+      <path d="M98 38c0-20 44-20 44 0" fill="none" {...line} stroke-width="9" />
+    </g>
+  </svg>
+)
+
+export const ReceiptIcon = ({ class: c = '' }) => (
+  <svg viewBox="0 0 64 64" class={'receipt-ic ' + c} aria-hidden="true">
+    <path d="M12 6h40v52l-6-5-7 5-7-5-7 5-7-5-6 5z" fill={PALE} stroke={INK} stroke-width="4.5" stroke-linejoin="round" />
+    <path d="M20 18h24M20 27h18M20 36h22" stroke={INK} stroke-width="4" stroke-linecap="round" />
+    <rect x="26" y="34" width="22" height="12" rx="2.5" transform="rotate(-14 37 40)" fill="none" stroke={BLOOD} stroke-width="3.5" />
   </svg>
 )
 

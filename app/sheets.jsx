@@ -2,8 +2,8 @@
 import { useState, useEffect, useRef } from 'preact/hooks'
 import * as W from '../game/words.js'
 import { list } from '../game/words.js'
-import { Raccoon, Magnet, MAGNET, Favor } from './art.jsx'
-import { Btn, Cloth, Letters, Sheet, Who, dayTime, useDraft } from './bits.jsx'
+import { Raccoon, Magnet, MAGNET, Favor, ReceiptIcon } from './art.jsx'
+import { Btn, Cloth, Letters, Sheet, Who, dayTime, useDraft, readVibes, saveVibe } from './bits.jsx'
 import { Square, linkTo } from './before.jsx'
 import { fill } from './practice.jsx'
 import { know } from './know.js'
@@ -12,9 +12,8 @@ import { prettyCode } from '../game/codes.js'
 import { setSound, soundOn } from './sound.js'
 import { Keep, canKeep } from './taps.jsx'
 
-
 export function Sheets(g) {
-  const { sheet: s, close, v, act, name, me, open, person, by } = g, up = v.round?.up || []
+  const { sheet: s, close, v, act, name, me, open, person } = g
   if (s.k === 'favor') return <FavorSheet {...g} />
   if (s.k === 'light') return <Sheet title={W.favor.light.big} onClose={close}><p class="tiny">{W.favor.light.small} {W.favor.light.keep}</p><div class="menu">{v.rounds.filter((x) => x.tally).map((x) => <Btn k="wide" onClick={async () => { const y = await act({ t: 'shine', n: x.n }); if (!y?.no) open({ k: 'lit', n: x.n }) }}>{W.favor.light.round(x.n, x.up.map(name), x.cut && name(x.cut))}</Btn>)}</div></Sheet>
   if (s.k === 'lit') return <Lit {...g} />
@@ -39,8 +38,16 @@ function FavorSheet({ v, me, name, act, close, person }) {
   const f = person[me]?.favor, r = v.round, st = v.stage, [to, pick] = useState(null)
   if (!f || f.used || f.lost || !r) return null
   const k = f.k, holder = st === 'knife' && r.knife !== 'raccoon' ? r.knife : null, counted = v.rounds.some((x) => x.tally), S = r.kind === 'sides', my = v.you.side, last = r.kind === 'last'
-  const ok = { mitt: (p) => !S && p.alive && st !== 'after' && p.id !== r.knife && (r.kind === 'back' || r.up.includes(p.id)) && !r.mitts.includes(p.id), light: (p) => p.alive && counted, magnet: (p) => !(last && p.alive), glue: (p) => st === 'save' && !W.has(r.glued, p.id) && !(last && p.alive), pantry: (p) => holder && p.id !== holder && !(p.alive && p.side === holder), butter: (p) => p.id === holder && r.kind === 'cut', tape: (p) => !p.tape }[k]
-  // With three sides up, the oven mitt and the butter are for a side. Never your own.
+  const mayVoteP = (p) => (last ? !p.alive : r.kind === 'back' ? true : r.flipped ? !p.alive : p.alive && (!r.side || p.side === r.side))
+  const ok = {
+    mitt: (p) => !S && p.alive && st !== 'after' && p.id !== r.knife && (r.kind === 'back' || r.up.includes(p.id)) && !r.mitts.includes(p.id),
+    light: (p) => p.alive && counted,
+    magnet: (p) => !(last && p.alive),
+    glue: (p) => st === 'save' && !W.has(r.glued, p.id) && mayVoteP(p),
+    pantry: (p) => holder && p.id !== holder && !(p.alive && p.side === holder),
+    butter: (p) => p.id === holder && ['cut', 'back'].includes(r.kind),
+    tape: (p) => !p.tape,
+  }[k]
   const sides = !S ? [] : k === 'mitt' ? r.up.filter((x) => x !== my && x !== r.knife && !r.mitts.includes(x)) : k === 'butter' && holder && holder !== my ? [holder] : []
   const can = [...sides.map((id) => ({ id, side: true })), ...v.people.filter((p) => p.id !== me && !p.left && ok(p))]
   const go = async () => { const x = await act({ t: 'favor', to }); if (!x?.no) close(); else pick(null) }
@@ -51,11 +58,11 @@ function FavorSheet({ v, me, name, act, close, person }) {
       : can.length ? <><h3>{W.favor.who}</h3><div class="picks">{can.map((p) => <Btn onClick={() => pick(p.id)}>{p.side ? <span class="who"><Cloth t={p.id} /><span>{name(p.id)}</span></span> : <Who p={p} />}</Btn>)}</div></> : <p class="lead">{W.favor.when[k]}</p>}
   </Sheet>
 }
-// One round, by flashlight: who everybody really saved. Only on the phone of whoever was handed it.
+
+// One round, by flashlight: who everybody really trusted with the Knife. Only on the phone of whoever was handed it.
 function Lit({ sheet, v, N, close }) {
   const x = (v.lit || []).find((y) => y.n === sheet.n); if (!x) return null
-  return <Sheet title={W.favor.light.title(x.n)} onClose={close} class="truth"><section><ul>{v.people.filter((p) => x.did[p.id]).map((p) => <li><Magnet m={p.magnet} /><span>{W.favor.light.saved(N(p.id, true), N(x.did[p.id]))}</span></li>)}
-    {/* with sides up: who on the side with the Knife tapped what, and who grabbed it off the floor */}
+  return <Sheet title={W.favor.light.title(x.n)} onClose={close} class="truth"><section class="receipt-card"><ul>{v.people.filter((p) => x.did[p.id]).map((p) => <li><Magnet m={p.magnet} /><span>{W.favor.light.saved(N(p.id, true), N(x.did[p.id]))}</span></li>)}
     {x.tapped && v.people.filter((p) => x.tapped[p.id]).map((p) => <li><Cloth t={x.sat?.[p.id]} /><span>{W.sides.tapsFor(N(p.id, true), x.tapped[p.id] === 'raccoon' ? 'raccoon' : N(x.tapped[p.id]))}</span></li>)}
     {x.hands && v.people.filter((p) => x.hands[p.id]).map((p) => <li><Cloth t={x.sat?.[p.id]} /><span>{W.sides.grabbed(N(p.id, true), x.hands[p.id] === 'grab')}</span></li>)}</ul></section><p class="tiny"><b>{W.favor.light.hush}</b></p></Sheet>
 }
@@ -85,7 +92,6 @@ function Menu({ v, act, open, close, sheet, conn, onLeave, site, taps }) {
   </div></Sheet>
 }
 
-
 // What happened, round by round.
 export function Happened({ feed, N, offset, newest }) {
   const by = []; for (const e of feed) { const t = W.story(e, N, e.k === 'sooner' && e.at ? dayTime(e.at, Date.now() + offset) : null); if (!t) continue; if (by[by.length - 1]?.n !== e.n) by.push({ n: e.n, lines: [] }); by[by.length - 1].lines.push(t) }
@@ -93,41 +99,52 @@ export function Happened({ feed, N, offset, newest }) {
 }
 
 const state = (p, { v, me, name }) => { const r = v.round; return (v.sides && p.alive && p.side ? W.SIDE[p.side] + ', ' : !v.sides && p.side && v.stage !== 'lobby' ? W.sides.was(W.SIDE[p.side]) + ', ' : '') + stateOf(p, { v, me, name, r }) }
-const stateOf = (p, { v, me, name, r }) => { return p.left ? 'left the game' : !p.alive ? (p.late ? 'dead, joined late' : p.died?.how === 'knife' ? `cut by ${p.died.by === me ? 'you' : name(p.died.by)} in round ${p.died.n}` : p.died?.how === 'raccoon' ? `cut by the raccoon in round ${p.died.n}` : p.died?.how === 'floor' ? `cut in round ${p.died.n}` : p.died?.how === 'wander' ? 'stopped playing' : 'dead') : r?.knife === p.id && v.stage === 'knife' ? 'has the Knife' : r?.up?.includes(p.id) && !['after', 'over'].includes(v.stage) ? 'up this round' : p.back ? 'back from the dead' : p.trash ? 'hasn’t been up yet' : 'already been up' }
+const stateOf = (p, { v, me, name, r }) => { return p.left ? 'bailed' : !p.alive ? (p.late ? 'Afterparty (joined late)' : p.died?.how === 'knife' ? `Afterparty · stabbed by ${p.died.by === me ? 'you' : name(p.died.by)} (R${p.died.n})` : p.died?.how === 'raccoon' ? `Afterparty · mauled by raccoon (R${p.died.n})` : p.died?.how === 'floor' ? `Afterparty · truce casualty (R${p.died.n})` : p.died?.how === 'wander' ? 'Afterparty (AFK)' : 'in the Afterparty') : r?.knife === p.id && v.stage === 'knife' ? 'holding the Knife' : r?.up?.includes(p.id) && !['after', 'over'].includes(v.stage) ? 'on the cutting board' : p.back ? 'back from the Afterparty' : p.trash ? 'in the trash (not up yet)' : 'in the trash (been up)' }
 
 function People(g) {
-  // while there are sides, everybody's listed under theirs, so the line under a name doesn't say it again
-  const { v, me, mail, open, near } = g, isnt = (p) => (v.sides && p.alive ? stateOf(p, { ...g, r: v.round }) : state(p, g)) + (near && p.far && !p.left ? `, ${W.room.isnt}` : '')
+  const { v, me, mail, open, near } = g, vibes = readVibes(v)
+  const isnt = (p) => (v.sides && p.alive ? stateOf(p, { ...g, r: v.round }) : state(p, g)) + (near && p.far && !p.left ? `, ${W.room.isnt}` : '')
   const last = (id) => mail.filter((m) => (id === 'dead' || id === 'all' ? m.to === id : (m.from === id && m.to === me) || (m.to === id && m.from === me))).slice(-1)[0]
-  const fav = (p) => p.favor && <Favor k={p.favor.k} class={'has' + (p.favor.used || p.favor.lost ? ' spent' : '')} label={W.favor.short[p.favor.k] + (p.favor.used ? ', ' + W.favor.gone : p.favor.lost ? ', ' + W.favor.lost : '')} />
-  const row = (id, magnet, label, sub, off, end) => { const m = last(id); return <li class={off ? 'off' : ''}><button type="button" onClick={() => open({ k: 'talk', to: id })}>{magnet}<span class="mainline"><b>{label}</b><small>{sub}</small>{m && <small class="lastline">{m.from === me ? 'You: ' : ''}{m.k === 'got' ? '“I got you.” ' : ''}{m.text}</small>}</span>{end}</button></li> }
+  // Clear active vs. spent/lost Favor badge so nobody wonders why an icon is greyed out.
+  const fav = (p) => p.favor && (
+    <span class={'favbadge' + (p.favor.used || p.favor.lost ? ' spent' : '')} title={W.favor.short[p.favor.k] + (p.favor.used ? ` (${W.favor.gone})` : p.favor.lost ? ` (${W.favor.lost})` : '')}>
+      <Favor k={p.favor.k} class="has" label={W.favor.short[p.favor.k] + (p.favor.used ? ', ' + W.favor.gone : p.favor.lost ? ', ' + W.favor.lost : '')} />
+      {(p.favor.used || p.favor.lost) && <em class="favtag">{p.favor.used ? W.favor.gone : W.favor.lost}</em>}
+    </span>
+  )
+  const vibeTag = (id) => vibes[id] && <span class={'vibe-badge v-' + W.vibe.indexOf(vibes[id])}>{vibes[id]}</span>
+  const row = (id, magnet, label, sub, off, end) => { const m = last(id); return <li class={off ? 'off' : ''}><button type="button" onClick={() => open({ k: 'talk', to: id })}>{magnet}<span class="mainline"><b>{label} {vibeTag(id)}</b><small>{sub}</small>{m && <small class="lastline">{m.from === me ? 'You: ' : ''}{m.k === 'got' ? `“${W.notes.got}” ` : ''}{m.text}</small>}</span>{end}</button></li> }
   return <ul class="people">
     {(v.pace === 'days' || v.people.some((p) => p.far && !p.left)) && row('all', <span class="ic" aria-hidden="true">📣</span>, 'Everyone', 'group chat')}
-    {row('dead', <Raccoon class="mini" paws={false} />, 'The dead', v.you.alive ? 'send the dead a note' : 'only dead people can see this')}
+    {row('dead', <Raccoon class="mini" afterparty paws={false} />, 'The Afterparty', v.you.alive ? 'slip the Afterparty a note' : 'Afterparty eyes only')}
     {(v.lit || []).map((x) => <li><button type="button" onClick={() => open({ k: 'lit', n: x.n })}><Favor k="light" /><span class="mainline"><b>{W.favor.light.title(x.n)}</b><small>{W.favor.light.again}</small></span></button></li>)}
     {v.sides ? v.round.sat && Object.keys(W.SIDE).map((s) => <>
       <li class="sidehead"><Cloth t={s} /><b>{W.sides.head(W.SIDE[s], v.you.alive && v.you.side === s)}</b></li>
-      {v.people.filter((p) => p.alive && p.side === s && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', has duct tape on' : '') + (p.extra ? ', next save counts twice' : ''), false, fav(p)))}</>)
-      : v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', has duct tape on' : '') + (p.extra ? ', next save counts twice' : ''), false, fav(p)))}
-    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', has duct tape on' : '') + (p.extra ? ', next save counts twice' : ''), true, fav(p)))}
+      {v.people.filter((p) => p.alive && p.side === s && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', duct-taped' : '') + (p.extra ? ', next vote counts twice' : ''), false, fav(p)))}</>)
+      : v.people.filter((p) => p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', duct-taped' : '') + (p.extra ? ', next vote counts twice' : ''), false, fav(p)))}
+    {v.people.filter((p) => !p.alive && p.id !== me).map((p) => row(p.id, <Magnet m={p.magnet} />, p.name, isnt(p) + (p.tape ? ', duct-taped' : '') + (p.extra ? ', next vote counts twice' : ''), true, fav(p)))}
   </ul>
 }
 
-// One person: their favor, what you know about them, and the notes the two of you have passed.
-// Two things go in writing with one tap, and the game holds you to those. The rest you type yourself.
+// One person: their Favor, Rap Sheet (with leaked Receipts), private Gut Check pills, and private notes.
 function Talk(g) {
   const { sheet, v, name, N, me, mail, act, close, person } = g, to = sheet.to, p = person[to], end = useRef(), [t, set] = useDraft('talk' + to), [wide, widen] = useState(false), r = v.round
-  const all = mail.filter((m) => (to === 'dead' || to === 'all' ? m.to === to : (m.from === to && m.to === me) || (m.to === to && m.from === me))), title = to === 'dead' ? 'The dead' : to === 'all' ? 'Everyone' : name(to), facts = p && r ? know(v, mail, to, N) : []
+  const [vibes, setVibes] = useState(() => readVibes(v))
+  const all = mail.filter((m) => (to === 'dead' || to === 'all' ? m.to === to : (m.from === to && m.to === me) || (m.to === to && m.from === me))), title = to === 'dead' ? 'The Afterparty' : to === 'all' ? 'Everyone' : name(to), facts = p && r ? know(v, mail, to, N) : []
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }) }, [all.length])
   const saving = p && r && v.stage === 'save', taped = person[me]?.tape, S = r?.kind === 'sides', my = v.you.alive ? v.you.side : null
-  // With sides up, "I got you" goes to somebody on another side and it's about their side. And a side that's been cut sorts it out itself.
-  const elsewhere = S && p?.alive && !(my && p.side === my), last = r?.kind === 'last', mayVote = last ? !v.you.alive : !r?.side || !v.you.alive || my === r.side
+  const elsewhere = S && p?.alive && !(my && p.side === my), last = r?.kind === 'last'
+  const mayVote = last ? !v.you.alive : r?.kind === 'back' ? true : r?.flipped ? !v.you.alive : v.you.alive && (!r?.side || my === r.side)
   const canGot = saving && mayVote && (S ? elsewhere : r.up.includes(to)) && !v.mine.told.includes(to), canSpare = saving && !last && (S ? !!my && elsewhere : r.up.includes(me) && (r.kind === 'back' ? p.alive : r.up.includes(to))) && !v.mine.deals?.[to]
   const f = p?.favor
   return <Sheet title={title} onClose={close} class="talk">{to === 'dead' && v.you.alive && <p class="tiny">{W.notes.deadRead}</p>}
-    {p && <><p class="tiny">{state(p, g)}{p.tape ? ', has duct tape on' : ''}</p>
-      {f && <p class={'hasfavor' + (f.used || f.lost ? ' spent' : '')}><Favor k={f.k} /><span><b>{W.favor.name[f.k]}{f.used ? `, ${W.favor.gone}` : f.lost ? `, ${W.favor.lost}` : ''}</b>{!f.used && !f.lost && <small>{W.favor.what(f.k, v.round?.kind === 'last')}</small>}</span></p>}
-      {r && <section class="known"><h3>{v.you.alive ? W.know.title(p.name) : W.know.dead(p.name)}</h3>{facts.length ? <ul>{(wide ? facts : facts.slice(0, 3)).map((x) => <li><b>{W.know.round(x.n)}.</b> {x.text}</li>)}</ul> : <p>{W.know.nothing}</p>}{!wide && facts.length > 3 && <button type="button" class="more" onClick={() => widen(true)}>{W.know.more}</button>}</section>}</>}
+    {p && <><p class="tiny">{state(p, g)}{p.tape ? ', duct-taped' : ''}</p>
+      {f && <p class={'hasfavor' + (f.used || f.lost ? ' spent' : '')}><Favor k={f.k} /><span><b>{W.favor.name[f.k]}{f.used ? ` (${W.favor.gone})` : f.lost ? ` (${W.favor.lost})` : ''}</b>{!f.used && !f.lost && <small>{W.favor.what(f.k, v.round?.kind === 'last')}</small>}</span></p>}
+      <div class="vibe-row">
+        <small>{W.vibeLabel}</small>
+        <div class="vibe-pills">{W.vibe.map((label, idx) => <button type="button" key={label} class={'vibe-pill v-' + idx + (vibes[to] === label ? ' on' : '')} aria-pressed={vibes[to] === label} onClick={() => setVibes({ ...saveVibe(v, to, label) })}>{label}</button>)}</div>
+      </div>
+      {r && <section class="known"><h3>{v.you.alive ? W.know.title(p.name) : W.know.dead(p.name)}</h3>{facts.length ? <ul>{(wide ? facts : facts.slice(0, 4)).map((x) => <li class={x.leaked ? 'leaked-item' : ''}><b>{W.know.round(x.n)}.</b> {x.text}</li>)}</ul> : <p>{W.know.nothing}</p>}{!wide && facts.length > 4 && <button type="button" class="more" onClick={() => widen(true)}>{W.know.more}</button>}</section>}</>}
     <div class={'msgs' + (p ? ' less' : '')}>{all.map((m) => <p class={'msg' + (m.from === me ? ' me' : '')} key={m.i}>{(to === 'dead' || to === 'all') && m.from !== me && <b class="from">{name(m.from)}</b>}{m.k === 'got' && <b>“{W.notes.got}” </b>}{m.k === 'deal' ? <b>“{W.notes.spare}”</b> : m.text}</p>)}{!all.length && <p class="tiny">{p ? W.notes.sub : W.notes.none}</p>}<div ref={end} /></div>
     {taped ? <p class="tiny"><b>{W.notes.taped}</b></p> : <>
       {(canGot || canSpare) && <div class="opts"><span>{W.notes.writing}</span>{canGot && <Btn k="small" onClick={() => act({ t: 'got', to, text: '' })}>“{W.notes.got}”</Btn>}{canSpare && <Btn k="small" onClick={() => act({ t: 'deal', to, text: W.notes.spare })}>“{W.notes.spare}”</Btn>}</div>}
@@ -136,10 +153,55 @@ function Talk(g) {
   </Sheet>
 }
 
-function Truth({ v, name, N, close, near }) {
+// The Afterparty's Receipts Vault (+ 1-tap anytime "Drop Receipt" bomb!).
+function Truth({ v, name, N, act, close, near, me, person }) {
+  const [confirmId, setConfirm] = useState(null)
   const rows = (v.truth || []).filter((t) => t.saves && Object.keys({ ...t.saves, ...t.told }).length).slice().reverse()
-  return <Sheet title={W.end.allTitle} onClose={close} class="truth">{near && v.stage !== 'over' && <p class="tiny"><b>{W.dead.nobody}</b></p>}{rows.length ? rows.map((t) => <section><h3>Round {t.n}: {list(t.up.map(name))}{t.cut ? `. ${name(t.cut)} got cut.` : '.'}</h3><ul>{v.people.filter((p) => t.saves[p.id] || t.told[p.id]?.length).map((p) => { const broke = (t.told[p.id] || []).filter((x) => (t.sat ? t.sat[x] : x) !== t.saves[p.id]); const who = N(p.id, true), did = W.fact({ who: p.id, saved: t.saves[p.id] || null, broke }, N).slice(who.length); return <li><Magnet m={p.magnet} /><span><b>{who}</b>{broke.length ? <em>{did}</em> : did}</span></li> })}
-      {/* and when a side had the Knife or was on the floor, who on it tapped what */}
-      {t.chops && Object.entries(t.chops).map(([w, x]) => <li><Cloth t={t.sat?.[w]} /><span>{W.sides.tapsFor(N(w, true), x === 'raccoon' ? 'raccoon' : name(x))}</span></li>)}
-      {t.taps && Object.entries(t.taps).map(([w, x]) => <li><Cloth t={t.sat?.[w]} /><span>{W.sides.grabbed(N(w, true), x === 'grab')}</span></li>)}</ul></section>) : <p>Nothing yet. This fills in after the first count.</p>}</Sheet>
+  const leakedIds = new Set((v.leaks || []).map((l) => l.id))
+  const availIds = new Set((v.receipts || []).map((r) => r.id))
+  const live = v.stage !== 'over', dead = !v.you.alive, taped = person[me]?.tape
+  const statusLine = !live ? '' : taped ? W.receipt.taped : v.you.receiptUsed ? W.receipt.spent : v.you.canLeak ? W.receipt.left : ''
+
+  const drop = async (factId) => {
+    const res = await act({ t: 'leak', fact: factId })
+    if (!res?.no) { setConfirm(null); close() }
+  }
+
+  return (
+    <Sheet title={live ? W.receipt.title : W.end.allTitle} onClose={close} class="truth">
+      {near && live && <p class="tiny"><b>{W.dead.nobody}</b></p>}
+      {dead && statusLine && <p class={'receipt-status' + (v.you.canLeak ? ' armed' : '')}><ReceiptIcon class="inline" /> <b>{statusLine}</b></p>}
+      {rows.length ? rows.map((t) => (
+        <section class="receipt-card" key={t.n}>
+          <h3>Round {t.n}: {list(t.up.map(name))}{t.cut ? ` · ${name(t.cut)} cut` : ''}</h3>
+          <ul>
+            {v.people.filter((p) => t.saves[p.id] || t.told[p.id]?.length).map((p) => {
+              const factId = t.n + ':' + p.id
+              const broke = (t.told[p.id] || []).filter((x) => (t.sat ? t.sat[x] : x) !== t.saves[p.id])
+              const who = N(p.id, true), did = W.fact({ who: p.id, saved: t.saves[p.id] || null, broke }, N).slice(who.length)
+              const isLeaked = leakedIds.has(factId)
+              const canDropHere = live && dead && v.you.canLeak && !isLeaked && availIds.has(factId)
+              return (
+                <li class={isLeaked ? 'is-leaked' : ''} key={factId}>
+                  <Magnet m={p.magnet} />
+                  <span class="receipt-line"><b>{who}</b>{broke.length ? <em>{did}</em> : did}</span>
+                  {isLeaked && <span class="stamp sm">{W.receipt.stamp}</span>}
+                  {canDropHere && confirmId !== factId && <Btn k="small red drop-btn" onClick={() => setConfirm(factId)}>{W.receipt.drop}</Btn>}
+                  {confirmId === factId && (
+                    <div class="sure drop-confirm">
+                      <p>{W.receipt.ask}</p>
+                      <Btn k="small red" onClick={() => drop(factId)}>{W.receipt.yes}</Btn>
+                      <Btn k="small" onClick={() => setConfirm(null)}>{W.receipt.no}</Btn>
+                    </div>
+                  )}
+                </li>
+              )
+            })}
+            {t.chops && Object.entries(t.chops).map(([w, x]) => <li><Cloth t={t.sat?.[w]} /><span>{W.sides.tapsFor(N(w, true), x === 'raccoon' ? 'raccoon' : name(x))}</span></li>)}
+            {t.taps && Object.entries(t.taps).map(([w, x]) => <li><Cloth t={t.sat?.[w]} /><span>{W.sides.grabbed(N(w, true), x === 'grab')}</span></li>)}
+          </ul>
+        </section>
+      )) : <p>{W.receipt.empty}</p>}
+    </Sheet>
+  )
 }
