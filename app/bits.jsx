@@ -19,12 +19,33 @@ let whose = ''
 export const mixed = (ids, what) => { const k = whose + ' ' + what + ids; if (!orders.has(k)) orders.set(k, ids.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1])); return orders.get(k) }
 export const buzz = (p) => { try { navigator.vibrate?.(p) } catch {} }
 
-// The clock at the top, and what it's counting down to.
+// Private Gut Check tags stored only on this phone (never sent to the server).
+const vibeKey = (v) => `nhf.vibe.${v.code}.${v.game}.${v.you.id}`
+export function readVibes(v) {
+  if (!v) return {}
+  try { return JSON.parse(localStorage.getItem(vibeKey(v)) || '{}') || {} } catch { return {} }
+}
+export function saveVibe(v, id, tag) {
+  const cur = readVibes(v)
+  if (!tag || cur[id] === tag) delete cur[id]
+  else cur[id] = tag
+  try { localStorage.setItem(vibeKey(v), JSON.stringify(cur)) } catch {}
+  return cur
+}
+
+// The single authoritative sticky clock at the top: Pantry > Begging > Floor talk lock > Phase deadline.
 export function Clock({ v, offset = 0, stage, whose }) {
-  const now = useNow() + offset, left = Math.max(0, (v.due || 0) - now), t = left > 20 * 60e3 ? dayTime(v.due, now) : null
-  if (!v.due || v.hold) return null
-  if (v.stage === 'knife' && v.opens > now && v.opens - now <= 126e3) return null // they're still begging, and that clock's in the middle of the page. One at a time.
-  return <span class="clock" role="timer"><small>{W.clock(stage, whose, t)}</small>{t ? <b class="long">{t}</b> : <b class={left < 21e3 ? 'hurry' : ''}>{mmss(left)}</b>}</span>
+  const now = useNow(200) + offset
+  if (v.hold) return null
+  const r = v.round
+  let target = v.due, kind = stage
+  if (v.stage === 'knife' && r?.aside && r.aside.until > now) { target = r.aside.until; kind = 'pantry' }
+  else if (v.stage === 'knife' && v.opens && v.opens > now) { target = v.opens; kind = 'beg' }
+  else if (v.stage === 'floor' && v.opens && v.opens > now) { target = v.opens; kind = 'talk' }
+  if (!target) return null
+  const left = Math.max(0, target - now), t = left > 20 * 60e3 ? dayTime(target, now) : null
+  const urgent = ['pantry', 'beg', 'talk'].includes(kind) ? left <= 10e3 : left < 21e3
+  return <span class={'clock' + (kind === 'pantry' ? ' pantry' : kind === 'beg' ? ' begclock' : '')} role="timer"><small>{W.clock(kind, whose, t)}</small>{t ? <b class="long">{t}</b> : <b class={urgent ? 'hurry' : ''}>{mmss(left)}</b>}</span>
 }
 
 export const Big = ({ children, class: c = '' }) => <h1 class={'big ' + c} aria-live="polite">{children}</h1>

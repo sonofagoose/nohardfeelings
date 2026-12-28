@@ -1,5 +1,5 @@
 // The pretend people: who they are, and how they talk. They fill the empty seats when somebody wants to try the game out,
-// or when there aren't quite enough of you. They talk the way ordinary people talk at a party.
+// or when there aren't quite enough of you. They talk like messy friends around a coffee table.
 // How they play is in pretend.js.
 
 // Name, then how often they lie, how soft they are about cutting, how grabby, how much they talk
@@ -10,32 +10,34 @@ export const PEOPLE = [
 ]
 // What they say, out loud. {a} and {b} are whoever else is in trouble, {h} has the Knife, {s} is their own side.
 export const SAY = {
-  got: ['I got you, don’t worry.', 'I’m saving you, I promise.', 'You’re good, I already picked you.', 'I’m going with you this round.', 'I got you, just don’t tell the other two.'],
-  plea: ['Can someone please save me?', 'Save me this time and I’ll save you next time.', 'I haven’t even done anything yet, come on.', 'If I get the Knife I’ll cut {a}, okay?', 'Please don’t let {a} get the Knife.'],
-  beg: ['Please don’t, cut {a} instead.', 'I saved you though, you can’t cut me.', 'You said you wouldn’t cut me.', '{a} didn’t even save you.', 'I’ll owe you one if you don’t cut me.', 'If you cut me I’m telling everyone what you did.'],
-  stir: ['I’d cut {a} if I were you.', 'It should be {a}.', 'Don’t listen to {a}.', 'I’m pretty sure one of them lied to you.', 'I think {a} would’ve cut you.'],
-  ghost: ['{h}, I can see who saved you.', 'Cut {a}, trust me.', '{a} lied to you, I can see it from here.', 'Ask {a} who they really saved.'],
-  bribe: ['Can you tell him to cut {a}?', 'Please not me, I’ve been nice to all of you.', 'If you say {a}, I’ll remember that at the end.'],
-  leave: ['Let’s both leave it, okay?', 'I’m leaving it, I swear.', 'I’m not going to grab it. Are you?'],
-  grab: ['{a} is going to grab it.', 'You should grab it before {a} does.', 'I wouldn’t trust {a}.'],
-  explain: ['Okay wait, I can explain.', 'I meant it when I said it!', 'It’s not as bad as it looks.', 'Yeah, okay, I did do that.'],
-  sorry: ['Wait, you saved me? I didn’t know that.', 'Oh no, now I feel bad.', 'You should have told me!'],
-  bow: ['See, I told you.', 'Okay, don’t make a big deal out of it.'],
-  shrug: ['I only get one save.', 'Well, I had to pick someone.', 'I never said it was you.'],
-  want: { mitt: ['Who has the oven mitt? Can you put it on me?', 'Can someone give me the oven mitt?'], butter: ['Can someone butter {h}’s fingers?', 'Who has the butter? Please use it.'], pantry: ['Can someone send me into the pantry with {h}?'] },
+  got: ['I got your back, twin. Don’t trip.', 'Trusting you with the Knife, swear on my life.', 'You’re locked in, I already picked you.', 'My vote’s on you this round.', 'I got your back, twin—just don’t tell the other two.'],
+  plea: ['Give me the Knife, I’ll do the dirty work.', 'Trust me with the Knife and I’ll return the favor.', 'Put the blade in my hand, I swear I’m chill.', 'If I get the Knife I’m stabbing {a}, easy.', 'Do NOT trust {a} with the Knife.'],
+  livingFlip: ['Afterparty, please—give me the Knife and I’ll send {a} straight to you.', 'Y’all know I never crossed you. Trust me with the Knife!', 'Don’t hand {a} the blade, they were talking crazy earlier.', 'I’ll literally owe the whole Afterparty if you give me the Knife.'],
+  deadFlip: ['Oh, NOW you want to talk to us?', 'Beg harder. We run the votes now.', 'Remember how nice you weren’t? Yeah, we do.', 'Give me one good reason not to hand the Knife to {a}.'],
+  beg: ['Please don’t—stab {a} instead.', 'I literally trusted you with the Knife, you can’t cut me.', 'You put in writing you wouldn’t cut me!', '{a} didn’t even vote for you.', 'Spare me and I’ll owe you one.', 'Stab me and I’m dropping your Receipts from the Afterparty.'],
+  stir: ['I’d stab {a} if I were you.', 'It’s gotta be {a}.', 'Don’t buy a word {a} is saying.', 'Pretty sure one of them lied straight to your face.', '{a} would’ve cut you in a heartbeat.'],
+  ghost: ['{h}, I’m staring at the Receipts right now.', 'Stab {a}, trust the Afterparty.', '{a} lied to you—I can literally see it.', 'Ask {a} who they ACTUALLY voted for.'],
+  bribe: ['Afterparty, sic him on {a}, please!', 'I’ve been an angel to y’all, don’t feed me to the raccoon.', 'Tell him to maul {a} and I’ll never forget it.'],
+  leave: ['Let’s call a truce and leave it, yeah?', 'I’m leaving it, swear on everything.', 'Hands off the Knife, truce—you in?'],
+  grab: ['{a} is 100% lunging for it.', 'Grab it before {a} snakes you.', 'Zero chance I’d trust {a} to leave it.'],
+  explain: ['Okay wait, let me explain!', 'I meant it when I typed it, plans changed!', 'It looks worse on paper than it was!', 'Fine, yeah, I’m trash.'],
+  sorry: ['Wait, you voted for me?! Now I feel awful.', 'Oh no, that’s actually tragic.', 'You should’ve told me before I stabbed you!'],
+  bow: ['See? Receipts don’t lie.', 'Told you I had your back, twin.'],
+  shrug: ['I only get one vote!', 'I had to pick somebody.', 'Never put it in writing, did I?'],
+  want: { mitt: ['Who’s holding the oven mitt? Slap it on me!', 'Someone throw me the oven mitt, please!'], butter: ['Somebody butter {h}’s fingers right now!', 'Who has the butter? Drop that Knife!'], pantry: ['Shove me into the pantry with {h}, quick!'] },
   // with sides up: {s} is their own side, {a} another one
-  sidePlea: ['Can someone save {s}?', 'Save {s} and we’ll save you next time.', 'If we get the Knife we’ll cut {a}.', 'Come on, save {s}.', 'Please don’t let {a} get the Knife.'],
-  sideBeg: ['Cut {a}, not us.', 'We saved you, come on.', '{a} wasn’t going to save you.', 'If you cut {a} we’ll all save you next time.', 'If you cut us we’re going to remember it.'],
-  huddle: ['I think we should cut {a}.', 'I’m voting to cut {a}.', 'It should be {a}, right?', 'Let’s all vote for {a}.'],
-  sideLeave: ['I think we should leave it.', 'Nobody grab it, okay?', 'If they leave it too, we’re both safe.'], sideGrab: ['We should grab it, they’re going to.', 'I’m voting to grab it.'],
-  heckle: ['I’d cut {a}.', 'I think it’s going to be {a}.', 'Don’t cut {a}!', 'I’m so glad that’s not us.', 'I think one of you is lying.'],
-  wantUs: { mitt: ['Who has the oven mitt? Can you put it on us?', 'Can someone put the oven mitt on {s}?'], butter: ['Can someone butter their fingers?', 'Who has the butter? Please use it.'] },
+  sidePlea: ['Trust {s} with the Knife!', 'Vote {s} and we’ll have your back next round.', 'Give {s} the Knife and we’re cutting {a}.', 'Come on, back {s}.', 'Do NOT let {a} hold the Knife.'],
+  sideBeg: ['Cut {a}, not us.', 'We backed you, come on.', '{a} wasn’t voting for you.', 'Cut {a} and we owe you big.', 'Cut us and the Afterparty is gonna hear about it.'],
+  huddle: ['We’re cutting {a}, right?', 'I’m voting to cut {a}.', 'Gotta be {a}.', 'Lock in {a}.'],
+  sideLeave: ['Call a truce—leave it.', 'Nobody grab it, okay?', 'If we both leave it, we’re safe.'], sideGrab: ['Grab it—no way they leave it.', 'I’m voting grab.'],
+  heckle: ['I’d stab {a}.', 'My money’s on {a} going to the Afterparty.', 'Don’t cut {a}!', 'So glad that’s not our side.', 'Somebody on that board is lying.'],
+  wantUs: { mitt: ['Who’s got the oven mitt? Throw it on {s}!', 'Someone save {s} with the mitt!'], butter: ['Butter their fingers!', 'Who has the butter? Use it!'] },
   // two left. {a} is the other one.
-  lastSorry: ['I’m sorry I cut you. Please pick me?', 'It was you or me, you would’ve done the same thing.', 'I really didn’t want to cut you.', 'Okay, I cut you, but {a} did worse.'],
-  lastSaved: ['I saved you, remember?', 'I saved you, so can you pick me?'],
-  lastPick: ['Can you pick me?', '{a} lied to everyone in here.', 'I never cut you, so pick me.', 'I don’t think {a} should win.'],
-  judge: ['Why should I pick you?', 'I haven’t decided yet.', 'I’m still thinking about it.'], judgeCut: ['You cut me though.', 'Oh, now you’re sorry?', 'Why’d you cut me?'], judgeNice: ['You did save me that one time.', 'I might pick you.'],
-  thanks: ['Thank you! I owe you one.', 'Oh, thanks.', 'I’ll remember that, thank you.'],
-  dead: ['I can see who everyone saved.', 'I saved them and they cut me anyway.', 'I don’t want that one to win.', 'They’re all going to be so nice to us at the end.', 'It’s not so bad in here.'],
-  back: ['Maybe.', 'You say that to everyone.', 'Are you sure?', 'Can you put that in writing?', 'Okay.'],
+  lastSorry: ['Look, I stabbed you, no hard feelings—vote for me?', 'It was you or me! You’d have stabbed me too.', 'I hated sending you to the Afterparty.', 'Okay I cut you, but {a} is pure evil.'],
+  lastSaved: ['I trusted you with the Knife, remember?', 'I had your back—vote for me!'],
+  lastPick: ['Crown me, Afterparty.', '{a} lied to half this room.', 'My hands are clean on you—vote for me.', 'Do NOT let {a} walk away with this.'],
+  judge: ['Convince me.', 'Still deciding who’s less trash.', 'Let’s hear the pitch.'], judgeCut: ['You literally stabbed me though.', 'Oh, NOW it’s “no hard feelings”?', 'Explain why you sent me here first.'], judgeNice: ['You did back me that one time.', 'You’re actually in the running.'],
+  thanks: ['Legend! I owe you one.', 'Clutch—thank you!', 'I’ll remember that, twin.'],
+  dead: ['These Receipts are WILD.', 'They really looked them in the eye and lied.', 'Cannot wait for the Flip.', 'Drinks are cold in the Afterparty.', 'Wait till they see who we put on the board next.'],
+  back: ['Maybe.', 'You tell everyone that, twin.', 'Put it in writing then.', 'Sure, totally.', 'We’ll see.'],
 }

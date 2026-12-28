@@ -26,27 +26,30 @@ export function maybe(v, rnd) {
   const r = v.round, me = v.you.id, mine = v.people.find((p) => p.id === me).favor, at = v.you.alive && v.you.side, sided = r?.kind === 'sides'
   const elsewhere = () => v.people.filter((p) => p.alive && p.id !== me && p.side !== at).map((p) => p.id), ours = (x) => x === me || (v.you.alive && x === at)
   if (v.you.light && rnd() < 0.5) return { t: 'shine', n: pick(rnd, v.rounds.filter((x) => x.tally)).n }
+  // Anytime Afterparty Receipt drop
+  if (v.you.canLeak && v.receipts?.length && rnd() < 0.25) return { t: 'leak', fact: pick(rnd, v.receipts).id }
   // a favor, now and then, for whoever comes to hand. Some of them get told no, and that's fine.
   if (mine && !mine.used && !mine.lost && v.you.alive && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(v.stage) && r && ['cut', 'back', 'sides'].includes(r.kind) && rnd() < 0.06) return { t: 'favor', to: pick(rnd, mine.k === 'mitt' && r.kind !== 'back' ? r.up : v.people.map((p) => p.id)) }
-  // the last two don't get a say. It's up to the dead.
-  if (v.stage === 'save' && r.kind === 'last' && v.you.alive) return rnd() < 0.1 ? { t: 'note', to: 'dead', text: 'secret ' + me } : undefined
-  // a side that's been cut sorts it out itself, with the dead
-  if (v.stage === 'save' && !(r.side && at && at !== r.side)) {
+  const canVote = r && (r.kind === 'last' ? !v.you.alive : r.kind === 'back' ? true : r.flipped ? !v.you.alive : v.you.alive && (!r.side || at === r.side))
+  if (v.stage === 'save' && !canVote) return v.you.alive && rnd() < 0.1 ? { t: 'note', to: 'dead', text: 'secret ' + me } : undefined
+  if (v.stage === 'save' && canVote) {
     const three = r.up.filter((x) => !ours(x))
-    if (rnd() < 0.4) return { t: 'got', to: pick(rnd, sided ? elsewhere() : three), text: 'Like a cold.' }
+    if (rnd() < 0.4) {
+      const target = sided ? pick(rnd, elsewhere()) : pick(rnd, three)
+      if (target) return { t: 'got', to: target, text: 'Like a cold.' }
+    }
     if (!v.mine.save || rnd() < 0.1) return { t: 'save', who: pick(rnd, three) }
   }
   if (v.stage === 'floor' && r.tie.who.some(ours) && !v.mine.tap && v.now >= v.opens) return { t: 'tap', v: pick(rnd, ['grab', 'leave']) }
   if (v.stage === 'read') return v.reader === me ? { t: rnd() < 0.2 ? 'pass' : 'read' } : undefined
-  if (v.stage === 'knife' && ours(r.knife) && !v.mine.chop && !(v.now < v.opens)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.can) }
+  if (v.stage === 'knife' && ours(r.knife) && !v.mine.chop && !(v.now < v.opens) && !(r.aside && v.now < r.aside.until)) return rnd() < 0.15 ? { t: 'hand' } : { t: 'cut', who: pick(rnd, v.can) }
   if (v.stage === 'raccoon' && !v.you.alive && !v.mine.order) return { t: 'order', who: pick(rnd, v.can) }
-  if (v.stage === 'after' && v.trueThings) return { t: 'words', fact: v.trueThings.length ? pick(rnd, v.trueThings).id : 'none' }
   if (v.stage === 'after' && v.canPick && !v.mine.pick) return { t: 'pick', who: pick(rnd, v.canPick) }
   if (v.stage === 'after' && v.duel && !v.ready.includes(me)) return { t: 'next' }
   if (rnd() < 0.1 && v.people.length > 1) return { t: 'note', to: pick(rnd, v.people.filter((p) => p.id !== me)).id, text: 'secret ' + me }
 }
 
-const SECRET = ['saves', 'dealt', 'orders', 'picks', 'truth', 'liars', 'trueThings', 'canPick', 'chops']
+const SECRET = ['saves', 'dealt', 'orders', 'picks', 'truth', 'liars', 'receipts', 'canPick', 'chops']
 export function checkSecrets(t, everDead) {
   for (const id of t.ids) {
     const v = G.view(t.room, id, t.ctx), s = JSON.stringify(v)
@@ -75,7 +78,7 @@ export function playOut(n, opt) {
     if (t.room.sides) assert.ok(G.living(t.room).length >= G.SPLIT || t.room.stage === 'after' || r?.side, 'eight left and there are no sides')
     if (steps % 11 === 0) checkSecrets(t, everDead)
     const id = pick(rnd, t.ids.filter((x) => rnd() > (opt?.lazy || 0) || x === t.ids[0])), a = maybe(G.view(t.room, id, t.ctx), rnd)
-    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou', 'beg', 'glued', 'tape', 'pantry', 'selfish', 'nomitt', 'twice', 'seesall', 'dark', 'noknife', 'notnow', 'nofavor', 'odd', 'theirs', 'yourside'].includes(e.message), e.message) } }
+    if (a) { try { t.act(id, a) } catch (e) { if (!(e instanceof G.Nope)) throw e; assert.ok(['fast', 'late', 'counted', 'talk', 'again', 'onlyyou', 'beg', 'pantryCut', 'glued', 'tape', 'pantry', 'selfish', 'nomitt', 'twice', 'seesall', 'dark', 'noknife', 'notnow', 'nofavor', 'odd', 'theirs', 'yourside', 'waitflip', 'nosave'].includes(e.message), e.message) } }
     if (rnd() < 0.5) t.later(rnd() * (t.room.days && G.paceOf(t.room, t.ctx.now) === 'days' ? 40 * MIN : 3 * SEC))
     if (rnd() < 0.02) t.due()
   }

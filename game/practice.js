@@ -2,14 +2,14 @@
 // What practice adds is a list of everything that can happen, so you can see what you've seen, and pretend people who go along with
 // whatever hasn't come up yet. Left to luck you could play ten games and never see half of it.
 // cast is what gets kept from one game to the next (cast.js): what you've seen, and what you've asked to see.
-import { now3, living, dead, seatOf, sitting, isSide, options, atRisk, mayVote, real, FAVORS, SPLIT, MOST } from './rules.js'
+import { now3, living, seatOf, sitting, isSide, options, atRisk, mayVote, receiptList, real, FAVORS, SPLIT, MOST } from './rules.js'
 import { SEC } from './clock.js'
 
 // Everything that can happen with this many people. The words for each are in words.js.
 const ROUND = ['most', 'one', 'leave', 'grabs', 'handed'] // the ways an ordinary round can go
 export const could = (n) => (n === 2 ? ['share', 'take', 'clash'] : [
   ...(n >= SPLIT ? ['sideknife', 'sidecut', 'sidetie', ...(n > SPLIT ? ['moved'] : []), 'push'] : []),
-  ...ROUND, 'mine', 'cutyou', ...(n > 4 ? ['pick'] : []), ...(n > 4 ? ['back'] : []), ...(n < MOST ? ['late'] : []), 'vote', 'votetie', ...FAVORS])
+  ...ROUND, 'mine', 'cutyou', ...(n >= 5 ? ['flip'] : []), 'leak', ...(n > 4 ? ['pick'] : []), ...(n > 4 ? ['back'] : []), ...(n < MOST ? ['late'] : []), 'vote', 'votetie', ...FAVORS])
 const list = (room) => could(room.seats.filter((s) => !s.late).length)
 
 // What's happened so far in this game, and how many times. All of it's stuff that everybody at the table saw.
@@ -17,7 +17,7 @@ export function happened(room) {
   const n = {}, you = real(room)[0]?.id, did = (k, yes = true) => { if (yes && k) n[k] = (n[k] || 0) + 1 }
   for (const e of room.feed) {
     if (e.k === 'favor') did(e.f)
-    if (['back', 'late', 'moved', 'push'].includes(e.k)) did(e.k)
+    if (['back', 'late', 'moved', 'push', 'flip', 'leak'].includes(e.k)) did(e.k)
     if (e.k === 'knife') did(isSide(e.who) ? 'sideknife' : e.who === you && 'mine')
     if (e.k === 'handed') did('handed', !isSide(e.who))
     if (e.k === 'cut') did('cutyou', e.who === you)
@@ -81,13 +81,13 @@ function arrange(room, cast, ctx, right, some) {
   return go(0)
 }
 
-// What practice would like each pretend person to do right now, if it'd like anything: { save, tap, cut, hand, order, pick, favor }.
+// What practice would like each pretend person to do right now, if it'd like anything: { save, tap, cut, hand, order, pick, favor, leak }.
 // hurry means you've tapped "Skip ahead", so nobody waits for you.
 export function cues(room, cast, ctx, hurry) {
   const out = {}, r = now3(room), st = room.stage, you = real(room)[0], me = you.id, wish = cast.wish?.k, unseen = unseenIn(cast)
   const them = room.seats.filter((s) => s.pretend && !s.left), cue = (id, x) => { if (them.some((s) => s.id === id)) Object.assign((out[id] ||= {}), x) }
   const next = (l) => (l.includes(wish) ? wish : l.find(unseen)), goal = next(ROUND), alive = living(room).length, n = room.seats.length
-  // You have to be cut once, to see what it's like being dead. Not before you've had a couple of rounds, and early enough that somebody can bring you back.
+  // You have to be cut once, to see what it's like being in the Afterparty. Not before you've had a couple of rounds, and early enough that somebody can bring you back.
   const time = you.alive && (wish === 'cutyou' || (unseen('cutyou') && (n < 5 ? !unseen('mine') : n - alive >= 2 && alive <= 6)))
   const spent = (id) => { const f = seatOf(room, id)?.favor; return !f || f.used || f.lost || !unseen(f.k) }
   // Who it'd better be: you, if it's time, and never you before that. And not somebody whose favor you haven't seen yet.
@@ -137,6 +137,13 @@ export function cues(room, cast, ctx, hurry) {
   if (st === 'raccoon') for (const s of them) cue(s.id, { order: handy(options(room)) })
   if (st === 'after') for (const s of them) cue(s.id, { pick: time || unseen('mine') ? [me] : unseen('cutyou') ? living(room).filter((x) => x !== me) : undefined })
 
+  // If the player hasn't seen an Afterparty Receipt drop yet, have a dead bot drop one mid-round.
+  if ((wish === 'leak' || unseen('leak')) && ['save', 'knife', 'floor', 'raccoon', 'after'].includes(st) && ctx.now > cast.since + 3 * SEC) {
+    const ghost = them.find((x) => !x.alive && !x.receiptUsed && !x.tape)
+    const picks = ghost && receiptList(room, ghost.id)
+    if (picks && picks.length) cue(ghost.id, { leak: picks[0].id })
+  }
+
   // Favors, one before the count and one after it, with a breather in between. Whoever's got one you haven't seen saves it for the right moment, and it's for you if it can be.
   for (const s of them) if (s.favor && unseen(s.favor.k)) cue(s.id, { favor: null })
   const last = r.favors[r.favors.length - 1]
@@ -154,14 +161,14 @@ export function cues(room, cast, ctx, hurry) {
     const fits = (l, ok) => [me, ...l].find((x) => x !== s.id && l.includes(x) && ok(seatOf(room, x), x)), all = room.seats.filter((x) => !x.left).map((x) => x.id), end = r.kind === 'last'
     const holder = st === 'knife' && !isSide(r.knife) && r.knife !== s.id ? r.knife : null
     if (st === 'save') {
-      if (k === 'magnet') return fits(all, (x) => mayVote(r, x) && !(end && x.alive))
+      if (k === 'magnet') return fits(all, (x) => (r.flipped || end ? !x.alive : mayVote(r, x)))
       if (k === 'glue') return fits(all, (x) => mayVote(r, x) && !(end && x.alive) && !r.glued[x.id])
     }
     if (k === 'tape' && ['save', 'after'].includes(st)) return fits(all, (x) => x.alive && !x.tape)
     if (k === 'mitt' && ['save', 'knife'].includes(st) && r.kind === 'cut') return fits(time && isUp ? rest : r.up, (x, id) => id !== r.knife && !r.mitts.includes(id))
     if (k === 'light' && !end && ['save', 'after'].includes(st) && room.rounds.some((x) => x.counted)) return fits(living(room), (x) => !x.light)
     if (k === 'pantry' && holder) return holder === me ? atRisk(room).find((x) => x !== s.id) : fits(all, (x, id) => id !== holder)
-    // The butter puts the Knife back on the floor, so not in a round where that would spoil what's supposed to happen. And you get to use the Knife once before anybody makes you drop it.
-    if (k === 'butter' && holder && r.kind === 'cut' && (k === wish || !(['most', 'handed'].includes(goal) || (holder === me && !room.rounds.some((x) => x.by === me))))) return holder
+    // The butter puts the Knife back on the floor (or gives it to the raccoon on Wrong Trash Can).
+    if (k === 'butter' && holder && ['cut', 'back'].includes(r.kind) && (k === wish || !(['most', 'handed'].includes(goal) || (holder === me && !room.rounds.some((x) => x.by === me))))) return holder
   }
 }

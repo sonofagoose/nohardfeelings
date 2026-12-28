@@ -2,7 +2,7 @@
 //   { do }       a tap, the same as anybody else's
 //   { say, to }  something they say out loud
 //   { over }     whose name they're holding the Knife over
-// or nothing at all. In one room they talk, the way people do, and their phones only do what phones are for: a note, a save, a favor, the Knife.
+// or nothing at all. In one room they talk, the way people do, and their phones only do what phones are for: a note, a vote, a favor, the Knife, or a Receipt drop.
 // b is what they're like and what they remember. cue is what practice would like them to do, if it would like anything (practice.js).
 import { SIDE, has, isT, notes } from './words.js'
 import { SAY } from './people.js'
@@ -41,6 +41,12 @@ export function think(v, mail, b, { rnd, free = true, lull = false, used = [], c
   if (v.you.light) { const x = v.rounds.filter((y) => y.tally).pop(); if (x) return { do: { t: 'shine', n: x.n } } }
   for (const x of v.lit || []) if (!b.lit.includes(x.n)) { b.lit.push(x.n); for (const [w, s] of Object.entries(x.did)) if (w !== id) warm(w, ours(s) ? 0.8 : x.up.some(ours) ? -0.6 : 0) }
   if (v.truth && v.stage !== 'save' && b.seen !== r.n) { b.seen = r.n; const t = v.truth[v.truth.length - 1]; if (t) for (const [x, told] of Object.entries(t.told)) if (told.includes(id) && t.saves[x] !== (t.sat ? t.sat[id] : id)) warm(x, -1.2) }
+  // React if the Afterparty just dropped a Receipt exposing this bot.
+  const latestLeak = v.leaks && v.leaks.length ? v.leaks[v.leaks.length - 1] : null
+  if (latestLeak && latestLeak.who === id && latestLeak.by !== id && b.reactedLeak !== latestLeak.id && free && rnd() < 0.55) {
+    b.reactedLeak = latestLeak.id
+    return speak('all', line(latestLeak.broke.length ? 'explain' : 'shrug'))
+  }
   // Somebody did them a favor, or something that wasn't one.
   for (const f of r.favors) {
     const k = f.k + f.by; if (f.to !== id || b.round.thanked[k]) continue
@@ -48,7 +54,13 @@ export function think(v, mail, b, { rnd, free = true, lull = false, used = [], c
     if (nice && free && rnd() < 0.7) return speak(f.by, line('thanks'))
   }
   if (cue.favor) return { do: { t: 'favor', to: cue.favor.to } }
-  // Then whatever it's time for. And if you're dead and nobody's saying anything, somebody in there says something.
+  // Anytime Afterparty Receipt drop: practice cue or organic betrayal bomb.
+  if (v.you.canLeak && v.receipts && v.receipts.length) {
+    if (cue.leak && v.receipts.some((x) => x.id === cue.leak)) return { do: { t: 'leak', fact: cue.leak } }
+    const top = v.receipts[0], juicy = top.broke.length > 0 || (v.stage === 'knife' && r.knife && top.who === r.knife) || (v.stage === 'save' && r.up.includes(top.who))
+    if (juicy && now > b.round.at + 4 * SEC && rnd() < 0.14) return { do: { t: 'leak', fact: top.id } }
+  }
+  // Then whatever it's time for. And if you're in the Afterparty and nobody's saying anything, somebody in there says something.
   return STAGE[v.stage](g) || (!v.you.alive && free && lull && rnd() < 0.1 ? speak('dead', line('dead')) : null)
 }
 
@@ -60,24 +72,45 @@ const somebody = (g, ids) => { const real = ids.filter((x) => !g.person[x].prete
 function saving(g) {
   const { v, r, b, R, now, id, rnd, one, free, cue, others, long, my, best, worst, line, about, speak, favor, use } = g
   if (r.kind === 'last') return lastTwo(g)
-  // Somebody else's side got cut, and it's sorting it out. Nothing to do but have an opinion.
-  if (r.side && my && my !== r.side) { if (R.said || !free || now < R.at + 3 * SEC || rnd() > b.talk * 0.2) return null; R.said = 1; return speak(one(r.up), line('heckle', about(r.up))) }
+  const canVote = r.kind === 'back' ? true : r.flipped ? !v.you.alive : v.you.alive && (!r.side || my === r.side)
   const S = r.kind === 'sides', up = r.up.filter((x) => !g.ours(x)), isUp = S ? !!my : r.up.includes(id)
-  // Who they'd save, who they'll tell "I got you", and how much they'll beg.
+  // Pre-Flip Afterparty: no vote yet, just gossip and stir the pot.
+  if (!canVote && !v.you.alive) {
+    if (R.said || !free || now < R.at + 4 * SEC || rnd() > b.talk * 0.25) return null
+    R.said = 1; return speak('dead', line('dead'))
+  }
+  // Somebody else's side got cut, and it's sorting it out. Nothing to do but have an opinion.
+  if (!canVote && r.side && my && my !== r.side) { if (R.said || !free || now < R.at + 3 * SEC || rnd() > b.talk * 0.2) return null; R.said = 1; return speak(one(r.up), line('heckle', about(r.up))) }
+  // Post-Flip living players: stripped of voting rights—can only plead, make deals, and spend Favors!
+  if (!canVote && v.you.alive) {
+    if (favor && now > R.at + 4 * SEC && rnd() < 0.14) {
+      const deadVoters = others.filter((p) => !p.alive).map((p) => p.id)
+      if (favor === 'magnet' && deadVoters.length) return use(best(deadVoters))
+      if (favor === 'glue' && deadVoters.length && rnd() < 0.5) return use(one(deadVoters.filter((x) => !has(r.glued, x))))
+      if (favor === 'tape' && rnd() < 0.3) return use(worst(others.map((p) => p.id)))
+      if (favor === 'light' && v.rounds.some((x) => x.tally) && rnd() < 0.5) return use(best(others.filter((p) => p.alive).map((p) => p.id)))
+    }
+    if (isUp && !R.dealsDone && !S && rnd() < 0.25) { R.dealsDone = 1; const to = one(up); if (to && !v.mine.deals?.[to]) return { do: { t: 'deal', to, text: notes.spare } } }
+    if (isUp && !R.said && free && now > R.at + 3 * SEC && rnd() < 0.45) { R.said = 1; return speak('all', line('livingFlip', about(up))) }
+    return null
+  }
+  // Eligible voters (living pre-Flip, Afterparty post-Flip, everyone on Wrong Trash Can):
   if (!R.plan) { const who = rnd() < 0.75 ? best(up) : one(up); R.plan = { who, say: up.filter((x) => (x === who ? rnd() < 0.35 + b.talk * 0.6 : rnd() < b.lie * b.talk)), at: now + 2500 + rnd() * (long ? (v.due - now) * 0.8 : 9000), pleas: isUp ? 1 + Math.floor(rnd() * 2 * b.talk) : 0, deals: isUp && !S ? Math.round(rnd() * 2 * b.talk) : 0 } }
   const plan = R.plan
   // Whoever's up puts "I won't cut you" in writing, sometimes to both of the others.
   if (plan.deals > 0 && rnd() < 0.3) { plan.deals--; const to = one(up); if (!v.mine.deals?.[to]) return { do: { t: 'deal', to, text: notes.spare } } }
-  // Favors for before the count: a second magnet for somebody they like, glue for somebody they don't believe, tape for somebody they can't stand.
+  // Favors for before the count: a second magnet for somebody they like, glue for an active voter they don't believe, tape for somebody they can't stand.
   if (favor && now > R.at + 4 * SEC && rnd() < 0.12) {
     const all = others.map((p) => p.id)
+    const activeVoters = others.filter((p) => !has(r.glued, p.id) && (r.kind === 'back' ? true : r.flipped ? !p.alive : p.alive && (!r.side || p.side === r.side))).map((p) => p.id)
     if (favor === 'magnet') return use(best(all))
-    if (favor === 'glue' && rnd() < 0.5) return use(one(all.filter((x) => !has(r.glued, x))))
+    if (favor === 'glue' && activeVoters.length && rnd() < 0.5) return use(one(activeVoters))
     if (favor === 'tape' && rnd() < 0.3) return use(worst(all))
     if (favor === 'light' && v.rounds.some((x) => x.tally) && rnd() < 0.5) return use(best(others.filter((p) => p.alive).map((p) => p.id)))
   }
+  // Post-Flip dead players gloat slightly before voting.
+  if (r.flipped && !v.you.alive && !R.gloated && free && rnd() < b.talk * 0.25) { R.gloated = 1; return speak('all', line('deadFlip', about(r.up))) }
   // Mostly to your face, where nobody's writing it down. Sometimes in a note, so the other two don't hear.
-  // With sides up, "I got you" goes to one of the people on that side.
   if (plan.say.length && rnd() < 0.5) { const x = plan.say.shift(), to = isT(x) ? one(g.on(x)) : x; if (!to) return null; return free && rnd() < 0.6 ? speak(to, line('got'), true) : { do: { t: 'got', to, text: '' } } }
   if (plan.pleas > 0 && free && rnd() < 0.4) { plan.pleas--; return speak(g.live ? 'all' : somebody(g, others.map((p) => p.id)), S ? line('sidePlea', { s: g.nm(my), ...about(up) }) : line('plea', about(up))) }
   const who = cue.save === undefined ? plan.who : cue.save
@@ -85,7 +118,7 @@ function saving(g) {
   return null
 }
 
-// Two left. The two of them talk, mostly to whoever they've got something to say sorry for, and the dead vote. Whoever's dead remembers who did it.
+// Two left. The two of them talk, mostly to whoever they've got something to say sorry for, and the Afterparty votes.
 function lastTwo(g) {
   const { v, r, b, R, now, id, rnd, one, free, cue, long, line, speak } = g, past = v.past || {}
   if (v.you.alive) {
@@ -103,44 +136,39 @@ function onTheFloor(g) {
   const { v, r, b, R, now, id, rnd, one, free, cue, on, ours, nm, line, speak } = g, two = r.tie.who, S = isT(two[0]), isIn = two.some(ours)
   if (R.swore !== r.tie.i && free && rnd() < b.talk * 0.6) {
     R.swore = r.tie.i
-    // two sides and the Knife between them: they talk to their own, or tell the others what they think
     if (S) { const mates = isIn ? on(g.my).filter((x) => x !== id) : [], them = one(two.filter((x) => !ours(x))); R.lean = rnd() < b.grab ? 'grab' : 'leave'; return mates.length ? speak(one(mates), line(R.lean === 'grab' ? 'sideGrab' : 'sideLeave')) : speak(one(on(them)), line('grab', { a: nm(them) })) }
     const to = isIn ? one(two.filter((x) => x !== id)) : one(two), other = two.find((x) => x !== to && x !== id)
     return speak(to, isIn ? line('leave') : line('grab', { a: other && nm(other) }))
   }
   if (!isIn || v.mine.tap || cue.tap === 'wait' || now < v.opens + 1500) return null
-  // If the third one's in an oven mitt, leaving it doesn't get anybody out of trouble, so most people would go for it.
   const race = v.can && r.tie.third && !v.can.includes(r.tie.third)
   return { do: { t: 'tap', v: cue.tap || (S && R.lean) || (rnd() < (race ? 0.8 : b.grab) ? 'grab' : 'leave') } }
 }
 
 function withTheKnife(g) {
-  const { v, r, b, R, now, id, rnd, one, free, cue, person, others, on, nm, long, my, ours, likes, best, worst, line, about, speak, favor, use } = g, opens = v.opens || 0, S = isT(r.knife), atRisk = v.risk.some(ours), rest = v.risk.filter((x) => !ours(x))
-  // Favors for once the Knife's out: a mitt for a friend, butter if it's about to be them, the pantry for whoever they like, tape for the other one.
-  // With a side holding it, the mitt goes on a side and the butter's for the whole side's fingers.
-  if (favor && !ours(r.knife) && !R.thought && now > opens - 9 * SEC) {
+  const { v, r, b, R, now, id, rnd, one, free, cue, person, others, on, nm, long, my, ours, likes, best, worst, line, about, speak, favor, use } = g
+  const lock = Math.max(v.opens || 0, r.aside ? r.aside.until : 0), S = isT(r.knife), atRisk = v.risk.some(ours), rest = v.risk.filter((x) => !ours(x))
+  // Favors for once the Knife's out: a mitt for a friend, butter anytime someone holds the Knife, pantry for someone they like, tape for the other one.
+  if (favor && !ours(r.knife) && !R.thought && now > lock - 9 * SEC) {
     R.thought = 1; const friend = best(v.can.filter((x) => !ours(x)))
     if (favor === 'mitt' && friend && likes(friend) > 0.2 && rnd() < 0.7) return use(friend)
-    if (favor === 'butter' && r.kind !== 'back' && (atRisk ? rnd() < 0.75 : likes(r.knife) < -0.3 && rnd() < 0.5)) return use()
+    if (favor === 'butter' && (atRisk ? rnd() < 0.75 : likes(r.knife) < -0.3 && rnd() < 0.5)) return use()
     if (favor === 'tape' && atRisk && !S && rest.length === 1 && rnd() < 0.5) return use(rest[0])
     if (favor === 'pantry' && rnd() < 0.5) return use(best(others.filter((p) => p.id !== r.knife && !(S && p.alive && p.side === r.knife)).map((p) => p.id)))
-    if (['magnet', 'light'].includes(favor) && atRisk && !S && rnd() < 0.55) return use(r.knife) // a bribe, paid on the spot
+    if (['magnet', 'light'].includes(favor) && atRisk && !S && rnd() < 0.55) return use(r.knife)
   }
-  // Whoever might get cut asks the room for the one thing that would help.
   if (atRisk && v.can.some(ours) && !R.asked && free) {
-    R.asked = 1; const have = others.filter((p) => p.alive && p.favor && !p.favor.used && !p.favor.lost && !(S && p.side === my)).map((p) => p.favor.k), want = (S ? ['mitt', 'butter'] : ['mitt', 'butter', 'pantry']).find((x) => have.includes(x) && (x !== 'butter' || r.kind !== 'back'))
+    R.asked = 1; const have = others.filter((p) => p.alive && p.favor && !p.favor.used && !p.favor.lost && !(S && p.side === my)).map((p) => p.favor.k), want = (S ? ['mitt', 'butter'] : ['mitt', 'butter', 'pantry']).find((x) => have.includes(x))
     if (want && rnd() < 0.5) return speak('all', line('want', { h: nm(r.knife), s: nm(my) }, (S ? SAY.wantUs : SAY.want)[want]))
   }
   if (ours(r.knife)) {
-    // Nobody's cut until they've had their say, so there's no point deciding before that.
-    R.when ||= Math.max(now, opens) + 1400 + rnd() * (long ? Math.min(4 * HOUR, (v.due - now) * 0.6) : 5500); if (now < opens) R.when = Math.max(R.when, opens + 1100)
+    R.when ||= Math.max(now, lock) + 1400 + rnd() * (long ? Math.min(4 * HOUR, (v.due - now) * 0.6) : 5500); if (now < lock) R.when = Math.max(R.when, lock + 1100)
     const who = cue.cut || !S || rnd() < 0.8 ? worst(v.can, cue.cut) : one(v.can), soft = cue.hand || (cue.cut === undefined && rnd() < b.soft * (S ? 0.25 : 0.5))
     if (S) { const mates = on(r.knife).filter((x) => x !== id); if (!R.huddle && mates.length && free && rnd() < b.talk * 0.5) { R.huddle = 1; return speak(one(mates), line('huddle', { a: nm(who) })) } if (v.mine.chop) return null }
     if (now > R.when) return { do: soft ? { t: 'hand' } : { t: 'cut', who } }
     return !S && now > R.when - 3500 ? { over: rnd() < 0.25 ? null : one(v.can) } : null
   }
-  // Whoever might get cut goes first, because they've only got half a minute.
-  if (R.spoke || !free || (atRisk ? rnd() > 0.3 + b.talk * 0.6 : now < opens - 12 * SEC || rnd() > b.talk * 0.4)) return null
+  if (R.spoke || !free || (atRisk ? rnd() > 0.3 + b.talk * 0.6 : now < lock - 12 * SEC || rnd() > b.talk * 0.4)) return null
   R.spoke = 1; const to = S ? one(on(r.knife)) : r.knife
   return person[to] ? speak(to, line(atRisk ? (S ? 'sideBeg' : 'beg') : v.you.alive ? 'stir' : 'ghost', { h: nm(r.knife), ...about(rest) })) : null
 }
@@ -148,19 +176,13 @@ function withTheKnife(g) {
 function theDeadDecide(g) {
   const { v, R, now, rnd, free, cue, others, ours, worst, line, about, speak } = g
   if (v.you.alive) { if (!v.can.some(ours) || R.bribed || !free) return null; R.bribed = 1; return speak('dead', line('bribe', about(v.can.filter((x) => !ours(x))))) }
-  // If somebody real is dead too, they get to have their say before the pretend ones have settled it.
   R.order ||= now + 12 * SEC + rnd() * 4000
   if (v.mine.order || (now < R.order && others.some((p) => !p.pretend && !p.alive && p.here && !v.orders[p.id]))) return null
   return { do: { t: 'order', who: worst(v.can, cue.order) } }
 }
 
 function afterACut(g) {
-  const { v, r, R, now, id, rnd, one, cue, worst, line, nm, speak } = g, w = r.words
-  if (v.trueThings) { R.last ||= now + 3500; const [x, y] = v.trueThings; return now < R.last ? null : { do: { t: 'words', fact: (y?.who === id && rnd() < 0.5 ? y : x)?.id || 'none' } } }
+  const { v, id, rnd, one, cue, worst } = g
   if (v.canPick && !v.mine.pick && rnd() < 0.5) return { do: { t: 'pick', who: cue.pick || rnd() < 0.7 ? worst(v.canPick, cue.pick) : one(v.canPick) } }
-  if (w?.about === id && !w.reply && !R.owned && rnd() < 0.5) {
-    R.owned = 1; const said = speak('all', line(w.who === w.by ? 'sorry' : w.broke.length ? 'explain' : w.saved === w.by ? 'bow' : 'shrug', { a: nm(w.by) }))
-    return said?.do ? { do: { t: 'explain', text: said.do.text } } : said
-  }
   return v.duel && !v.ready.includes(id) && rnd() < 0.4 ? { do: { t: 'next' } } : null
 }
